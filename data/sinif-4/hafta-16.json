@@ -138,6 +138,17 @@
      "t": "li",
      "h": "Kedi yiyeceğini bulduğunda &quot;boyutu 10 birim değiştir&quot; bloğuyla büyümesini sağlar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\nx: (0) y: (0) konumuna git\n(90) yönüne dön\n@turnRight (15) derece dön\n(2) saniye boyunca [Merhaba! Yiyeceğim nerede?] de\n(10) defa tekrarla\n(10) adım git\nsonraki kostüm\nend\n(1) saniyede [rastgele konum v] git\n(2) saniye boyunca [Yaşasın, yiyeceğimi buldum!] de\nboyutu (10) birim değiştir",
+      "en": "when @greenFlag clicked\ngo to x: (0) y: (0)\npoint in direction (90)\nturn @turnRight (15) degrees\nsay [Merhaba! Yiyeceğim nerede?] for (2) seconds\nrepeat (10)\nmove (10) steps\nnext costume\nend\nglide (1) secs to [random position v]\nsay [Yaşasın, yiyeceğimi buldum!] for (2) seconds\nchange size by (10)"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> En baştaki iki blok kediyi her seferinde sahnenin ortasından ve sağa bakarak başlatır. Kedi yiyeceğini bulunca büyür.",
+     "ek": true
     }
    ]
   },

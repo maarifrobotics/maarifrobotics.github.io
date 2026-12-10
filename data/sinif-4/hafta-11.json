@@ -171,6 +171,45 @@
      "t": "li",
      "h": "Şekiller arasına &quot;duraklat (ms)&quot; bloğu ekleyip süreleri değiştirerek kısa bir ışık animasyonu oluşturur.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "program başladığında :: hat #1e90ff\ndizgi göster [Ayse] :: #1e90ff\n\nher zaman :: #1e90ff\nsimgeyi göster [§kalp v] :: #1e90ff\nduraklat \\(ms\\) (500 v) :: #1e90ff\nsimgeyi göster [§mutlu v] :: #1e90ff\nduraklat \\(ms\\) (500 v) :: #1e90ff\nend",
+      "en": "on start :: hat #1e90ff\nshow string [Ayse] :: #1e90ff\n\nforever :: #1e90ff\nshow icon [§kalp v] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nshow icon [§mutlu v] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nend",
+      "mbsim": {
+       "olaylar": {
+        "basla": [
+         [
+          "dizgi",
+          "Ayse"
+         ]
+        ],
+        "herzaman": [
+         [
+          "simge",
+          "kalp"
+         ],
+         [
+          "bekle",
+          500
+         ],
+         [
+          "simge",
+          "mutlu"
+         ],
+         [
+          "bekle",
+          500
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kart açıldığında ad ve şekiller gösterildikten sonra \"her zaman\" bloğundaki kalp ve gülen yüz simgeleri 500 milisaniye arayla art arda gösterilir.",
+     "ek": true
     }
    ]
   },

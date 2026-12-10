@@ -140,6 +140,17 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\nsürekli tekrarla\neğer <[Apple v] e değiyor mu?> ise\n[Chomp v] sesini başlat\n(2) saniye boyunca [Nefis bir elma!] de\ndurdur [tümü v]\nend\nend\n\n@greenFlag e tıklandığında\ngöster\nsürekli tekrarla\neğer <[Kedi v] e değiyor mu?> ise\ngizle\n[rastgele konum v] e git\ngöster\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nsay [Nefis bir elma!] for (2) seconds\nstop [all v]\nend\nend\n\nwhen @greenFlag clicked\nshow\nforever\nif <touching [Kedi v]?> then\nhide\ngo to [random position v]\nshow\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Üstteki kedi kodunda elma yenince \"durdur (tümü)\" bloğu oyunu bitirir. Alttaki elma kodu ise ikinci seçenektir: elma gizlendikten sonra rastgele bir yerde yeniden belirir.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Elmanın gizlendikten sonra &quot;rastgele konuma git&quot; ve &quot;göster&quot; bloklarıyla başka bir yerde yeniden belirmesini sağlar.",
      "lv": 1

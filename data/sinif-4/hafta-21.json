@@ -145,6 +145,17 @@
      "t": "li",
      "h": "Yukarı ve aşağı ok tuşlarını da kullanarak beş tuşlu bir davul seti oluşturur ve kısa bir ritim besteler.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "[sağ ok v] tuşuna basılınca\n[(1) Trampet v] davulunu (0.25) vuruş çal\nboyutu (20) birim değiştir\nboyutu (-20) birim değiştir\n\n[yukarı ok v] tuşuna basılınca\n(64) notasını (0.25) vuruşunda çal\n\n[aşağı ok v] tuşuna basılınca\n(67) notasını (0.25) vuruşunda çal",
+      "en": "when [right arrow v] key pressed\nplay drum [(1) Snare Drum v] for (0.25) beats\nchange size by (20)\nchange size by (-20)\n\nwhen [up arrow v] key pressed\nplay note (64) for (0.25) beats\n\nwhen [down arrow v] key pressed\nplay note (67) for (0.25) beats"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Sağ ok bloğundaki boyut blokları kuklayı vuruşla birlikte büyütüp küçültür; aynı bloklar diğer tuşlara da eklenir. Yukarı ve aşağı ok tuşları iki yeni nota çalarak beş tuşlu bir davul seti oluşturur.",
+     "ek": true
     }
    ]
   },

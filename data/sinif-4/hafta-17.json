@@ -135,6 +135,17 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\nx: (-180) y: (-100) konumuna git\ndönüş stilini [sol-sağ v] yap\n\n[sağ ok v] tuşuna basılınca\n(90) yönüne dön\nx konumunu (10) değiştir\nsonraki kostüm\n\n[sol ok v] tuşuna basılınca\n(-90) yönüne dön\nx konumunu (-10) değiştir\nsonraki kostüm",
+      "en": "when @greenFlag clicked\ngo to x: (-180) y: (-100)\nset rotation style [left-right v]\n\nwhen [right arrow v] key pressed\npoint in direction (90)\nchange x by (10)\nnext costume\n\nwhen [left arrow v] key pressed\npoint in direction (-90)\nchange x by (-10)\nnext costume"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Dönüş stili sol-sağ yapıldığı için kedi ters dönmez. Sağ ok tuşu kediyi sağa, sol ok tuşu sola baktırır. Yukarı ve aşağı ok kodları değişmez.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Sahneye ikinci bir yiyecek kuklası ekler.",
      "lv": 1

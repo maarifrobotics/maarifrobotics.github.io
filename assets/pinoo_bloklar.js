@@ -83,7 +83,7 @@ const PinooBloklari = (() => {
       pinootr: klon(en, {
         EVENT_WHENFLAGCLICKED: "@greenFlag tıklandığında", CONTROL_FOREVER: "sürekli tekrarla", CONTROL_IF: "eğer %1 ise",
         CONTROL_ELSE: "değilse", LOOKS_SAY: "%1 de", CONTROL_WAIT: "%1 saniye bekle", DATA_SETVARIABLETO: "%1 i %2 yap",
-        CONTROL_REPEAT: "%1 kez tekrarla",
+        CONTROL_REPEAT: "%1 kez tekrarla", DATA_CHANGEVARIABLEBY: "%1 i %2 kadar değiştir",
       }, "Pinoo TR"),
       // Microsoft MakeCode micro:bit (Türkçe)
       mbtr: klon(en, { CONTROL_FOREVER: "her zaman", CONTROL_IF: "eğer %1 ise", CONTROL_ELSE: "değilse", CONTROL_REPEAT: "%1 kere tekrarla" }, "MakeCode TR"),
@@ -154,7 +154,7 @@ const PinooBloklari = (() => {
   let aciklamaHazir = false;
   function aciklamalariYukle() {
     if (aciklamaHazir || typeof BLOK_ACIKLAMA === "undefined") return;
-    BLOK_ACIKLAMA.forEach(([k, , , tr, en]) => { if (!A.tr[k]) A.tr[k] = tr; if (!A.en[k]) A.en[k] = en; });
+    BLOK_ACIKLAMA.forEach(([k, , , tr, en]) => { if (!A.tr[k] && tr[0]) A.tr[k] = tr; if (!A.en[k] && en[0]) A.en[k] = en; });
     aciklamaHazir = true;
   }
 

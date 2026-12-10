@@ -145,6 +145,16 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsınırlayıcı kutu [göster v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <(yüz sayısını al :: #0fbd8c) = (0)> ise\n[Kimse yok] de\ndeğilse\n(yüz sayısını al :: #0fbd8c) de\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nbounding box [show v] :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <(get face count :: #0fbd8c) = (0)> then\nsay [Nobody is here]\nelse\nsay (get face count :: #0fbd8c)\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"sınırlayıcı kutu\" bloğu algılanan yüzlerin çevresine çerçeve çizer. Yüz sayısı 0 ise kukla \"Kimse yok\" der, değilse yüz sayısını söyler.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "&quot;sınırlayıcı kutu (göster)&quot; bloğunu ekleyerek algılanan yüzlerin çerçevesini sahnede görür.",
      "lv": 1

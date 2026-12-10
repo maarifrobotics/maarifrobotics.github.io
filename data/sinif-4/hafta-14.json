@@ -157,6 +157,74 @@
      "t": "li",
      "h": "Ölçümden önce ekranda kısa bir &quot;ölçülüyor&quot; animasyonu oynatır.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "pin [P0 v] basıldığında :: hat #d400d4\nsimgeyi göster [§kucukkalp v] :: #1e90ff\nsimgeyi göster [§kalp v] :: #1e90ff\nsimgeyi göster [§kucukkalp v] :: #1e90ff\n[puan v] değişkenini (rastgele değer seçimi (0) ila (100) :: #9400d3) yap :: #dc143c\nsayıyı göster (puan :: #dc143c) :: #1e90ff\neğer <(puan :: #dc143c) < (50) :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§uzgun v] :: #1e90ff\ndeğilse\nsimgeyi göster [§kalp v] :: #1e90ff\nend",
+      "en": "on pin [P0 v] pressed :: hat #d400d4\nshow icon [§kucukkalp v] :: #1e90ff\nshow icon [§kalp v] :: #1e90ff\nshow icon [§kucukkalp v] :: #1e90ff\nset [puan v] to (pick random (0) to (100) :: #9400d3) :: #dc143c\nshow number (puan :: #dc143c) :: #1e90ff\nif <(puan :: #dc143c) < (50) :: #00a4a6> then :: #00a4a6\nshow icon [§uzgun v] :: #1e90ff\nelse\nshow icon [§kalp v] :: #1e90ff\nend",
+      "mbsim": {
+       "olaylar": {
+        "P0": [
+         [
+          "simge",
+          "kucukkalp"
+         ],
+         [
+          "simge",
+          "kalp"
+         ],
+         [
+          "simge",
+          "kucukkalp"
+         ],
+         [
+          "yap",
+          "puan",
+          [
+           "rastgele",
+           0,
+           100
+          ]
+         ],
+         [
+          "sayi",
+          [
+           "var",
+           "puan"
+          ]
+         ],
+         [
+          "eger",
+          [
+           "<",
+           [
+            "var",
+            "puan"
+           ],
+           50
+          ],
+          [
+           [
+            "simge",
+            "uzgun"
+           ]
+          ],
+          [
+           [
+            "simge",
+            "kalp"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Önce küçük ve büyük kalp art arda gösterilerek kısa bir \"ölçülüyor\" animasyonu oynatılır. Rastgele sayı \"puan\" değişkenine kaydedilir; 50'den küçükse üzgün yüz, değilse büyük kalp gösterilir.",
+     "ek": true
     }
    ]
   },

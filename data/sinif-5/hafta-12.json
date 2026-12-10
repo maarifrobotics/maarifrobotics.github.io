@@ -191,6 +191,88 @@
      "t": "li",
      "h": "Kaç kez taş geldiğini sayan bir değişken ekler ve A tuşuna basıldığında bu sayıyı gösterir.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "[salla v] ise :: hat #d400d4\nton çal [Orta Do v] süre [1/8 v] vuruş :: #e63022\n[nesne v] değişkenini (rastgele değer seçimi (1) ila (3) :: #9400d3) yap :: #dc143c\neğer <(nesne :: #dc143c) = (1) :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§kucukkare v] :: #1e90ff\n[tas v] değişkenini (1) değiştir :: #dc143c\ndeğilse\neğer <(nesne :: #dc143c) = (2) :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§kare v] :: #1e90ff\ndeğilse\nsimgeyi göster [§makas v] :: #1e90ff\nend\nend\n\n[A v] tuşuna basıldığında :: hat #d400d4\nsayıyı göster (tas :: #dc143c) :: #1e90ff",
+      "en": "on [shake v] :: hat #d400d4\nplay tone [Middle C v] for [1/8 v] beat :: #e63022\nset [nesne v] to (pick random (1) to (3) :: #9400d3) :: #dc143c\nif <(nesne :: #dc143c) = (1) :: #00a4a6> then :: #00a4a6\nshow icon [§kucukkare v] :: #1e90ff\nchange [tas v] by (1) :: #dc143c\nelse\nif <(nesne :: #dc143c) = (2) :: #00a4a6> then :: #00a4a6\nshow icon [§kare v] :: #1e90ff\nelse\nshow icon [§makas v] :: #1e90ff\nend\nend\n\non button [A v] pressed :: hat #d400d4\nshow number (tas :: #dc143c) :: #1e90ff",
+      "mbsim": {
+       "olaylar": {
+        "salla": [
+         [
+          "yap",
+          "nesne",
+          [
+           "rastgele",
+           1,
+           3
+          ]
+         ],
+         [
+          "eger",
+          [
+           "=",
+           [
+            "var",
+            "nesne"
+           ],
+           1
+          ],
+          [
+           [
+            "simge",
+            "kucukkare"
+           ],
+           [
+            "degis",
+            "tas",
+            1
+           ]
+          ],
+          [
+           [
+            "eger",
+            [
+             "=",
+             [
+              "var",
+              "nesne"
+             ],
+             2
+            ],
+            [
+             [
+              "simge",
+              "kare"
+             ]
+            ],
+            [
+             [
+              "simge",
+              "makas"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ],
+        "A": [
+         [
+          "sayi",
+          [
+           "var",
+           "tas"
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kart sallanınca önce kısa bir ses çalar. Taş geldiğinde \"tas\" değişkeni 1 artar; A tuşuna basılınca kaç kez taş geldiği gösterilir.",
+     "ek": true
     }
    ]
   },

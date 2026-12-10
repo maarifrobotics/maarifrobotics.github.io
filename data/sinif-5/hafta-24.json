@@ -138,6 +138,17 @@
      "t": "li",
      "h": "Yol kenarlarına aralıklı ışık taşı yerleştiren bir aydınlatma komutu yazar. Işık taşının oyundaki İngilizce adı glowstone&#x27;dur.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[isik] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Işık Taşı v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(5) kere tekrarla :: #569138\nistemci [ileri v] yönünde (4) kadar ilerlesin :: #d83b01\nistemci şu yönde [sol v] yerleştirsin :: #d83b01\nend",
+      "en": "on chat command [isik] :: hat #0078d7\nagent set block or item [Glowstone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (5) :: #569138\nagent move [forward v] by (4) :: #d83b01\nagent place [left v] :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"isik\" komutunda Ajan yol boyunca her 4 adımda bir soluna ışık taşı (glowstone) koyar.",
+     "ek": true
     }
    ]
   },

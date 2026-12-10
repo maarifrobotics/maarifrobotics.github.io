@@ -139,6 +139,17 @@
      "t": "li",
      "h": "Ajan&#x27;ı hedeften başlangıca geri getiren &quot;don&quot; komutunu yazar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[don] sohbet komutu kullanıldığında :: hat #0078d7\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [ileri v] yönünde (2) kadar ilerlesin :: #d83b01\nistemci [sol v] yönüne dönsün :: #d83b01\nistemci [ileri v] yönünde (3) kadar ilerlesin :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [ileri v] yönünde (5) kadar ilerlesin :: #d83b01",
+      "en": "on chat command [don] :: hat #0078d7\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent move [forward v] by (2) :: #d83b01\nagent turn [left v] :: #d83b01\nagent move [forward v] by (3) :: #d83b01\nagent turn [right v] :: #d83b01\nagent move [forward v] by (5) :: #d83b01"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Ajan önce iki kez sağa dönerek geri döner, ardından gelirken yaptığı hareketleri tersten yapar: sağ dönüşün yerine sola, sol dönüşün yerine sağa döner.",
+     "ek": true
     }
    ]
   },

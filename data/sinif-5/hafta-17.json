@@ -245,6 +245,16 @@
      "t": "li",
      "h": "&quot;DHT Nem Sensörü&quot; bloğuyla ortamın nem değerini de okuyup kuklaya söyletir.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[sicaklik v] i (DHT Sıcaklık Sensörü Kapı [1 v] Oku :: #9d4dcc) yap\n[nem v] i (DHT Nem Sensörü Kapı [1 v] Oku :: #9d4dcc) yap\n(nem) de\neğer <(sicaklik) > (28)> ise\nLED Kapı [4 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [4 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\neğer <(sicaklik) > (30)> ise\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.5) saniye bekle\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(0.5) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset [sicaklik v] to (read DHT temperature sensor port [1 v] :: #9d4dcc)\nset [nem v] to (read DHT humidity sensor port [1 v] :: #9d4dcc)\nsay (nem)\nif <(sicaklik) > (28)> then\nset LED port [4 v] value [1 v] :: #0e9a6c\nelse\nset LED port [4 v] value [0 v] :: #0e9a6c\nend\nif <(sicaklik) > (30)> then\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (0.5) seconds\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nwait (0.5) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Nem değeri de okunup kuklaya söyletilir. Sıcaklık 30 dereceyi, yani sınırın 2 derece üstünü geçince Kapı 2'deki buzzer kesik kesik öter.",
+     "ek": true
     }
    ]
   },

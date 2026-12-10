@@ -179,6 +179,16 @@
      "t": "li",
      "h": "Bir &quot;skor&quot; değişkeni oluşturur ve doğru ayrıştırılan her atıkta skoru 1 artırır.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nMLE model kullan [Model Linki] :: #0fb5e8\nMLE videoyu sahnede [aç v] :: #0fb5e8\n[skor v] i (0) yap\nsürekli tekrarla\nMLE [sahne v] 'den gelen görüntüyü analiz et :: #0fb5e8\neğer <(MLE tahmin [Plastik v] mı? :: #0fb5e8) > (0.5)> ise\n[Plastik kutusuna at!] de\n[skor v] i (1) kadar değiştir\nend\neğer <(MLE tahmin [Kağıt v] mı? :: #0fb5e8) > (0.5)> ise\n[Kağıt kutusuna at!] de\n[skor v] i (1) kadar değiştir\nend\neğer <(MLE tahmin [Cam v] mı? :: #0fb5e8) > (0.5)> ise\n[Cam kutusuna at!] de\n[skor v] i (1) kadar değiştir\nend\n(2) saniye bekle\n(skor) de\nend",
+      "en": "when @greenFlag clicked\nMLE use model [Model Link] :: #0fb5e8\nMLE turn video [on v] on stage :: #0fb5e8\nset [skor v] to (0)\nforever\nMLE analyze image from [stage v] :: #0fb5e8\nif <(MLE prediction is [Plastik v]? :: #0fb5e8) > (0.5)> then\nsay [Put it in the plastic bin!]\nchange [skor v] by (1)\nend\nif <(MLE prediction is [Kağıt v]? :: #0fb5e8) > (0.5)> then\nsay [Put it in the paper bin!]\nchange [skor v] by (1)\nend\nif <(MLE prediction is [Cam v]? :: #0fb5e8) > (0.5)> then\nsay [Put it in the glass bin!]\nchange [skor v] by (1)\nend\nwait (2) seconds\nsay (skor)\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Üçüncü \"eğer\" bloğu cam için uyarı verir. Doğru ayrıştırılan her atıkta \"skor\" değişkeni 1 artar ve kukla skoru söyler.",
+     "ek": true
     }
    ]
   },

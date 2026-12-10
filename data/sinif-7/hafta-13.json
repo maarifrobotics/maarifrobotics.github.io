@@ -165,6 +165,16 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\n(2) saniye bekle\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot [Geri v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot [Sol v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot Dur :: #e5483b",
+      "en": "when @greenFlag clicked\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nwait (2) seconds\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Backward v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Left v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot stop :: #e5483b"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Araba ileri gider, sağa döner, yeniden ileri gider; ardından geri gelip sola döner ve durur.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Öğretmen izin verirse arabayı yere koyarak USB kablosunun yettiği kadar kısa bir mesafede dener.",
      "lv": 1

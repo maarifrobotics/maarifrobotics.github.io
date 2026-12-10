@@ -151,6 +151,17 @@
      "t": "li",
      "h": "Olay bloklarına Görünüm kategorisinden &quot;renk etkisini 25 değiştir&quot; ve &quot;sonraki kostüm&quot; bloklarını ekleyerek kuklanın her dokunuşta renk ve şekil değiştirmesini sağlar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "[boşluk v] tuşuna basılınca\n(2) saniye boyunca [Harika! Bu nesne elektriği iletiyor.] de\n[renk v] etkisini (25) değiştir\nsonraki kostüm\n\n[sağ ok v] tuşuna basılınca\n[Miyav v] sesini başlat\n[renk v] etkisini (25) değiştir\nsonraki kostüm",
+      "en": "when [space v] key pressed\nsay [Harika! Bu nesne elektriği iletiyor.] for (2) seconds\nchange [color v] effect by (25)\nnext costume\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]\nchange [color v] effect by (25)\nnext costume"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Her dokunuşta kukla konuşur ya da miyavlar; ardından rengi ve kostümü değişir.",
+     "ek": true
     }
    ]
   },

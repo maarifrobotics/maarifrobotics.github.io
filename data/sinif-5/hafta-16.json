@@ -271,6 +271,16 @@
      "t": "li",
      "h": "Sisteme LED ekleyerek uzakta yeşil, yakında kırmızı ışık yanmasını sağlar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (30)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#ff0000] :: #0e9a6c\ndeğilse\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#00ff00] :: #0e9a6c\nend\nRGB LED [yak v] :: #0e9a6c\neğer <(mesafe) < (15)> ise\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\neğer <(mesafe) < (30)> ise\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\ndeğilse\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (30)> then\nset RGB LED color port [3 v] [Left v] color [#ff0000] :: #0e9a6c\nelse\nset RGB LED color port [3 v] [Left v] color [#00ff00] :: #0e9a6c\nend\nRGB LED [on v] :: #0e9a6c\nif <(mesafe) < (15)> then\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nelse\nif <(mesafe) < (30)> then\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nwait (0.3) seconds\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nwait (0.3) seconds\nelse\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nend\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kapı 3'e takılan RGB LED, engel 30 santimetreden yakınsa kırmızı, uzaktaysa yeşil yanar. Buzzer kodu aynı kalır.",
+     "ek": true
     }
    ]
   },

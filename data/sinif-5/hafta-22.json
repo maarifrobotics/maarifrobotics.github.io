@@ -125,6 +125,17 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[taban] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Taş v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(4) kere tekrarla :: #569138\n(5) kere tekrarla :: #569138\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nend\nistemci [sağ v] yönüne dönsün :: #d83b01\nend",
+      "en": "on chat command [taban] :: hat #0078d7\nagent set block or item [Stone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (4) :: #569138\nrepeat (5) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [down v] :: #d83b01\nend\nagent turn [right v] :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> İçteki döngü Ajan'ı 5 adım yürütüp her adımda altına taş koyar; dıştaki döngü bunu dört kez yapıp her kenardan sonra Ajan'ı sağa döndürerek kare bir taban örer.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Merdiveni yukarı çıktıktan sonra aşağı inen ikinci bir merdivenle birleştirir.",
      "lv": 1

@@ -265,6 +265,16 @@
      "t": "li",
      "h": "Aralığı dört parçaya bölerek dördüncü bir renk, örneğin mor, ekler.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[pot_deger v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(pot_deger) < (256)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#ff0000] :: #0e9a6c\ndeğilse\neğer <(pot_deger) < (512)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#00ff00] :: #0e9a6c\ndeğilse\neğer <(pot_deger) < (768)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#0000ff] :: #0e9a6c\ndeğilse\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#9b30ff] :: #0e9a6c\nend\nend\nend\nRGB LED Rengi Ayarla Kapı [3 v] [Sağ v] Renk [#ffd400] :: #0e9a6c\nRGB LED [yak v] :: #0e9a6c\nend",
+      "en": "when @greenFlag clicked\nforever\nset [pot_deger v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(pot_deger) < (256)> then\nset RGB LED color port [3 v] [Left v] color [#ff0000] :: #0e9a6c\nelse\nif <(pot_deger) < (512)> then\nset RGB LED color port [3 v] [Left v] color [#00ff00] :: #0e9a6c\nelse\nif <(pot_deger) < (768)> then\nset RGB LED color port [3 v] [Left v] color [#0000ff] :: #0e9a6c\nelse\nset RGB LED color port [3 v] [Left v] color [#9b30ff] :: #0e9a6c\nend\nend\nend\nset RGB LED color port [3 v] [Right v] color [#ffd400] :: #0e9a6c\nRGB LED [on v] :: #0e9a6c\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Aralık dört parçaya bölünür: 256'dan küçükse kırmızı, 512'den küçükse yeşil, 768'den küçükse mavi, değilse mor. Sağ LED ise her zaman sarı yanar.",
+     "ek": true
     }
    ]
   },

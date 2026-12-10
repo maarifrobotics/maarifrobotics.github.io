@@ -227,6 +227,16 @@
      "t": "li",
      "h": "10&#x27;dan küçük, 10–30 arası ve 30&#x27;dan büyük olmak üzere üç aralık için farklı mesajlar söyleten bir kod yazar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (10)> ise\n[Çok yakın!] de\ndeğilse\neğer <(mesafe) < (30)> ise\n[Yaklaşıyor.] de\ndeğilse\n[Uzakta.] de\nend\nend\n(0.2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (10)> then\nsay [Very close!]\nelse\nif <(mesafe) < (30)> then\nsay [Getting closer.]\nelse\nsay [Far away.]\nend\nend\nwait (0.2) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Mesafe 10 santimetreden küçükse, 10–30 arasındaysa ve 30'dan büyükse kukla üç farklı mesaj söyler.",
+     "ek": true
     }
    ]
   },

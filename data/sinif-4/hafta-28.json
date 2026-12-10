@@ -195,6 +195,16 @@
      "t": "li",
      "h": "Potansiyometre modülünü ekleyerek servo motorun açısını potansiyometreyle elle kontrol eder.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\nServo Motor Kapı [1 v] Açısını (90) Yap :: #0e9a6c\n(2) saniye bekle\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\nend\nend\n\n@greenFlag tıklandığında\nsürekli tekrarla\nServo Motor Kapı [1 v] Açısını ((Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) / (5.7)) Yap :: #0e9a6c\nend",
+      "en": "when @greenFlag clicked\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset servo motor port [1 v] angle (90) :: #0e9a6c\nwait (2) seconds\nset servo motor port [1 v] angle (0) :: #0e9a6c\nend\nend\n\nwhen @greenFlag clicked\nforever\nset servo motor port [1 v] angle ((read potentiometer sensor port [7 v] :: #ff7f1a) / (5.7)) :: #0e9a6c\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Üstteki kodda bariyer yalnızca Kapı 4'teki butona basıldığında açılır. Alttaki kodda potansiyometrenin 0–1023 arasındaki değeri 5,7'ye bölünerek 0–180 derecelik açıya çevrilir ve servo motor düğmeyle birlikte döner.",
+     "ek": true
     }
    ]
   },

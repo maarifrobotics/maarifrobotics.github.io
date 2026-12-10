@@ -130,6 +130,17 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[ekim2] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tohum v] sayı (64) yuva (1) :: #d83b01\nagent blok ayarla veya eşya [Kemik Tozu v] sayı (64) yuva (2) :: #d83b01\n(8) kere tekrarla :: #569138\nistemci [sol v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] toprağı sürsün :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci (2) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nend\nistemci [geri v] yönünde (1) kadar ilerlesin :: #d83b01\n(8) kere tekrarla :: #569138\nistemci [sağ v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] toprağı sürsün :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nend",
+      "en": "on chat command [ekim2] :: hat #0078d7\nagent set block or item [Seeds v] count (64) in slot (1) :: #d83b01\nagent set block or item [Bone Meal v] count (64) in slot (2) :: #d83b01\nrepeat (8) :: #569138\nagent move [left v] by (1) :: #d83b01\nagent till [forward v] :: #d83b01\nagent set active slot (1) :: #d83b01\nagent place [forward v] :: #d83b01\nagent set active slot (2) :: #d83b01\nagent place [forward v] :: #d83b01\nend\nagent move [back v] by (1) :: #d83b01\nrepeat (8) :: #569138\nagent move [right v] by (1) :: #d83b01\nagent till [forward v] :: #d83b01\nagent set active slot (1) :: #d83b01\nagent place [forward v] :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> 2. yuvadaki kemik tozu tohumun hemen ardından uygulanarak bitki büyütülür. İlk şerit bitince Ajan bir sıra geri gelip ikinci şeridi sağa doğru eker.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Ajan&#x27;ı bir sıra geri kaydırıp ikinci bir şerit ektiren komutlar ekler.",
      "lv": 1

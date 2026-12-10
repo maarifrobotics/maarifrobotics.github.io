@@ -182,6 +182,66 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "program başladığında :: hat #1e90ff\n[adim v] değişkenini (0) yap :: #dc143c\nsayıyı göster (adim :: #dc143c) :: #1e90ff\n\n[salla v] ise :: hat #d400d4\n[adim v] değişkenini (1) değiştir :: #dc143c\nsayıyı göster (adim :: #dc143c) :: #1e90ff\neğer <(adim :: #dc143c) = (10) :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§mutlu v] :: #1e90ff\nend",
+      "en": "on start :: hat #1e90ff\nset [adim v] to (0) :: #dc143c\nshow number (adim :: #dc143c) :: #1e90ff\n\non [shake v] :: hat #d400d4\nchange [adim v] by (1) :: #dc143c\nshow number (adim :: #dc143c) :: #1e90ff\nif <(adim :: #dc143c) = (10) :: #00a4a6> then :: #00a4a6\nshow icon [§mutlu v] :: #1e90ff\nend",
+      "mbsim": {
+       "olaylar": {
+        "basla": [
+         [
+          "yap",
+          "adim",
+          0
+         ],
+         [
+          "sayi",
+          [
+           "var",
+           "adim"
+          ]
+         ]
+        ],
+        "salla": [
+         [
+          "degis",
+          "adim",
+          1
+         ],
+         [
+          "sayi",
+          [
+           "var",
+           "adim"
+          ]
+         ],
+         [
+          "eger",
+          [
+           "=",
+           [
+            "var",
+            "adim"
+           ],
+           10
+          ],
+          [
+           [
+            "simge",
+            "mutlu"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Her sallamada adım sayısı artar. Sayı 10 olduğunda ekranda gülen yüz belirir.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Saydığı adım ile gerçekte attığı adımı karşılaştırır ve farkın nedenini tartışır.",
      "lv": 1

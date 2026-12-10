@@ -158,6 +158,17 @@
      "t": "li",
      "h": "&quot;logo aşağı&quot; hareketinde ekranda uyuyan bir yüz göstererek hamsterin uyuduğunu canlandırır.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "[sola eğin v] ise :: hat #d400d4\nsimgeyi göster [§uzgun v] :: #1e90ff\n\n[sağa eğin v] ise :: hat #d400d4\nsimgeyi göster [§kalp v] :: #1e90ff\n\n[logo aşağı v] ise :: hat #d400d4\nsimgeyi göster [§uyku v] :: #1e90ff",
+      "en": "on [tilt left v] :: hat #d400d4\nshow icon [§uzgun v] :: #1e90ff\n\non [tilt right v] :: hat #d400d4\nshow icon [§kalp v] :: #1e90ff\n\non [logo down v] :: hat #d400d4\nshow icon [§uyku v] :: #1e90ff"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kart sola eğilince üzgün yüz, sağa eğilince kalp, logo aşağı bakınca uyuyan yüz gösterilir.",
+     "ek": true
     }
    ]
   },

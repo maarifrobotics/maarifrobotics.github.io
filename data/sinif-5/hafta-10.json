@@ -180,6 +180,86 @@
      "t": "li",
      "h": "Ekranı temizlemek için mesaj gösterildikten 1 saniye sonra &quot;ekranı temizle&quot; bloğunu ekler.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "[A v] tuşuna basıldığında :: hat #d400d4\nradyo dizgi gönder [SOS] :: #e3008c\nsimgeyi göster [§tik v] :: #1e90ff\n\n[B v] tuşuna basıldığında :: hat #d400d4\nradyo dizgi gönder [TAMAM] :: #e3008c\nsimgeyi göster [§tik v] :: #1e90ff\n\nradyo ile dizgi alındığında (receivedString :: #dc143c) :: hat #e3008c\neğer <(receivedString :: #dc143c) = [SOS] :: #00a4a6> ise :: #00a4a6\nled'leri göster [§a   ] :: #1e90ff\nend\neğer <(receivedString :: #dc143c) = [TAMAM] :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§mutlu v] :: #1e90ff\nend\nduraklat \\(ms\\) (1000 v) :: #1e90ff\nekranı temizle :: #1e90ff\n\nprogram başladığında :: hat #1e90ff\nradyo grubunu ayarla (5) :: #e3008c",
+      "en": "on button [A v] pressed :: hat #d400d4\nradio send string [SOS] :: #e3008c\nshow icon [§tik v] :: #1e90ff\n\non button [B v] pressed :: hat #d400d4\nradio send string [TAMAM] :: #e3008c\nshow icon [§tik v] :: #1e90ff\n\non radio received (receivedString :: #dc143c) :: hat #e3008c\nif <(receivedString :: #dc143c) = [SOS] :: #00a4a6> then :: #00a4a6\nshow leds [§a   ] :: #1e90ff\nend\nif <(receivedString :: #dc143c) = [TAMAM] :: #00a4a6> then :: #00a4a6\nshow icon [§mutlu v] :: #1e90ff\nend\npause \\(ms\\) (1000 v) :: #1e90ff\nclear screen :: #1e90ff\n\non start :: hat #1e90ff\nradio set group (5) :: #e3008c",
+      "led": {
+       "a": "0010000100001000000000100"
+      },
+      "mbsim": {
+       "kartlar": 2,
+       "olaylar": {
+        "A": [
+         [
+          "rgonder",
+          "SOS"
+         ],
+         [
+          "simge",
+          "tik"
+         ]
+        ],
+        "B": [
+         [
+          "rgonder",
+          "TAMAM"
+         ],
+         [
+          "simge",
+          "tik"
+         ]
+        ],
+        "radyo": [
+         [
+          "eger",
+          [
+           "=",
+           [
+            "alinan"
+           ],
+           "SOS"
+          ],
+          [
+           [
+            "led",
+            "0010000100001000000000100"
+           ]
+          ]
+         ],
+         [
+          "eger",
+          [
+           "=",
+           [
+            "alinan"
+           ],
+           "TAMAM"
+          ],
+          [
+           [
+            "simge",
+            "mutlu"
+           ]
+          ]
+         ],
+         [
+          "bekle",
+          1000
+         ],
+         [
+          "temizle"
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> B tuşu \"TAMAM\" mesajını gönderir. Mesajı alan kart \"SOS\" için ünlem işareti, \"TAMAM\" için gülen yüz gösterir ve 1 saniye sonra ekranı temizler.",
+     "ek": true
     }
    ]
   },

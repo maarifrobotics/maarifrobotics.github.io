@@ -164,6 +164,16 @@
      "t": "li",
      "h": "&quot;nesne sayısını al&quot; bloğuyla kameradaki toplam nesne sayısını kuklaya söyletir.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[cep telefonu v] algılandı mı? :: #0fbd8c> ise\n[Telefon görüyorum!] de\n(1) saniye bekle\nend\neğer <[kitap v] algılandı mı? :: #0fbd8c> ise\n[Kitap görüyorum!] de\n(1) saniye bekle\nend\n(nesne sayısını al :: #0fbd8c) de\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <is [cell phone v] detected? :: #0fbd8c> then\nsay [I see a phone!]\nwait (1) seconds\nend\nif <is [book v] detected? :: #0fbd8c> then\nsay [I see a book!]\nwait (1) seconds\nend\nsay (get object count :: #0fbd8c)\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> İki ayrı \"eğer\" bloğu cep telefonu ve kitap için iki farklı tepki verir. Ardından kukla kameradaki toplam nesne sayısını söyler.",
+     "ek": true
     }
    ]
   },

@@ -140,6 +140,17 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\n(2) saniye boyunca [Benim adım Kedi!] de\n[Miyav v] sesini başlat\n(10) adım git",
+      "en": "when @greenFlag clicked\nsay [Benim adım Kedi!] for (2) seconds\nstart sound [Meow v]\nmove (10) steps"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kedi önce konuşur, sonra miyavlar ve 10 adım yürür. Blokların yeri değiştirildiğinde çalışma sırası da değişir.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Blokların sırasını değiştirerek kodun çalışma sırasının nasıl değiştiğini gözlemler.",
      "lv": 1

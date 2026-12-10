@@ -138,6 +138,17 @@
      "t": "li",
      "h": "Puan 5 olduğunda kedinin &quot;Tebrikler, kazandın!&quot; demesini ve &quot;durdur (tümü)&quot; bloğuyla oyunu bitirmesini sağlar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\n[Puan v] değişkenini (0) yap\nsürekli tekrarla\neğer <[Apple v] e değiyor mu?> ise\n[Chomp v] sesini başlat\n[Puan v] i (1) kadar değiştir\n(1) saniye bekle\nend\neğer <(Puan) = (5)> ise\n(2) saniye boyunca [Tebrikler, kazandın!] de\ndurdur [tümü v]\nend\nend\n\n@greenFlag e tıklandığında\ngöster\nsürekli tekrarla\neğer <[Kedi v] e değiyor mu?> ise\ngizle\n[rastgele konum v] e git\ngöster\nend\nend",
+      "en": "when @greenFlag clicked\nset [Puan v] to (0)\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nchange [Puan v] by (1)\nwait (1) seconds\nend\nif <(Puan) = (5)> then\nsay [Tebrikler, kazandın!] for (2) seconds\nstop [all v]\nend\nend\n\nwhen @greenFlag clicked\nshow\nforever\nif <touching [Kedi v]?> then\nhide\ngo to [random position v]\nshow\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Elma her yendiğinde başka bir yerde yeniden belirir. Kedinin kodundaki ikinci \"eğer\" bloğu, puan 5 olunca tebrik eder ve oyunu bitirir.",
+     "ek": true
     }
    ]
   },

@@ -136,6 +136,16 @@
      "t": "li",
      "h": "Alarm tetiklendiğinde ışığın ve sesin belirli bir ritimle 10 kez yanıp sönmesini &quot;10 kez tekrarla&quot; bloğuyla sağlar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (20)> ise\n(10) kez tekrarla\nLED Kapı [4 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.2) saniye bekle\nLED Kapı [4 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(0.2) saniye bekle\nend\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (20)> then\nrepeat (10)\nset LED port [4 v] value [1 v] :: #0e9a6c\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nwait (0.2) seconds\nset LED port [4 v] value [0 v] :: #0e9a6c\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nwait (0.2) seconds\nend\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Şekil 18a'daki örnek projede kapıya biri 20 santimetreden fazla yaklaşınca LED ve buzzer 10 kez birlikte yanıp söner.",
+     "ek": true
     }
    ]
   },

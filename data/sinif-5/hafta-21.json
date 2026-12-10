@@ -138,6 +138,17 @@
      "t": "li",
      "h": "Ajan&#x27;ı bir adım sağa kaydırıp ikinci sütunu örerek iki sütunluk bir duvar oluşturur.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[duvar2] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tuğla v] sayı (64) yuva (1) :: #d83b01\nagent blok ayarla veya eşya [Taş v] sayı (64) yuva (2) :: #d83b01\n(2) kere tekrarla :: #569138\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci (2) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci [düşük v] yönünde (2) kadar ilerlesin :: #d83b01\nistemci [sağ v] yönünde (1) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [duvar2] :: hat #0078d7\nagent set block or item [Bricks v] count (64) in slot (1) :: #d83b01\nagent set block or item [Stone v] count (64) in slot (2) :: #d83b01\nrepeat (2) :: #569138\nagent set active slot (1) :: #d83b01\nagent place [forward v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nagent set active slot (2) :: #d83b01\nagent place [forward v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nagent place [forward v] :: #d83b01\nagent move [down v] by (2) :: #d83b01\nagent move [right v] by (1) :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> 1. yuvaya tuğla, 2. yuvaya taş konur ve katlar sırayla iki renkli örülür. Döngünün sonunda Ajan aşağı inip bir adım sağa kayar ve ikinci sütunu örer.",
+     "ek": true
     }
    ]
   },

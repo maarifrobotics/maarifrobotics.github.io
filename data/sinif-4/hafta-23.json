@@ -213,6 +213,16 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kapı 1'deki LED yanarken Kapı 2'deki LED söner, bir saniye sonra tersi olur. Bekleme süreleri değiştirilerek ışıkların hızı ayarlanır.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "&quot;Yükleme Modu&quot;na geçerek kodu karta yükler ve LED&#x27;in bilgisayardan bağımsız çalıştığını gözlemler.",
      "lv": 1

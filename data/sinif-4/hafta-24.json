@@ -204,6 +204,16 @@
      "t": "li",
      "h": "&quot;Buzzer Ses Çıkar&quot; bloğuyla iki farklı notayı art arda çalarak bir siren sesi tasarlar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Ses Çıkar Kapı [2 v] Nota [C5 v] :: #0e9a6c\n(0.5) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Ses Çıkar Kapı [2 v] Nota [G5 v] :: #0e9a6c\n(0.5) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nbuzzer play sound port [2 v] note [C5 v] :: #0e9a6c\nwait (0.5) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nbuzzer play sound port [2 v] note [G5 v] :: #0e9a6c\nwait (0.5) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> LED yanıp sönerken buzzer iki farklı notayı art arda çalarak siren sesi çıkarır.",
+     "ek": true
     }
    ]
   },

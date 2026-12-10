@@ -178,6 +178,16 @@
      "t": "li",
      "h": "Potansiyometre değeri belirli bir sınırı geçtiğinde buzzer&#x27;ın uyarı vermesini sağlayan bir koşul ekler.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[pot v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\n(pot) de\nSinyal Değeri Ayarla Kapı [2 v] : ((pot) / (4)) :: #0e9a6c\neğer <(pot) > (800)> ise\nBuzzer Kapı [3 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nBuzzer Kapı [3 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [pot v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nsay (pot)\nset signal value port [2 v] : ((pot) / (4)) :: #0e9a6c\nif <(pot) > (800)> then\nset buzzer port [3 v] value [1 v] :: #0e9a6c\nelse\nset buzzer port [3 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Potansiyometre değeri \"pot\" değişkenine kaydedilir ve kuklaya söyletilir. Değer 800'ü geçince Kapı 3'teki buzzer uyarı verir.",
+     "ek": true
     }
    ]
   },

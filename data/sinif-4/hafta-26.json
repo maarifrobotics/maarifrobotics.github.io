@@ -221,6 +221,16 @@
      "t": "li",
      "h": "Buzzer modülünü ekleyerek hava tamamen karardığında kısa bir uyarı sesi çıkaran bir güvenlik özelliği ekler.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Işık v] i (Işık Algılayıcı Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık) < (400)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\neğer <(Işık) < (100)> ise\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\n(2) saniye bekle\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [Işık v] to (read light sensor port [7 v] :: #ff7f1a)\nif <(Işık) < (400)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nif <(Işık) < (100)> then\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (0.3) seconds\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nwait (2) seconds\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Işık değeri 400'ün altına inince LED yanar. Değer 100'ün de altına inerse, yani hava tamamen kararırsa, buzzer kısa bir uyarı verir. Sınır değerler kendi ölçümlerinize göre değiştirilebilir.",
+     "ek": true
     }
    ]
   },

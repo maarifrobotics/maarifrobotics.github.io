@@ -1,3 +1,5 @@
+// Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
+const SURUM = "?v=20261210d";
 // ================= DİL DESTEĞİ =================
 const METIN = {
   tr: {
@@ -99,7 +101,7 @@ const c = (s) => {
 };
 async function ceviriYukle() {
   if (dil === "en" && !Object.keys(CEVIRI).length) {
-    try { CEVIRI = await (await fetch("data/ceviri-en.json")).json(); } catch (e) {}
+    try { CEVIRI = await (await fetch("data/ceviri-en.json" + SURUM)).json(); } catch (e) {}
   }
 }
 const t = (k) => METIN[dil][k] ?? METIN.tr[k] ?? k;
@@ -144,11 +146,11 @@ function yakindaGoster() {
 
 // ================= ANA SAYFA =================
 async function anaSayfa() {
-  const veri = await (await fetch("data/siniflar.json")).json();
+  const veri = await (await fetch("data/siniflar.json" + SURUM)).json();
   const aktif = veri.siniflar.filter((s) => s.aktif);
   const renkler = {};
   // etiket renkleri için aktif sınıf verilerini oku
-  const detay = await Promise.all(aktif.map((s) => fetch(`data/sinif-${s.sinif}.json`).then((r) => r.json())));
+  const detay = await Promise.all(aktif.map((s) => fetch(`data/sinif-${s.sinif}.json${SURUM}`).then((r) => r.json())));
   detay.forEach((d) => d.etiketler.forEach((e) => (renkler[e.ad] = e.renk)));
   const toplamHafta = aktif.reduce((a, s) => a + (s.hafta || 0), 0);
   const toplamCk = aktif.reduce((a, s) => a + (s.ck || 0), 0);
@@ -182,7 +184,7 @@ async function sinifSayfasi() {
   const kok = `dosyalar/${n}-sinif/`;
   let d;
   try {
-    d = await (await fetch(`data/sinif-${n}.json`)).json();
+    d = await (await fetch(`data/sinif-${n}.json${SURUM}`)).json();
   } catch (e) {
     ciz = () => (document.getElementById("icerik").innerHTML = `<p class="bos" style="display:block">${t("bulunamadi")}</p>`);
     ciz();
@@ -282,10 +284,10 @@ async function haftaSayfasi() {
   const q = new URLSearchParams(location.search);
   const n = q.get("s") || "3", h = +(q.get("h") || 1);
   const kok = `dosyalar/${n}-sinif/`;
-  const d = await (await fetch(`data/sinif-${n}.json`)).json();
+  const d = await (await fetch(`data/sinif-${n}.json${SURUM}`)).json();
   const w = d.haftalar.find((x) => x.no === h);
   let det = null;
-  try { det = await (await fetch(`data/sinif-${n}/hafta-${String(h).padStart(2, "0")}.json`)).json(); } catch (e) {}
+  try { det = await (await fetch(`data/sinif-${n}/hafta-${String(h).padStart(2, "0")}.json${SURUM}`)).json(); } catch (e) {}
   const renk = Object.fromEntries(d.etiketler.map((e) => [e.ad, e.renk]));
   const detayli = d.haftalar.filter((x) => x.detay).map((x) => x.no);
   document.title = `${n}. Sınıf · Hafta ${h} | Maarif Robotics`;

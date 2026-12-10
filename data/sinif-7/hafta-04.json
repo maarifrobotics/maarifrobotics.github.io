@@ -157,6 +157,16 @@
      "t": "li",
      "h": "Üç farklı kelimeye üç farklı tepki veren bir sistem kurar.",
      "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[merhaba] ifadesini duyduğumda :: hat #0fbd8c\n[Merhaba, hoş geldin!] de\n\n[ilerle] ifadesini duyduğumda :: hat #0fbd8c\n(50) adım git :: motion\n\n[değiş] ifadesini duyduğumda :: hat #0fbd8c\nsonraki kostüm :: looks",
+      "en": "when @greenFlag clicked\nset language to [Turkish v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [merhaba] :: hat #0fbd8c\nsay [Hello, welcome!]\n\nwhen I hear [ilerle] :: hat #0fbd8c\nmove (50) steps\n\nwhen I hear [değiş] :: hat #0fbd8c\nnext costume"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Üç ayrı söz için üç ayrı tepki tanımlanır: \"merhaba\" duyulunca kukla konuşur, \"ilerle\" duyulunca yürür, \"değiş\" duyulunca kostüm değiştirir.",
+     "ek": true
     }
    ]
   },

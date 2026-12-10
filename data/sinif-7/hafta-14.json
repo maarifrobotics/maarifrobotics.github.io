@@ -309,6 +309,16 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(DHT Sıcaklık Sensörü Kapı [3 v] Oku :: #9d4dcc) > (40)> ise\nPINOO Bot Dur :: #e5483b\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (15)> ise\nPINOO Bot Dur :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend\neğer <(Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) < (300)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <(read DHT temperature sensor port [3 v] :: #9d4dcc) > (40)> then\nPINOO Bot stop :: #e5483b\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nif <(read distance sensor port [5 v] :: #ff7f1a) < (15)> then\nPINOO Bot stop :: #e5483b\nelse\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nend\nif <(read light sensor port [8 v] :: #ff7f1a) < (300)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> En dıştaki koşul sıcaklık 40 dereceyi geçince arabayı durdurup buzzer'ı öttürür; mesafe koşulu bu koşulun \"değilse\" bölümündedir. Alttaki ikinci \"eğer\" bloğu hava karardığında farı (LED) yakar.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Üç sistemi birlikte çalıştırarak aracı farklı senaryolarda dener.",
      "lv": 1

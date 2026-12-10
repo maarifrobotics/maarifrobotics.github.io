@@ -135,6 +135,17 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[don] sohbet komutu kullanıldığında :: hat #0078d7\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01",
+      "en": "on chat command [don] :: hat #0078d7\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"don\" komutu Ajan'ı dört kez sağa döndürerek kendi etrafında tam bir tur attırır.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Komut adlarını değiştirerek kodunun yeni adlarla da çalıştığını dener.",
      "lv": 1
