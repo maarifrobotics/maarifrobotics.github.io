@@ -100,7 +100,8 @@
    "sayfa": 3,
    "ck": [
     1
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 2,
@@ -239,7 +240,8 @@
    "dosya": "haftalar/Hafta_04.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 5,
@@ -1598,7 +1600,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_01.pdf",
    "mb": 0.2,
    "sayfa": 1,
-   "gorsel": "onizleme/ck01.jpg"
+   "gorsel": "onizleme/ck01.jpg",
+   "gorsel_buyuk": "onizleme/ck01_b.jpg"
   },
   {
    "no": 2,
@@ -1607,7 +1610,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_02.pdf",
    "mb": 0.3,
    "sayfa": 1,
-   "gorsel": "onizleme/ck02.jpg"
+   "gorsel": "onizleme/ck02.jpg",
+   "gorsel_buyuk": "onizleme/ck02_b.jpg"
   },
   {
    "no": 3,
@@ -1616,7 +1620,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_03.pdf",
    "mb": 0.2,
    "sayfa": 1,
-   "gorsel": "onizleme/ck03.jpg"
+   "gorsel": "onizleme/ck03.jpg",
+   "gorsel_buyuk": "onizleme/ck03_b.jpg"
   },
   {
    "no": 4,
@@ -1625,7 +1630,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_04.pdf",
    "mb": 0.3,
    "sayfa": 1,
-   "gorsel": "onizleme/ck04.jpg"
+   "gorsel": "onizleme/ck04.jpg",
+   "gorsel_buyuk": "onizleme/ck04_b.jpg"
   },
   {
    "no": 5,
@@ -1634,7 +1640,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_05.pdf",
    "mb": 0.2,
    "sayfa": 1,
-   "gorsel": "onizleme/ck05.jpg"
+   "gorsel": "onizleme/ck05.jpg",
+   "gorsel_buyuk": "onizleme/ck05_b.jpg"
   },
   {
    "no": 6,
@@ -1643,7 +1650,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_06.pdf",
    "mb": 0.5,
    "sayfa": 2,
-   "gorsel": "onizleme/ck06.jpg"
+   "gorsel": "onizleme/ck06.jpg",
+   "gorsel_buyuk": "onizleme/ck06_b.jpg"
   },
   {
    "no": 7,
@@ -1652,7 +1660,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_07.pdf",
    "mb": 0.4,
    "sayfa": 1,
-   "gorsel": "onizleme/ck07.jpg"
+   "gorsel": "onizleme/ck07.jpg",
+   "gorsel_buyuk": "onizleme/ck07_b.jpg"
   },
   {
    "no": 8,
@@ -1661,7 +1670,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_08.pdf",
    "mb": 0.2,
    "sayfa": 1,
-   "gorsel": "onizleme/ck08.jpg"
+   "gorsel": "onizleme/ck08.jpg",
+   "gorsel_buyuk": "onizleme/ck08_b.jpg"
   },
   {
    "no": 9,
@@ -1670,7 +1680,8 @@
    "dosya": "calisma_kagitlari/Calisma_Kagidi_09.pdf",
    "mb": 0.4,
    "sayfa": 1,
-   "gorsel": "onizleme/ck09.jpg"
+   "gorsel": "onizleme/ck09.jpg",
+   "gorsel_buyuk": "onizleme/ck09_b.jpg"
   }
  ]
 }

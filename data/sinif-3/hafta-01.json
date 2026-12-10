@@ -1,0 +1,126 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Tanışma ve Robot Takımıyla İlk Görev",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "İletişim kurarken nezaket kurallarını dikkate alır."
+ },
+ "kazanim": [
+  "Robotik Kodlama dersinin temel amaçlarını ve bu yıl gerçekleştireceği projeleri kavrar.",
+  "Akranlarıyla sağlıklı iletişim kurarak kendini ifade etme becerisi geliştirir.",
+  "Robotik laboratuvarı kurallarının ortaklaşa belirlenmesinin önemini fark eder."
+ ],
+ "materyal": [
+  "Çalışma Kâğıdı 1: Kendimi Tanıtıyorum kartı (haftanın sonunda yer alır)",
+  "Yazma ve boyama kalemleri",
+  "Projeksiyon veya akıllı tahta",
+  "Padlet veya benzeri bir dijital pano uygulaması"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kendini tanıtma bölümüyle derse başlanır. Robotik Kodlama dersinin genel işleyişi, bu yıl tasarlanacak projeler ve kullanılacak teknolojik materyaller hakkında kısa, net ve merak uyandırıcı bilgiler verilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrencilerin daha iyi tanınması için önceden hazırlanan &quot;Kendimi Tanıtıyorum&quot; şablon kartı akıllı tahtada gösterilir. Bu şablonda robotik kod adı, teknoloji alanındaki güçlü yönler ve bu yıl gerçekleştirilmek istenen hedefler sınıfla paylaşılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Robotiğin ne olduğu anlatılır: Robot, çevresini algılayabilen, karar verebilen ve hareket edebilen bir makinedir. Robotik ise bu makinelerin tasarlanması ve programlanmasıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takım çalışmasının robotikteki önemi açıklanır: Robot projelerinde biri tasarımı, biri kodu, biri de denemeleri yapar. Takımda herkesin bir görevi olması ve birbirini dinlemesi projeyi başarıya götürür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Robot süpürgeler, fabrikalarda araba yapan robot kollar ve Mars&#x27;ı gezen keşif robotları bugün kullanılan robotlara örnektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şablon gösterildikten sonra her öğrenciye bir adet boş &quot;Kendimi Tanıtıyorum&quot; şablon kartı dağıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kart üzerindeki alanların doldurulması, kendi robotik kod adının belirlenmesi, güçlü yönlerin ve dersten beklentilerin yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, bir &quot;Robot Takımı&quot; olmanın ilk adımının birbirini doğru tanımak, dinlemek ve takım arkadaşlarına değer vermek olduğunu vurgular. Sınıf içindeki ilk görevimizin bir arada uyumla çalışmak olduğunu belirterek söz alan öğrencilerin iletişim kurarken nezaket kurallarını dikkate alması ve arkadaşlarını saygıyla dinlemesi teşvik edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartlarını dolduranlar sırayla söz alarak kendilerini ve karttaki bilgilerini sınıfla paylaşır. Paylaşılan kartlar, sınıf panosuna asılmak üzere toplanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tanışma sürecinin ardından, robotik laboratuvarındaki kitlerin, bilgisayarların ve çalışma ortamının güvenli bir şekilde kullanılabilmesi için ortak kurallara ihtiyaç duyulduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her öğrenciye robot şeklinde kesilmiş birer “Robot Kural Kartı” dağıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrencilerden robotik sınıfında herkesin güvenle ve odaklanarak çalışabilmesi için olması gereken bir kuralı kartlarına yazmaları ve isterlerse kuralı anlatan küçük bir resim çizmeleri istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartını tamamlayan öğrenciler sırayla tahtaya gelerek kuralını kısaca okur ve kartını tahtaya asılı büyük kartona yapıştırır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Karton üzerinde toplanan kural kartları öğretmen rehberliğinde tüm sınıfla birlikte incelenir. Benzer kurallar yan yana getirilerek gruplanır ve sınıfın ortak “Robotik Laboratuvarı Kuralları” posteri oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta robotlara komut vermenin ve kodlamanın en temel taşı olan &quot;Günlük Hayatta Algoritma&quot; konusuna giriş yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kart doldurma veya kural kartı yazma aşamasında zorluk yaşayan öğrencilere öğretmen sıraları dolaşarak birebir rehberlik eder. Kendini yazılı ifade etmekte zorlananların kartlarına küçük çizimler yapmalarına veya fikirlerini sözlü olarak öğretmene söylemelerine izin verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kartlarını hızlıca tamamlayan öğrencilerden, posterdeki kuralları temsil eden uyarı veya kural sembolleri gibi piktogramlar çizmeleri ya da poster için kurallara uygun yaratıcı bir başlık veya slogan önermeleri istenir."
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Dijital Dünyaya Adım: Sürükle, Bırak ve Sırala",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrenme motivasyonuna sahiptir."
+ },
+ "kazanim": [
+  "Dijital kodlama arayüzlerinde &quot;sürükle-bırak&quot; mekanizmasını akıcı bir şekilde kullanır.",
+  "Blok tabanlı kodlama ortamında yapboz bloklarını mantıksal bir sıraya göre alt alta dizer.",
+  "Karakterini hedefe ulaştırmak için sıralı algoritmalar oluşturur."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Projeksiyon veya akıllı tahta"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Pre-reader Express (2025): Ders 1 &quot;Learn to Drag and Drop&quot; ve Ders 2 &quot;Sequencing with Scrat&quot;",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Code.org Pre-reader Express kursu. Okuma gerektirmeyen sürükle-bırak bulmacalarıyla kodlama.",
+    "<a href=\"https://studio.code.org/courses/pre-express-2025/units/1?redirect_warning=true\" target=\"_blank\">https://studio.code.org/courses/pre-express-2025/units/1?redirect_warning=true</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir yapboz parçası gösterilerek derse başlanır. İki yapboz parçasının birbirine nasıl bağlandığı sorulur. Parçaların tutulup doğru yere yerleştirildiği hatırlatılır. Bilgisayarda kod yazarken de aynı mantığın kullanılacağı açıklanır: kodların klavyeden yazılmak yerine, tıpkı bir yapboz parçası gibi tutulup ekrana sürükleneceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtadan Code.org platformu açılır. İlk aşamadaki basit sürükle-bırak görevi canlı olarak gösterilir. Ardından Scrat karakterinin olduğu ilk labirent seviyesi açılır. Bu kursta bloklar yazı yerine yön oklarıyla gösterilir: K kuzeyi yani yukarıyı, G güneyi yani aşağıyı, D doğuyu yani sağı, B batıyı yani solu gösterir. Sincabın meşe palamuduna ulaşması için ok bloğunun nasıl tutulup [Çalıştığı zaman] bloğunun altına kenetlendiği adım adım izletilir (Şekil 4a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img006.jpg",
+     "cap": "<b>Şekil 4a: Code.org – Scrat ile Sıralama. </b>Soldaki araç kutusundaki ok blokları sürüklenip &quot;Çalıştığı zaman&quot; bloğunun altına kenetlenir. Üstteki numaralı daireler seviyeleri gösterir."
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, iyi bir araştırmacının yeni şeyler keşfetmek için güçlü bir öğrenme motivasyonuna sahip olduğunu belirtir. Bugün ilk defa gerçek bir dijital kodlama platformuyla tanışacaklarını, bilgisayar kullanırken merak etmenin, kurcalamanın ve öğrenmeye istekli olmanın önemli olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sürükle-bırak yönteminin ne olduğu anlatılır: Fareyle bir nesneyi tutup başka bir yere taşımaya sürükle-bırak denir. Blok tabanlı kodlamada komutlar bu yöntemle yan yana veya alt alta dizilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Blokların sırayla çalıştığı açıklanır: Bilgisayar blokları baştan sona sırayla okur. Bir blok yanlış yere konursa karakter yanlış yöne gider.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonda uygulama simgelerinin yerini değiştirmek veya bilgisayarda bir dosyayı klasöre taşımak da sürükle-bırak ile yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bilgisayarların başına geçilerek Code.org üzerindeki Drag and Drop görevleri açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öncelikle fare veya dokunmatik ekran becerilerini geliştiren parça birleştirme seviyeleri kendi hızında tamamlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sürükle-bırak mantığına alışan öğrenciler, bir sonraki seviye olan Scrat ile Sıralama<b> </b>etkinliğine geçiş yaparlar. Ekrandaki blokları sürükleyerek algoritmalarını kurmaya başlarlar.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Scrat bölümleri ilerledikçe labirentler biraz daha karmaşıklaşır. Sincabın palamuda ulaşması için tek bir blok yetmez, alt alta 2 veya 3 bloğun doğru sırayla dizilmesi gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bloklar sırayla dizildikten sonra &quot;Çalıştır&quot; butonuna basılarak yazılan kodun sonucu canlı olarak izlenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eğer Scrat yanlış bir yöne giderse, öğrenciler kod bloklarının sırasını değiştirerek ya da yanlış bloğu çöp kutusuna sürükleyip bırakarak kendi kendilerine dijital hata ayıklama  yaparlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders 2&#x27;nin son seviyelerini de tamamlayarak her seviyeyi en az blokla çözmeye çalışır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Blokları sürükleyip bırakırken en çok neyi keşfetmekten keyif aldınız? Scrat yanlış yöne gittiğinde hatayı nasıl fark edip düzelttiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yine Code.org&#x27;da Angry Birds ve Harvester ile labirent bulmacalarına devam edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fareyi sol tıklayıp basılı tutarak sürükleme hareketinde veya blokları birbirine kenetlemede zorlanan öğrencilere öğretmen destek olur. Gerekirse farenin sol tuşuna küçük bir renkli çıkartma yapıştırarak nereye basılı tutacaklarını somutlaştırır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Scrat sıralama bölümlerini çok hızlı bitiren ve öğrenme motivasyonu yüksek olan öğrencilere, Code.org üzerindeki fazladan &quot;Meydan Okuma&quot; seviyeleri açılır. Bu öğrencilerden en az blok sayısını kullanarak, yani en verimli ve en kısa algoritmayı planlayarak palamuda ulaşmaları istenir."
+ ]
+}
