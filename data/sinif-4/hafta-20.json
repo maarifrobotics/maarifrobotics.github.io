@@ -118,8 +118,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img028.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "[boşluk v] tuşuna basılınca\n(2) saniye boyunca [Harika! Bu nesne elektriği iletiyor.] de\n\n[sağ ok v] tuşuna basılınca\n[Miyav v] sesini başlat",
+      "en": "when [space v] key pressed\nsay [Harika! Bu nesne elektriği iletiyor.] for (2) seconds\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]"
+     },
      "cap": "<b>Şekil 20b: İletkenlik testi kodu. </b>Boşluk tuşu, SPACE kablosundaki nesne iletkense çalışır. Sağ ok tuşu bloğu ikinci bir kabloyla denemek içindir."
     },
     {

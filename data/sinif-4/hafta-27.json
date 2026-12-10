@@ -96,8 +96,53 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img045.jpg",
+     "t": "devresim",
+     "spec": {
+      "moduller": [
+       {
+        "tip": "led",
+        "kapi": 2
+       },
+       {
+        "tip": "pot",
+        "kapi": 7
+       },
+       {
+        "tip": "buzzer",
+        "kapi": 3,
+        "secimli": "ek"
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "sinyal",
+            "kapi": 2,
+            "sensor": "pot",
+            "kaynak": 7,
+            "bol": 4,
+            "b": 2,
+            "ek": [
+             3,
+             4
+            ]
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "scratch",
+         "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nSinyal Değeri Ayarla Kapı [2 v] : ((Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) / (4)) :: #0e9a6c\nend",
+         "en": "when @greenFlag clicked\nforever\nset signal value port [2 v] : ((read potentiometer sensor port [7 v] :: #ff7f1a) / (4)) :: #0e9a6c\nend"
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 27a: Potansiyometre ve LED bağlantısı. </b>LED Kapı 2&#x27;ye, potansiyometre arka yüzdeki analog Kapı 7&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 3&#x27;e takılabilir. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
     },
     {
@@ -106,8 +151,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img046.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nSinyal Değeri Ayarla Kapı [2 v] : ((Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) / (4)) :: #0e9a6c\nend",
+      "en": "when @greenFlag clicked\nforever\nset signal value port [2 v] : ((read potentiometer sensor port [7 v] :: #ff7f1a) / (4)) :: #0e9a6c\nend"
+     },
      "cap": "<b>Şekil 27b: Dimmer kodu. </b>Potansiyometre 0–1023 arası değer verir. Değer 4&#x27;e bölünerek LED&#x27;in kabul ettiği 0–255 aralığına getirilir."
     },
     {

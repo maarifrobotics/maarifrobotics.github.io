@@ -116,8 +116,49 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img020.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "[A v] tuşuna basıldığında :: hat #d400d4\nradyo dizgi gönder [SOS] :: #e3008c\nsimgeyi göster [§tik v] :: #1e90ff\n\nradyo ile dizgi alındığında (receivedString :: #dc143c) :: hat #e3008c\neğer <(receivedString :: #dc143c) = [SOS] :: #00a4a6> ise :: #00a4a6\nled'leri göster [§a   ] :: #1e90ff\nend\n\nprogram başladığında :: hat #1e90ff\nradyo grubunu ayarla (5) :: #e3008c",
+      "en": "on button [A v] pressed :: hat #d400d4\nradio send string [SOS] :: #e3008c\nshow icon [§tik v] :: #1e90ff\n\non radio received (receivedString :: #dc143c) :: hat #e3008c\nif <(receivedString :: #dc143c) = [SOS] :: #00a4a6> then :: #00a4a6\nshow leds [§a   ] :: #1e90ff\nend\n\non start :: hat #1e90ff\nradio set group (5) :: #e3008c",
+      "led": {
+       "a": "0010000100001000000000100"
+      },
+      "mbsim": {
+       "kartlar": 2,
+       "olaylar": {
+        "A": [
+         [
+          "rgonder",
+          "SOS"
+         ],
+         [
+          "simge",
+          "tik"
+         ]
+        ],
+        "radyo": [
+         [
+          "eger",
+          [
+           "=",
+           [
+            "alinan"
+           ],
+           "SOS"
+          ],
+          [
+           [
+            "led",
+            "0010000100001000000000100"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 10a: Radyo ile mesajlaşma kodu. </b>A tuşuna basıldığında kart &quot;SOS&quot; mesajını gönderir ve tik simgesi gösterir. Aynı gruptaki diğer kart mesajı aldığında gelen dizgi &quot;SOS&quot; ise ekranda ünlem işareti belirir."
     },
     {

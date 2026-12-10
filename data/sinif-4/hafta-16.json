@@ -110,8 +110,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img023.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\n@turnRight (15) derece dön\n(2) saniye boyunca [Merhaba! Yiyeceğim nerede?] de\n(10) defa tekrarla\n(10) adım git\nsonraki kostüm\nend\n(1) saniyede [rastgele konum v] git\n(2) saniye boyunca [Yaşasın, yiyeceğimi buldum!] de",
+      "en": "when @greenFlag clicked\nturn @turnRight (15) degrees\nsay [Merhaba! Yiyeceğim nerede?] for (2) seconds\nrepeat (10)\nmove (10) steps\nnext costume\nend\nglide (1) secs to [random position v]\nsay [Yaşasın, yiyeceğimi buldum!] for (2) seconds"
+     },
      "cap": "<b>Şekil 16a: Yiyeceğini arayan kedi. </b>&quot;10 defa tekrarla&quot; bloğunun içindeki &quot;10 adım git&quot; ve &quot;sonraki kostüm&quot; blokları kedinin yürüyormuş gibi ilerlemesini sağlar."
     },
     {

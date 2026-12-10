@@ -110,8 +110,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img042.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[duvar] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tuğla v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nistemci [düşük v] yönünde (2) kadar ilerlesin :: #d83b01\n\n[kaz] sohbet komutu kullanıldığında :: hat #0078d7\nistemci şu yönde yok etsin; [ileri v] :: #d83b01\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01",
+      "en": "on chat command [duvar] :: hat #0078d7\nagent set block or item [Bricks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nagent place [forward v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nagent place [forward v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nagent place [forward v] :: #d83b01\nagent move [down v] by (2) :: #d83b01\n\non chat command [kaz] :: hat #0078d7\nagent destroy [forward v] :: #d83b01\nagent move [forward v] by (1) :: #d83b01"
+     },
      "cap": "<b>Şekil 21a: Blok yerleştirme ve kırma kodları. </b>&quot;duvar&quot; komutunda Ajan&#x27;ın 1. yuvasına tuğla konur. Ajan önüne blok koyup yukarı çıkarak üç blokluk bir sütun örer. &quot;kaz&quot; komutu önündeki bloğu kırar ve bir adım ilerletir. Yön menüsündeki &quot;düşük&quot; aşağı anlamına gelir."
     },
     {

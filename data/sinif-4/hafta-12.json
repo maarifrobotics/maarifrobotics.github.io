@@ -101,8 +101,29 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img017.png",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "[A v] tuşuna basıldığında :: hat #d400d4\nsimgeyi göster [§mutlu v] :: #1e90ff\n\n[B v] tuşuna basıldığında :: hat #d400d4\nsimgeyi göster [§uzgun v] :: #1e90ff",
+      "en": "on button [A v] pressed :: hat #d400d4\nshow icon [§mutlu v] :: #1e90ff\n\non button [B v] pressed :: hat #d400d4\nshow icon [§uzgun v] :: #1e90ff",
+      "mbsim": {
+       "olaylar": {
+        "A": [
+         [
+          "simge",
+          "mutlu"
+         ]
+        ],
+        "B": [
+         [
+          "simge",
+          "uzgun"
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 12a: Gülen yüz butonları. </b>A tuşuna basıldığında gülen yüz, B tuşuna basıldığında üzgün yüz gösterilir. Solda simülatörde A tuşuna basılmış ve gülen yüz belirmiştir. Simge, bloktaki küçük resmin yanındaki oka tıklanarak seçilir."
     },
     {

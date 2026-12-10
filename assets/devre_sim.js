@@ -20,7 +20,10 @@ const DevreSim = (() => {
       toprak_et: "Toprak nemi", kuru: "kuru", islak: "ıslak", araba_btn: "↺ Arabayı başa al", deger: "Değer", mesafe_et: "Engele uzaklık",
       yol: "PINOO Bot ve önündeki engel",
       ad: { led: "LED modülü", buzzer: "buzzer modülü", hareket: "hareket sensörü", toprak: "toprak nemi algılayıcı", egim: "eğim ve darbe sensörü",
-        lcd: "LCD ekran modülü", dht: "DHT sıcaklık sensörü", isik: "ışık algılayıcı", mesafe: "mesafe sensörü" },
+        lcd: "LCD ekran modülü", dht: "DHT sıcaklık sensörü", isik: "ışık algılayıcı", mesafe: "mesafe sensörü",
+        buton: "buton modülü", pot: "potansiyometre modülü", servo: "servo motor", rgb: "RGB LED modülü" },
+      ek: "Ek Etkinlik", buton_btn: "👆 Basılı tut", isik_et: "Ortamın ışığı", karanlik: "karanlık", aydinlik: "aydınlık",
+      pot_et: "Potansiyometre", mesafe_kaydir: "Engele uzaklık", dht_et: "Ortam sıcaklığı", kukla: "Kukla diyor",
     },
     en: {
       bilgisayar: "Computer", usb: "USB cable", kapi: "Port", takili_degil: "not plugged in",
@@ -38,7 +41,10 @@ const DevreSim = (() => {
       toprak_et: "Soil moisture", kuru: "dry", islak: "wet", araba_btn: "↺ Move the car back to the start", deger: "Value", mesafe_et: "Distance to obstacle",
       yol: "PINOO Bot and the obstacle in front of it",
       ad: { led: "LED module", buzzer: "buzzer module", hareket: "motion sensor", toprak: "soil moisture sensor", egim: "tilt and shock sensor",
-        lcd: "LCD screen module", dht: "DHT temperature sensor", isik: "light sensor", mesafe: "distance sensor" },
+        lcd: "LCD screen module", dht: "DHT temperature sensor", isik: "light sensor", mesafe: "distance sensor",
+        buton: "button module", pot: "potentiometer module", servo: "servo motor", rgb: "RGB LED module" },
+      ek: "Extra Activity", buton_btn: "👆 Press and hold", isik_et: "Light in the room", karanlik: "dark", aydinlik: "bright",
+      pot_et: "Potentiometer", mesafe_kaydir: "Distance to obstacle", dht_et: "Room temperature", kukla: "The sprite says",
     },
   };
   // Türkçe yönelme hâli eki (1'e, 2'ye, 6'ya, 9'a, 10'a)
@@ -116,6 +122,7 @@ const DevreSim = (() => {
     if (tip === "led") {
       el("circle", { cx: x, cy: fy, r: 27, fill: "#3a1414" }, mg);
       p.led = el("circle", { cx: x, cy: fy, r: 19, fill: "#7a1c1c", class: "ds-led" }, mg);
+      p.parlaklik = el("circle", { cx: x, cy: fy, r: 19, fill: "#ff3b3b", opacity: 0 }, mg);
       el("circle", { cx: x - 6, cy: fy - 7, r: 5, fill: "rgba(255,255,255,.35)" }, mg);
     } else if (tip === "buzzer") {
       el("circle", { cx: x, cy: fy, r: 27, fill: "#2a2b30", stroke: "#888", "stroke-width": 2 }, mg);
@@ -146,6 +153,23 @@ const DevreSim = (() => {
     } else if (tip === "isik") {
       el("circle", { cx: x, cy: fy, r: 20, fill: "#e8a21a", stroke: "#a86e0a", "stroke-width": 2 }, mg);
       el("path", { d: `M${x - 12} ${fy - 6} h24 M${x - 12} ${fy} h24 M${x - 12} ${fy + 6} h24`, stroke: "#7a4c05", "stroke-width": 2 }, mg);
+    } else if (tip === "buton") {
+      el("rect", { x: x - 22, y: fy - 22, width: 44, height: 44, rx: 6, fill: "#cfd3d8" }, mg);
+      p.kapak = el("circle", { cx: x, cy: fy, r: 15, fill: "#e03b3b", stroke: "#9b1c1c", "stroke-width": 3, class: "ds-kapak" }, mg);
+    } else if (tip === "pot") {
+      el("circle", { cx: x, cy: fy, r: 24, fill: "#2f6fd6", stroke: "#1d4f9e", "stroke-width": 3 }, mg);
+      p.kol = el("g", {}, mg);
+      el("circle", { cx: x, cy: fy, r: 14, fill: "#e8eaee" }, p.kol);
+      el("rect", { x: x - 2.5, y: fy - 14, width: 5, height: 12, rx: 2, fill: "#2b2f36" }, p.kol);
+      p.merkez = { x, y: fy };
+    } else if (tip === "servo") {
+      el("rect", { x: x - 26, y: fy - 22, width: 52, height: 44, rx: 5, fill: "#2f6fd6" }, mg);
+      el("circle", { cx: x - 8, cy: fy, r: 9, fill: "#fff" }, mg);
+      p.kol = el("g", {}, mg);
+      el("rect", { x: x - 12, y: fy - 4, width: 46, height: 8, rx: 4, fill: "#fafafa", stroke: "#999" }, p.kol);
+      p.merkez = { x: x - 8, y: fy };
+    } else if (tip === "rgb") {
+      p.rgb = [-15, 15].map((dx) => { el("circle", { cx: x + dx, cy: fy, r: 13, fill: "#2a2b30" }, mg); return el("circle", { cx: x + dx, cy: fy, r: 9, fill: "#555", class: "ds-led" }, mg); });
     } else if (tip === "mesafe") {
       [-17, 17].forEach((dx) => { el("circle", { cx: x + dx, cy: fy, r: 15, fill: "#cfd3d8", stroke: "#888", "stroke-width": 2 }, mg); el("circle", { cx: x + dx, cy: fy, r: 8, fill: "#3a3d42" }, mg); });
     }
@@ -168,8 +192,8 @@ const DevreSim = (() => {
   }
 
   // ---------- kurulum ----------
+  function hepsiniDurdur() { while (aktifler.length) aktifler.pop().durdur(); }
   function kur(kap, spec, dil) {
-    while (aktifler.length) aktifler.pop().durdur();
     const en = dil === "en";
     const m = M[en ? "en" : "tr"];
     const moduller = spec.moduller.map((x, i) => ({ ...x, renk: ["#f08a24", "#2e9b4f"][i % 2], ust: x.kapi >= 6 }));
@@ -191,6 +215,7 @@ const DevreSim = (() => {
         <div class="ds-gorev"><b>${m.gorev}</b><ul></ul></div>
         <div class="ds-sensor"><b>${m.sensorler}</b><div class="ds-sk"></div></div>
       </div>
+      <div class="ds-kukla" hidden>🐱 ${m.kukla}: <b></b></div>
       <div class="ds-kod"><b>${m.kod}</b>${secenekli ? `<label class="ds-sec"><input type="checkbox" class="ds-secenek"> ${en ? spec.kodlar[1].etiket_en : spec.kodlar[1].etiket}</label>` : ""}<div class="ds-sb"></div></div>
       <div class="ds-cubuk">
         <button class="ds-calistir" type="button">▶ ${m.calistir}</button>
@@ -346,6 +371,28 @@ const DevreSim = (() => {
       r.addEventListener("input", () => { u.deger = +r.value; });
       denetimler.push(() => { dg.textContent = `${u.deger} (${u.deger < 300 ? m.kuru : m.islak})`; u.p.damla.style.opacity = u.deger < 300 ? 0.15 : 1; });
     }
+    // buton: basılı tutuldukça 1
+    modulUclari.filter((u) => u.md.tip === "buton").forEach((u) => {
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd">${buyukHarf(m.ad.buton)} (${m.kapi} ${u.md.kapi}): <button type="button" class="ds-btn ds-basili">${m.buton_btn}</button> <span class="ds-dg"></span></div>`);
+      const b = sk.lastChild.querySelector("button"), dg = sk.lastChild.querySelector(".ds-dg");
+      const bas = (e) => { e.preventDefault(); u.deger = 1; }, birak = () => { u.deger = 0; };
+      [b, u.p.g].forEach((h) => { h.addEventListener("pointerdown", bas); h.addEventListener("pointerup", birak); h.addEventListener("pointerleave", birak); h.addEventListener("pointercancel", birak); });
+      u.p.g.style.cursor = "pointer";
+      denetimler.push(() => { dg.textContent = `${m.deger}: ${u.deger}`; u.p.kapak.setAttribute("r", u.deger ? 12 : 15); });
+    });
+    // kaydırıcılı sensörler
+    const kaydirici = (tip, etiket, min, max, ilk, birim, ad1, ad2, ciz) => {
+      const u = sensorUcu(tip); if (!u) return;
+      u.deger = ilk;
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd"><label>${etiket}: <b class="ds-dg"></b><span class="ds-aralik"><span>${ad1}</span><input type="range" min="${min}" max="${max}" value="${ilk}"><span>${ad2}</span></span></label></div>`);
+      const r = sk.lastChild.querySelector("input"), dg = sk.lastChild.querySelector(".ds-dg");
+      r.addEventListener("input", () => { u.deger = +r.value; });
+      denetimler.push(() => { dg.textContent = `${u.deger}${birim}`; if (ciz) ciz(u); });
+    };
+    if (okunan.includes('"isik"')) kaydirici("isik", m.isik_et, 0, 1023, 700, "", m.karanlik, m.aydinlik);
+    if (okunan.includes('"pot"')) kaydirici("pot", m.pot_et, 0, 1023, 0, "", "0", "1023", (u) => u.p.kol.setAttribute("transform", `rotate(${-135 + (u.deger / 1023) * 270} ${u.p.merkez.x} ${u.p.merkez.y})`));
+    if (okunan.includes('"dht"')) kaydirici("dht", m.dht_et, 10, 40, 24, " °C", "10 °C", "40 °C");
+    if (!araba && okunan.includes('"mesafe"')) kaydirici("mesafe", m.mesafe_kaydir, 2, 100, 60, " cm", "2 cm", "100 cm");
     if (araba) {
       sk.insertAdjacentHTML("beforeend", `<div class="ds-sd">${m.mesafe_et}: <b class="ds-dg"></b><br><button type="button" class="ds-btn">${m.araba_btn}</button></div>`);
       const b = sk.lastChild.querySelector("button"), dg = sk.lastChild.querySelector(".ds-dg");
@@ -361,7 +408,7 @@ const DevreSim = (() => {
     function sensorOku(tip, kapi) {
       const u = modulUclari.find((v) => v.kapi === kapi && v.md.tip === tip);
       if (!u) return 0;
-      return tip === "mesafe" ? mesafeCm() : u.deger;
+      return tip === "mesafe" && araba ? mesafeCm() : u.deger;
     }
 
     // ---------- kod gösterimi ----------
@@ -371,7 +418,7 @@ const DevreSim = (() => {
     function kodYaz() {
       kod = spec.kodlar[secKutu && secKutu.checked ? 1 : 0];
       if (typeof PinooBloklari !== "undefined") PinooBloklari.ciz(sbKap, kod.spec, dil, { numarasiz: true });
-      bloklar = [...sbKap.querySelectorAll("g.kb")];
+      bloklar = [...sbKap.querySelectorAll("g.sb-blok")];
       if (typeof KodBloklari !== "undefined") KodBloklari.bagla(sbKap);
     }
     function aktifYap(set) { bloklar.forEach((g, i) => g.classList.toggle("ds-aktif", set.has(i))); }
@@ -382,6 +429,9 @@ const DevreSim = (() => {
     const sesKutu = kap.querySelector(".ds-ses input");
     let calisiyor = false, zaman = null, osc = null, gen = null, gecis = new Set(), arabaZaman = null;
     const kapiDurum = {}; // kapı -> {tip, deger}
+    const degisken = {};
+    const kuklaEl = kap.querySelector(".ds-kukla");
+    const kuklaDe = (v) => { kuklaEl.hidden = false; kuklaEl.querySelector("b").textContent = v; };
     const lcd = { hazir: null, satir: ["", ""] };
 
     if (secKutu) secKutu.addEventListener("change", () => { const c = calisiyor; durdur(); kodYaz(); if (c) baslat(); guncelle(); });
@@ -392,7 +442,25 @@ const DevreSim = (() => {
       modulUclari.forEach((u) => {
         const d = u.kapi && kapiDurum[u.kapi];
         const acik = !!(d && d.tip === u.md.tip && d.deger == 1);
-        if (u.md.tip === "led") { u.p.led.setAttribute("fill", acik ? "#ff3b3b" : "#7a1c1c"); u.p.led.classList.toggle("yanik", acik); }
+        if (u.md.tip === "led") {
+          const sinyal = d && d.tip === "led" && d.sinyal != null ? d.sinyal : null;
+          const r = u.md.renk_led === "yesil" ? ["#22c55e", "#14532d"] : ["#ff3b3b", "#7a1c1c"];
+          u.p.led.setAttribute("fill", acik ? r[0] : r[1]); u.p.led.classList.toggle("yanik", acik);
+          u.p.led.style.filter = acik ? `drop-shadow(0 0 10px ${r[0]})` : "";
+          u.p.parlaklik.setAttribute("fill", r[0]);
+          u.p.parlaklik.setAttribute("opacity", sinyal != null ? sinyal / 255 : 0);
+          u.p.parlaklik.style.filter = sinyal ? `drop-shadow(0 0 ${4 + sinyal / 20}px ${r[0]})` : "";
+        }
+        else if (u.md.tip === "servo") {
+          const aci = d && d.tip === "servo" ? d.aci : (u.sonAci ?? 0);
+          u.sonAci = aci;
+          u.p.kol.setAttribute("transform", `rotate(${-aci} ${u.p.merkez.x} ${u.p.merkez.y})`);
+        }
+        else if (u.md.tip === "rgb") {
+          const yan = d && d.tip === "rgb" && d.yak;
+          u.p.rgb[0].setAttribute("fill", yan ? d.renk : "#555");
+          u.p.rgb[0].style.filter = yan ? `drop-shadow(0 0 8px ${d.renk})` : "";
+        }
         else if (u.md.tip === "buzzer") { u.p.dalga.classList.toggle("calan", acik); buzCal = buzCal || acik; }
         else if (u.md.tip === "lcd") {
           const goster = calisiyor && lcd.hazir === u.kapi;
@@ -419,13 +487,19 @@ const DevreSim = (() => {
       for (const n of dugumler) {
         if (n.b != null && n.t !== "surekli" && n.t !== "eger") gecis.add(n.b);
         if (n.t === "set") kapiDurum[n.kapi] = { tip: n.tip, deger: n.deger };
+        else if (n.t === "oku") { degisken[n.var] = sensorOku(n.sensor, n.kapi); if (n.rb != null) gecis.add(n.rb); }
+        else if (n.t === "servo") kapiDurum[n.kapi] = { tip: "servo", aci: n.aci };
+        else if (n.t === "sinyal") { const v = Math.round(sensorOku(n.sensor, n.kaynak) / (n.bol || 1)); kapiDurum[n.kapi] = { tip: "led", deger: v > 0 ? 0 : 0, sinyal: Math.max(0, Math.min(255, v)) }; (n.ek || []).forEach((i) => gecis.add(i)); }
+        else if (n.t === "rgb") kapiDurum[n.kapi] = { tip: "rgb", renk: n.renk, yak: (kapiDurum[n.kapi] || {}).yak };
+        else if (n.t === "rgb_yak") { const d = kapiDurum[n.kapi]; if (d) d.yak = true; }
+        else if (n.t === "de") { kuklaDe(n.var != null ? degisken[n.var] : n.yazi); if (n.rb != null) gecis.add(n.rb); }
         else if (n.t === "bekle") yield n.s * 1000;
         else if (n.t === "lcd_hazir") lcd.hazir = n.kapi;
         else if (n.t === "lcd") { lcd.satir = ["", ""]; lcd.satir[(n.satir || 1) - 1] = n.yazi.slice(0, 16); }
         else if (n.t === "bot") arabaYon = n.yon;
         else if (n.t === "eger") {
           const k = n.kosul; (k.b || []).forEach((i) => gecis.add(i));
-          const v = sensorOku(k.sensor, k.kapi);
+          const v = k.var != null ? degisken[k.var] : sensorOku(k.sensor, k.kapi);
           const dogru = k.op === "=" ? v == k.deger : k.op === "<" ? v < k.deger : v > k.deger;
           yield* yurut(dogru ? n.ise : n.degilse || []);
         } else if (n.t === "surekli") {
@@ -453,6 +527,8 @@ const DevreSim = (() => {
       calisiyor = false; clearTimeout(zaman); clearInterval(arabaZaman);
       for (const k in kapiDurum) delete kapiDurum[k];
       lcd.hazir = null; lcd.satir = ["", ""]; arabaYon = "dur";
+      for (const k in degisken) delete degisken[k];
+      kuklaEl.hidden = true;
       cikislar(); aktifYap(new Set());
       btn.innerHTML = `▶ ${m.calistir}`; btn.classList.remove("dur");
     }
@@ -467,7 +543,7 @@ const DevreSim = (() => {
     // kodun kullandığı modüller (isteğe bağlı olanlar hariç)
     function kullanilan() {
       const s = JSON.stringify(kod.program);
-      return moduller.filter((md) => !md.secimli && (s.includes(`"tip":"${md.tip}"`) || s.includes(`"sensor":"${md.tip}"`) || (md.tip === "lcd" && s.includes('"lcd_hazir"'))));
+      return moduller.filter((md) => !md.secimli && (s.includes(`"tip":"${md.tip}"`) || s.includes(`"sensor":"${md.tip}"`) || s.includes(`"t":"${md.tip}"`) || (md.tip === "lcd" && s.includes('"lcd_hazir"'))));
     }
     function guncelle(mesaj) {
       vurgula(null);
@@ -501,5 +577,5 @@ const DevreSim = (() => {
     aktifler.push({ durdur: () => { durdur(); clearInterval(denetimZaman); } });
   }
 
-  return { kur };
+  return { kur, hepsiniDurdur };
 })();

@@ -100,8 +100,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img043.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[yol] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Taş v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(5) kere tekrarla :: #569138\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [geri v] yerleştirsin :: #d83b01\nend\n\n[kule] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tahta v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(10) kere tekrarla :: #569138\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nend",
+      "en": "on chat command [yol] :: hat #0078d7\nagent set block or item [Stone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (5) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [back v] :: #d83b01\nend\n\non chat command [kule] :: hat #0078d7\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (10) :: #569138\nagent move [up v] by (1) :: #d83b01\nagent move [forward v] by (1) :: #d83b01\nagent place [down v] :: #d83b01\nend"
+     },
      "cap": "<b>Şekil 22a: Döngüyle yol ve merdiven yapma. </b>Döngüler sayesinde 5 blokluk yol 2, 10 basamaklı merdiven 3 hareket bloğuyla yapılır."
     },
     {

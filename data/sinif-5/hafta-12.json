@@ -106,8 +106,70 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img022.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "[salla v] ise :: hat #d400d4\n[nesne v] değişkenini (rastgele değer seçimi (1) ila (3) :: #9400d3) yap :: #dc143c\neğer <(nesne :: #dc143c) = (1) :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§kucukkare v] :: #1e90ff\ndeğilse\neğer <(nesne :: #dc143c) = (2) :: #00a4a6> ise :: #00a4a6\nsimgeyi göster [§kare v] :: #1e90ff\ndeğilse\nsimgeyi göster [§makas v] :: #1e90ff\nend\nend",
+      "en": "on [shake v] :: hat #d400d4\nset [nesne v] to (pick random (1) to (3) :: #9400d3) :: #dc143c\nif <(nesne :: #dc143c) = (1) :: #00a4a6> then :: #00a4a6\nshow icon [§kucukkare v] :: #1e90ff\nelse\nif <(nesne :: #dc143c) = (2) :: #00a4a6> then :: #00a4a6\nshow icon [§kare v] :: #1e90ff\nelse\nshow icon [§makas v] :: #1e90ff\nend\nend",
+      "mbsim": {
+       "olaylar": {
+        "salla": [
+         [
+          "yap",
+          "nesne",
+          [
+           "rastgele",
+           1,
+           3
+          ]
+         ],
+         [
+          "eger",
+          [
+           "=",
+           [
+            "var",
+            "nesne"
+           ],
+           1
+          ],
+          [
+           [
+            "simge",
+            "kucukkare"
+           ]
+          ],
+          [
+           [
+            "eger",
+            [
+             "=",
+             [
+              "var",
+              "nesne"
+             ],
+             2
+            ],
+            [
+             [
+              "simge",
+              "kare"
+             ]
+            ],
+            [
+             [
+              "simge",
+              "makas"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 12a: Taş-Kâğıt-Makas kodu. </b>Kart sallandığında nesne değişkenine 1 ile 3 arasında rastgele bir sayı atanır. 1 gelirse taşı temsil eden küçük kare, 2 gelirse kâğıdı temsil eden büyük kare, diğer durumda makas simgesi gösterilir."
     },
     {

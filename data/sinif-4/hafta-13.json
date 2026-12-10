@@ -106,8 +106,37 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img018.png",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "program başladığında :: hat #1e90ff\nsimgeyi göster [§mutlu v] :: #1e90ff\n\n[salla v] ise :: hat #d400d4\nsimgeyi göster [§saskin v] :: #1e90ff\nduraklat \\(ms\\) (1000 v) :: #1e90ff\nsimgeyi göster [§mutlu v] :: #1e90ff",
+      "en": "on start :: hat #1e90ff\nshow icon [§mutlu v] :: #1e90ff\n\non [shake v] :: hat #d400d4\nshow icon [§saskin v] :: #1e90ff\npause \\(ms\\) (1000 v) :: #1e90ff\nshow icon [§mutlu v] :: #1e90ff",
+      "mbsim": {
+       "olaylar": {
+        "basla": [
+         [
+          "simge",
+          "mutlu"
+         ]
+        ],
+        "salla": [
+         [
+          "simge",
+          "saskin"
+         ],
+         [
+          "bekle",
+          1000
+         ],
+         [
+          "simge",
+          "mutlu"
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 13a: Pet Hamster kodu. </b>Kart açıldığında mutlu yüz görünür. Kart sallandığında şaşkın yüz belirir, 1000 milisaniye (1 saniye) sonra yeniden mutlu yüze döner. Simülatörde SHAKE düğmesi sallamayı canlandırır."
     },
     {

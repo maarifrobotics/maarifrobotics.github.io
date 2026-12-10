@@ -87,7 +87,7 @@
      "t": "sbkod",
      "spec": {
       "tip": "scratch",
-      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[cep telefonu v] algılandı mı? :: #0fbd8c>\n[Telefon görüyorum!] de\ndeğilse\n[Telefon yok.] de\nend\nend",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[cep telefonu v] algılandı mı? :: #0fbd8c> ise\n[Telefon görüyorum!] de\ndeğilse\n[Telefon yok.] de\nend\nend",
       "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <is [cell phone v] detected? :: #0fbd8c> then\nsay [I see a phone!]\nelse\nsay [No phone.]\nend\nend",
       "bloklar": [
        "bayrak",

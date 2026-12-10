@@ -101,8 +101,31 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img019.png",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "pin [P0 v] basıldığında :: hat #d400d4\nsimgeyi göster [§kalp v] :: #1e90ff\nsayıyı göster (rastgele değer seçimi (0) ila (100) :: #9400d3) :: #1e90ff",
+      "en": "on pin [P0 v] pressed :: hat #d400d4\nshow icon [§kalp v] :: #1e90ff\nshow number (pick random (0) to (100) :: #9400d3) :: #1e90ff",
+      "mbsim": {
+       "olaylar": {
+        "P0": [
+         [
+          "simge",
+          "kalp"
+         ],
+         [
+          "sayi",
+          [
+           "rastgele",
+           0,
+           100
+          ]
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 14a: Sevgi Ölçer kodu. </b>0 numaralı pine dokunulduğunda önce kalp, ardından 0 ile 100 arasında rastgele bir sayı gösterilir. Devre, bir el GND&#x27;ye diğer el 0 pinine dokunduğunda vücut üzerinden tamamlanır."
     },
     {

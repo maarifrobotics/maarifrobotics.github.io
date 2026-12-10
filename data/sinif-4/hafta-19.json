@@ -110,8 +110,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img026.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\n[Puan v] değişkenini (0) yap\nsürekli tekrarla\neğer <[Apple v] e değiyor mu?> ise\n[Chomp v] sesini başlat\n[Puan v] i (1) kadar değiştir\n(1) saniye bekle\nend\nend",
+      "en": "when @greenFlag clicked\nset [Puan v] to (0)\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nchange [Puan v] by (1)\nwait (1) seconds\nend\nend"
+     },
      "cap": "<b>Şekil 19a: Puan değişkeni. </b>Oyun başında Puan 0 yapılır. Kedi elmaya her değdiğinde Puan 1 artar. &quot;1 saniye bekle&quot; bloğu, kedi elmanın üzerinde dururken puanın art arda artmasını engeller."
     },
     {

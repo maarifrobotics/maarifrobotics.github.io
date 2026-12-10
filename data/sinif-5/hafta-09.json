@@ -116,8 +116,45 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img019.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "program başladığında :: hat #1e90ff\ndizgi göster [Merhaba 5. Sinif] :: #1e90ff\n\nher zaman :: #1e90ff\nled'leri göster [§a   ] :: #1e90ff\nduraklat \\(ms\\) (500 v) :: #1e90ff\nled'leri göster [§b   ] :: #1e90ff\nduraklat \\(ms\\) (500 v) :: #1e90ff\nend",
+      "en": "on start :: hat #1e90ff\nshow string [Merhaba 5. Sinif] :: #1e90ff\n\nforever :: #1e90ff\nshow leds [§a   ] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nshow leds [§b   ] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nend",
+      "led": {
+       "a": "0101011111111110111000100",
+       "b": "0000001010011100010000000"
+      },
+      "mbsim": {
+       "olaylar": {
+        "basla": [
+         [
+          "dizgi",
+          "Merhaba 5. Sinif"
+         ]
+        ],
+        "herzaman": [
+         [
+          "led",
+          "0101011111111110111000100"
+         ],
+         [
+          "bekle",
+          500
+         ],
+         [
+          "led",
+          "0000001010011100010000000"
+         ],
+         [
+          "bekle",
+          500
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 9b: MakeCode&#x27;da kalp atışı animasyonu. </b>Kart açıldığında selamlama yazısı bir kez kayar. Ardından &quot;her zaman&quot; bloğu büyük ve küçük kalbi 500 milisaniye arayla sürekli gösterir."
     },
     {

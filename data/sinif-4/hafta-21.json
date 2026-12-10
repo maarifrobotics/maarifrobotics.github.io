@@ -81,8 +81,13 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img030.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "[sağ ok v] tuşuna basılınca\n[(1) Trampet v] davulunu (0.25) vuruş çal\n\n[sol ok v] tuşuna basılınca\n[(2) Bas Davul v] davulunu (0.25) vuruş çal\n\n[boşluk v] tuşuna basılınca\n(60) notasını (0.25) vuruşunda çal",
+      "en": "when [right arrow v] key pressed\nplay drum [(1) Snare Drum v] for (0.25) beats\n\nwhen [left arrow v] key pressed\nplay drum [(2) Bass Drum v] for (0.25) beats\n\nwhen [space v] key pressed\nplay note (60) for (0.25) beats"
+     },
      "cap": "<b>Şekil 21a: Dijital davul kodu. </b>Müzik eklentisindeki davul ve nota blokları üç ayrı tuş olayına bağlanmıştır."
     },
     {

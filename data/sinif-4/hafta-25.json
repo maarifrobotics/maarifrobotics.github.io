@@ -101,8 +101,73 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img040.jpg",
+     "t": "devresim",
+     "spec": {
+      "moduller": [
+       {
+        "tip": "buton",
+        "kapi": 1
+       },
+       {
+        "tip": "led",
+        "kapi": 2
+       },
+       {
+        "tip": "buzzer",
+        "kapi": 3,
+        "secimli": "ek"
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "eger",
+            "b": 2,
+            "kosul": {
+             "sensor": "buton",
+             "kapi": 1,
+             "op": "=",
+             "deger": 1,
+             "b": [
+              3,
+              4
+             ]
+            },
+            "ise": [
+             {
+              "t": "set",
+              "tip": "led",
+              "kapi": 2,
+              "deger": 1,
+              "b": 5
+             }
+            ],
+            "degilse": [
+             {
+              "t": "set",
+              "tip": "led",
+              "kapi": 2,
+              "deger": 0,
+              "b": 6
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "scratch",
+         "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Buton Kapı [1 v] Değeri Oku :: #ff7f1a) = (1)> ise\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+         "en": "when @greenFlag clicked\nforever\nif <(read button port [1 v] value :: #ff7f1a) = (1)> then\nset LED port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 25a: Buton ve LED bağlantısı. </b>Buton Kapı 1&#x27;e, LED Kapı 2&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 3&#x27;e takılabilir. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
     },
     {
@@ -111,8 +176,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img041.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Buton Kapı [1 v] Değeri Oku :: #ff7f1a) = (1)> ise\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <(read button port [1 v] value :: #ff7f1a) = (1)> then\nset LED port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
      "cap": "<b>Şekil 25b: El Feneri kodu. </b>Butonun değeri 1 ise, yani butona basılıyorsa LED yanar; değilse söner."
     },
     {

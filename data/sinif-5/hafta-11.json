@@ -111,8 +111,59 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img021.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "program başladığında :: hat #1e90ff\n[adim v] değişkenini (0) yap :: #dc143c\nsayıyı göster (adim :: #dc143c) :: #1e90ff\n\n[salla v] ise :: hat #d400d4\n[adim v] değişkenini (1) değiştir :: #dc143c\nsayıyı göster (adim :: #dc143c) :: #1e90ff\n\n[A+B v] tuşuna basıldığında :: hat #d400d4\n[adim v] değişkenini (0) yap :: #dc143c\nsayıyı göster (adim :: #dc143c) :: #1e90ff",
+      "en": "on start :: hat #1e90ff\nset [adim v] to (0) :: #dc143c\nshow number (adim :: #dc143c) :: #1e90ff\n\non [shake v] :: hat #d400d4\nchange [adim v] by (1) :: #dc143c\nshow number (adim :: #dc143c) :: #1e90ff\n\non button [A+B v] pressed :: hat #d400d4\nset [adim v] to (0) :: #dc143c\nshow number (adim :: #dc143c) :: #1e90ff",
+      "mbsim": {
+       "olaylar": {
+        "basla": [
+         [
+          "yap",
+          "adim",
+          0
+         ],
+         [
+          "sayi",
+          [
+           "var",
+           "adim"
+          ]
+         ]
+        ],
+        "salla": [
+         [
+          "degis",
+          "adim",
+          1
+         ],
+         [
+          "sayi",
+          [
+           "var",
+           "adim"
+          ]
+         ]
+        ],
+        "AB": [
+         [
+          "yap",
+          "adim",
+          0
+         ],
+         [
+          "sayi",
+          [
+           "var",
+           "adim"
+          ]
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 11a: Adım sayar kodu. </b>Program başında adim değişkeni 0 yapılır. Kart her sallandığında 1 artar ve ekranda gösterilir. A ve B tuşlarına birlikte basıldığında sayaç sıfırlanır."
     },
     {

@@ -51,8 +51,101 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img028.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "rgb",
+       "kapi": 3
+      },
+      {
+       "tip": "pot",
+       "kapi": 7
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "pot_deger",
+           "sensor": "pot",
+           "kapi": 7,
+           "b": 2,
+           "rb": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "var": "pot_deger",
+            "op": "<",
+            "deger": 341,
+            "b": [
+             5,
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "rgb",
+             "kapi": 3,
+             "renk": "#ff2020",
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "eger",
+             "b": 8,
+             "kosul": {
+              "var": "pot_deger",
+              "op": "<",
+              "deger": 682,
+              "b": [
+               9,
+               10
+              ]
+             },
+             "ise": [
+              {
+               "t": "rgb",
+               "kapi": 3,
+               "renk": "#22dd44",
+               "b": 11
+              }
+             ],
+             "degilse": [
+              {
+               "t": "rgb",
+               "kapi": 3,
+               "renk": "#2050ff",
+               "b": 12
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "t": "rgb_yak",
+           "kapi": 3,
+           "b": 13
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[pot_deger v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(pot_deger) < (341)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#ff0000] :: #0e9a6c\ndeğilse\neğer <(pot_deger) < (682)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#00ff00] :: #0e9a6c\ndeğilse\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#0000ff] :: #0e9a6c\nend\nend\nRGB LED [yak v] :: #0e9a6c\nend",
+        "en": "when @greenFlag clicked\nforever\nset [pot_deger v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(pot_deger) < (341)> then\nset RGB LED color port [3 v] [Left v] color [#ff0000] :: #0e9a6c\nelse\nif <(pot_deger) < (682)> then\nset RGB LED color port [3 v] [Left v] color [#00ff00] :: #0e9a6c\nelse\nset RGB LED color port [3 v] [Left v] color [#0000ff] :: #0e9a6c\nend\nend\nRGB LED [on v] :: #0e9a6c\nend"
+       }
+      }
+     ]
+    },
     "cap": "<b>Şekil 14a: RGB LED ve potansiyometre bağlantısı. </b>RGB LED modülü kartın ön yüzündeki Kapı 3&#x27;e, potansiyometre ise kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. Potansiyometrenin 0–1023 arasındaki değerlerinin okunabilmesi için analog kapıya bağlanması gerekir."
    }
   ]
@@ -145,8 +238,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img029.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[pot_deger v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(pot_deger) < (341)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#ff0000] :: #0e9a6c\ndeğilse\neğer <(pot_deger) < (682)> ise\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#00ff00] :: #0e9a6c\ndeğilse\nRGB LED Rengi Ayarla Kapı [3 v] [Sol v] Renk [#0000ff] :: #0e9a6c\nend\nend\nRGB LED [yak v] :: #0e9a6c\nend",
+      "en": "when @greenFlag clicked\nforever\nset [pot_deger v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(pot_deger) < (341)> then\nset RGB LED color port [3 v] [Left v] color [#ff0000] :: #0e9a6c\nelse\nif <(pot_deger) < (682)> then\nset RGB LED color port [3 v] [Left v] color [#00ff00] :: #0e9a6c\nelse\nset RGB LED color port [3 v] [Left v] color [#0000ff] :: #0e9a6c\nend\nend\nRGB LED [on v] :: #0e9a6c\nend"
+     },
      "cap": "<b>Şekil 14b: Potansiyometre ile RGB LED renk seçimi. </b>Potansiyometre değeri 341&#x27;den küçükse kırmızı, 682&#x27;den küçükse yeşil, değilse mavi renk seçilir. &quot;RGB LED yak&quot; bloğu seçilen rengi yakar."
     },
     {

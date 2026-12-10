@@ -97,13 +97,85 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img049.jpg",
+     "t": "devresim",
+     "spec": {
+      "moduller": [
+       {
+        "tip": "servo",
+        "kapi": 1
+       },
+       {
+        "tip": "buton",
+        "kapi": 4
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "servo",
+          "kapi": 1,
+          "aci": 0,
+          "b": 1
+         },
+         {
+          "t": "surekli",
+          "b": 2,
+          "ic": [
+           {
+            "t": "eger",
+            "b": 3,
+            "kosul": {
+             "sensor": "buton",
+             "kapi": 4,
+             "op": "=",
+             "deger": 1,
+             "b": [
+              4,
+              5
+             ]
+            },
+            "ise": [
+             {
+              "t": "servo",
+              "kapi": 1,
+              "aci": 90,
+              "b": 6
+             },
+             {
+              "t": "bekle",
+              "s": 3,
+              "b": 7
+             },
+             {
+              "t": "servo",
+              "kapi": 1,
+              "aci": 0,
+              "b": 8
+             }
+            ],
+            "degilse": []
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "scratch",
+         "tr": "@greenFlag tıklandığında\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\nServo Motor Kapı [1 v] Açısını (90) Yap :: #0e9a6c\n(3) saniye bekle\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\nend\nend",
+         "en": "when @greenFlag clicked\nset servo motor port [1 v] angle (0) :: #0e9a6c\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset servo motor port [1 v] angle (90) :: #0e9a6c\nwait (3) seconds\nset servo motor port [1 v] angle (0) :: #0e9a6c\nend\nend"
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 29a: Örnek Proje A bağlantısı: Akıllı Mama Kabı. </b>Servo motor Kapı 1&#x27;e, buton Kapı 4&#x27;e takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
     },
     {
-     "t": "img",
-     "src": "gorseller/img050.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\nServo Motor Kapı [1 v] Açısını (90) Yap :: #0e9a6c\n(3) saniye bekle\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nset servo motor port [1 v] angle (0) :: #0e9a6c\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset servo motor port [1 v] angle (90) :: #0e9a6c\nwait (3) seconds\nset servo motor port [1 v] angle (0) :: #0e9a6c\nend\nend"
+     },
      "cap": "<b>Şekil 29b: Akıllı Mama Kabı kodu. </b>Başlangıçta kapak kapalıdır (0°). Butona basıldığında servo 90° dönerek kapağı açar, 3 saniye sonra kapatır."
     },
     {

@@ -69,22 +69,63 @@ const PinooBloklari = (() => {
   };
 
   let dilHazir = false;
+  function klon(temel, komutlar, ad) {
+    const d = JSON.parse(JSON.stringify(temel));
+    Object.assign(d.commands, komutlar);
+    d.aliases = {}; d.name = ad;
+    return d;
+  }
   function dilleriYukle() {
     if (dilHazir) return;
     const en = scratchblocks.allLanguages.en;
-    const tr = JSON.parse(JSON.stringify(en));
-    Object.assign(tr.commands, {
-      EVENT_WHENFLAGCLICKED: "@greenFlag tıklandığında",
-      CONTROL_FOREVER: "sürekli tekrarla",
-      CONTROL_IF: "eğer %1",
-      CONTROL_ELSE: "değilse",
-      LOOKS_SAY: "%1 de",
-      CONTROL_WAIT: "%1 saniye bekle",
-    });
-    tr.aliases = {};
-    tr.name = "Pinoo TR";
-    scratchblocks.loadLanguages({ pinootr: tr });
+    const diller = {
+      // Pinoo Studio (Türkçe)
+      pinootr: klon(en, {
+        EVENT_WHENFLAGCLICKED: "@greenFlag tıklandığında", CONTROL_FOREVER: "sürekli tekrarla", CONTROL_IF: "eğer %1 ise",
+        CONTROL_ELSE: "değilse", LOOKS_SAY: "%1 de", CONTROL_WAIT: "%1 saniye bekle", DATA_SETVARIABLETO: "%1 i %2 yap",
+        CONTROL_REPEAT: "%1 kez tekrarla",
+      }, "Pinoo TR"),
+      // Microsoft MakeCode micro:bit (Türkçe)
+      mbtr: klon(en, { CONTROL_FOREVER: "her zaman", CONTROL_IF: "eğer %1 ise", CONTROL_ELSE: "değilse", CONTROL_REPEAT: "%1 kere tekrarla" }, "MakeCode TR"),
+      // Minecraft Education MakeCode (Türkçe)
+      mctr: klon(en, { CONTROL_IF: "eğer %1 ise", CONTROL_ELSE: "değilse", CONTROL_REPEAT: "%1 kere tekrarla" }, "Minecraft TR"),
+    };
+    if (window.SB_TR) diller.tr = window.SB_TR; // Scratch 3 Türkçe
+    scratchblocks.loadLanguages(diller);
     dilHazir = true;
+  }
+  function dilSec(spec, en) {
+    if (en) return ["en"];
+    return { scratch: ["tr", "en"], microbit: ["mbtr"], minecraft: ["mctr"] }[spec.dil] || ["pinootr"];
+  }
+  // LED ekran desenleri: betikteki "§x" girdileri 5x5 ızgaraya dönüştürülür
+  const SIMGE = {
+    mutlu: "0000001010000001000101110", uzgun: "0000001010000000111010001", saskin: "0101000000001000101000100",
+    kalp: "0101011111111110111000100", kucukkalp: "0000001010011100010000000", tik: "0000000001000101010001000",
+    kucukkare: "0000001110010100111000000", kare: "1111110001100011000111111", makas: "1100111010001001101011001",
+    uyku: "0000011011000000111000000",
+  };
+  function ledCiz(svg, spec) {
+    const NS = "http://www.w3.org/2000/svg";
+    svg.querySelectorAll("text").forEach((t) => {
+      const m = (t.textContent || "").replace(/\s|\u00a0/g, "").match(/^§(\w+)$/);
+      if (!m) return;
+      const desen = (spec.led && spec.led[m[1]]) || SIMGE[m[1]];
+      if (!desen) return;
+      const g = t.parentNode, r = g.querySelector("rect, path");
+      const bb = r.getBBox();
+      const boy = Math.min(bb.height - 4, 30), h = boy / 5;
+      const x0 = bb.x + 6, y0 = bb.y + (bb.height - boy) / 2;
+      t.remove();
+      if (/sb3-input-string/.test(r.getAttribute("class") || "")) { r.setAttribute("fill", "#0b4f9c"); r.style.fill = "#0b4f9c"; }
+      for (let i = 0; i < 25; i++) {
+        const c = document.createElementNS(NS, "rect");
+        c.setAttribute("x", x0 + (i % 5) * h + 0.6); c.setAttribute("y", y0 + Math.floor(i / 5) * h + 0.6);
+        c.setAttribute("width", h - 1.2); c.setAttribute("height", h - 1.2); c.setAttribute("rx", 1);
+        c.setAttribute("fill", desen[i] === "1" ? "#ffffff" : "rgba(0,0,40,.35)");
+        g.appendChild(c);
+      }
+    });
   }
 
   // Bir <g> öğesi blok mu? (girdi kutuları ve etiketler değil)
@@ -96,11 +137,33 @@ const PinooBloklari = (() => {
     return [...g.children].some((x) => x.tagName === "text");
   }
 
+  // Otomatik açıklama: bloğun kendi yazıları BLOK_ACIKLAMA desenleriyle eşleştirilir
+  const ONEK = { scratch: "s_", microbit: "mb_", minecraft: "mc_" };
+  function otomatikAnahtar(g, lehce, en) {
+    if (typeof BLOK_ACIKLAMA === "undefined") return null;
+    const ilk = g.firstElementChild;
+    if (/sb3-variables/.test(ilk.getAttribute("class") || "") && ilk.tagName === "rect") return "degisken";
+    const yazi = [...g.children].filter((x) => x.tagName === "text").map((x) => x.textContent.trim()).join(" ").replace(/\s+/g, " ").toLocaleLowerCase(en ? "en" : "tr").trim();
+    const uyan = BLOK_ACIKLAMA.filter((a) => (en ? a[2] : a[1]).test(yazi));
+    if (!uyan.length) return ilk.tagName === "rect" && [...g.children].filter((x) => x.tagName === "text").length === 1 ? "degisken" : null;
+    const onek = ONEK[lehce] || "p_";
+    const tum = ["s_", "mb_", "mc_", "p_"];
+    const sec = uyan.find((a) => a[0].startsWith(onek)) || uyan.find((a) => !tum.some((o) => a[0].startsWith(o))) || uyan[0];
+    return sec[0];
+  }
+  let aciklamaHazir = false;
+  function aciklamalariYukle() {
+    if (aciklamaHazir || typeof BLOK_ACIKLAMA === "undefined") return;
+    BLOK_ACIKLAMA.forEach(([k, , , tr, en]) => { if (!A.tr[k]) A.tr[k] = tr; if (!A.en[k]) A.en[k] = en; });
+    aciklamaHazir = true;
+  }
+
   function ciz(kap, spec, dil, sec = {}) {
+    aciklamalariYukle();
     if (typeof scratchblocks === "undefined") return false;
     dilleriYukle();
     const en = dil === "en";
-    const doc = scratchblocks.parse(en ? spec.en : spec.tr, { languages: en ? ["en"] : ["pinootr"] });
+    const doc = scratchblocks.parse(en ? spec.en : spec.tr, { languages: dilSec(spec, en) });
     const svg = scratchblocks.render(doc, { style: "scratch3", scale: 0.9 });
     kap.innerHTML = "";
     kap.appendChild(svg);
@@ -110,16 +173,20 @@ const PinooBloklari = (() => {
       if (e.getAttribute("stroke")) e.style.stroke = e.getAttribute("stroke");
     });
 
+    ledCiz(svg, spec);
     const metinler = A[en ? "en" : "tr"];
     const gruplar = [...svg.querySelectorAll("g")].filter(blokMu);
-    if (gruplar.length !== spec.bloklar.length) console.warn("Blok sayısı uyuşmuyor", gruplar.length, spec.bloklar.length);
+    // bloklar listesi verilmemişse açıklamalar bloğun kendi yazısından bulunur
+    const bloklar = spec.bloklar || gruplar.map((g) => otomatikAnahtar(g, spec.dil, en));
+    if (gruplar.length !== bloklar.length) console.warn("Blok sayısı uyuşmuyor", gruplar.length, bloklar.length);
 
     const svgKutu = svg.getBoundingClientRect();
     const olcek = svgKutu.width / (svg.width.baseVal.value || svgKutu.width);
     let maxX = svg.width.baseVal.value;
     const numaralar = [];
     gruplar.forEach((g, i) => {
-      const s = spec.bloklar[i];
+      g.classList.add("sb-blok");
+      const s = bloklar[i];
       if (!s) return;
       const k = typeof s === "string" ? s : s.k;
       const [bas, ac] = metinler[k] || ["", ""];
@@ -164,5 +231,7 @@ const PinooBloklari = (() => {
     return true;
   }
 
-  return { ciz };
+  // başka dosyalardan açıklama eklemek için: { tr: {anahtar: [başlık, açıklama]}, en: {...} }
+  function aciklamaEkle(ek) { for (const d in ek) Object.assign(A[d], ek[d]); }
+  return { ciz, aciklamaEkle };
 })();

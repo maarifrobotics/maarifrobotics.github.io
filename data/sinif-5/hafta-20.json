@@ -111,8 +111,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img040.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[yuru] sohbet komutu kullanıldığında :: hat #0078d7\nistemci [ileri v] yönünde (5) kadar ilerlesin :: #d83b01\nistemci [sol v] yönüne dönsün :: #d83b01\nistemci [ileri v] yönünde (3) kadar ilerlesin :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [ileri v] yönünde (2) kadar ilerlesin :: #d83b01",
+      "en": "on chat command [yuru] :: hat #0078d7\nagent move [forward v] by (5) :: #d83b01\nagent turn [left v] :: #d83b01\nagent move [forward v] by (3) :: #d83b01\nagent turn [right v] :: #d83b01\nagent move [forward v] by (2) :: #d83b01"
+     },
      "cap": "<b>Şekil 20a: Parkur kodu. </b>Ajan 5 adım ileri gider, sola döner, 3 adım ilerler, sağa döner ve 2 adım daha ilerleyerek hedefe ulaşır."
     },
     {

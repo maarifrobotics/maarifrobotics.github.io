@@ -105,8 +105,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img044.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[ekim] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\nagent blok ayarla veya eşya [Tohum v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(8) kere tekrarla :: #569138\neğer <<istemci şunu tespit etsin; [blok v] [sol v] :: #d83b01> değil :: #458faa> ise :: #458faa\nistemci [sol v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] toprağı sürsün :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nend\nend",
+      "en": "on chat command [ekim] :: hat #0078d7\nagent teleport to player :: #d83b01\nagent set block or item [Seeds v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (8) :: #569138\nif <not <agent detect [block v] [left v] :: #d83b01> :: #458faa> then :: #458faa\nagent move [left v] by (1) :: #d83b01\nagent till [forward v] :: #d83b01\nagent place [forward v] :: #d83b01\nend\nend"
+     },
      "cap": "<b>Şekil 23a: Algılamalı ekim kodu. </b>Ajan&#x27;ın solunda blok yoksa Ajan sola kayar, önündeki toprağı sürer ve tohum eker. Sınır bloğuna geldiğinde koşul sağlanmadığı için ekimi durdurur."
     },
     {

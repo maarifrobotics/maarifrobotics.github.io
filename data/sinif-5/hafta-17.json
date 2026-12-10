@@ -51,8 +51,86 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img034.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "dht",
+       "kapi": 1
+      },
+      {
+       "tip": "led",
+       "kapi": 4
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "sicaklik",
+           "sensor": "dht",
+           "kapi": 1,
+           "b": 2,
+           "rb": 3
+          },
+          {
+           "t": "de",
+           "var": "sicaklik",
+           "b": 4,
+           "rb": 5
+          },
+          {
+           "t": "eger",
+           "b": 6,
+           "kosul": {
+            "var": "sicaklik",
+            "op": ">",
+            "deger": 28,
+            "b": [
+             7,
+             8
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 4,
+             "deger": 1,
+             "b": 9
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 4,
+             "deger": 0,
+             "b": 10
+            }
+           ]
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 11
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[sicaklik v] i (DHT Sıcaklık Sensörü Kapı [1 v] Oku :: #9d4dcc) yap\n(sicaklik) de\neğer <(sicaklik) > (28)> ise\nLED Kapı [4 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [4 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(1) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset [sicaklik v] to (read DHT temperature sensor port [1 v] :: #9d4dcc)\nsay (sicaklik)\nif <(sicaklik) > (28)> then\nset LED port [4 v] value [1 v] :: #0e9a6c\nelse\nset LED port [4 v] value [0 v] :: #0e9a6c\nend\nwait (1) seconds\nend"
+       }
+      }
+     ]
+    },
     "cap": "<b>Şekil 17a: Akıllı termostat bağlantısı. </b>DHT sıcaklık ve nem sensörü Kapı 1&#x27;e, soğutma fanını temsil eden LED modülü Kapı 4&#x27;e takılır."
    }
   ]
@@ -140,8 +218,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img035.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[sicaklik v] i (DHT Sıcaklık Sensörü Kapı [1 v] Oku :: #9d4dcc) yap\n(sicaklik) de\neğer <(sicaklik) > (28)> ise\nLED Kapı [4 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [4 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(1) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset [sicaklik v] to (read DHT temperature sensor port [1 v] :: #9d4dcc)\nsay (sicaklik)\nif <(sicaklik) > (28)> then\nset LED port [4 v] value [1 v] :: #0e9a6c\nelse\nset LED port [4 v] value [0 v] :: #0e9a6c\nend\nwait (1) seconds\nend"
+     },
      "cap": "<b>Şekil 17b: Akıllı termostat kodu. </b>DHT sensöründen okunan sıcaklık her saniye kuklaya söyletilir. 28 dereceyi geçince soğutma fanını temsil eden LED yanar, altına inince söner."
     },
     {

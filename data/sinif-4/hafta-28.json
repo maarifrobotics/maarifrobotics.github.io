@@ -102,8 +102,64 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img047.jpg",
+     "t": "devresim",
+     "spec": {
+      "moduller": [
+       {
+        "tip": "servo",
+        "kapi": 1
+       },
+       {
+        "tip": "buton",
+        "kapi": 4,
+        "secimli": "ek"
+       },
+       {
+        "tip": "pot",
+        "kapi": 7,
+        "secimli": "ek"
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "servo",
+            "kapi": 1,
+            "aci": 0,
+            "b": 2
+           },
+           {
+            "t": "bekle",
+            "s": 2,
+            "b": 3
+           },
+           {
+            "t": "servo",
+            "kapi": 1,
+            "aci": 90,
+            "b": 4
+           },
+           {
+            "t": "bekle",
+            "s": 2,
+            "b": 5
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "scratch",
+         "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\n(2) saniye bekle\nServo Motor Kapı [1 v] Açısını (90) Yap :: #0e9a6c\n(2) saniye bekle\nend",
+         "en": "when @greenFlag clicked\nforever\nset servo motor port [1 v] angle (0) :: #0e9a6c\nwait (2) seconds\nset servo motor port [1 v] angle (90) :: #0e9a6c\nwait (2) seconds\nend"
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 28a: Servo motor bağlantısı. </b>Servo motor Kapı 1&#x27;e takılır. Ek Etkinlikte buton Kapı 4&#x27;e, potansiyometre arka yüzdeki Kapı 7&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
     },
     {
@@ -112,8 +168,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img048.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nServo Motor Kapı [1 v] Açısını (0) Yap :: #0e9a6c\n(2) saniye bekle\nServo Motor Kapı [1 v] Açısını (90) Yap :: #0e9a6c\n(2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset servo motor port [1 v] angle (0) :: #0e9a6c\nwait (2) seconds\nset servo motor port [1 v] angle (90) :: #0e9a6c\nwait (2) seconds\nend"
+     },
      "cap": "<b>Şekil 28b: Bariyer kodu. </b>Servo motor 0 dereceye (bariyer kapalı) ve 90 dereceye (bariyer açık) ikişer saniye arayla döner."
     },
     {

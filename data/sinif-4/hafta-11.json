@@ -111,8 +111,40 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img016.png",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "microbit",
+      "tr": "program başladığında :: hat #1e90ff\ndizgi göster [Ayse] :: #1e90ff\nled'leri göster [§a   ] :: #1e90ff\nled'leri göster [§b   ] :: #1e90ff\nled'leri göster [§c   ] :: #1e90ff",
+      "en": "on start :: hat #1e90ff\nshow string [Ayse] :: #1e90ff\nshow leds [§a   ] :: #1e90ff\nshow leds [§b   ] :: #1e90ff\nshow leds [§c   ] :: #1e90ff",
+      "led": {
+       "a": "0000000000111110000000000",
+       "b": "0010000100111110010000100",
+       "c": "1111110001100011000111111"
+      },
+      "mbsim": {
+       "olaylar": {
+        "basla": [
+         [
+          "dizgi",
+          "Ayse"
+         ],
+         [
+          "led",
+          "0000000000111110000000000"
+         ],
+         [
+          "led",
+          "0010000100111110010000100"
+         ],
+         [
+          "led",
+          "1111110001100011000111111"
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 11b: MakeCode&#x27;da ilk program. </b>Solda simülatör, ortada blok kategorileri, sağda kod alanı bulunur. Kart açılınca ad bir kez kayar, ardından çizgi, artı ve kare sırayla gösterilir. Simülatörde son şekil olan kare görünmektedir."
     },
     {

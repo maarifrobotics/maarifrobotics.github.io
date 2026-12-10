@@ -110,8 +110,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img039.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[toplan] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\n\n[selam] sohbet komutu kullanıldığında :: hat #0078d7\n[Merhaba! Kodlarını bekliyorum.] deyin :: #0078d7",
+      "en": "on chat command [toplan] :: hat #0078d7\nagent teleport to player :: #d83b01\n\non chat command [selam] :: hat #0078d7\nsay [Merhaba! Kodlarını bekliyorum.] :: #0078d7"
+     },
      "cap": "<b>Şekil 19a: MakeCode&#x27;da ilk sohbet komutları. </b>&quot;toplan&quot; komutu Ajan&#x27;ı oyuncunun yanına getirir. &quot;selam&quot; komutu sohbet ekranına mesaj yazar. Türkçe arayüzde Ajan blokları &quot;istemci&quot; sözcüğüyle görünür."
     },
     {

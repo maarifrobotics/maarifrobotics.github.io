@@ -46,8 +46,73 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img030.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "mesafe",
+       "kapi": 5
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "mesafe",
+           "sensor": "mesafe",
+           "kapi": 5,
+           "b": 2,
+           "rb": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "var": "mesafe",
+            "op": "<",
+            "deger": 20,
+            "b": [
+             5,
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "de",
+             "yazi": "Dikkat, çok yakın!",
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "de",
+             "var": "mesafe",
+             "b": 8,
+             "rb": 9
+            }
+           ]
+          },
+          {
+           "t": "bekle",
+           "s": 0.2,
+           "b": 10
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (20)> ise\n[Dikkat, çok yakın!] de\ndeğilse\n(mesafe) de\nend\n(0.2) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (20)> then\nsay [Dikkat, çok yakın!]\nelse\nsay (mesafe)\nend\nwait (0.2) seconds\nend"
+       }
+      }
+     ]
+    },
     "cap": "<b>Şekil 15a: Mesafe sensörünün bağlantısı. </b>Ultrasonik mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır. Sensörün iki &quot;gözü&quot; önündeki engele dönük olacak şekilde yerleştirilir."
    }
   ]
@@ -135,8 +200,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img031.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (20)> ise\n[Dikkat, çok yakın!] de\ndeğilse\n(mesafe) de\nend\n(0.2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (20)> then\nsay [Dikkat, çok yakın!]\nelse\nsay (mesafe)\nend\nwait (0.2) seconds\nend"
+     },
      "cap": "<b>Şekil 15b: Mesafe ölçer kodu. </b>Mesafe 20 santimetreden küçükse kukla uyarı verir, değilse ölçülen mesafeyi söyler. Kukla blokları Canlı Mod&#x27;da çalışır."
     },
     {

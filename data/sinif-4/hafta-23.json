@@ -95,8 +95,61 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img036.jpg",
+     "t": "devresim",
+     "spec": {
+      "moduller": [
+       {
+        "tip": "led",
+        "kapi": 1
+       },
+       {
+        "tip": "led",
+        "kapi": 2,
+        "secimli": "ek"
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 1,
+            "b": 2
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 3
+           },
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 0,
+            "b": 4
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 5
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "scratch",
+         "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+         "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend"
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 23c: LED modülünün bağlantısı. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlikteki ikinci LED Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
     },
     {
@@ -131,8 +184,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img037.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend"
+     },
      "cap": "<b>Şekil 23d: LED&#x27;i yakıp söndüren kod. </b>LED 1 saniye yanar, 1 saniye söner. &quot;sürekli tekrarla&quot; bloğu bu işlemi durdurulana kadar tekrarlar."
     },
     {

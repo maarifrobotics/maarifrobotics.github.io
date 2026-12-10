@@ -52,8 +52,116 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img032.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "buzzer",
+       "kapi": 1
+      },
+      {
+       "tip": "mesafe",
+       "kapi": 5
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "mesafe",
+           "sensor": "mesafe",
+           "kapi": 5,
+           "b": 2,
+           "rb": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "var": "mesafe",
+            "op": "<",
+            "deger": 15,
+            "b": [
+             5,
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 1,
+             "deger": 1,
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "eger",
+             "b": 8,
+             "kosul": {
+              "var": "mesafe",
+              "op": "<",
+              "deger": 30,
+              "b": [
+               9,
+               10
+              ]
+             },
+             "ise": [
+              {
+               "t": "set",
+               "tip": "buzzer",
+               "kapi": 1,
+               "deger": 1,
+               "b": 11
+              },
+              {
+               "t": "bekle",
+               "s": 0.3,
+               "b": 12
+              },
+              {
+               "t": "set",
+               "tip": "buzzer",
+               "kapi": 1,
+               "deger": 0,
+               "b": 13
+              },
+              {
+               "t": "bekle",
+               "s": 0.3,
+               "b": 14
+              }
+             ],
+             "degilse": [
+              {
+               "t": "set",
+               "tip": "buzzer",
+               "kapi": 1,
+               "deger": 0,
+               "b": 15
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (15)> ise\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\neğer <(mesafe) < (30)> ise\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\ndeğilse\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend\nend",
+        "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (15)> then\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nelse\nif <(mesafe) < (30)> then\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nwait (0.3) seconds\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nwait (0.3) seconds\nelse\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nend\nend\nend"
+       }
+      }
+     ]
+    },
     "cap": "<b>Şekil 16a: Park sensörü bağlantısı. </b>Buzzer modülü Kapı 1&#x27;e, mesafe sensörü Kapı 5&#x27;e takılır."
    }
   ]
@@ -136,8 +244,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img033.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) < (15)> ise\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\neğer <(mesafe) < (30)> ise\nBuzzer Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(0.3) saniye bekle\ndeğilse\nBuzzer Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) < (15)> then\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nelse\nif <(mesafe) < (30)> then\nset buzzer port [1 v] value [1 v] :: #0e9a6c\nwait (0.3) seconds\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nwait (0.3) seconds\nelse\nset buzzer port [1 v] value [0 v] :: #0e9a6c\nend\nend\nend"
+     },
      "cap": "<b>Şekil 16b: Park sensörü kodu. </b>Engel 15 santimetreden yakınsa buzzer sürekli öter, 15–30 santimetre arasında 0,3 saniye arayla kesik kesik öter, daha uzaktaysa susar."
     },
     {

@@ -334,7 +334,8 @@ async function haftaSayfasi() {
       } else {
         if (ul) { o += "</ul>"; ul = false; }
         if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil, c)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
-        else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div><div class="kod-not">👆 ${t("kod_not")}</div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "devresim") o += `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div><div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else o += `<p>${c(b.h)}</p>`;
       }
@@ -414,6 +415,11 @@ async function haftaSayfasi() {
     if (typeof PinooBloklari !== "undefined") document.querySelectorAll(".sbkod").forEach((k) => {
       try { PinooBloklari.ciz(k, sbSpecler[+k.dataset.i], dil); } catch (e) { console.error(e); }
     });
+    if (typeof MicrobitSim !== "undefined") MicrobitSim.hepsiniDurdur();
+    if (typeof MicrobitSim !== "undefined") document.querySelectorAll(".mbsim").forEach((k) => {
+      try { MicrobitSim.kur(k, sbSpecler[+k.dataset.i].mbsim, dil); } catch (e) { console.error(e); }
+    });
+    if (typeof DevreSim !== "undefined") DevreSim.hepsiniDurdur();
     if (typeof DevreSim !== "undefined") document.querySelectorAll(".devresim").forEach((k) => {
       try { DevreSim.kur(k, simSpecler[+k.dataset.i], dil); } catch (e) { console.error(e); }
     });

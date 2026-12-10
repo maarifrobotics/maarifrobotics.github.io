@@ -146,7 +146,7 @@
        ],
        "spec": {
         "tip": "scratch",
-        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (15)>\nPINOO Bot Dur :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (15)> ise\nPINOO Bot Dur :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend",
         "en": "when @greenFlag clicked\nforever\nif <(read distance sensor port [5 v] :: #ff7f1a) < (15)> then\nPINOO Bot stop :: #e5483b\nelse\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nend",
         "bloklar": [
          "bayrak",
@@ -234,7 +234,7 @@
      "t": "sbkod",
      "spec": {
       "tip": "scratch",
-      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (15)>\nPINOO Bot Dur :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (15)> ise\nPINOO Bot Dur :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend",
       "en": "when @greenFlag clicked\nforever\nif <(read distance sensor port [5 v] :: #ff7f1a) < (15)> then\nPINOO Bot stop :: #e5483b\nelse\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nend",
       "bloklar": [
        "bayrak",

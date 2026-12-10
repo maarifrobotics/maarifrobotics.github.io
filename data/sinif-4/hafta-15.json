@@ -115,8 +115,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img022.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\n(2) saniye boyunca [Benim adım Kedi!] de\n(10) adım git",
+      "en": "when @greenFlag clicked\nsay [Benim adım Kedi!] for (2) seconds\nmove (10) steps"
+     },
      "cap": "<b>Şekil 15b: İlk Scratch kodu. </b>Yeşil bayrağa tıklandığında kedi önce 2 saniye konuşur, sonra 10 adım yürür. Bloklar yukarıdan aşağıya sırayla çalışır."
     },
     {

@@ -110,8 +110,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img025.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\nsürekli tekrarla\neğer <[Apple v] e değiyor mu?> ise\n[Chomp v] sesini başlat\n(2) saniye boyunca [Nefis bir elma!] de\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nsay [Nefis bir elma!] for (2) seconds\nend\nend"
+     },
      "cap": "<b>Şekil 18a: Kedinin elmayı algılaması. </b>&quot;eğer … ise&quot; bloğu &quot;sürekli tekrarla&quot;nın içinde olduğu için koşul oyun boyunca sürekli kontrol edilir. Kedi elmaya değdiğinde ses çıkarır ve konuşur."
     },
     {

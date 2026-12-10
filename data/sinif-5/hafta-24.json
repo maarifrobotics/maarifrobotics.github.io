@@ -105,8 +105,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img045.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[yol_yap] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Taş v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(20) kere tekrarla :: #569138\nistemci şu yönde yok etsin; [düşük v] :: #d83b01\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nend\n\n[bina_yap] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tuğla v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(3) kere tekrarla :: #569138\n(4) kere tekrarla :: #569138\n(4) kere tekrarla :: #569138\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [geri v] yerleştirsin :: #d83b01\nend\nistemci [sağ v] yönüne dönsün :: #d83b01\nend\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [yol_yap] :: hat #0078d7\nagent set block or item [Stone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (20) :: #569138\nagent destroy [down v] :: #d83b01\nagent place [down v] :: #d83b01\nagent move [forward v] by (1) :: #d83b01\nend\n\non chat command [bina_yap] :: hat #0078d7\nagent set block or item [Bricks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (3) :: #569138\nrepeat (4) :: #569138\nrepeat (4) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [back v] :: #d83b01\nend\nagent turn [right v] :: #d83b01\nend\nagent move [up v] by (1) :: #d83b01\nend"
+     },
      "cap": "<b>Şekil 24a: Yol ve bina kodları. </b>&quot;yol_yap&quot; komutu Ajan&#x27;ın altındaki bloğu kaldırıp yerine taş koyarak 20 blokluk yol döşer. &quot;bina_yap&quot; komutu iç içe üç döngüyle dört duvarlı, 3 katlı bir bina örer."
     },
     {

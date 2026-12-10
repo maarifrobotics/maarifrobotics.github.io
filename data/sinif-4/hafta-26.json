@@ -102,8 +102,80 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img042.jpg",
+     "t": "devresim",
+     "spec": {
+      "moduller": [
+       {
+        "tip": "led",
+        "kapi": 1
+       },
+       {
+        "tip": "isik",
+        "kapi": 7
+       },
+       {
+        "tip": "buzzer",
+        "kapi": 2,
+        "secimli": "ek"
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "oku",
+            "var": "Işık",
+            "sensor": "isik",
+            "kapi": 7,
+            "b": 2,
+            "rb": 3
+           },
+           {
+            "t": "eger",
+            "b": 4,
+            "kosul": {
+             "var": "Işık",
+             "op": "<",
+             "deger": 400,
+             "b": [
+              5,
+              6
+             ]
+            },
+            "ise": [
+             {
+              "t": "set",
+              "tip": "led",
+              "kapi": 1,
+              "deger": 1,
+              "b": 7
+             }
+            ],
+            "degilse": [
+             {
+              "t": "set",
+              "tip": "led",
+              "kapi": 1,
+              "deger": 0,
+              "b": 8
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "scratch",
+         "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Işık v] i (Işık Algılayıcı Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık) < (400)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+         "en": "when @greenFlag clicked\nforever\nset [Işık v] to (read light sensor port [7 v] :: #ff7f1a)\nif <(Işık) < (400)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nend"
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 26a: Işık algılayıcı ve LED bağlantısı. </b>LED Kapı 1&#x27;e, ışık algılayıcı kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
     },
     {
@@ -122,8 +194,12 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img043.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Işık v] i (Işık Algılayıcı Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık) < (400)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [Işık v] to (read light sensor port [7 v] :: #ff7f1a)\nif <(Işık) < (400)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
      "cap": "<b>Şekil 26b: Akıllı lamba kodu. </b>Algılayıcının değeri Işık değişkenine kaydedilir. Değer 400&#x27;den küçükse ortam karanlık sayılır ve LED yanar. Sınır değer kendi ölçümlerinize göre değiştirilebilir."
     },
     {

@@ -110,8 +110,13 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img024.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "scratch",
+      "tr": "@greenFlag e tıklandığında\nx: (-180) y: (-100) konumuna git\n\n[yukarı ok v] tuşuna basılınca\ny konumunu (10) değiştir\n\n[sağ ok v] tuşuna basılınca\nx konumunu (10) değiştir\nsonraki kostüm\n\n[aşağı ok v] tuşuna basılınca\ny konumunu (-10) değiştir\n\n[sol ok v] tuşuna basılınca\nx konumunu (-10) değiştir\nsonraki kostüm",
+      "en": "when @greenFlag clicked\ngo to x: (-180) y: (-100)\n\nwhen [up arrow v] key pressed\nchange y by (10)\n\nwhen [right arrow v] key pressed\nchange x by (10)\nnext costume\n\nwhen [down arrow v] key pressed\nchange y by (-10)\n\nwhen [left arrow v] key pressed\nchange x by (-10)\nnext costume"
+     },
      "cap": "<b>Şekil 17a: Yön tuşlarıyla hareket. </b>Yeşil bayrak kediyi başlangıç noktasına götürür. Her yön tuşu için ayrı bir olay bloğu vardır: x konumu sağa-sola, y konumu yukarı-aşağı hareket ettirir."
     },
     {
