@@ -246,6 +246,32 @@
      "lv": 1
     },
     {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend",
+      "bloklar": [
+       "bayrak",
+       "surekli",
+       "led",
+       {
+        "k": "buzzer",
+        "no": 1
+       },
+       "bekle",
+       "led",
+       {
+        "k": "buzzer",
+        "no": 2
+       },
+       "bekle"
+      ]
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> 1: LED yanarken buzzer öter. 2: LED sönünce buzzer susar.",
+     "ek": true
+    },
+    {
      "t": "li",
      "h": "Defterine, bu uyarı sisteminin evde veya okulda hangi ihtiyaç için kullanılabileceğini yazar.",
      "lv": 1
