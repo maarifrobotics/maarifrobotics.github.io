@@ -3,130 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Maarif Robotics</title>
-  <style>
-    :root {
-      --turuncu: #F05A24;   /* logodaki turuncu */
-      --turkuaz: #00B0BA;   /* logodaki turkuaz */
-      --lacivert: #164678;  /* logodaki lacivert */
-      --acik-turkuaz: #E6F7F8;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      background: #F4FBFB;
-      color: var(--lacivert);
-    }
-
-    /* ---------- BAŞLIK ---------- */
-    header {
-      background: #fff;
-      border-bottom: 4px solid var(--turkuaz);
-    }
-    .header-ic {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .logo img {
-      height: 55px;
-      display: block;
-    }
-
-    /* ---------- DİL BUTONLARI ---------- */
-    .diller {
-      display: flex;
-      gap: 4px;
-      background: var(--acik-turkuaz);
-      padding: 4px;
-      border-radius: 999px;
-    }
-    .diller button {
-      border: none;
-      background: transparent;
-      color: var(--lacivert);
-      font-weight: 700;
-      font-size: 14px;
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    .diller button:hover {
-      color: var(--turuncu);
-    }
-    .diller button.aktif {
-      background: var(--turuncu);
-      color: #fff;
-    }
-
-    /* ---------- İÇERİK ---------- */
-    main {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 50px 20px;
-      text-align: center;
-    }
-    h1 {
-      color: var(--turuncu);
-    }
-  </style>
+  <title>Maarif Robotics · Robotik Kodlama Müfredatları</title>
+  <meta name="description" content="3-12. sınıf robotik kodlama ders planları, yıllık planlar ve çalışma kâğıtları.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-
+<body data-sayfa="ana">
   <header>
     <div class="header-ic">
-      <a class="logo" href="./">
-        <img src="logo.png" alt="Maarif Robotics">
-      </a>
-      <div class="diller">
-        <button data-lang="tr">TR</button>
-        <button data-lang="en">EN</button>
-        <button data-lang="fr">FR</button>
+      <a class="logo" data-sayfa="index.html" href="index.html"><img src="assets/logo.png" alt="Maarif Robotics"></a>
+      <div class="sag">
+        <nav class="menu"><a data-sayfa="index.html" href="index.html" data-i18n="menu_mufredat">Müfredatlar</a></nav>
+        <div class="diller">
+          <button data-lang="tr">TR</button>
+          <button data-lang="en">EN</button>
+          <button data-lang="fr">FR</button>
+        </div>
       </div>
     </div>
   </header>
+  <section class="hero">
+    <div class="kap">
+      <span class="ust-etiket" data-i18n="hero_ust"></span>
+      <h1 data-i18n="hero_baslik"></h1>
+      <p data-i18n="hero_ac"></p>
+      <div class="istat" id="istat"></div>
+      <div class="uyari"></div>
+    </div>
+  </section>
 
-  <main>
-    <h1 data-i18n="baslik">Hoş geldiniz!</h1>
-    <p data-i18n="aciklama">Maarif Robotics web sitesine hoş geldiniz.</p>
-  </main>
+  <main class="kap" id="kademeler"></main>
 
-  <script>
-    // Yazıların dillere göre karşılıkları
-    const metinler = {
-      tr: { baslik: "Hoş geldiniz!", aciklama: "Maarif Robotics web sitesine hoş geldiniz." },
-      en: { baslik: "Welcome!",      aciklama: "Welcome to the Maarif Robotics website." },
-      fr: { baslik: "Bienvenue !",   aciklama: "Bienvenue sur le site de Maarif Robotics." }
-    };
-
-    function diliDegistir(dil) {
-      if (!metinler[dil]) dil = "tr";
-      document.documentElement.lang = dil;
-
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        el.textContent = metinler[dil][el.dataset.i18n];
-      });
-
-      document.querySelectorAll(".diller button").forEach(btn => {
-        btn.classList.toggle("aktif", btn.dataset.lang === dil);
-      });
-
-      // Adres çubuğunu ?lang=tr gibi günceller
-      history.replaceState(null, "", "?lang=" + dil);
-    }
-
-    document.querySelectorAll(".diller button").forEach(btn => {
-      btn.addEventListener("click", () => diliDegistir(btn.dataset.lang));
-    });
-
-    // Sayfa açılınca adresteki dili oku (yoksa Türkçe)
-    diliDegistir(new URLSearchParams(location.search).get("lang") || "tr");
-  </script>
-
+  <footer><div class="kap"><span><b>Maarif Robotics</b> · Eğitim Teknolojileri Koordinatörlüğü</span><span data-i18n="alt_bilgi"></span></div></footer>
+  <script src="assets/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,55 @@
+{
+ "siniflar": [
+  {
+   "sinif": 3,
+   "aktif": true,
+   "hafta": 32,
+   "ck": 9,
+   "etiketler": [
+    "Kodsuz Etkinlik",
+    "Code.org",
+    "PictoBlox",
+    "Proje",
+    "Makey Makey",
+    "Kodu Game Lab"
+   ],
+   "alt": "Algoritma • Blok Tabanlı Kodlama • Robotik Uygulamalar"
+  },
+  {
+   "sinif": 4,
+   "aktif": false
+  },
+  {
+   "sinif": 5,
+   "aktif": false
+  },
+  {
+   "sinif": 6,
+   "aktif": false
+  },
+  {
+   "sinif": 7,
+   "aktif": false
+  },
+  {
+   "sinif": 8,
+   "aktif": false
+  },
+  {
+   "sinif": 9,
+   "aktif": false
+  },
+  {
+   "sinif": 10,
+   "aktif": false
+  },
+  {
+   "sinif": 11,
+   "aktif": false
+  },
+  {
+   "sinif": 12,
+   "aktif": false
+  }
+ ]
+}

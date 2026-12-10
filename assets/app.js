@@ -1,0 +1,242 @@
+// ================= DİL DESTEĞİ =================
+const METIN = {
+  tr: {
+    menu_mufredat: "Müfredatlar",
+    hero_ust: "Robotik Kodlama Müfredatı",
+    hero_baslik: "3. sınıftan 12. sınıfa <span>robotik kodlama</span> müfredatları",
+    hero_ac: "Haftalık ders planları, yıllık planlar ve çalışma kâğıtları. Her sınıfın tüm içeriklerini tek tıkla indirin.",
+    ist_sinif: "sınıf", ist_hafta: "haftalık ders", ist_ck: "çalışma kâğıdı",
+    ilkokul: "İlkokul", ortaokul: "Ortaokul", lise: "Lise",
+    sinif: "Sınıf", hafta: "hafta", ck: "çalışma kâğıdı", yakinda: "Yakında", hazirlaniyor: "Hazırlanıyor",
+    tum_siniflar: "← Tüm sınıflar",
+    d_plan: "Ders Planı", d_plan_ac: "32 haftalık ders planının tamamı",
+    d_ck: "Çalışma Kâğıtları", d_ck_ac: "Tüm çalışma kâğıtları tek dosyada",
+    d_yillik: "Yıllık Plan", d_yillik_ac: "Kazanım, beceri ve değer tablosu",
+    d_zip: "Tümünü İndir", d_zip_ac: "Ders planı + yıllık plan + tüm çalışma kâğıtları",
+    indir: "İndir", sayfa: "sayfa",
+    haftalik: "Haftalık Ders Planları", ara: "Konu veya kazanım ara…", hepsi: "Tümü",
+    erdem: "Erdemli İnsan", kazanimlar: "Kazanımlar", materyaller: "Materyaller",
+    hafta_pdf: "Haftanın Ders Planı", ck_kisa: "ÇK", calisma_kagidi: "Çalışma Kâğıdı",
+    ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
+    dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
+    bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
+    ders: "Robotik Kodlama Dersi",
+  },
+  en: {
+    menu_mufredat: "Curricula",
+    hero_ust: "Robotics & Coding Curriculum",
+    hero_baslik: "<span>Robotics & coding</span> curricula from grade 3 to grade 12",
+    hero_ac: "Weekly lesson plans, yearly plans and worksheets. Download all materials of each grade in one click.",
+    ist_sinif: "grades", ist_hafta: "weekly lessons", ist_ck: "worksheets",
+    ilkokul: "Primary School", ortaokul: "Middle School", lise: "High School",
+    sinif: "Grade", hafta: "weeks", ck: "worksheets", yakinda: "Coming soon", hazirlaniyor: "In preparation",
+    tum_siniflar: "← All grades",
+    d_plan: "Lesson Plan", d_plan_ac: "The complete 32-week lesson plan",
+    d_ck: "Worksheets", d_ck_ac: "All worksheets in one file",
+    d_yillik: "Yearly Plan", d_yillik_ac: "Outcomes, skills and values table",
+    d_zip: "Download All", d_zip_ac: "Lesson plan + yearly plan + all worksheets",
+    indir: "Download", sayfa: "pages",
+    haftalik: "Weekly Lesson Plans", ara: "Search topics or outcomes…", hepsi: "All",
+    erdem: "Virtue", kazanimlar: "Learning Outcomes", materyaller: "Materials",
+    hafta_pdf: "Weekly Lesson Plan", ck_kisa: "WS", calisma_kagidi: "Worksheet",
+    ck_baslik: "Worksheets", bos: "No weeks match your search.",
+    dk: "min", dil_uyari: "Note: The curriculum documents are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
+    bulunamadi: "Materials for this grade have not been published yet.",
+    ders: "Robotics & Coding",
+  },
+  fr: {
+    menu_mufredat: "Programmes",
+    hero_ust: "Programme de Robotique et Codage",
+    hero_baslik: "Programmes de <span>robotique et codage</span> du CE2 à la terminale",
+    hero_ac: "Plans de cours hebdomadaires, plans annuels et fiches d'activités. Téléchargez tous les contenus de chaque niveau en un clic.",
+    ist_sinif: "niveaux", ist_hafta: "cours hebdomadaires", ist_ck: "fiches d'activités",
+    ilkokul: "École primaire", ortaokul: "Collège", lise: "Lycée",
+    sinif: "Niveau", hafta: "semaines", ck: "fiches", yakinda: "Bientôt", hazirlaniyor: "En préparation",
+    tum_siniflar: "← Tous les niveaux",
+    d_plan: "Plan de cours", d_plan_ac: "Le plan de cours complet sur 32 semaines",
+    d_ck: "Fiches d'activités", d_ck_ac: "Toutes les fiches dans un seul fichier",
+    d_yillik: "Plan annuel", d_yillik_ac: "Tableau des objectifs, compétences et valeurs",
+    d_zip: "Tout télécharger", d_zip_ac: "Plan de cours + plan annuel + toutes les fiches",
+    indir: "Télécharger", sayfa: "pages",
+    haftalik: "Plans de cours hebdomadaires", ara: "Rechercher un sujet ou un objectif…", hepsi: "Tous",
+    erdem: "Valeur", kazanimlar: "Objectifs", materyaller: "Matériel",
+    hafta_pdf: "Plan de la semaine", ck_kisa: "FA", calisma_kagidi: "Fiche d'activités",
+    ck_baslik: "Fiches d'activités", bos: "Aucune semaine ne correspond à votre recherche.",
+    dk: "min", dil_uyari: "Remarque : les documents du programme sont en turc.", alt_bilgi: "Tous les contenus sont partagés à des fins éducatives.",
+    bulunamadi: "Les contenus de ce niveau ne sont pas encore publiés.",
+    ders: "Robotique et Codage",
+  },
+};
+
+const RENKLER = ["#00B0BA", "#F05A24", "#164678", "#7B4FBF", "#2E9E5B"];
+const KADEME = [
+  { k: "ilkokul", siniflar: [3, 4], renk: "#00B0BA" },
+  { k: "ortaokul", siniflar: [5, 6, 7, 8], renk: "#F05A24" },
+  { k: "lise", siniflar: [9, 10, 11, 12], renk: "#164678" },
+];
+
+let dil = new URLSearchParams(location.search).get("lang") || "tr";
+if (!METIN[dil]) dil = "tr";
+const t = (k) => METIN[dil][k] ?? METIN.tr[k] ?? k;
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const sinifAd = (n) => (dil === "tr" ? `${n}. Sınıf` : dil === "fr" ? `Niveau ${n}` : `Grade ${n}`);
+const link = (sayfa, ek = "") => `${sayfa}?lang=${dil}${ek}`;
+let ciz = () => {};
+
+function diliUygula() {
+  document.documentElement.lang = dil;
+  document.querySelectorAll("[data-i18n]").forEach((el) => (el.innerHTML = t(el.dataset.i18n)));
+  document.querySelectorAll("[data-i18n-ph]").forEach((el) => (el.placeholder = t(el.dataset.i18nPh)));
+  document.querySelectorAll(".diller button").forEach((b) => b.classList.toggle("aktif", b.dataset.lang === dil));
+  document.querySelectorAll("a[data-sayfa]").forEach((a) => (a.href = link(a.dataset.sayfa)));
+  const u = document.querySelector(".uyari");
+  if (u) { u.textContent = t("dil_uyari"); u.style.display = t("dil_uyari") ? "block" : "none"; }
+  const p = new URLSearchParams(location.search);
+  p.set("lang", dil);
+  history.replaceState(null, "", "?" + p.toString() + location.hash);
+  ciz();
+}
+
+document.querySelectorAll(".diller button").forEach((b) =>
+  b.addEventListener("click", () => { dil = b.dataset.lang; diliUygula(); })
+);
+
+const etiketHTML = (ad, renk) => `<span class="et" style="background:${renk}">${esc(ad)}</span>`;
+
+// ================= ANA SAYFA =================
+async function anaSayfa() {
+  const veri = await (await fetch("data/siniflar.json")).json();
+  const aktif = veri.siniflar.filter((s) => s.aktif);
+  const renkler = {};
+  // etiket renkleri için aktif sınıf verilerini oku
+  const detay = await Promise.all(aktif.map((s) => fetch(`data/sinif-${s.sinif}.json`).then((r) => r.json())));
+  detay.forEach((d) => d.etiketler.forEach((e) => (renkler[e.ad] = e.renk)));
+  const toplamHafta = aktif.reduce((a, s) => a + (s.hafta || 0), 0);
+  const toplamCk = aktif.reduce((a, s) => a + (s.ck || 0), 0);
+
+  ciz = () => {
+    document.getElementById("istat").innerHTML =
+      `<div><b>${veri.siniflar.length}</b><span>${t("ist_sinif")}</span></div>` +
+      `<div><b>${toplamHafta}</b><span>${t("ist_hafta")}</span></div>` +
+      `<div><b>${toplamCk}</b><span>${t("ist_ck")}</span></div>`;
+    document.getElementById("kademeler").innerHTML = KADEME.map((kd) => {
+      const kartlar = kd.siniflar.map((n) => {
+        const s = veri.siniflar.find((x) => x.sinif === n) || { sinif: n };
+        if (!s.aktif)
+          return `<div class="skart pasif"><span class="yakinda">${t("yakinda")}</span><div class="no">${n}.<small>${t("sinif")}</small></div><div class="ac">${t("hazirlaniyor")}</div></div>`;
+        const et = (s.etiketler || []).map((e) => etiketHTML(e, renkler[e] || "#164678")).join("");
+        return `<a class="skart" style="--renk:${kd.renk}" href="${link("sinif.html", "&s=" + n)}">
+          <span class="ok">→</span><div class="no">${n}.<small>${t("sinif")}</small></div>
+          <div class="ac">${esc(s.alt || "")}</div><div class="mini-etiketler">${et}</div>
+          <div class="bilgi"><span>📅 ${s.hafta} ${t("hafta")}</span><span>📄 ${s.ck} ${t("ck")}</span></div></a>`;
+      }).join("");
+      const ilk = kd.siniflar[0], son = kd.siniflar[kd.siniflar.length - 1];
+      return `<section class="kademe"><h2><i style="background:${kd.renk}"></i>${t(kd.k)} <small>${ilk}–${son}. ${t("sinif")}</small></h2><div class="kartlar">${kartlar}</div></section>`;
+    }).join("");
+  };
+  ciz();
+}
+
+// ================= SINIF SAYFASI =================
+async function sinifSayfasi() {
+  const n = new URLSearchParams(location.search).get("s") || "3";
+  const kok = `dosyalar/${n}-sinif/`;
+  let d;
+  try {
+    d = await (await fetch(`data/sinif-${n}.json`)).json();
+  } catch (e) {
+    ciz = () => (document.getElementById("icerik").innerHTML = `<p class="bos" style="display:block">${t("bulunamadi")}</p>`);
+    ciz();
+    return;
+  }
+  document.title = `${n}. Sınıf Robotik Kodlama | Maarif Robotics`;
+  const renk = Object.fromEntries(d.etiketler.map((e) => [e.ad, e.renk]));
+  let filtre = "", arama = "";
+  const acik = new Set();
+  const hash = location.hash.match(/^#hafta-(\d+)/);
+  if (hash) acik.add(+hash[1]);
+
+  function haftaHTML(w) {
+    const et = w.etiketler.map((e) => etiketHTML(e, renk[e])).join("");
+    const ck = w.ck.map((c) => `<span class="ck">📄 ${t("ck_kisa")} ${c}</span>`).join("");
+    const bar = w.akis.map((p, i) => `<div title="${esc(p.baslik)} · ${p.dk} ${t("dk")}" style="flex:${p.dk || 1};background:${RENKLER[i % 5]}">${(p.dk || 0) > 5 ? esc(p.baslik) + " · " : ""}${p.dk} ${t("dk")}</div>`).join("");
+    const arac = w.araclar.filter((a) => a.link).map((a) => `<a href="${esc(a.link)}" target="_blank" rel="noopener">🔗 ${esc(a.ad.split(/[–:(]/)[0].trim())}</a>`).join("");
+    const ckBtn = w.ck.map((c) => {
+      const k = d.calisma_kagitlari.find((x) => x.no === c);
+      return `<a class="btn ikinci kucuk" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${c}: ${esc(k.baslik)}</a>`;
+    }).join("");
+    return `<article class="hafta ${acik.has(w.no) ? "acik" : ""}" id="hafta-${w.no}" data-no="${w.no}">
+      <div class="hbas"><div class="hno"><small>${dil === "tr" ? "HAFTA" : dil === "fr" ? "SEM." : "WEEK"}</small><b>${w.no}</b></div>
+        <div class="hbaslik"><div class="k">${esc(w.konu)}</div><div class="e">${et}${ck}</div></div>
+        <div class="hdugme"><a class="btn kucuk" href="${kok + w.dosya}" download onclick="event.stopPropagation()">⬇ PDF</a><span class="ac-kapa">▾</span></div></div>
+      <div class="hdetay">
+        ${w.erdem ? `<div class="erdem"><b>${t("erdem")}</b><strong>${esc(w.erdem)}</strong> — ${esc(w.gosterge)}</div>` : ""}
+        <div class="iki"><div class="kutu kz"><h4>${t("kazanimlar")}</h4><ul>${w.kazanimlar.map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div>
+        <div class="kutu mt"><h4>${t("materyaller")}</h4><ul>${w.materyaller.map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div></div>
+        <div class="akis">${bar}</div>
+        ${arac ? `<div class="araclar">${arac}</div>` : ""}
+        <div class="hindir"><a class="btn" href="${kok + w.dosya}" download>⬇ ${t("hafta_pdf")} (${w.sayfa} ${t("sayfa")}, ${w.mb} MB)</a>${ckBtn}</div>
+      </div></article>`;
+  }
+
+  function listeyiCiz() {
+    const q = arama.toLocaleLowerCase("tr");
+    let say = 0;
+    const html = d.haftalar.filter((w) => {
+      if (filtre && !w.etiketler.includes(filtre)) return false;
+      if (q) {
+        const m = [w.konu, w.erdem, ...w.kazanimlar, ...w.materyaller, ...w.etiketler, "hafta " + w.no].join(" ").toLocaleLowerCase("tr");
+        if (!m.includes(q)) return false;
+      }
+      say++;
+      return true;
+    }).map(haftaHTML).join("");
+    document.getElementById("haftalar").innerHTML = html;
+    document.getElementById("bos").style.display = say ? "none" : "block";
+    document.querySelectorAll(".hbas").forEach((h) =>
+      h.addEventListener("click", () => {
+        const a = h.parentElement, no = +a.dataset.no;
+        a.classList.toggle("acik");
+        a.classList.contains("acik") ? acik.add(no) : acik.delete(no);
+      })
+    );
+  }
+
+  ciz = () => {
+    const f = d.dosyalar;
+    document.getElementById("shero").innerHTML = `
+      <a class="geri" href="${link("index.html")}">${t("tum_siniflar")}</a>
+      <div class="ust"><div class="buyuk-no">${n}.</div><div><h1>${sinifAd(n)} · ${t("ders")}</h1>
+      <div class="alt">${esc(d.alt)}</div>
+      <div class="istat"><div><b>${d.haftalar.length}</b><span>${t("hafta")}</span></div><div><b>${d.calisma_kagitlari.length}</b><span>${t("ck")}</span></div><div><b>${f.plan.sayfa}</b><span>${t("sayfa")}</span></div></div></div></div>`;
+    const kart = (k, dosya, ac, resim, ek, cls = "") => `<a class="ikart" href="${kok + dosya}" download>
+      ${cls ? `<div class="resim zip">⬇</div>` : `<div class="resim" style="background-image:url('${kok + resim}')"></div>`}
+      <div class="ic"><div class="ad">${t(k)}</div><div class="ac">${t(ac)}</div><div class="ac">${ek}</div><span class="btn">⬇ ${t("indir")}</span></div></a>`;
+    document.getElementById("indir").innerHTML =
+      kart("d_plan", f.plan.dosya, "d_plan_ac", f.plan.gorsel, `PDF · ${f.plan.sayfa} ${t("sayfa")} · ${f.plan.mb} MB`) +
+      kart("d_ck", f.ck.dosya, "d_ck_ac", f.ck.gorsel, `PDF · ${f.ck.adet} ${t("ck")} · ${f.ck.mb} MB`) +
+      kart("d_yillik", f.yillik.dosya, "d_yillik_ac", f.yillik.gorsel, `PDF · ${f.yillik.mb} MB`) +
+      kart("d_zip", f.zip.dosya, "d_zip_ac", null, `ZIP · ${f.zip.mb} MB`, "zip");
+    document.getElementById("filtre").innerHTML =
+      `<button data-f="" class="${filtre ? "" : "aktif"}">${t("hepsi")}</button>` +
+      d.etiketler.map((e) => `<button data-f="${esc(e.ad)}" class="${filtre === e.ad ? "aktif" : ""}"><i style="background:${e.renk}"></i>${esc(e.ad)}</button>`).join("");
+    document.querySelectorAll("#filtre button").forEach((b) =>
+      b.addEventListener("click", () => {
+        filtre = b.dataset.f;
+        document.querySelectorAll("#filtre button").forEach((x) => x.classList.toggle("aktif", x === b));
+        listeyiCiz();
+      })
+    );
+    document.getElementById("ckgrid").innerHTML = d.calisma_kagitlari.map((c) => `
+      <a class="ckkart" href="${kok + c.dosya}" download><img src="${kok + c.gorsel}" alt="${esc(c.baslik)}" loading="lazy">
+      <div class="ic"><div class="ust">${t("calisma_kagidi")} ${c.no}</div><div class="ad">${esc(c.baslik)}</div>
+      <div class="alt"><span>${dil === "tr" ? "Hafta" : dil === "fr" ? "Semaine" : "Week"} ${c.hafta}</span><b>⬇ PDF · ${c.mb} MB</b></div></div></a>`).join("");
+    listeyiCiz();
+  };
+  document.getElementById("ara").addEventListener("input", (e) => { arama = e.target.value; listeyiCiz(); });
+  ciz();
+  if (hash) setTimeout(() => document.getElementById(`hafta-${hash[1]}`)?.scrollIntoView({ block: "center" }), 100);
+}
+
+if (document.body.dataset.sayfa === "ana") anaSayfa().then(diliUygula);
+if (document.body.dataset.sayfa === "sinif") sinifSayfasi().then(diliUygula);
