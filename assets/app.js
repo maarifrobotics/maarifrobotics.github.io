@@ -20,7 +20,7 @@ const METIN = {
     ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
     dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
     bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
-    ders: "Robotik Kodlama Dersi",
+    ders: "Robotik Kodlama Dersi", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
     incele: "Haftayı İncele", uygulanis: "Etkinliğin Uygulanışı", farklilastirma: "Farklılaştırma",
     onceki: "Önceki hafta", sonraki: "Sonraki hafta", bolumler: "Bu sayfada", kullanilan: "Kullanılan Platform",
     ck_ac: "Bu haftanın çalışma kâğıdı. Yazdırıp öğrencilere dağıtabilirsiniz.", toplam: "Toplam",
@@ -44,9 +44,9 @@ const METIN = {
     erdem: "Virtue", kazanimlar: "Learning Outcomes", materyaller: "Materials",
     hafta_pdf: "Weekly Lesson Plan", ck_kisa: "WS", calisma_kagidi: "Worksheet",
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
-    dk: "min", dil_uyari: "Note: The curriculum documents are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
+    dk: "min", dil_uyari: "Note: The downloadable PDF files are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
-    ders: "Robotics & Coding",
+    ders: "Robotics & Coding", kurum: "Educational Technologies Coordination Office",
     incele: "View Week", uygulanis: "Lesson Flow", farklilastirma: "Differentiation",
     onceki: "Previous week", sonraki: "Next week", bolumler: "On this page", kullanilan: "Platform Used",
     ck_ac: "This week's worksheet. Print it and hand it out to students.", toplam: "Total",
@@ -88,14 +88,23 @@ const KADEME = [
 ];
 
 let dil = new URLSearchParams(location.search).get("lang") || "tr";
-if (!METIN[dil]) dil = "tr";
+if (!METIN[dil] || dil === "fr") dil = "tr";
+// İçerik çevirisi (Türkçe metin → İngilizce). Bulunamazsa Türkçe gösterilir.
+let CEVIRI = {};
+const c = (s) => (dil === "en" && s && CEVIRI[s]) || s;
+async function ceviriYukle() {
+  if (dil === "en" && !Object.keys(CEVIRI).length) {
+    try { CEVIRI = await (await fetch("data/ceviri-en.json")).json(); } catch (e) {}
+  }
+}
 const t = (k) => METIN[dil][k] ?? METIN.tr[k] ?? k;
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sinifAd = (n) => (dil === "tr" ? `${n}. Sınıf` : dil === "fr" ? `Niveau ${n}` : `Grade ${n}`);
 const link = (sayfa, ek = "") => `${sayfa}?lang=${dil}${ek}`;
 let ciz = () => {};
 
-function diliUygula() {
+async function diliUygula() {
+  await ceviriYukle();
   document.documentElement.lang = dil;
   document.querySelectorAll("[data-i18n]").forEach((el) => (el.innerHTML = t(el.dataset.i18n)));
   document.querySelectorAll("[data-i18n-ph]").forEach((el) => (el.placeholder = t(el.dataset.i18nPh)));
@@ -110,10 +119,23 @@ function diliUygula() {
 }
 
 document.querySelectorAll(".diller button").forEach((b) =>
-  b.addEventListener("click", () => { dil = b.dataset.lang; diliUygula(); })
+  b.addEventListener("click", () => {
+    if (b.dataset.lang === "fr") return yakindaGoster();
+    dil = b.dataset.lang; diliUygula();
+  })
 );
 
-const etiketHTML = (ad, renk) => `<span class="et" style="background:${renk}">${esc(ad)}</span>`;
+const etiketHTML = (ad, renk) => `<span class="et" style="background:${renk}">${esc(c(ad))}</span>`;
+
+function yakindaGoster() {
+  document.querySelector(".toast")?.remove();
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.innerHTML = `<b>🇫🇷 Français</b><span>Bientôt disponible · ${dil === "en" ? "Coming soon" : "Yakında"}</span>`;
+  document.body.appendChild(el);
+  setTimeout(() => el.classList.add("gor"), 10);
+  setTimeout(() => { el.classList.remove("gor"); setTimeout(() => el.remove(), 300); }, 2600);
+}
 
 // ================= ANA SAYFA =================
 async function anaSayfa() {
@@ -139,7 +161,7 @@ async function anaSayfa() {
         const et = (s.etiketler || []).map((e) => etiketHTML(e, renkler[e] || "#164678")).join("");
         return `<a class="skart" style="--renk:${kd.renk}" href="${link("sinif.html", "&s=" + n)}">
           <span class="ok">→</span><div class="no">${n}.<small>${t("sinif")}</small></div>
-          <div class="ac">${esc(s.alt || "")}</div><div class="mini-etiketler">${et}</div>
+          <div class="ac">${esc(c(s.alt || ""))}</div><div class="mini-etiketler">${et}</div>
           <div class="bilgi"><span>📅 ${s.hafta} ${t("hafta")}</span><span>📄 ${s.ck} ${t("ck")}</span></div></a>`;
       }).join("");
       const ilk = kd.siniflar[0], son = kd.siniflar[kd.siniflar.length - 1];
@@ -170,21 +192,21 @@ async function sinifSayfasi() {
 
   function haftaHTML(w) {
     const et = w.etiketler.map((e) => etiketHTML(e, renk[e])).join("");
-    const ck = w.ck.map((c) => `<span class="ck">📄 ${t("ck_kisa")} ${c}</span>`).join("");
-    const bar = w.akis.map((p, i) => `<div title="${esc(p.baslik)} · ${p.dk} ${t("dk")}" style="flex:${p.dk || 1};background:${RENKLER[i % 5]}">${(p.dk || 0) > 5 ? esc(p.baslik) + " · " : ""}${p.dk} ${t("dk")}</div>`).join("");
+    const ck = w.ck.map((x) => `<span class="ck">📄 ${t("ck_kisa")} ${x}</span>`).join("");
+    const bar = w.akis.map((p, i) => `<div title="${esc(c(p.baslik))} · ${p.dk} ${t("dk")}" style="flex:${p.dk || 1};background:${RENKLER[i % 5]}">${(p.dk || 0) > 5 ? esc(c(p.baslik)) + " · " : ""}${p.dk} ${t("dk")}</div>`).join("");
     const arac = w.araclar.filter((a) => a.link).map((a) => `<a href="${esc(a.link)}" target="_blank" rel="noopener">🔗 ${esc(a.ad.split(/[–:(]/)[0].trim())}</a>`).join("");
-    const ckBtn = w.ck.map((c) => {
-      const k = d.calisma_kagitlari.find((x) => x.no === c);
-      return `<a class="btn ikinci kucuk" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${c}: ${esc(k.baslik)}</a>`;
+    const ckBtn = w.ck.map((no) => {
+      const k = d.calisma_kagitlari.find((x) => x.no === no);
+      return `<a class="btn ikinci kucuk" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${no}: ${esc(c(k.baslik))}</a>`;
     }).join("");
     return `<article class="hafta ${acik.has(w.no) ? "acik" : ""}" id="hafta-${w.no}" data-no="${w.no}">
       <div class="hbas"><div class="hno"><small>${dil === "tr" ? "HAFTA" : dil === "fr" ? "SEM." : "WEEK"}</small><b>${w.no}</b></div>
-        <div class="hbaslik"><div class="k">${esc(w.konu)}</div><div class="e">${et}${ck}</div></div>
+        <div class="hbaslik"><div class="k">${esc(c(w.konu))}</div><div class="e">${et}${ck}</div></div>
         <div class="hdugme">${w.detay ? `<a class="btn ikinci kucuk" href="${link("hafta.html", `&s=${n}&h=${w.no}`)}" onclick="event.stopPropagation()">📖 ${t("incele")}</a>` : ""}<a class="btn kucuk" href="${kok + w.dosya}" download onclick="event.stopPropagation()">⬇ PDF</a><span class="ac-kapa">▾</span></div></div>
       <div class="hdetay">
-        ${w.erdem ? `<div class="erdem"><b>${t("erdem")}</b><strong>${esc(w.erdem)}</strong> — ${esc(w.gosterge)}</div>` : ""}
-        <div class="iki"><div class="kutu kz"><h4>${t("kazanimlar")}</h4><ul>${w.kazanimlar.map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div>
-        <div class="kutu mt"><h4>${t("materyaller")}</h4><ul>${w.materyaller.map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div></div>
+        ${w.erdem ? `<div class="erdem"><b>${t("erdem")}</b><strong>${esc(c(w.erdem))}</strong> — ${esc(c(w.gosterge))}</div>` : ""}
+        <div class="iki"><div class="kutu kz"><h4>${t("kazanimlar")}</h4><ul>${w.kazanimlar.map((k) => `<li>${esc(c(k))}</li>`).join("")}</ul></div>
+        <div class="kutu mt"><h4>${t("materyaller")}</h4><ul>${w.materyaller.map((k) => `<li>${esc(c(k))}</li>`).join("")}</ul></div></div>
         <div class="akis">${bar}</div>
         ${arac ? `<div class="araclar">${arac}</div>` : ""}
         <div class="hindir">${w.detay ? `<a class="btn ikinci" href="${link("hafta.html", `&s=${n}&h=${w.no}`)}">📖 ${t("incele")}</a>` : ""}<a class="btn" href="${kok + w.dosya}" download>⬇ ${t("hafta_pdf")} (${w.sayfa} ${t("sayfa")}, ${w.mb} MB)</a>${ckBtn}</div>
@@ -197,7 +219,7 @@ async function sinifSayfasi() {
     const html = d.haftalar.filter((w) => {
       if (filtre && !w.etiketler.includes(filtre)) return false;
       if (q) {
-        const m = [w.konu, w.erdem, ...w.kazanimlar, ...w.materyaller, ...w.etiketler, "hafta " + w.no].join(" ").toLocaleLowerCase("tr");
+        const m = [w.konu, w.erdem, ...w.kazanimlar, ...w.materyaller, ...w.etiketler, "hafta " + w.no, "week " + w.no].flatMap((x) => [x, c(x)]).join(" ").toLocaleLowerCase("tr");
         if (!m.includes(q)) return false;
       }
       say++;
@@ -219,7 +241,7 @@ async function sinifSayfasi() {
     document.getElementById("shero").innerHTML = `
       <a class="geri" href="${link("index.html")}">${t("tum_siniflar")}</a>
       <div class="ust"><div class="buyuk-no">${n}.</div><div><h1>${sinifAd(n)} · ${t("ders")}</h1>
-      <div class="alt">${esc(d.alt)}</div>
+      <div class="alt">${esc(c(d.alt))}</div>
       <div class="istat"><div><b>${d.haftalar.length}</b><span>${t("hafta")}</span></div><div><b>${d.calisma_kagitlari.length}</b><span>${t("ck")}</span></div><div><b>${f.plan.sayfa}</b><span>${t("sayfa")}</span></div></div></div></div>`;
     const kart = (k, dosya, ac, resim, ek, cls = "") => `<a class="ikart" href="${kok + dosya}" download>
       ${cls ? `<div class="resim zip">⬇</div>` : `<div class="resim" style="background-image:url('${kok + resim}')"></div>`}
@@ -231,7 +253,7 @@ async function sinifSayfasi() {
       kart("d_zip", f.zip.dosya, "d_zip_ac", null, `ZIP · ${f.zip.mb} MB`, "zip");
     document.getElementById("filtre").innerHTML =
       `<button data-f="" class="${filtre ? "" : "aktif"}">${t("hepsi")}</button>` +
-      d.etiketler.map((e) => `<button data-f="${esc(e.ad)}" class="${filtre === e.ad ? "aktif" : ""}"><i style="background:${e.renk}"></i>${esc(e.ad)}</button>`).join("");
+      d.etiketler.map((e) => `<button data-f="${esc(e.ad)}" class="${filtre === e.ad ? "aktif" : ""}"><i style="background:${e.renk}"></i>${esc(c(e.ad))}</button>`).join("");
     document.querySelectorAll("#filtre button").forEach((b) =>
       b.addEventListener("click", () => {
         filtre = b.dataset.f;
@@ -239,10 +261,10 @@ async function sinifSayfasi() {
         listeyiCiz();
       })
     );
-    document.getElementById("ckgrid").innerHTML = d.calisma_kagitlari.map((c) => `
-      <a class="ckkart" href="${kok + c.dosya}" download><img src="${kok + c.gorsel}" alt="${esc(c.baslik)}" loading="lazy">
-      <div class="ic"><div class="ust">${t("calisma_kagidi")} ${c.no}</div><div class="ad">${esc(c.baslik)}</div>
-      <div class="alt"><span>${dil === "tr" ? "Hafta" : dil === "fr" ? "Semaine" : "Week"} ${c.hafta}</span><b>⬇ PDF · ${c.mb} MB</b></div></div></a>`).join("");
+    document.getElementById("ckgrid").innerHTML = d.calisma_kagitlari.map((k) => `
+      <a class="ckkart" href="${kok + k.dosya}" download><img src="${kok + k.gorsel}" alt="${esc(c(k.baslik))}" loading="lazy">
+      <div class="ic"><div class="ust">${t("calisma_kagidi")} ${k.no}</div><div class="ad">${esc(c(k.baslik))}</div>
+      <div class="alt"><span>${dil === "tr" ? "Hafta" : dil === "fr" ? "Semaine" : "Week"} ${k.hafta}</span><b>⬇ PDF · ${k.mb} MB</b></div></div></a>`).join("");
     listeyiCiz();
   };
   document.getElementById("ara").addEventListener("input", (e) => { arama = e.target.value; listeyiCiz(); });
@@ -261,21 +283,21 @@ async function haftaSayfasi() {
   try { det = await (await fetch(`data/sinif-${n}/hafta-${String(h).padStart(2, "0")}.json`)).json(); } catch (e) {}
   const renk = Object.fromEntries(d.etiketler.map((e) => [e.ad, e.renk]));
   const detayli = d.haftalar.filter((x) => x.detay).map((x) => x.no);
-  document.title = `${n}. Sınıf · Hafta ${h}: ${w ? w.konu : ""} | Maarif Robotics`;
+  document.title = `${n}. Sınıf · Hafta ${h} | Maarif Robotics`;
 
   const blok = (bl) => {
     let o = "", ul = false;
     for (const b of bl) {
       if (b.t === "li" && b.h.startsWith("<b>Erdemli İnsan Nitelikleri Bağlantısı")) {
         if (ul) { o += "</ul>"; ul = false; }
-        o += `<div class="bag"><span>💡</span><div>${b.h}</div></div>`;
+        o += `<div class="bag"><span>💡</span><div>${c(b.h)}</div></div>`;
       } else if (b.t === "li") {
         if (!ul) { o += "<ul>"; ul = true; }
-        o += `<li class="l${Math.min(b.lv || 0, 1)}">${b.h}</li>`;
+        o += `<li class="l${Math.min(b.lv || 0, 1)}">${c(b.h)}</li>`;
       } else {
         if (ul) { o += "</ul>"; ul = false; }
-        if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ""}</figure>`;
-        else o += `<p>${b.h}</p>`;
+        if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else o += `<p>${c(b.h)}</p>`;
       }
     }
     return o + (ul ? "</ul>" : "");
@@ -293,27 +315,27 @@ async function haftaSayfasi() {
     document.getElementById("hhero").innerHTML = `
       <a class="geri" href="${link("sinif.html", "&s=" + n + "#hafta-" + h)}">← ${sinifAd(n)} · ${t("haftalik")}</a>
       <div class="ust"><div class="hrozet"><small>${haftaYazi}</small><b>${h}</b></div>
-      <div><h1>${esc(m.Konu)}</h1><div class="hchips"><span class="hc">⏱ ${esc(m["Süre"] || "")}</span>${et}</div></div></div>
+      <div><h1>${esc(c(m.Konu))}</h1><div class="hchips"><span class="hc">⏱ ${esc(c(m["Süre"] || ""))}</span>${et}</div></div></div>
       <div class="haksiyon"><a class="btn" href="${kok + w.dosya}" download>⬇ ${t("hafta_pdf")} · PDF</a>
-      ${w.ck.map((c) => { const k = d.calisma_kagitlari.find((x) => x.no === c); return `<a class="btn beyaz" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${c}</a>`; }).join("")}</div>`;
+      ${w.ck.map((no) => { const k = d.calisma_kagitlari.find((x) => x.no === no); return `<a class="btn beyaz" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${no}</a>`; }).join("")}</div>`;
 
     const renkler = RENKLER;
     const toplam = det.akis.reduce((a, p) => a + (p.dk || 0), 0);
     const menu = [["kazanim", t("kazanimlar") + " & " + t("materyaller")], ["uygulanis", t("uygulanis")],
-      ...det.akis.map((p, i) => [`asama-${i + 1}`, `<i style="background:${renkler[i % 5]}">${i + 1}</i>${esc(p.baslik)}`]),
+      ...det.akis.map((p, i) => [`asama-${i + 1}`, `<i style="background:${renkler[i % 5]}">${i + 1}</i>${esc(c(p.baslik))}`]),
       ["fark", t("farklilastirma")], ...(w.ck.length ? [["ck", t("ck_baslik")]] : [])];
 
-    const araclar = det.araclar.map((a) => `<div class="arac">${a.logo ? `<img src="${kok + a.logo}" alt="">` : ""}<div><div class="ak">${t("kullanilan")}</div><div class="an">${a.ad}</div>${a.aciklama.map((x) => `<div class="aa">${x}</div>`).join("")}</div></div>`).join("");
+    const araclar = det.araclar.map((a) => `<div class="arac">${a.logo ? `<img src="${kok + a.logo}" alt="">` : ""}<div><div class="ak">${t("kullanilan")}</div><div class="an">${c(a.ad)}</div>${a.aciklama.map((x) => `<div class="aa">${c(x)}</div>`).join("")}</div></div>`).join("");
 
-    const fark = det.farklilastirma.map((f, i) => {
+    const fark = det.farklilastirma.map(c).map((f, i) => {
       const mm = f.match(/^<b>(.*?):?\s*<\/b>\s*([\s\S]*)$/);
       const bas = mm ? mm[1].replace(/:$/, "") : t("farklilastirma"), govde = mm ? mm[2] : f;
       return `<div class="fkart f${i % 2}"><h4>${i % 2 ? "🚀" : "🤝"} ${bas}</h4><p>${govde}</p></div>`;
     }).join("");
 
-    const ckler = w.ck.map((c) => { const k = d.calisma_kagitlari.find((x) => x.no === c);
+    const ckler = w.ck.map((no) => { const k = d.calisma_kagitlari.find((x) => x.no === no);
       return `<div class="ckdetay"><img src="${kok + k.gorsel}" alt="" data-buyut data-tam="${kok + (k.gorsel_buyuk || k.gorsel)}">
-        <div><div class="ust">${t("calisma_kagidi")} ${c}</div><h3>${esc(k.baslik)}</h3><p>${t("ck_ac")}</p>
+        <div><div class="ust">${t("calisma_kagidi")} ${no}</div><h3>${esc(c(k.baslik))}</h3><p>${t("ck_ac")}</p>
         <a class="btn" href="${kok + k.dosya}" download>⬇ PDF · ${k.mb} MB</a></div></div>`; }).join("");
 
     const once = detayli.filter((x) => x < h).pop(), sonra = detayli.find((x) => x > h);
@@ -323,18 +345,18 @@ async function haftaSayfasi() {
     document.getElementById("hicerik").innerHTML = `
       <aside class="yan"><div class="yan-ic"><div class="yb">${t("bolumler")}</div>${menu.map(([id, ad]) => `<a href="#${id}">${ad}</a>`).join("")}</div></aside>
       <div class="ana">
-        ${m["Erdemli İnsan Nitelikleri"] ? `<div class="erdemkart"><div class="ek">⭐ ${t("erdem")}</div><div class="ev">${esc(m["Erdemli İnsan Nitelikleri"])}</div><div class="eg">${esc(m["Davranış Göstergesi"] || "")}</div></div>` : ""}
+        ${m["Erdemli İnsan Nitelikleri"] ? `<div class="erdemkart"><div class="ek">⭐ ${t("erdem")}</div><div class="ev">${esc(c(m["Erdemli İnsan Nitelikleri"]))}</div><div class="eg">${esc(c(m["Davranış Göstergesi"] || ""))}</div></div>` : ""}
         <section id="kazanim" class="iki2">
-          <div class="dkart kz"><h3>🎯 ${t("kazanimlar")}</h3><ul>${det.kazanim.map((k) => `<li>${k}</li>`).join("")}</ul></div>
-          <div class="dkart mt"><h3>🧰 ${t("materyaller")}</h3><ul>${det.materyal.map((k) => `<li>${k}</li>`).join("")}</ul></div>
+          <div class="dkart kz"><h3>🎯 ${t("kazanimlar")}</h3><ul>${det.kazanim.map((k) => `<li>${c(k)}</li>`).join("")}</ul></div>
+          <div class="dkart mt"><h3>🧰 ${t("materyaller")}</h3><ul>${det.materyal.map((k) => `<li>${c(k)}</li>`).join("")}</ul></div>
         </section>
         ${araclar}
         <section id="uygulanis">
           <h2 class="dbas">${t("uygulanis")}</h2>
-          <div class="zaman">${det.akis.map((p, i) => `<a href="#asama-${i + 1}" style="flex:${p.dk || 1};background:${renkler[i % 5]}" title="${esc(p.baslik)}"><b>${p.dk} ${t("dk")}</b><span>${esc(p.baslik)}</span></a>`).join("")}</div>
+          <div class="zaman">${det.akis.map((p, i) => `<a href="#asama-${i + 1}" style="flex:${p.dk || 1};background:${renkler[i % 5]}" title="${esc(c(p.baslik))}"><b>${p.dk} ${t("dk")}</b><span>${esc(c(p.baslik))}</span></a>`).join("")}</div>
           <div class="zaman-alt">${t("toplam")}: ${toplam} ${t("dk")}</div>
           ${det.akis.map((p, i) => `<article class="asama" id="asama-${i + 1}" style="--c:${renkler[i % 5]}">
-            <header><span class="an">${i + 1}</span><h3>${esc(p.baslik)}</h3>${p.dk ? `<span class="sure">⏱ ${p.dk} ${t("dk")}</span>` : ""}</header>
+            <header><span class="an">${i + 1}</span><h3>${esc(c(p.baslik))}</h3>${p.dk ? `<span class="sure">⏱ ${p.dk} ${t("dk")}</span>` : ""}</header>
             <div class="govde">${blok(p.bloklar)}</div></article>`).join("")}
         </section>
         <section id="fark"><h2 class="dbas">${t("farklilastirma")}</h2><div class="iki2">${fark}</div></section>
