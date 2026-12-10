@@ -96,7 +96,7 @@ const PinooBloklari = (() => {
     return [...g.children].some((x) => x.tagName === "text");
   }
 
-  function ciz(kap, spec, dil) {
+  function ciz(kap, spec, dil, sec = {}) {
     if (typeof scratchblocks === "undefined") return false;
     dilleriYukle();
     const en = dil === "en";
@@ -128,7 +128,7 @@ const PinooBloklari = (() => {
       g.dataset.b = bas;
       g.dataset.a = ac;
       g.setAttribute("aria-label", `${bas}: ${ac}`);
-      if (s.no) {
+      if (s.no && !sec.numarasiz) {
         const r = g.getBoundingClientRect();
         // blok içine yerleşmiş girdi bloklarında numara, dış bloğun sağına konur
         let dis = g;

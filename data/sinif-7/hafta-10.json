@@ -67,8 +67,111 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img016.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2
+      },
+      {
+       "tip": "toprak",
+       "kapi": 7
+      },
+      {
+       "tip": "lcd",
+       "kapi": 10,
+       "secimli": "ileri"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "eger",
+           "b": 2,
+           "kosul": {
+            "sensor": "toprak",
+            "kapi": 7,
+            "op": "<",
+            "deger": 300,
+            "b": [
+             3,
+             4
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 1,
+             "b": 5
+            },
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 1,
+             "b": 6
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 0,
+             "b": 7
+            },
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 0,
+             "b": 8
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Toprak Nemi Algılayıcı Kapı [7 v] Oku :: #ff7f1a) < (300)>\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+        "en": "when @greenFlag clicked\nforever\nif <(read soil moisture sensor port [7 v] :: #ff7f1a) < (300)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend",
+        "bloklar": [
+         "bayrak",
+         "surekli",
+         "egerdegilse",
+         {
+          "k": "kucuk",
+          "no": 1
+         },
+         "toprak",
+         {
+          "k": "led",
+          "no": 2
+         },
+         "buzzer",
+         {
+          "k": "led",
+          "no": 3
+         },
+         "buzzer"
+        ]
+       }
+      }
+     ]
+    },
     "cap": "<b>Şekil 10a: Bitki sulama hatırlatıcısı bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, toprak nemi algılayıcı kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. İleri seviye görevi için LCD ekran Kapı 10&#x27;a takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
    }
   ]

@@ -1,136 +1,197 @@
 // ================= DEVRE SİMÜLASYONU (Byte Kit) =================
 // Modül kablolarını karttaki kapılara, USB kablosunu bilgisayara sürükleyerek
-// bağlanır; kod çalıştırılınca LED / buzzer kodun gönderdiği kapıya göre çalışır.
+// bağlanır; kod çalıştırılınca modüller kodun gönderdiği kapıya göre çalışır.
 const DevreSim = (() => {
   const NS = "http://www.w3.org/2000/svg";
   const M = {
     tr: {
-      bilgisayar: "Bilgisayar", usb: "USB kablosu", led: "LED modülü", buzzer: "Buzzer modülü", kapi: "Kapı",
-      takili_degil: "takılı değil", ipucu: "👆 Kabloların uçlarını sürükleyerek takın: modülleri karttaki kapılara, USB kablosunu bilgisayara.",
+      bilgisayar: "Bilgisayar", usb: "USB kablosu", kapi: "Kapı", takili_degil: "takılı değil",
+      ipucu: "👆 Kabloların uçlarını sürükleyerek takın: modülleri karttaki kapılara, USB kablosunu bilgisayara.",
       gorev: "Bağlantılar", usb_gorev: "USB kablosu → Bilgisayar", calistir: "Kodu çalıştır", durdur: "Durdur", sifirla: "Sıfırla",
-      buzzer_ekle: "Buzzer bloğunu da ekle (Ek Etkinlik)", ses: "Ses",
-      kod: "Çalışan kod", bekle: "saniye bekle", surekli: "sürekli tekrarla", bayrak: "tıklandığında",
+      ses: "Ses", kod: "Çalışan kod", sensorler: "Sensörler",
+      ileri: "ileri seviye", devam: "devam görevi",
       usb_yok: "Kod karta gönderilemiyor: önce USB kablosunu bilgisayara takın.",
       hazir: "Kart bilgisayara bağlandı. Kodu çalıştırabilirsiniz.",
       calisiyor: "Kod çalışıyor.",
-      tamam: "Harika! Tüm bağlantılar doğru: modüller kodda seçilen kapılara takılı.",
-      yanlis: (ad, k, dk) => `${ad} Kapı ${k}'${ek(k)} takılı ama kod Kapı ${dk}'${ek(dk)} komut gönderiyor. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır.`,
-      bos: (ad, dk) => `${ad} henüz takılı değil. Kod Kapı ${dk}'${ek(dk)} komut gönderiyor.`,
+      tamam: "Harika! Bağlantılar doğru: modüller kodda seçilen kapılara takılı.",
+      yanlis: (ad, k, dk) => `${buyukHarf(ad)} Kapı ${k}'${ek(k)} takılı ama kod Kapı ${dk}'${ek(dk)} komut gönderiyor. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır.`,
+      bos: (ad, dk) => `${buyukHarf(ad)} henüz takılı değil. Kod Kapı ${dk}'${ek(dk)} komut gönderiyor.`,
+      hareket_btn: "👋 Sensörün önünde hareket et", egim_btn: "📳 Sensörü salla",
+      toprak_et: "Toprak nemi", kuru: "kuru", islak: "ıslak", araba_btn: "↺ Arabayı başa al", deger: "Değer", mesafe_et: "Engele uzaklık",
+      yol: "PINOO Bot ve önündeki engel",
+      ad: { led: "LED modülü", buzzer: "buzzer modülü", hareket: "hareket sensörü", toprak: "toprak nemi algılayıcı", egim: "eğim ve darbe sensörü",
+        lcd: "LCD ekran modülü", dht: "DHT sıcaklık sensörü", isik: "ışık algılayıcı", mesafe: "mesafe sensörü" },
     },
     en: {
-      bilgisayar: "Computer", usb: "USB cable", led: "LED module", buzzer: "Buzzer module", kapi: "Port",
-      takili_degil: "not plugged in", ipucu: "👆 Drag the cable ends to plug them in: the modules into the ports on the board, the USB cable into the computer.",
+      bilgisayar: "Computer", usb: "USB cable", kapi: "Port", takili_degil: "not plugged in",
+      ipucu: "👆 Drag the cable ends to plug them in: the modules into the ports on the board, the USB cable into the computer.",
       gorev: "Connections", usb_gorev: "USB cable → Computer", calistir: "Run the code", durdur: "Stop", sifirla: "Reset",
-      buzzer_ekle: "Also add the buzzer block (Extra Activity)", ses: "Sound",
-      kod: "Running code", bekle: "seconds", surekli: "forever", bayrak: "when clicked",
+      ses: "Sound", kod: "Running code", sensorler: "Sensors",
+      ileri: "advanced level", devam: "follow-up task",
       usb_yok: "The code cannot be sent to the board: plug the USB cable into the computer first.",
       hazir: "The board is connected to the computer. You can run the code.",
       calisiyor: "The code is running.",
-      tamam: "Great! All connections are correct: the modules are plugged into the ports selected in the code.",
+      tamam: "Great! The connections are correct: the modules are plugged into the ports selected in the code.",
       yanlis: (ad, k, dk) => `The ${ad} is plugged into port ${k}, but the code sends commands to port ${dk}. The port number selected in the code must be the same as the port the module is plugged into.`,
       bos: (ad, dk) => `The ${ad} is not plugged in yet. The code sends commands to port ${dk}.`,
+      hareket_btn: "👋 Move in front of the sensor", egim_btn: "📳 Shake the sensor",
+      toprak_et: "Soil moisture", kuru: "dry", islak: "wet", araba_btn: "↺ Move the car back to the start", deger: "Value", mesafe_et: "Distance to obstacle",
+      yol: "PINOO Bot and the obstacle in front of it",
+      ad: { led: "LED module", buzzer: "buzzer module", hareket: "motion sensor", toprak: "soil moisture sensor", egim: "tilt and shock sensor",
+        lcd: "LCD screen module", dht: "DHT temperature sensor", isik: "light sensor", mesafe: "distance sensor" },
     },
   };
-  // Türkçe yönelme hâli eki (1'e, 2'ye, 3'e, 4'e, 5'e, 6'ya, 7'ye, 8'e, 9'a, 10'a)
+  // Türkçe yönelme hâli eki (1'e, 2'ye, 6'ya, 9'a, 10'a)
   function ek(n) { return { 1: "e", 2: "ye", 3: "e", 4: "e", 5: "e", 6: "ya", 7: "ye", 8: "e", 9: "a", 10: "a" }[n] || "e"; }
+  const buyukHarf = (s) => s.charAt(0).toLocaleUpperCase("tr") + s.slice(1);
 
-  // Kart geometrisi
   const XS = [467, 528, 590, 651, 712];
-  const KAPILAR = {};
-  XS.forEach((x, i) => { KAPILAR[i + 1] = { x, y: 518, alt: true }; KAPILAR[10 - i] = { x, y: 192, alt: false }; });
-  const LAPTOP_USB = { x: 196, y: 333 };
-  const USB_KART = { x: 398, y: 406 };
-
   const aktifler = [];
   let sesBaglam = null;
 
-  function el(ad, ozellik, ebeveyn) {
+  function el(ad, oz, ebeveyn) {
     const e = document.createElementNS(NS, ad);
-    for (const k in ozellik) e.setAttribute(k, ozellik[k]);
+    for (const k in oz) e.setAttribute(k, oz[k]);
     if (ebeveyn) ebeveyn.appendChild(e);
     return e;
   }
+  function yazi(g, x, y, metin, oz = {}) { const t = el("text", { x, y, ...oz }, g); t.textContent = metin; return t; }
 
-  function kartCiz(g, m) {
-    // bilgisayar
-    el("rect", { x: 45, y: 266, width: 128, height: 86, rx: 7, fill: "#3b3f46" }, g);
-    el("rect", { x: 52, y: 273, width: 114, height: 72, rx: 3, fill: "#a8d8f4" }, g);
-    el("rect", { x: 58, y: 283, width: 46, height: 7, rx: 2, fill: "#e8f6ff" }, g);
-    el("rect", { x: 106, y: 305, width: 20, height: 9, rx: 2, fill: "#f2c230" }, g);
-    el("rect", { x: 128, y: 305, width: 20, height: 9, rx: 2, fill: "#2d6fd6" }, g);
-    el("path", { d: "M28 352 H190 L178 368 H40 Z", fill: "#c9cdd3", stroke: "#a8adb5" }, g);
-    el("rect", { x: 173, y: 326, width: 10, height: 14, rx: 2, fill: "#1e2228", class: "ds-lport" }, g);
-    const bt = el("text", { x: 109, y: 392, "text-anchor": "middle", class: "ds-et" }, g); bt.textContent = m.bilgisayar;
-    // kart
-    el("rect", { x: 415, y: 212, width: 355, height: 295, rx: 12, fill: "#3b8ad8", stroke: "#e03b3b", "stroke-width": 5 }, g);
-    el("rect", { x: 428, y: 227, width: 325, height: 32, rx: 4, fill: "#26282d" }, g);
-    el("rect", { x: 428, y: 457, width: 325, height: 34, rx: 4, fill: "#26282d" }, g);
+  // ---------- çizimler ----------
+  function kartCiz(g, m, DY, KAPILAR) {
+    const lg = el("g", { transform: `translate(0 ${DY})` }, g);
+    el("rect", { x: 45, y: 266, width: 128, height: 86, rx: 7, fill: "#3b3f46" }, lg);
+    el("rect", { x: 52, y: 273, width: 114, height: 72, rx: 3, fill: "#a8d8f4" }, lg);
+    el("rect", { x: 58, y: 283, width: 46, height: 7, rx: 2, fill: "#e8f6ff" }, lg);
+    el("rect", { x: 106, y: 305, width: 20, height: 9, rx: 2, fill: "#f2c230" }, lg);
+    el("rect", { x: 128, y: 305, width: 20, height: 9, rx: 2, fill: "#2d6fd6" }, lg);
+    el("path", { d: "M28 352 H190 L178 368 H40 Z", fill: "#c9cdd3", stroke: "#a8adb5" }, lg);
+    el("rect", { x: 173, y: 326, width: 10, height: 14, rx: 2, fill: "#1e2228", class: "ds-lport", "stroke-width": 3, stroke: "transparent" }, lg);
+    yazi(lg, 109, 392, m.bilgisayar, { "text-anchor": "middle", class: "ds-et" });
+    el("rect", { x: 415, y: 212, width: 355, height: 295, rx: 12, fill: "#3b8ad8", stroke: "#e03b3b", "stroke-width": 5 }, lg);
+    el("rect", { x: 428, y: 227, width: 325, height: 32, rx: 4, fill: "#26282d" }, lg);
+    el("rect", { x: 428, y: 457, width: 325, height: 34, rx: 4, fill: "#26282d" }, lg);
     for (let r = 0; r < 6; r++) for (let c = 0; c < 10; c++) {
-      const cx = 447 + c * 31.5, cy = 275 + r * 30;
       if (c === 0 && r > 0 && r < 4) continue;
-      el("circle", { cx, cy, r: 11, fill: "#2f78c4", stroke: "#2363a8", "stroke-width": 2 }, g);
+      el("circle", { cx: 447 + c * 31.5, cy: 275 + r * 30, r: 11, fill: "#2f78c4", stroke: "#2363a8", "stroke-width": 2 }, lg);
     }
-    el("rect", { x: 431, y: 292, width: 30, height: 80, rx: 2, fill: "#26282d" }, g);
-    for (let i = 0; i < 4; i++) el("rect", { x: 435, y: 302 + i * 18, width: 10, height: 5, fill: "#d9a520" }, g);
-    el("rect", { x: 746, y: 322, width: 22, height: 76, rx: 3, fill: "#fff", stroke: "#ccc" }, g);
-    el("rect", { x: 398, y: 395, width: 18, height: 22, rx: 2, fill: "#d8dade", stroke: "#888" }, g);
-    el("rect", { x: 396, y: 450, width: 22, height: 26, rx: 4, fill: "#26282d" }, g);
-    el("circle", { cx: 407, cy: 463, r: 5, fill: "#666" }, g);
+    el("rect", { x: 431, y: 292, width: 30, height: 80, rx: 2, fill: "#26282d" }, lg);
+    for (let i = 0; i < 4; i++) el("rect", { x: 435, y: 302 + i * 18, width: 10, height: 5, fill: "#d9a520" }, lg);
+    el("rect", { x: 746, y: 322, width: 22, height: 76, rx: 3, fill: "#fff", stroke: "#ccc" }, lg);
+    el("rect", { x: 398, y: 395, width: 18, height: 22, rx: 2, fill: "#d8dade", stroke: "#888" }, lg);
+    el("rect", { x: 396, y: 450, width: 22, height: 26, rx: 4, fill: "#26282d" }, lg);
+    el("circle", { cx: 407, cy: 463, r: 5, fill: "#666" }, lg);
     for (const no in KAPILAR) {
       const k = KAPILAR[no];
       const ly = k.alt ? 474 : 243;
-      el("rect", { x: k.x - 17, y: ly - 13, width: 34, height: 26, rx: 2, fill: no == 10 ? "#fff" : k.alt ? "#7c2550" : "#c8283f" }, g);
-      const t = el("text", { x: k.x, y: ly + 7, "text-anchor": "middle", class: "ds-no", fill: no == 10 ? "#111" : "#fff" }, g); t.textContent = no;
+      el("rect", { x: k.x - 17, y: ly - 13, width: 34, height: 26, rx: 2, fill: no == 10 ? "#fff" : k.alt ? "#7c2550" : "#c8283f" }, lg);
+      yazi(lg, k.x, ly + 7, no, { "text-anchor": "middle", class: "ds-no", fill: no == 10 ? "#111" : "#fff" });
       const sy = k.alt ? 506 : 196;
-      k.yuva = el("rect", { x: k.x - 21, y: sy, width: 42, height: 18, rx: 3, fill: "#1b1c20", class: "ds-yuva", "stroke-width": 3, stroke: "transparent" }, g);
-      el("rect", { x: k.x - 12, y: sy + 5, width: 24, height: 8, rx: 1, fill: "#000" }, g);
+      k.yuva = el("rect", { x: k.x - 21, y: sy, width: 42, height: 18, rx: 3, fill: "#1b1c20", "stroke-width": 3, stroke: "transparent" }, lg);
+      el("rect", { x: k.x - 12, y: sy + 5, width: 24, height: 8, rx: 1, fill: "#000" }, lg);
     }
   }
 
-  function modulCiz(g, tip, x, m) {
-    const mg = el("g", {}, g);
-    el("rect", { x: x - 35, y: 661, width: 80, height: 170, rx: 8, fill: "rgba(0,0,0,.12)" }, mg);
-    el("rect", { x: x - 40, y: 656, width: 80, height: 170, rx: 8, fill: "#1f2026" }, mg);
-    el("rect", { x: x - 24, y: 646, width: 48, height: 36, rx: 4, fill: "#d8304f" }, mg);
-    el("rect", { x: x - 15, y: 654, width: 30, height: 14, rx: 2, fill: "#a91d38" }, mg);
-    for (let i = 0; i < 4; i++) el("circle", { cx: x - 15 + i * 10, cy: 702, r: 3, fill: "#e0a920" }, mg);
-    [[-14, 720], [14, 720], [-14, 746], [14, 746]].forEach(([dx, dy]) => el("circle", { cx: x + dx, cy: dy, r: 6, fill: "#4a3a2a", stroke: "#8a7050" }, mg));
-    el("circle", { cx: x, cy: 733, r: 8, fill: "none", stroke: "#ccc", "stroke-width": 2 }, mg);
-    let parca;
+  // Modülü çizer. ust: modül kartın üstünde (bağlantı yuvası altta). y0: gövdenin üst kenarı.
+  function modulCiz(g, tip, x, ust, y0, W) {
+    const mg = el("g", { class: "ds-modul ds-m-" + tip }, g);
+    const H = 170, sol = x - W / 2;
+    if (tip === "toprak") {
+      // toprak nemi algılayıcının iki ucu gövdenin dışına uzanır
+      const uy = ust ? y0 - 30 : y0 + H + 30;
+      [-11, 11].forEach((dx) => el("path", { d: `M${x + dx - 6} ${ust ? y0 + 10 : y0 + H - 10} V${ust ? uy + 10 : uy - 10} L${x + dx} ${uy} L${x + dx + 6} ${ust ? uy + 10 : uy - 10} V${ust ? y0 + 10 : y0 + H - 10} Z`, fill: "#e0b23a", stroke: "#9c7a1c" }, mg));
+    }
+    el("rect", { x: sol + 5, y: y0 + 5, width: W, height: H, rx: 8, fill: "rgba(0,0,0,.12)" }, mg);
+    el("rect", { x: sol, y: y0, width: W, height: H, rx: 8, fill: "#1f2026" }, mg);
+    const cy = ust ? y0 + H - 8 : y0 - 10; // bağlantı yuvasının üst kenarı
+    el("rect", { x: x - 24, y: cy, width: 48, height: 36, rx: 4, fill: "#d8304f" }, mg);
+    el("rect", { x: x - 15, y: ust ? cy + 14 : cy + 8, width: 30, height: 14, rx: 2, fill: "#a91d38" }, mg);
+    const oy = ust ? y0 + 140 : y0 + 46;
+    for (let i = 0; i < 4; i++) el("circle", { cx: x - 15 + i * 10, cy: oy, r: 3, fill: "#e0a920" }, mg);
+    const hy = ust ? y0 + 88 : y0 + 64;
+    [[-14, 0], [14, 0], [-14, 26], [14, 26]].forEach(([dx, dy]) => el("circle", { cx: x + dx, cy: hy + dy, r: 6, fill: "#4a3a2a", stroke: "#8a7050" }, mg));
+    el("circle", { cx: x, cy: hy + 13, r: 8, fill: "none", stroke: "#ccc", "stroke-width": 2 }, mg);
+    const fy = ust ? y0 + 42 : y0 + 134; // ön yüz elemanının merkezi
+    const p = {};
     if (tip === "led") {
-      el("circle", { cx: x, cy: 790, r: 27, fill: "#3a1414" }, mg);
-      parca = el("circle", { cx: x, cy: 790, r: 19, fill: "#7a1c1c", class: "ds-led" }, mg);
-      el("circle", { cx: x - 6, cy: 783, r: 5, fill: "rgba(255,255,255,.35)" }, mg);
-    } else {
-      el("circle", { cx: x, cy: 790, r: 27, fill: "#2a2b30", stroke: "#888", "stroke-width": 2 }, mg);
-      el("circle", { cx: x, cy: 790, r: 4, fill: "#111" }, mg);
-      const p = el("text", { x: x + 16, y: 775, fill: "#ddd", "font-size": 12 }, mg); p.textContent = "+";
-      parca = el("g", { class: "ds-dalga" }, mg);
-      [34, 44, 54].forEach((r) => el("path", { d: `M${x + r * 0.7} ${790 - r * 0.7} A${r} ${r} 0 0 1 ${x + r * 0.7} ${790 + r * 0.7}`, fill: "none", stroke: "#f05a24", "stroke-width": 3, "stroke-linecap": "round" }, parca));
+      el("circle", { cx: x, cy: fy, r: 27, fill: "#3a1414" }, mg);
+      p.led = el("circle", { cx: x, cy: fy, r: 19, fill: "#7a1c1c", class: "ds-led" }, mg);
+      el("circle", { cx: x - 6, cy: fy - 7, r: 5, fill: "rgba(255,255,255,.35)" }, mg);
+    } else if (tip === "buzzer") {
+      el("circle", { cx: x, cy: fy, r: 27, fill: "#2a2b30", stroke: "#888", "stroke-width": 2 }, mg);
+      el("circle", { cx: x, cy: fy, r: 4, fill: "#111" }, mg);
+      yazi(mg, x + 16, fy - 15, "+", { fill: "#ddd", "font-size": 12 });
+      p.dalga = el("g", { class: "ds-dalga" }, mg);
+      [34, 44, 54].forEach((r) => el("path", { d: `M${x + r * 0.7} ${fy - r * 0.7} A${r} ${r} 0 0 1 ${x + r * 0.7} ${fy + r * 0.7}`, fill: "none", stroke: "#f05a24", "stroke-width": 3, "stroke-linecap": "round" }, p.dalga));
+    } else if (tip === "hareket") {
+      el("rect", { x: x - 27, y: fy - 27, width: 54, height: 54, rx: 4, fill: "#1f7a44" }, mg);
+      el("circle", { cx: x, cy: fy, r: 21, fill: "#f4f6f4" }, mg);
+      [15, 9, 3].forEach((r) => el("circle", { cx: x, cy: fy, r, fill: "none", stroke: "#b9c4bb", "stroke-width": 1.5 }, mg));
+      p.dalga = el("g", { class: "ds-dalga" }, mg);
+      [34, 44].forEach((r) => el("path", { d: `M${x - r * 0.7} ${fy - r * 0.7} A${r} ${r} 0 0 0 ${x - r * 0.7} ${fy + r * 0.7}`, fill: "none", stroke: "#2e9b4f", "stroke-width": 3, "stroke-linecap": "round" }, p.dalga));
+    } else if (tip === "toprak") {
+      el("rect", { x: x - 24, y: fy - 4, width: 48, height: 8, fill: "#2756a8" }, mg);
+      p.damla = yazi(mg, x, fy + 34 * (ust ? 1 : -1) + 6, "💧", { "font-size": 18, "text-anchor": "middle" });
+    } else if (tip === "egim") {
+      el("path", { d: `M${x - 20} ${fy - 20} q-10 20 0 40 M${x + 20} ${fy - 20} q10 20 0 40`, fill: "none", stroke: "#f2a01c", "stroke-width": 4, "stroke-linecap": "round" }, mg);
+      el("rect", { x: x - 13, y: fy - 22, width: 26, height: 44, rx: 6, fill: "#1f5fbf" }, mg);
+      el("circle", { cx: x, cy: fy + 6, r: 6, fill: "#111", stroke: "#bbb" }, mg);
+    } else if (tip === "lcd") {
+      el("rect", { x: x - W / 2 + 7, y: fy - 26, width: W - 14, height: 52, rx: 4, fill: "#0f1f12" }, mg);
+      el("rect", { x: x - W / 2 + 11, y: fy - 22, width: W - 22, height: 44, rx: 2, fill: "#7fbf3f" }, mg);
+      p.satirlar = [yazi(mg, x - W / 2 + 15, fy - 4, "", { class: "ds-lcd" }), yazi(mg, x - W / 2 + 15, fy + 15, "", { class: "ds-lcd" })];
+    } else if (tip === "dht") {
+      el("rect", { x: x - 20, y: fy - 26, width: 40, height: 52, rx: 4, fill: "#3a8ad8" }, mg);
+      for (let r = 0; r < 5; r++) for (let c = 0; c < 4; c++) el("rect", { x: x - 15 + c * 8, y: fy - 21 + r * 9, width: 5, height: 6, fill: "#cfe3f7" }, mg);
+    } else if (tip === "isik") {
+      el("circle", { cx: x, cy: fy, r: 20, fill: "#e8a21a", stroke: "#a86e0a", "stroke-width": 2 }, mg);
+      el("path", { d: `M${x - 12} ${fy - 6} h24 M${x - 12} ${fy} h24 M${x - 12} ${fy + 6} h24`, stroke: "#7a4c05", "stroke-width": 2 }, mg);
+    } else if (tip === "mesafe") {
+      [-17, 17].forEach((dx) => { el("circle", { cx: x + dx, cy: fy, r: 15, fill: "#cfd3d8", stroke: "#888", "stroke-width": 2 }, mg); el("circle", { cx: x + dx, cy: fy, r: 8, fill: "#3a3d42" }, mg); });
     }
-    const t = el("text", { x, y: 852, "text-anchor": "middle", class: "ds-et" }, g); t.textContent = m[tip];
-    const alt = el("text", { x, y: 872, "text-anchor": "middle", class: "ds-alt" }, g);
-    return { parca, alt };
+    p.g = mg;
+    return { p, baglanti: { x, y: ust ? cy + 36 : cy } };
   }
 
-  function kur(kap, spec, dil) {
-    // önceki simülasyonları durdur
-    while (aktifler.length) aktifler.pop().durdur();
-    const m = M[dil === "en" ? "en" : "tr"];
-    const program = spec.program || [];
-    const moduller = spec.moduller.map((x, i) => ({ ...x, renk: x.renk || ["#f08a24", "#2e9b4f", "#8e44ad"][i % 3] }));
+  function arabaCiz(g, DY) {
+    const y = 950 + DY;
+    const ag = el("g", {}, g);
+    el("rect", { x: 20, y: y - 26, width: 760, height: 84, rx: 8, fill: "#e9edf2" }, ag);
+    el("path", { d: `M30 ${y + 50} H740`, stroke: "#fff", "stroke-width": 3, "stroke-dasharray": "14 10" }, ag);
+    for (let i = 0; i < 5; i++) for (let j = 0; j < 2; j++) el("rect", { x: 748 + j * 14 - (i % 2) * 7, y: y - 22 + i * 15, width: 13, height: 14, fill: "#b5523b", stroke: "#8a3a28" }, ag);
+    const araba = el("g", {}, ag);
+    el("rect", { x: 0, y: 6, width: 62, height: 30, rx: 6, fill: "#e5483b" }, araba);
+    el("rect", { x: 10, y: -2, width: 30, height: 14, rx: 4, fill: "#26282d" }, araba);
+    [12, 50].forEach((cx) => el("circle", { cx, cy: 38, r: 8, fill: "#222", stroke: "#666", "stroke-width": 2 }, araba));
+    el("rect", { x: 60, y: 12, width: 8, height: 18, rx: 2, fill: "#cfd3d8" }, araba);
+    return { araba, y };
+  }
 
+  // ---------- kurulum ----------
+  function kur(kap, spec, dil) {
+    while (aktifler.length) aktifler.pop().durdur();
+    const en = dil === "en";
+    const m = M[en ? "en" : "tr"];
+    const moduller = spec.moduller.map((x, i) => ({ ...x, renk: ["#f08a24", "#2e9b4f"][i % 2], ust: x.kapi >= 6 }));
+    // kabloların çaprazlanmaması için modüller kapı sırasına göre dizilir (üstte 10 solda, altta 1 solda)
+    const ustler = moduller.filter((x) => x.ust).sort((a, b) => b.kapi - a.kapi), altlar = moduller.filter((x) => !x.ust).sort((a, b) => a.kapi - b.kapi);
+    const DY = ustler.length ? 300 : 0;
+    const arabaVar = spec.kodlar.some((k) => JSON.stringify(k.program).includes('"bot"'));
+    const H = 905 + DY + (arabaVar ? 130 : 0);
+
+    const KAPILAR = {};
+    XS.forEach((x, i) => { KAPILAR[i + 1] = { x, y: 518 + DY, alt: true }; KAPILAR[10 - i] = { x, y: 192 + DY, alt: false }; });
+    const LAPTOP_USB = { x: 196, y: 333 + DY };
+    const USB_KART = { x: 398, y: 406 + DY };
+
+    const secenekli = spec.kodlar.length > 1;
     kap.innerHTML = `<div class="ds-ipucu">${m.ipucu}</div>
-      <div class="ds-kapsam"><svg class="ds-svg" viewBox="0 0 800 885" xmlns="${NS}"></svg></div>
+      <div class="ds-kapsam${DY ? " uzun" : ""}"><svg class="ds-svg" viewBox="0 0 800 ${H}" xmlns="${NS}"></svg></div>
       <div class="ds-panel">
-        <div class="ds-sol">
-          <div class="ds-gorev"><b>${m.gorev}</b><ul></ul></div>
-          <label class="ds-sec"><input type="checkbox" class="ds-buz"> ${m.buzzer_ekle}</label>
-        </div>
-        <div class="ds-sag">
-          <div class="ds-kod"><b>${m.kod}</b><ol></ol></div>
-        </div>
+        <div class="ds-gorev"><b>${m.gorev}</b><ul></ul></div>
+        <div class="ds-sensor"><b>${m.sensorler}</b><div class="ds-sk"></div></div>
       </div>
+      <div class="ds-kod"><b>${m.kod}</b>${secenekli ? `<label class="ds-sec"><input type="checkbox" class="ds-secenek"> ${en ? spec.kodlar[1].etiket_en : spec.kodlar[1].etiket}</label>` : ""}<div class="ds-sb"></div></div>
       <div class="ds-cubuk">
         <button class="ds-calistir" type="button">▶ ${m.calistir}</button>
         <button class="ds-sifirla" type="button">↺ ${m.sifirla}</button>
@@ -139,32 +200,59 @@ const DevreSim = (() => {
       </div>`;
     const svg = kap.querySelector("svg");
     const gArka = el("g", {}, svg), gKablo = el("g", {}, svg), gUst = el("g", {}, svg);
-    kartCiz(gArka, m);
-    const kutu = kap.querySelector(".ds-buz");
-    if (!program.some((a) => a.buzzer)) kutu.parentNode.remove();
+    kartCiz(gArka, m, DY, KAPILAR);
+    const lport = svg.querySelector(".ds-lport");
 
-    // modüller ve kabloları
+    // modüller
     const uclar = [];
-    moduller.forEach((md, i) => {
-      const mx = 520 + i * 140;
-      const { parca, alt } = modulCiz(gArka, md.tip, mx, m);
-      const kablo = el("path", { fill: "none", stroke: md.renk, "stroke-width": 7, "stroke-linecap": "round" }, gKablo);
-      const fis = el("g", { class: "ds-fis", tabindex: 0, "data-ad": md.tip }, gUst);
-      el("rect", { x: -10, y: 0, width: 20, height: 22, rx: 3, fill: "#f4f4f4", stroke: "#9aa" }, fis);
-      el("rect", { x: -4, y: -9, width: 8, height: 10, fill: "#d9a520" }, fis);
-      el("rect", { x: -16, y: -16, width: 32, height: 52, fill: "transparent" }, fis);
-      const dinlenme = { x: mx - 55, y: 590 };
-      uclar.push({ tur: "modul", md, mx, parca, alt, kablo, fis, dinlenme, x: dinlenme.x, y: dinlenme.y, kapi: null });
-    });
+    function sira(liste, ust) {
+      const W = (t) => (t === "lcd" ? 126 : 80);
+      const aralik = Math.max(80, ...liste.map((x) => W(x.tip))) + 50;
+      const yari = ((liste.length - 1) * aralik) / 2;
+      // kartın ortasına hizala; sağ kenardan taşarsa sola kaydır
+      const orta = Math.min(592, 785 - Math.max(...liste.map((x) => W(x.tip))) / 2 - yari);
+      const bas = orta - yari;
+      liste.forEach((md, i) => {
+        const mx = bas + i * aralik, w = W(md.tip);
+        const y0 = ust ? 92 : 656 + DY;
+        const { p, baglanti } = modulCiz(gArka, md.tip, mx, ust, y0, w);
+        const ad = buyukHarf(m.ad[md.tip]);
+        const sat = ad.length > 13 && ad.includes(" ") ? [ad.slice(0, ad.lastIndexOf(" ")), ad.slice(ad.lastIndexOf(" ") + 1)] : [ad];
+        const ly = ust ? 18 : 850 + DY;
+        sat.forEach((t, j) => yazi(gArka, mx, ly + j * 17, t, { "text-anchor": "middle", class: "ds-et" }));
+        const alt = yazi(gArka, mx, ly + sat.length * 17 + 2, "", { "text-anchor": "middle", class: "ds-alt" });
+        const kablo = el("path", { fill: "none", stroke: md.renk, "stroke-width": 7, "stroke-linecap": "round" }, gKablo);
+        const fis = el("g", { class: "ds-fis", tabindex: 0, "data-ad": md.tip }, gUst);
+        el("rect", { x: -10, y: 0, width: 20, height: 22, rx: 3, fill: "#f4f4f4", stroke: "#9aa" }, fis);
+        el("rect", { x: -4, y: -9, width: 8, height: 10, fill: "#d9a520" }, fis);
+        el("rect", { x: -16, y: -16, width: 32, height: 52, fill: "transparent" }, fis);
+        const dinlenme = ust ? { x: mx + w / 2 + 18, y: 352 } : { x: mx - w / 2 - 16, y: 590 + DY };
+        uclar.push({ tur: "modul", md, p, alt, kablo, fis, baglanti, dinlenme, x: dinlenme.x, y: dinlenme.y, kapi: null, deger: md.tip === "toprak" ? 650 : 0 });
+      });
+    }
+    sira(altlar, false); sira(ustler, true);
+
     // USB
     const usbKablo = el("path", { fill: "none", stroke: "#2d6fd6", "stroke-width": 8, "stroke-linecap": "round" }, gKablo);
     const usbFis = el("g", { class: "ds-fis", tabindex: 0, "data-ad": "usb" }, gUst);
     el("rect", { x: -8, y: -6, width: 12, height: 12, fill: "#c9ccd2", stroke: "#888" }, usbFis);
     el("rect", { x: 4, y: -9, width: 26, height: 18, rx: 3, fill: "#2d6fd6" }, usbFis);
     el("rect", { x: -14, y: -16, width: 50, height: 32, fill: "transparent" }, usbFis);
-    const usbEt = el("text", { x: 300, y: 300, "text-anchor": "middle", class: "ds-alt" }, gArka); usbEt.textContent = m.usb;
-    const usb = { tur: "usb", kablo: usbKablo, fis: usbFis, dinlenme: { x: 290, y: 470 }, x: 290, y: 470, bagli: false };
+    const usbEt = yazi(gArka, 300, 300, m.usb, { "text-anchor": "middle", class: "ds-alt" });
+    const usb = { tur: "usb", kablo: usbKablo, fis: usbFis, dinlenme: { x: 290, y: 470 + DY }, x: 290, y: 470 + DY, bagli: false };
     uclar.push(usb);
+    const modulUclari = uclar.filter((u) => u.tur === "modul");
+
+    // araba (PINOO Bot)
+    let araba = null, arabaX = 30, arabaYon = "dur";
+    if (arabaVar) {
+      araba = arabaCiz(gArka, DY);
+      yazi(gArka, 400, araba.y + 82, m.yol, { "text-anchor": "middle", class: "ds-alt" });
+    }
+    const ENGEL = 742;
+    const mesafeCm = () => Math.max(0, Math.round((ENGEL - (arabaX + 68)) / 6));
+    function arabaCizim() { if (araba) araba.araba.setAttribute("transform", `translate(${arabaX} ${araba.y})`); }
+    arabaCizim();
 
     function ciz(u) {
       if (u.tur === "usb") {
@@ -173,15 +261,15 @@ const DevreSim = (() => {
         usbEt.setAttribute("x", (USB_KART.x + u.x) / 2 + 10); usbEt.setAttribute("y", Math.min(USB_KART.y, u.y) - 40);
         return;
       }
-      const ust = u.kapi && !KAPILAR[u.kapi].alt;
-      u.fis.setAttribute("transform", `translate(${u.x} ${u.y})${ust ? " rotate(180)" : ""}`);
-      const ay = ust ? u.y - 22 : u.y + 22;
-      const c1 = ust ? `${u.x + (u.x > 590 ? 90 : -90)} ${u.y - 150}` : `${u.x} ${u.y + 70}`;
-      const c2 = ust ? `${u.mx + (u.mx > 590 ? 260 : -260)} 560` : `${u.mx} 590`;
-      u.kablo.setAttribute("d", `M${u.mx} 646 C${c2} ${c1} ${u.x} ${ay}`);
+      // fişin ucu aşağı mı bakıyor? (üst kapıya takılıysa veya üst modülün boştaki fişiyse)
+      const asagi = u.kapi ? !KAPILAR[u.kapi].alt : u.md.ust;
+      u.fis.setAttribute("transform", `translate(${u.x} ${u.y})${asagi ? " rotate(180)" : ""}`);
+      const ay = asagi ? u.y - 22 : u.y + 22;
+      const ky = asagi ? ay - 80 : ay + 80;
+      const b = u.baglanti, by = u.md.ust ? b.y + 80 : b.y - 80;
+      u.kablo.setAttribute("d", `M${b.x} ${b.y} C${b.x} ${by} ${u.x} ${ky} ${u.x} ${ay}`);
       u.alt.textContent = u.kapi ? `${m.kapi} ${u.kapi}` : m.takili_degil;
     }
-
     function svgNokta(e) {
       const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY;
       return p.matrixTransform(svg.getScreenCTM().inverse());
@@ -191,17 +279,15 @@ const DevreSim = (() => {
       let en = null, d0 = 48;
       for (const no in KAPILAR) {
         if (uclar.some((v) => v !== u && v.kapi == no)) continue;
-        const k = KAPILAR[no], d = Math.hypot(x - k.x, y - k.y);
+        const d = Math.hypot(x - KAPILAR[no].x, y - KAPILAR[no].y);
         if (d < d0) { d0 = d; en = +no; }
       }
       return en;
     }
     function vurgula(hedef) {
       for (const no in KAPILAR) KAPILAR[no].yuva.setAttribute("stroke", uclar.some((v) => v.kapi == no) ? "#f2c230" : no == hedef ? "#fff" : "transparent");
-      svg.querySelector(".ds-lport").setAttribute("stroke", hedef === "laptop" ? "#fff" : usb.bagli ? "#f2c230" : "transparent");
-      svg.querySelector(".ds-lport").setAttribute("stroke-width", 3);
+      lport.setAttribute("stroke", hedef === "laptop" ? "#fff" : usb.bagli ? "#f2c230" : "transparent");
     }
-
     uclar.forEach((u) => {
       ciz(u);
       let surukle = false, dx = 0, dy = 0;
@@ -217,7 +303,7 @@ const DevreSim = (() => {
       u.fis.addEventListener("pointermove", (e) => {
         if (!surukle) return;
         const p = svgNokta(e);
-        u.x = Math.max(20, Math.min(780, p.x + dx)); u.y = Math.max(20, Math.min(640, p.y + dy));
+        u.x = Math.max(20, Math.min(780, p.x + dx)); u.y = Math.max(20, Math.min(H - 20, p.y + dy));
         ciz(u); vurgula(enYakin(u, u.x, u.y));
       });
       const birak = () => {
@@ -232,29 +318,88 @@ const DevreSim = (() => {
       u.fis.addEventListener("pointercancel", birak);
     });
 
-    // kod listesi
-    const ol = kap.querySelector(".ds-kod ol");
-    function kodYaz() {
-      const buz = kutu.checked;
-      const adimlar = program.filter((a) => !a.buzzer || buz);
-      ol.innerHTML = `<li class="ds-k0">🚩 ${m.bayrak}</li><li class="ds-k0">${m.surekli}</li>` + adimlar.map((a) =>
-        `<li data-i="${program.indexOf(a)}" class="${a.bekle ? "ds-kb" : a.buzzer ? "ds-kz" : "ds-kl"}">${a.bekle ? `${dil === "en" ? "wait " : ""}${a.bekle} ${m.bekle}` : dil === "en" ? `set ${a.buzzer ? "buzzer" : "LED"} port ${a.kapi} value ${a.deger}` : `${a.buzzer ? "Buzzer" : "LED"} Kapı ${a.kapi} Değeri ${a.deger} Ayarla`}</li>`).join("");
+    // ---------- sensör denetimleri ----------
+    const sk = kap.querySelector(".ds-sk");
+    const sensorUcu = (tip) => modulUclari.find((u) => u.md.tip === tip);
+    const okunan = JSON.stringify(spec.kodlar.map((k) => k.program));
+    const denetimler = [];
+    if (sensorUcu("hareket") && okunan.includes('"hareket"')) {
+      const u = sensorUcu("hareket");
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd"><button type="button" class="ds-btn">${m.hareket_btn}</button> <span class="ds-dg"></span></div>`);
+      const b = sk.lastChild.querySelector("button"), dg = sk.lastChild.querySelector(".ds-dg");
+      let zt;
+      b.addEventListener("click", () => { u.deger = 1; clearTimeout(zt); zt = setTimeout(() => { u.deger = 0; }, 2500); });
+      denetimler.push(() => { dg.textContent = `${m.deger}: ${u.deger}`; u.p.dalga.classList.toggle("calan", u.deger === 1); });
     }
-    kutu.addEventListener("change", () => { kodYaz(); if (calisiyor) { durdur(); baslat(); } });
-    kodYaz();
+    if (sensorUcu("egim") && okunan.includes('"egim"')) {
+      const u = sensorUcu("egim");
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd"><button type="button" class="ds-btn">${m.egim_btn}</button> <span class="ds-dg"></span></div>`);
+      const b = sk.lastChild.querySelector("button"), dg = sk.lastChild.querySelector(".ds-dg");
+      let zt;
+      b.addEventListener("click", () => { u.deger = 1; clearTimeout(zt); zt = setTimeout(() => { u.deger = 0; }, 2000); });
+      denetimler.push(() => { dg.textContent = `${m.deger}: ${u.deger}`; u.p.g.classList.toggle("ds-salla", u.deger === 1); });
+    }
+    if (sensorUcu("toprak") && okunan.includes('"toprak"')) {
+      const u = sensorUcu("toprak");
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd"><label>${m.toprak_et}: <b class="ds-dg"></b><span class="ds-aralik"><span>${m.kuru}</span><input type="range" min="0" max="1023" value="${u.deger}"><span>${m.islak}</span></span></label></div>`);
+      const r = sk.lastChild.querySelector("input"), dg = sk.lastChild.querySelector(".ds-dg");
+      r.addEventListener("input", () => { u.deger = +r.value; });
+      denetimler.push(() => { dg.textContent = `${u.deger} (${u.deger < 300 ? m.kuru : m.islak})`; u.p.damla.style.opacity = u.deger < 300 ? 0.15 : 1; });
+    }
+    if (araba) {
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd">${m.mesafe_et}: <b class="ds-dg"></b><br><button type="button" class="ds-btn">${m.araba_btn}</button></div>`);
+      const b = sk.lastChild.querySelector("button"), dg = sk.lastChild.querySelector(".ds-dg");
+      b.addEventListener("click", () => { arabaX = 30; arabaCizim(); });
+      denetimler.push(() => { dg.textContent = `${mesafeCm()} cm`; });
+    }
+    if (!denetimler.length) kap.querySelector(".ds-sensor").remove();
+    const denetimGuncelle = () => denetimler.forEach((f) => f());
+    denetimGuncelle();
+    const denetimZaman = setInterval(denetimGuncelle, 200);
 
-    // çalışma
+    // kodda okunan sensör değeri: o kapıda o sensör yoksa 0
+    function sensorOku(tip, kapi) {
+      const u = modulUclari.find((v) => v.kapi === kapi && v.md.tip === tip);
+      if (!u) return 0;
+      return tip === "mesafe" ? mesafeCm() : u.deger;
+    }
+
+    // ---------- kod gösterimi ----------
+    const sbKap = kap.querySelector(".ds-sb");
+    const secKutu = kap.querySelector(".ds-secenek");
+    let kod = spec.kodlar[0], bloklar = [];
+    function kodYaz() {
+      kod = spec.kodlar[secKutu && secKutu.checked ? 1 : 0];
+      if (typeof PinooBloklari !== "undefined") PinooBloklari.ciz(sbKap, kod.spec, dil, { numarasiz: true });
+      bloklar = [...sbKap.querySelectorAll("g.kb")];
+      if (typeof KodBloklari !== "undefined") KodBloklari.bagla(sbKap);
+    }
+    function aktifYap(set) { bloklar.forEach((g, i) => g.classList.toggle("ds-aktif", set.has(i))); }
+
+    // ---------- çalışma ----------
     const durumEl = kap.querySelector(".ds-durum");
     const btn = kap.querySelector(".ds-calistir");
     const sesKutu = kap.querySelector(".ds-ses input");
-    let calisiyor = false, zaman = null, osc = null;
-    const kapiDurum = {};
+    let calisiyor = false, zaman = null, osc = null, gen = null, gecis = new Set(), arabaZaman = null;
+    const kapiDurum = {}; // kapı -> {tip, deger}
+    const lcd = { hazir: null, satir: ["", ""] };
+
+    if (secKutu) secKutu.addEventListener("change", () => { const c = calisiyor; durdur(); kodYaz(); if (c) baslat(); guncelle(); });
+    kodYaz();
+
     function cikislar() {
-      uclar.filter((u) => u.tur === "modul").forEach((u) => {
-        const acik = u.kapi && kapiDurum[u.kapi] && kapiDurum[u.kapi].tip === u.md.tip && kapiDurum[u.kapi].deger == 1;
-        if (u.md.tip === "led") { u.parca.setAttribute("fill", acik ? "#ff3b3b" : "#7a1c1c"); u.parca.classList.toggle("yanik", !!acik); }
-        else { u.parca.classList.toggle("calan", !!acik); sesAyarla(!!acik); }
+      let buzCal = false;
+      modulUclari.forEach((u) => {
+        const d = u.kapi && kapiDurum[u.kapi];
+        const acik = !!(d && d.tip === u.md.tip && d.deger == 1);
+        if (u.md.tip === "led") { u.p.led.setAttribute("fill", acik ? "#ff3b3b" : "#7a1c1c"); u.p.led.classList.toggle("yanik", acik); }
+        else if (u.md.tip === "buzzer") { u.p.dalga.classList.toggle("calan", acik); buzCal = buzCal || acik; }
+        else if (u.md.tip === "lcd") {
+          const goster = calisiyor && lcd.hazir === u.kapi;
+          u.p.satirlar.forEach((t, i) => (t.textContent = goster ? lcd.satir[i] : ""));
+        }
       });
+      sesAyarla(buzCal);
     }
     function sesAyarla(ac) {
       if (ac && sesKutu.checked) {
@@ -269,72 +414,91 @@ const DevreSim = (() => {
       } else if (osc) { try { osc.stop(); } catch (e) {} osc = null; }
     }
     sesKutu.addEventListener("change", () => { if (!sesKutu.checked) sesAyarla(false); });
-    function adimVurgula(i) { ol.querySelectorAll("li").forEach((li) => li.classList.toggle("simdi", li.dataset.i == i)); }
+
+    function* yurut(dugumler) {
+      for (const n of dugumler) {
+        if (n.b != null && n.t !== "surekli" && n.t !== "eger") gecis.add(n.b);
+        if (n.t === "set") kapiDurum[n.kapi] = { tip: n.tip, deger: n.deger };
+        else if (n.t === "bekle") yield n.s * 1000;
+        else if (n.t === "lcd_hazir") lcd.hazir = n.kapi;
+        else if (n.t === "lcd") { lcd.satir = ["", ""]; lcd.satir[(n.satir || 1) - 1] = n.yazi.slice(0, 16); }
+        else if (n.t === "bot") arabaYon = n.yon;
+        else if (n.t === "eger") {
+          const k = n.kosul; (k.b || []).forEach((i) => gecis.add(i));
+          const v = sensorOku(k.sensor, k.kapi);
+          const dogru = k.op === "=" ? v == k.deger : k.op === "<" ? v < k.deger : v > k.deger;
+          yield* yurut(dogru ? n.ise : n.degilse || []);
+        } else if (n.t === "surekli") {
+          while (true) { yield* yurut(n.ic); yield 120; }
+        }
+      }
+    }
+    function adim() {
+      if (!calisiyor) return;
+      gecis = new Set();
+      const r = gen.next();
+      aktifYap(gecis); cikislar(); guncelle();
+      if (!r.done) zaman = setTimeout(adim, r.value);
+    }
     function baslat() {
       if (!usb.bagli) { guncelle(m.usb_yok); return; }
       calisiyor = true; btn.innerHTML = `■ ${m.durdur}`; btn.classList.add("dur");
-      const buz = kutu.checked;
-      const adimlar = program.filter((a) => !a.buzzer || buz);
-      let i = 0;
-      const adim = () => {
-        if (!calisiyor) return;
-        // bekleme olmayan ardışık blokları hemen çalıştır
-        while (true) {
-          const a = adimlar[i % adimlar.length];
-          adimVurgula(program.indexOf(a));
-          i++;
-          if (a.bekle) { cikislar(); zaman = setTimeout(adim, a.bekle * 1000); return; }
-          kapiDurum[a.kapi] = { tip: a.buzzer ? "buzzer" : "led", deger: a.deger };
-        }
-      };
-      adim(); guncelle();
+      gen = yurut(kod.program);
+      if (araba) arabaZaman = setInterval(() => {
+        if (arabaYon === "ileri" && arabaX + 68 < ENGEL - 2) { arabaX += 4; arabaCizim(); }
+      }, 50);
+      adim();
     }
     function durdur() {
-      calisiyor = false; clearTimeout(zaman);
+      calisiyor = false; clearTimeout(zaman); clearInterval(arabaZaman);
       for (const k in kapiDurum) delete kapiDurum[k];
-      cikislar(); adimVurgula(-1); sesAyarla(false);
+      lcd.hazir = null; lcd.satir = ["", ""]; arabaYon = "dur";
+      cikislar(); aktifYap(new Set());
       btn.innerHTML = `▶ ${m.calistir}`; btn.classList.remove("dur");
     }
-    btn.addEventListener("click", () => (calisiyor ? (durdur(), guncelle()) : baslat()));
+    btn.addEventListener("click", () => { if (calisiyor) { durdur(); guncelle(); } else baslat(); });
     kap.querySelector(".ds-sifirla").addEventListener("click", () => {
       durdur();
       uclar.forEach((u) => { u.x = u.dinlenme.x; u.y = u.dinlenme.y; u.kapi = null; u.bagli = false; ciz(u); });
+      arabaX = 30; arabaCizim();
       guncelle();
     });
 
+    // kodun kullandığı modüller (isteğe bağlı olanlar hariç)
+    function kullanilan() {
+      const s = JSON.stringify(kod.program);
+      return moduller.filter((md) => !md.secimli && (s.includes(`"tip":"${md.tip}"`) || s.includes(`"sensor":"${md.tip}"`) || (md.tip === "lcd" && s.includes('"lcd_hazir"'))));
+    }
     function guncelle(mesaj) {
       vurgula(null);
       if (!usb.bagli && calisiyor) durdur();
-      if (calisiyor) cikislar();
       const ul = kap.querySelector(".ds-gorev ul");
       const isler = moduller.map((md) => {
-        const u = uclar.find((v) => v.md === md);
-        return { ok: u.kapi === md.kapi, yazi: `${m[md.tip]} → ${m.kapi} ${md.kapi}` };
+        const u = modulUclari.find((v) => v.md === md);
+        return { ok: u.kapi === md.kapi, secimli: md.secimli, yazi: `${buyukHarf(m.ad[md.tip])} → ${m.kapi} ${md.kapi}${md.secimli ? ` <i>(${m[md.secimli]})</i>` : ""}` };
       });
       isler.push({ ok: usb.bagli, yazi: m.usb_gorev });
-      ul.innerHTML = isler.map((x) => `<li class="${x.ok ? "ok" : ""}">${x.ok ? "✅" : "⬜"} ${x.yazi}</li>`).join("");
-      btn.disabled = false;
+      const html = isler.map((x) => `<li class="${x.ok ? "ok" : ""}${x.secimli ? " sec" : ""}">${x.ok ? "✅" : "⬜"} ${x.yazi}</li>`).join("");
+      if (ul.innerHTML !== html) ul.innerHTML = html;
       let d = mesaj, tur = mesaj ? "uyari" : "";
       if (!d) {
-        if (!usb.bagli) { d = isler.every((x, j) => x.ok || j === isler.length - 1) ? m.usb_yok : ""; tur = "uyari"; }
+        if (!usb.bagli) { d = isler.every((x, j) => x.ok || x.secimli || j === isler.length - 1) ? m.usb_yok : ""; tur = "uyari"; }
         else if (calisiyor) {
-          // kodun kullandığı kapılarla modüllerin kapılarını karşılaştır
-          const buz = kutu.checked;
-          const sorun = moduller.filter((md) => md.tip === "led" || buz).map((md) => {
-            const u = uclar.find((v) => v.md === md);
+          const sorun = kullanilan().map((md) => {
+            const u = modulUclari.find((v) => v.md === md);
             if (u.kapi === md.kapi) return null;
-            return u.kapi ? m.yanlis(m[md.tip], u.kapi, md.kapi) : m.bos(m[md.tip], md.kapi);
+            return u.kapi ? m.yanlis(m.ad[md.tip], u.kapi, md.kapi) : m.bos(m.ad[md.tip], md.kapi);
           }).filter(Boolean);
           if (sorun.length) { d = sorun[0]; tur = "uyari"; }
-          else if (isler.every((x) => x.ok)) { d = m.tamam; tur = "ok"; }
-          else { d = m.calisiyor; }
+          else if (isler.every((x) => x.ok || x.secimli)) { d = m.tamam; tur = "ok"; }
+          else d = m.calisiyor;
         } else d = m.hazir;
       }
+      if (durumEl.textContent !== (d || "")) durumEl.textContent = d || "";
       durumEl.className = "ds-durum " + tur;
-      durumEl.textContent = d || "";
     }
     guncelle();
-    aktifler.push({ durdur });
+    aktifler.push({ durdur: () => { durdur(); clearInterval(denetimZaman); } });
   }
 
   return { kur };

@@ -73,30 +73,136 @@
        "kapi": 2
       }
      ],
-     "program": [
+     "kodlar": [
       {
-       "kapi": 1,
-       "deger": 1
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 1,
+           "b": 2
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 3
+          },
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 0,
+           "b": 4
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 5
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend",
+        "bloklar": [
+         "bayrak",
+         "surekli",
+         {
+          "k": "led",
+          "no": 1
+         },
+         {
+          "k": "bekle",
+          "no": 2
+         },
+         {
+          "k": "led",
+          "no": 3
+         },
+         {
+          "k": "bekle",
+          "no": 4
+         }
+        ]
+       }
       },
       {
-       "kapi": 2,
-       "deger": 1,
-       "buzzer": true
-      },
-      {
-       "bekle": 1
-      },
-      {
-       "kapi": 1,
-       "deger": 0
-      },
-      {
-       "kapi": 2,
-       "deger": 0,
-       "buzzer": true
-      },
-      {
-       "bekle": 1
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend",
+        "bloklar": [
+         "bayrak",
+         "surekli",
+         "led",
+         {
+          "k": "buzzer",
+          "no": 1
+         },
+         "bekle",
+         "led",
+         {
+          "k": "buzzer",
+          "no": 2
+         },
+         "bekle"
+        ]
+       },
+       "etiket": "Buzzer bloğunu da ekle (Ek Etkinlik)",
+       "etiket_en": "Also add the buzzer block (Extra Activity)",
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 1,
+           "b": 2
+          },
+          {
+           "t": "set",
+           "tip": "buzzer",
+           "kapi": 2,
+           "deger": 1,
+           "b": 3
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 4
+          },
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 0,
+           "b": 5
+          },
+          {
+           "t": "set",
+           "tip": "buzzer",
+           "kapi": 2,
+           "deger": 0,
+           "b": 6
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 7
+          }
+         ]
+        }
+       ]
       }
      ]
     },

@@ -73,8 +73,103 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img022.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "mesafe",
+       "kapi": 5
+      },
+      {
+       "tip": "led",
+       "kapi": 1,
+       "secimli": "devam"
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2,
+       "secimli": "devam"
+      },
+      {
+       "tip": "dht",
+       "kapi": 3,
+       "secimli": "devam"
+      },
+      {
+       "tip": "isik",
+       "kapi": 8,
+       "secimli": "devam"
+      },
+      {
+       "tip": "lcd",
+       "kapi": 10,
+       "secimli": "ileri"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "eger",
+           "b": 2,
+           "kosul": {
+            "sensor": "mesafe",
+            "kapi": 5,
+            "op": "<",
+            "deger": 15,
+            "b": [
+             3,
+             4
+            ]
+           },
+           "ise": [
+            {
+             "t": "bot",
+             "yon": "dur",
+             "b": 5
+            }
+           ],
+           "degilse": [
+            {
+             "t": "bot",
+             "yon": "ileri",
+             "b": 6
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (15)>\nPINOO Bot Dur :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend",
+        "en": "when @greenFlag clicked\nforever\nif <(read distance sensor port [5 v] :: #ff7f1a) < (15)> then\nPINOO Bot stop :: #e5483b\nelse\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nend",
+        "bloklar": [
+         "bayrak",
+         "surekli",
+         "egerdegilse",
+         {
+          "k": "kucuk",
+          "no": 1
+         },
+         "mesafe",
+         {
+          "k": "bot_dur",
+          "no": 2
+         },
+         {
+          "k": "bot",
+          "no": 3
+         }
+        ]
+       }
+      }
+     ]
+    },
     "cap": "<b>Şekil 14a: Engelde duran aracın sensör bağlantıları. </b>Mesafe sensörü Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Devam görevlerinde LED Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, DHT sıcaklık sensörü Kapı 3&#x27;e, ışık algılayıcı analog Kapı 8&#x27;e, LCD ekran Kapı 10&#x27;a takılır. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir."
    }
   ]
