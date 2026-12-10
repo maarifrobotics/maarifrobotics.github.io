@@ -1,0 +1,1761 @@
+{
+ "sinif": 7,
+ "baslik": "Robotik Kodlama Dersi",
+ "alt": "Yapay Zekâ • Robotik Sistemler • Python ile Programlama • 3D Tasarım",
+ "etiketler": [
+  {
+   "ad": "Yapay Zekâ",
+   "renk": "#D6336C"
+  },
+  {
+   "ad": "Proje",
+   "renk": "#B5478A"
+  },
+  {
+   "ad": "Byte Kit",
+   "renk": "#F05A24"
+  },
+  {
+   "ad": "Kodular",
+   "renk": "#0E7490"
+  },
+  {
+   "ad": "Python",
+   "renk": "#3776AB"
+  },
+  {
+   "ad": "SOLIDWORKS",
+   "renk": "#475569"
+  }
+ ],
+ "dosyalar": {
+  "plan": {
+   "dosya": "7_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
+   "mb": 7.1,
+   "sayfa": 118,
+   "gorsel": "onizleme/kapak.jpg"
+  },
+  "ck": {
+   "dosya": "7_Sinif_Calisma_Kagitlari.pdf",
+   "mb": 1.7,
+   "adet": 6,
+   "gorsel": "onizleme/ck01.jpg"
+  },
+  "yillik": {
+   "dosya": "7_Sinif_Yillik_Plan.pdf",
+   "mb": 0.1,
+   "gorsel": "onizleme/yillik.jpg"
+  },
+  "zip": {
+   "dosya": "7_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
+   "mb": 7.1
+  }
+ },
+ "haftalar": [
+  {
+   "no": 1,
+   "konu": "Tanışma ve Pinoo ML ile Yapay Zekâya Giriş",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Robotik kodlama dersinin dönem boyunca işlenecek içeriğini kavrar.",
+    "Pinoo ML adıyla da bilinen Pinoo Makina Öğrenmesi Ortamı'nda kamera kullanarak görsel sınıflandırma modeli oluşturur.",
+    "Modelin tahminlerini test ederek doğruluğunu sorgular."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Makina Öğrenmesi Ortamı (Pinoo ML): Pinoo Studio → Pinoo Shield → Dikey Bloklar yoluyla açılır"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_01.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 2,
+   "konu": "Günlük Hayat Problemi: Geri Dönüşüm Ayrıştırma Modeli",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Çevreyi korur.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Geri dönüşüm kavramını ve plastik, kâğıt, cam gibi atık türlerini ayırt eder.",
+    "Pinoo ML'de birden fazla sınıf içeren bir görsel sınıflandırma modeli oluşturur.",
+    "Eğittiği modeli sunucuya yükleyerek model bağlantısını kaydeder.",
+    "Yapay zekâyı toplumsal fayda odaklı bir probleme uygulayarak bir prototip fikri geliştirir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Makina Öğrenmesi Ortamı (Pinoo ML)",
+    "Plastik şişe, kâğıt ve cam bardak gibi örnek atık nesneleri"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_02.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 3,
+   "konu": "Pinoo Studio: Tanıtım ve Akıllı Geri Dönüşüm Kutusu Simülasyonu",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Toplumsal sorunların çözümüne katkı sağlar.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Pinoo Studio arayüzünün sahne, kukla, blok kategorileri ve kod alanı gibi temel bölümlerini tanır.",
+    "\"Pinoo ML | Görsel ve Ses\" eklentisiyle geçen hafta eğittiği modeli projesine yükler.",
+    "Modelin tahminine göre karar veren koşullu bir kod kurar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+    "Geçen hafta kaydedilen model bağlantısı",
+    "Örnek atık nesneleri"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_03.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 4,
+   "konu": "Pinoo Studio ile Konuşma Tanıma",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "\"Gerçek Zamanlı Konuşma Tanıma\" eklentisini projesine ekler.",
+    "Söylenen bir kelimeye göre kuklanın tepki vermesini sağlayan bir kod yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Mikrofonlu ve Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_04.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 5,
+   "konu": "Pinoo Studio ile Yüz Sayma",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "\"Yüz Tanıma\" eklentisini projesine ekler.",
+    "Kameradan algılanan görüntüdeki yüzleri sayan bir kod yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_05.pdf",
+   "mb": 0.2,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 6,
+   "konu": "Pinoo Studio ile Nesne Tanıma",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "\"Nesne Tanıma\" eklentisini projesine ekler.",
+    "Kameraya gösterilen günlük eşyaları tanıyıp buna göre tepki veren bir kod yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+    "Kalem, telefon ve kitap gibi tanınacak günlük eşyalar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_06.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 7,
+   "konu": "Pinoo Studio: Özgün Proje",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Fikirlerini üretime dönüştürür.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Pinoo ML, Konuşma Tanıma, Yüz Tanıma ve Nesne Tanıma gibi öğrendiği yapay zekâ eklentilerinden birini seçerek özgün bir proje geliştirir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Kameralı ve mikrofonlu öğrenci bilgisayarları",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+    "Çalışma Kâğıdı 1: Yapay Zekâ Proje Fikir Kartı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_07.pdf",
+   "mb": 0.5,
+   "sayfa": 4,
+   "ck": [
+    1
+   ],
+   "detay": true
+  },
+  {
+   "no": 8,
+   "konu": "Byte Kit: Tanıtım ve Akıllı Uyarı Sistemi Kurgusu",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Çevresindeki ihtiyaçları fark eder.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Byte Kit kartının temel yapısını ve bağlantı kapılarını tanır.",
+    "LED ve buzzer modüllerinin çalışma prensibini açıklar.",
+    "Günlük hayattaki basit bir uyarı ihtiyacını problem olarak tanımlar.",
+    "Belirlediği ihtiyaca uygun bir uyarı sistemi fikri geliştirir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, LED ve Buzzer modülleri, bağlantı kabloları",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_08.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 9,
+   "konu": "Byte Kit: Hareket Sensörlü Güvenlik Alarmı",
+   "sure": "40 Dakika",
+   "erdem": "Güvenilir",
+   "gosterge": "Kendisine emanet edilenlere sahip çıkar.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Hareket sensörünün çalışma prensibini açıklar.",
+    "Hareket sensöründen gelen veriyi okuyan kod bloklarını kullanır.",
+    "Algılanan harekete göre LED ve buzzer'ı tetikleyen koşullu bir güvenlik sistemi kurar.",
+    "Geliştirdiği sistemin bir eşyayı veya alanı korumaya nasıl katkı sağladığını açıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, hareket sensörü, LED ve Buzzer modülleri",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_09.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 10,
+   "konu": "Byte Kit: Akıllı Bitki Sulama Hatırlatıcısı",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "Yaşadığı çevreye karşı duyarlı hareket eder.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Toprak nem sensörünün çalışma prensibini açıklar.",
+    "Nem sensöründen gelen veriyi okuyan kod bloklarını kullanır.",
+    "Nem değerine göre bir bitkinin sulanma ihtiyacını bildiren koşullu bir sistem kurar.",
+    "Geliştirdiği sistemin bitki gibi bir canlıyı korumaya nasıl katkı sağladığını açıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, toprak nemi algılayıcı, LED ve Buzzer modülleri. İleri seviye görevi için LCD ekran modülü",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+    "Gerçek veya örnek bir saksı bitkisi, bir bardak su"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_10.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 11,
+   "konu": "Byte Kit: Deprem/Titreşim Sensörlü Erken Uyarı Sistemi",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Davranışlarının sonuçlarını bilir.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Eğim ve darbe sensörünün titreşimi algılama prensibini açıklar.",
+    "Sensörden gelen veriyi okuyarak ani bir sarsıntıyı algılayan kod bloklarını kullanır.",
+    "LCD ekranda uyarı mesajı gösteren kod bloklarını kullanır.",
+    "Kuracağı erken uyarı sisteminin, sarsıntı anında insanların doğru davranmasına nasıl katkı sağlayabileceğini açıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, eğim ve darbe sensörü, LCD ekran ve Buzzer modülleri",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_11.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 12,
+   "konu": "Byte Kit: Özgün Günlük Hayat Problemi Projesi",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Toplumsal sorunların çözümüne katkı sağlar.",
+   "etiketler": [
+    "Byte Kit",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Öğrendiği Byte Kit sensör ve modüllerini bir arada kullanır.",
+    "Günlük hayattan gerçek bir problemi çözmeye yönelik özgün bir proje fikri geliştirir.",
+    "Geliştirdiği fikri donanım ve kod bloklarını birleştirerek çalışan bir prototipe dönüştürür.",
+    "Kendi tasarladığı sistemin sınama ve düzeltme sürecini yürütür."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Pinoo Shield adlı Byte Kit kontrol kartı ve tüm modüller: LED, buzzer, hareket sensörü, toprak nemi algılayıcı, eğim ve darbe sensörü, LCD ekran",
+    "Çalışma Kâğıdı 2: Byte Kit Proje Fikir Kartı",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_12.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [
+    2
+   ],
+   "detay": true
+  },
+  {
+   "no": 13,
+   "konu": "Byte Kit Araba: Motor Sürücüler ve Hareket",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "İki tekerlekli robot arabanın DC motor mekanizmasını tanır.",
+    "Arabanın ileri gitmesini, dönmesini ve durmasını sağlayan \"PINOO Bot\" bloklarını kullanır.",
+    "Arabanın hareket sırasını önceden planlayarak kodunu buna göre oluşturur."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Şasi, iki DC motor ve Pinoo Shield kontrol kartından oluşan monte edilmiş Byte Kit Araba, USB kablosu",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_13.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 14,
+   "konu": "Byte Kit Araba: Sensörlü Akıllı Kurtarma Aracı",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Durum ve olayları farklı yönlerden ele alır.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Mesafe sensöründen gelen veriyi okuyarak engel karşısında arabayı durduran bir kod kurar.",
+    "Mesafe sensöründen gelen değeri engelin yakın veya uzak olması gibi farklı durumlara göre değerlendirerek uygun tepkiyi seçer.",
+    "Birden fazla sensörün aynı araçta nasıl birlikte kullanılabileceğini açıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Chrome tarayıcılı öğrenci bilgisayarları",
+    "Monte edilmiş Byte Kit Araba, USB kablosu",
+    "Mesafe sensörü. Devam görevleri için ışık algılayıcı, DHT sıcaklık sensörü, LED ve Buzzer modülleri. İleri seviye görevi için LCD ekran modülü",
+    "Engel olarak kullanılacak kutular",
+    "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_14.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 15,
+   "konu": "Kodular'a Giriş: Arayüz ve Tasarım Ekranı",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Yenilikçi fikirler üretir.",
+   "etiketler": [
+    "Kodular"
+   ],
+   "kazanimlar": [
+    "Kodular platformunun Tasarımcı ve Blok ekranlarını tanır.",
+    "Buton ve etiket gibi temel bileşenleri arayüze yerleştirir.",
+    "Bileşenlerin özelliklerini düzenler."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodular platformu",
+    "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    }
+   ],
+   "dosya": "haftalar/Hafta_15.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 16,
+   "konu": "Kodular: Olay Blokları ve Basit Etkileşim",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Duygu ve düşüncelerini anlaşılır bir şekilde ifade eder.",
+   "etiketler": [
+    "Kodular"
+   ],
+   "kazanimlar": [
+    "İngilizce adı event olan olay bloğu kavramını açıklar.",
+    "Butona tıklama olayını kullanarak bir etiketin metnini değiştiren kod bloğu kurar.",
+    "Kullanıcıya iletilecek mesajları anlaşılır ve net bir dille yazar.",
+    "Designer adlı Tasarım ekranı ile Blocks adlı Blok ekranı arasındaki ilişkiyi kavrar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodular platformu",
+    "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet",
+    "Geçen hafta oluşturulan buton/etiket arayüz projesi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    }
+   ],
+   "dosya": "haftalar/Hafta_16.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 17,
+   "konu": "Kodular: Değişkenler ve Sayaç Uygulaması",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Problem çözme basamaklarını bilir.",
+   "etiketler": [
+    "Kodular"
+   ],
+   "kazanimlar": [
+    "Değişken oluşturma ve kullanma mantığını kavrar.",
+    "Butona her tıklandığında bir değişkenin değerini artıran bir kod yapısı kurar.",
+    "Değişkenin değerini etikette gösteren bir sayaç uygulaması geliştirir.",
+    "Bir problemi küçük adımlara bölerek çözer."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodular platformu",
+    "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    }
+   ],
+   "dosya": "haftalar/Hafta_17.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 18,
+   "konu": "Kodular: Koşullu İfadeler ile Karar Verme Uygulaması",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Karar alırken seçenekleri değerlendirir.",
+   "etiketler": [
+    "Kodular"
+   ],
+   "kazanimlar": [
+    "İngilizce adı if-else olan eğer-değilse bloklarının mantığını açıklar.",
+    "Kullanıcı girdisine göre farklı sonuçlar üreten koşullu bir kod yapısı kurar.",
+    "Bir karar verme uygulamasında olası tüm seçenekleri değerlendirerek kodunu tasarlar.",
+    "Büyük, küçük ve eşit gibi karşılaştırma operatörlerini kullanarak sayısal koşullar oluşturur."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodular platformu",
+    "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    }
+   ],
+   "dosya": "haftalar/Hafta_18.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 19,
+   "konu": "Kodular: Özgün Mobil Uygulama Projesi",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Toplumsal sorunların çözümüne katkı sağlar.",
+   "etiketler": [
+    "Kodular",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Öğrendiği tüm Kodular bileşen ve bloklarını bir arada kullanır.",
+    "Çevresindeki bir ihtiyaca yönelik özgün bir mobil uygulama fikri geliştirir.",
+    "Geliştirdiği fikri çalışan bir mobil uygulamaya dönüştürür.",
+    "Uygulamasını gerçek bir cihazda test ederek düzenler."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodular platformu",
+    "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet",
+    "Çalışma Kâğıdı 3: Mobil Uygulama Proje Fikir Kartı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    }
+   ],
+   "dosya": "haftalar/Hafta_19.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [
+    3
+   ],
+   "detay": true
+  },
+  {
+   "no": 20,
+   "konu": "Python'a Giriş: Kurulum ve İlk Kod",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Öğrenme motivasyonuna sahiptir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Python programlama dilinin genel yapısını ve kullanım alanlarını açıklar.",
+    "print() komutunu kullanarak ekrana çıktı verir.",
+    "Değişken tanımlama ve değer atama mantığını kavrar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Thonny adlı Python ortamı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_20.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 21,
+   "konu": "Python: Veri Tipleri",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Doğru ve güvenilir bilgiyi ayırt eder.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "int ve float sayı, string metin ve boolean mantıksal veri tiplerini ayırt eder.",
+    "type() komutuyla bir verinin tipini kontrol eder."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Thonny adlı Python ortamı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_21.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 22,
+   "konu": "Python: Değişkenler",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Zamanı etkili ve verimli kullanır.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Değişken tanımlama, isimlendirme kuralları ve değer güncelleme mantığını kavrar.",
+    "Aritmetik işlemleri değişkenler üzerinde uygular."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Thonny adlı Python ortamı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_22.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 23,
+   "konu": "Python: Kullanıcıdan Veri Alma",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Problem çözme basamaklarını bilir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "input() komutuyla kullanıcıdan veri alır.",
+    "Alınan sayısal veriyi int() ile tam sayıya dönüştürür."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Thonny adlı Python ortamı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_23.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 24,
+   "konu": "Python: If-Else",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Problem çözme basamaklarını bilir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "if-else yapısını kullanarak bir koşulun doğru veya yanlış olma durumuna göre iki farklı sonuç üreten programlar yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Thonny adlı Python ortamı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_24.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 25,
+   "konu": "Python: Özgün Konsol Uygulaması Projesi",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Fikirlerini gerçekleştirmek için uygun hedef belirler.",
+   "etiketler": [
+    "Python",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Değişken, veri tipi ve koşul gibi öğrendiği Python yapılarını bir arada kullanır.",
+    "Kendi belirlediği bir probleme yönelik özgün bir konsol uygulaması tasarlar.",
+    "Yazdığı kodu test ederek hatalarını ayıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Thonny adlı Python ortamı",
+    "Çalışma Kâğıdı 4: Python Proje Fikir Kartı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_25.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [
+    4
+   ],
+   "detay": true
+  },
+  {
+   "no": 26,
+   "konu": "SolidWorks for Kids: Giriş",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "SOLIDWORKS"
+   ],
+   "kazanimlar": [
+    "SolidWorks for Kids'te yeni bir proje sayfası açar.",
+    "Arayüzdeki Şekiller anlamına gelen Shapes butonunu ve Primitive Shapes kategorisini tanır.",
+    "Fare yardımıyla çalışma alanına şekil ekler ve siler."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "SolidWorks for Kids programı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "SOLIDWORKS Apps for Kids",
+     "link": "https://www.solidworks.com/product/solidworks-apps-kids"
+    }
+   ],
+   "dosya": "haftalar/Hafta_26.pdf",
+   "mb": 0.6,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 27,
+   "konu": "SolidWorks for Kids: Şekil Düzenleme Araçları",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Kaynaklarını israf etmeden verimli kullanır.",
+   "etiketler": [
+    "SOLIDWORKS"
+   ],
+   "kazanimlar": [
+    "Box şeklini tasarım ekranına ekler ve seçer.",
+    "X, Y, Z eksenlerini temsil eden okları kullanarak bir şekli farklı yönlerde konumlandırır.",
+    "Sarı konik uçları kullanarak bir şeklin boyutunu değiştirir.",
+    "Bir şeklin yüzeyini parçalara bölerek seçili alan üzerinde ekleme ve çıkarma işlemleri yapar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "SolidWorks for Kids programı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "SOLIDWORKS Apps for Kids",
+     "link": "https://www.solidworks.com/product/solidworks-apps-kids"
+    }
+   ],
+   "dosya": "haftalar/Hafta_27.pdf",
+   "mb": 0.6,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 28,
+   "konu": "SolidWorks for Kids: Görünüm Kontrolleri ve Çizgi Düzenleme",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
+   "etiketler": [
+    "SOLIDWORKS"
+   ],
+   "kazanimlar": [
+    "Fare tekerleğini kullanarak tasarım ekranında yakınlaştırma ve uzaklaştırma yapar.",
+    "\"Zoom Fit\" aracını kullanarak tasarım ekranını objeye göre oranlar.",
+    "Fareyi kullanarak objeyi döndürür ve \"View\" seçeneğiyle farklı açılardan bakış açısı seçer.",
+    "\"Show\" seçeneğini kullanarak tasarım üzerindeki renk etkilerini kaldırır.",
+    "\"Add Loop\", \"Sharpen\", \"Smooth\" ve \"Delete Loop\" seçeneklerini kullanarak bir şeklin çizgileri üzerinde düzenleme yapar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "SolidWorks for Kids programı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "SOLIDWORKS Apps for Kids",
+     "link": "https://www.solidworks.com/product/solidworks-apps-kids"
+    }
+   ],
+   "dosya": "haftalar/Hafta_28.pdf",
+   "mb": 0.8,
+   "sayfa": 5,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 29,
+   "konu": "SolidWorks for Kids: Gözlük Tasarımı",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "etiketler": [
+    "SOLIDWORKS"
+   ],
+   "kazanimlar": [
+    "SolidWorks for Kids programında yeni bir tasarım projesi başlatır.",
+    "Halka biçimindeki Torus şeklini kullanarak gözlük camının çerçevesini oluşturur.",
+    "\"Split Face\" aracını kullanarak bir yüzeyi bölümlere ayırır.",
+    "Okları ve sarı konik uçları kullanarak seçilen yüzeyleri iter, uzatır ve şekillendirir.",
+    "\"Mirror\" aracını kullanarak simetrik bir parçanın ayna yansımasını oluşturur."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "SolidWorks for Kids programı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "SOLIDWORKS Apps for Kids",
+     "link": "https://www.solidworks.com/product/solidworks-apps-kids"
+    }
+   ],
+   "dosya": "haftalar/Hafta_29.pdf",
+   "mb": 0.6,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 30,
+   "konu": "Proje Fuarı: Fikir ve Planlama",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Kendisi ve insanlığın faydası için hayaller kurar.",
+   "etiketler": [
+    "Byte Kit",
+    "Kodular",
+    "SOLIDWORKS",
+    "Python",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Dönem boyunca Pinoo Studio, Kodular ve Python ile yazılım, Byte Kit ile donanım, SolidWorks for Kids ile tasarım alanlarında edindiği birikimi harmanlayarak bir proje fikri belirler.",
+    "Toplumsal fayda odaklı bir problem tanımlar.",
+    "Takımıyla görev dağılımı yaparak proje planını hazırlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "İlgili platformlar: Pinoo Studio, Byte Kit, Kodular, Python, SolidWorks for Kids",
+    "Şema çizimi için A3 boyutunda boş kâğıtlar",
+    "Çalışma Kâğıdı 5: Proje Planlama Formu"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    },
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    },
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    },
+    {
+     "ad": "SOLIDWORKS Apps for Kids",
+     "link": "https://www.solidworks.com/product/solidworks-apps-kids"
+    }
+   ],
+   "dosya": "haftalar/Hafta_30.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [
+    5
+   ],
+   "detay": true
+  },
+  {
+   "no": 31,
+   "konu": "Proje Fuarı: Geliştirme Atölyesi",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "İş birliği ve dayanışma içerisinde grup çalışmalarına katılır.",
+   "etiketler": [
+    "Byte Kit",
+    "Kodular",
+    "SOLIDWORKS",
+    "Python",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Takımıyla birlikte planladığı projenin çalışan bir prototipini üretir.",
+    "Prototipini test ederek karşılaştığı sorunları giderir.",
+    "Takım adı, problem ve çözüm özetini içeren proje tanıtım kartını hazırlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "İlgili platformlar ve setler: Pinoo Studio, Byte Kit, Kodular, Python, SolidWorks for Kids",
+    "Geçen hafta doldurulan Proje Planlama Formları",
+    "Çalışma Kâğıdı 6: Proje Tanıtım Kartı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    },
+    {
+     "ad": "Kodular",
+     "link": "https://www.kodular.io"
+    },
+    {
+     "ad": "Thonny",
+     "link": "https://thonny.org"
+    },
+    {
+     "ad": "SOLIDWORKS Apps for Kids",
+     "link": "https://www.solidworks.com/product/solidworks-apps-kids"
+    }
+   ],
+   "dosya": "haftalar/Hafta_31.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [
+    6
+   ],
+   "detay": true
+  },
+  {
+   "no": 32,
+   "konu": "Proje Fuarı / Yıl Sonu Sergisi",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerini zarifçe paylaşır.",
+   "etiketler": [
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Geliştirdiği projeyi fuar standında okul topluluğuna sunar."
+   ],
+   "materyaller": [
+    "Masa ve panodan oluşan proje standları",
+    "Öğrencilerin tamamladığı donanım prototipleri ve yazılım projeleri",
+    "Geçen hafta hazırlanan proje tanıtım kartları (Çalışma Kâğıdı 6)",
+    "Fuarı gezecek öğrenci, öğretmen ve velilerden oluşan okul topluluğu"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_32.pdf",
+   "mb": 0.1,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  }
+ ],
+ "calisma_kagitlari": [
+  {
+   "no": 1,
+   "baslik": "Yapay Zekâ Proje Fikir Kartı",
+   "hafta": 7,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_01.pdf",
+   "mb": 0.5,
+   "sayfa": 2,
+   "gorsel": "onizleme/ck01.jpg",
+   "gorsel_buyuk": "onizleme/ck01_b.jpg"
+  },
+  {
+   "no": 2,
+   "baslik": "Byte Kit Proje Fikir Kartı",
+   "hafta": 12,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_02.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck02.jpg",
+   "gorsel_buyuk": "onizleme/ck02_b.jpg"
+  },
+  {
+   "no": 3,
+   "baslik": "Mobil Uygulama Proje Fikir Kartı",
+   "hafta": 19,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_03.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck03.jpg",
+   "gorsel_buyuk": "onizleme/ck03_b.jpg"
+  },
+  {
+   "no": 4,
+   "baslik": "Python Proje Fikir Kartı",
+   "hafta": 25,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_04.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck04.jpg",
+   "gorsel_buyuk": "onizleme/ck04_b.jpg"
+  },
+  {
+   "no": 5,
+   "baslik": "Proje Planlama Formu",
+   "hafta": 30,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_05.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck05.jpg",
+   "gorsel_buyuk": "onizleme/ck05_b.jpg"
+  },
+  {
+   "no": 6,
+   "baslik": "Proje Tanıtım Kartı",
+   "hafta": 31,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_06.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck06.jpg",
+   "gorsel_buyuk": "onizleme/ck06_b.jpg"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Pinoo Studio ile Konuşma Tanıma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "&quot;Gerçek Zamanlı Konuşma Tanıma&quot; eklentisini projesine ekler.",
+  "Söylenen bir kelimeye göre kuklanın tepki vermesini sağlayan bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Mikrofonlu ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılarak derse başlanır. Geçen hafta kameranın kullanıldığı, bu hafta ise mikrofonun kullanılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Hey Siri&quot; veya &quot;Alexa&quot; gibi sesli asistanların söylenen kelimeleri nasıl anladığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin yeni bir özelliği meraklı bir gözle keşfettiği açıklanır. Bugün Pinoo Studio&#x27;nun konuşma tanıma bloklarının tek tek denenerek keşfedileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Konuşma tanımanın nasıl çalıştığı anlatılır: Mikrofon sesi bilgisayara iletir, yapay zekâ bu sesin hangi kelimelere karşılık geldiğini tahmin eder ve yazıya çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sesli komutların neden kısa ve net olması gerektiği açıklanır: Ortam gürültülüyse veya komut uzun ve karışıksa sistem yanlış anlayabilir. Bu yüzden komutlar kısa ve birbirinden farklı seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlardaki sesli asistanlar ve arabalardaki sesli komut sistemleri konuşma tanıma ile çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır ve sol alttaki eklenti düğmesinden &quot;Gerçek Zamanlı Konuşma Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılır. Mikrofona &quot;merhaba&quot; denerek kuklanın tepkisi izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img006.jpg",
+     "cap": "<b>Şekil 4a: Konuşma tanıma ile kukla tepkisi.</b> 1: Dil Türkçe seçilir ve dinleme başlatılır. 2: &quot;merhaba&quot; sözü duyulduğunda çalışan blok. 3: Kukla &quot;Merhaba, hoş geldin!&quot; der."
+    },
+    {
+     "t": "li",
+     "h": "Dil menüsünde Türkçenin &quot;Turkish&quot; adıyla yer aldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;ses tanıma sonucu&quot; bloğunun yanındaki kutucuk işaretlenerek bilgisayarın duyduğu sözün sahnede yazı olarak göründüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Gerçek Zamanlı Konuşma Tanıma&quot; eklentisini ekler ve Şekil 4a&#x27;daki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar ve &quot;merhaba&quot; diyerek kuklanın tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendi seçtiği başka bir kelime için ikinci bir &quot;(…) ifadesini duyduğumda&quot; bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuklanın konuşmak yerine hareket etmesini veya kostüm değiştirmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üç farklı kelimeye üç farklı tepki veren bir sistem kurar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Konuşma tanıma bloğunu denerken en çok neyi merak ettiniz? Bu tür bir ses algılama sistemi günlük hayatta nerelerde kullanılabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Pinoo Studio&#x27;nun yüz tanıma özelliğiyle kameradaki yüzlerin sayılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;(…) ifadesini duyduğumda&quot; bloğunu bulmakta veya kelimeyi ayarlamakta zorlanan öğrencilerin yanına gidilir. Basit bir kelime (örneğin &quot;merhaba&quot;) ile birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, &quot;ses tanıma sonucu&quot; bloğunu bir &quot;eğer&quot; koşulunda kullanarak söylenen kelimeye göre karar veren bir sistem kurma görevi verilir."
+ ]
+}

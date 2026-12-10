@@ -1,0 +1,242 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Görünüm Kontrolleri ve Çizgi Düzenleme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Fare tekerleğini kullanarak tasarım ekranında yakınlaştırma ve uzaklaştırma yapar.",
+  "&quot;Zoom Fit&quot; aracını kullanarak tasarım ekranını objeye göre oranlar.",
+  "Fareyi kullanarak objeyi döndürür ve &quot;View&quot; seçeneğiyle farklı açılardan bakış açısı seçer.",
+  "&quot;Show&quot; seçeneğini kullanarak tasarım üzerindeki renk etkilerini kaldırır.",
+  "&quot;Add Loop&quot;, &quot;Sharpen&quot;, &quot;Smooth&quot; ve &quot;Delete Loop&quot; seçeneklerini kullanarak bir şeklin çizgileri üzerinde düzenleme yapar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada üç boyutlu bir modelin farklı açılardan nasıl incelenebileceği sorularak derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, fareyle ekranda rahatça gezinmeyi, görünüm seçeneklerini ve şekil üzerindeki çizgi düzenleme araçlarını öğrenmek olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin çalışmalarını planlayarak gerçekleştirdiği açıklanır. Bugün bir tasarıma başlamadan önce ekranda nasıl gezinileceğinin ve hangi seçeneklerin kullanılacağının planlanması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Nesneye farklı açılardan bakmanın önemi anlatılır: Önden doğru görünen bir tasarım yandan bakınca eğri olabilir. Görünüm araçları, nesneyi önden, üstten ve yandan inceleyerek hataları bulmayı sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Teknik çizimdeki görünüşler açıklanır: Mühendisler bir parçayı genellikle önden, üstten ve yandan olmak üzere üç görünüşle çizer. Bu çizimler ustanın parçayı doğru üretmesini sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mobilya kurulum kılavuzlarındaki çizimler, parçaları farklı açılardan göstererek nasıl birleştirileceğini anlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Shape It&quot; seçeneğine tıklanarak yeni proje ekranı açılır. Açılan ekranda alt alanda bulunan butonlarla araçların nasıl aktif edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fare ve ekran özelliklerini net görebilmek için tasarım ekranına bir obje eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fare tekerleği ileri doğru döndürülür. Tekerleğin ileri doğru döndürülmesiyle tasarım ekranından uzaklaşıldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fare tekerleği geriye doğru döndürülür. Tekerleğin geriye doğru döndürülmesiyle tasarım ekranına yakınlaşıldığı, böylece hassas işlemler yapılacağı zaman daha net görüş elde edileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ekranını objeye oranlamak için tasarım ekranının üst alanında bulunan &quot;Zoom Fit&quot; simgesine tıklanır. Bu simgeye tıklandığında tasarım ekranının objeye göre oranlandığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ekranı sabit tutularak şekli hareket ettirmek için fare tekerleğine basılıp basılı tutularak fare hareket ettirilir. Böylece objenin döndürüldüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarımın farklı açılardan görünüşüne bakmak için &quot;View&quot; seçeneğine tıklanır. Bakış açılarını gösteren seçeneklerin açıldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bakış açıları üzerine fare ile gelinir. Gelinen açının görünüm olarak ön izlemesinin tasarım ekranının sağ üst köşesinde görülebileceği belirtilir. Önizlemede istenen açı bulunduğunda farenin sol tuşuna bir defa tıklanarak açı otomatik olarak ayarlanır (Şekil 28a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img047.jpg",
+     "cap": "<b>Şekil 28a: View seçeneği ve önizleme. </b>View açıldığında şeklin çevresinde bakış açılarını gösteren saydam bir küp belirir. Bir yüzün üzerine gelindiğinde o açının önizlemesi sağ üst köşede görünür."
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ekranının üst alanında bulunan &quot;Show&quot; seçeneğinin, tasarım üzerindeki renk etkilerini kaldırdığı açıklanır. &quot;Show&quot; seçeneğine tıklanarak görüntünün nasıl değiştiği gösterilir (Şekil 28b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img048.jpg",
+     "cap": "<b>Şekil 28b: Fare ve görünüm kontrolleri adım adım. </b>Tekerlek ileri: uzaklaş. Tekerlek geri: yakınlaş. Tekerleğe basılı tutup sürükle: döndür. Üst alandaki simgeler sırasıyla Show, View ve Zoom Fit seçenekleridir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    },
+    {
+     "t": "li",
+     "h": "Shapes kategorisinden bir şekil eklenir. Şeklin üzerindeki bir çizgiye farenin sol tuşu ile tıklanır ve açılan seçeneklerden &quot;Add Loop&quot; seçeneğine tıklanır. Bu seçeneğin belirlenen alana bir çizgi daha eklediği gösterilir (Şekil 28c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 28c: Çizgi seçenekleri. </b>Şeklin bir çizgisine tıklandığında küçük bir araç çubuğu açılır. Add Loop bu çubuktadır ve fare üzerine gelindiğinde adı görünür."
+    },
+    {
+     "t": "li",
+     "h": "&quot;Add Loop&quot; seçeneğini şeklin tamamına uygulamak için ilgili alanda bir çizgiye fare ile çift tıklanır. Böylece o alandaki tüm çizgilerin seçildiği, ardından &quot;Add Loop&quot; seçeneğine tıklanarak sonucun görüldüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Sharpen&quot; seçeneğinin çizgileri keskinleştirme işlemi yaptığı açıklanır. Keskinleştirme yapılacak çizgi seçilip &quot;Sharpen&quot; seçeneğine tıklanır. Bir çizgi üzerinde etkisinin net belli olmadığı, bu nedenle bir sıra çizgiyi seçmek için herhangi bir çizgiye çift tıklanarak &quot;Sharpen&quot; seçeneğinin uygulandığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Objeyi eski hâline getirmek için &quot;Sharpen&quot; uygulanan çizgiye çift tıklanır ve açılan seçeneklerden &quot;Smooth&quot; seçeneği seçilir. Bu seçeneğin çizgileri yumuşatma işlemi yaptığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Son seçenek olan &quot;Delete Loop&quot; seçeneğine bakılır. Bu seçeneğin seçilen çizgiyi sildiği, o çizginin etki ettiği alanları da düzenlediği için bir çizgi silindiğinde şeklin farklı bir görüntü alacağı açıklanır (Şekil 28d).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img050.jpg",
+     "cap": "<b>Şekil 28d: Çizgi düzenleme seçenekleri adım adım. </b>Add Loop yeni bir çizgi halkası ekler, Sharpen kenarları keskinleştirir, Smooth yeniden yumuşatır, Delete Loop çizgiyi siler ve şeklin görünümünü değiştirir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SolidWorks for Kids programını açar ve tasarım ekranına bir obje ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fare tekerleğini ileri ve geri döndürerek yakınlaştırma ve uzaklaştırma yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Zoom Fit&quot; simgesini kullanarak tasarım ekranını objeye göre oranlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fare tekerleğine basılı tutarak objeyi döndürür ve &quot;View&quot; seçeneğiyle farklı bakış açılarını dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şeklin bir çizgisine tıklar ve &quot;Add Loop&quot; seçeneğini dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Show&quot; seçeneğine tıklayarak tasarımın renk etkilerini kaldırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Sharpen&quot; ve &quot;Smooth&quot; seçeneklerini kullanarak çizgileri keskinleştirir ve yumuşatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Delete Loop&quot; seçeneğini kullanarak bir çizgiyi siler ve şeklin görünümündeki değişikliği gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fare ile ekranda gezinmeyi öğrenmek çalışmanızı nasıl kolaylaştırdı? &quot;Sharpen&quot;, &quot;Smooth&quot; ve &quot;Delete Loop&quot; seçeneklerini kullanmak şeklinizin görünümünü nasıl değiştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen araçlarla bir gözlük modelinin tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fare ile döndürme ve yakınlaştırma hareketlerini veya Add Loop, Sharpen, Smooth, Delete Loop gibi çizgi seçeneklerini karıştıran öğrencilerin yanına gidilir. Tek bir hareket ve tek bir seçenek birlikte adım adım denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Gezinme becerisini hızlı kazanan öğrencilere, bir şekli Add Loop, Sharpen, Smooth ve Delete Loop gibi tüm çizgi düzenleme seçenekleriyle deneyerek farklı görünümler oluşturma görevi verilir."
+ ]
+}

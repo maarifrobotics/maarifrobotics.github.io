@@ -1,0 +1,183 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Python: If-Else",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "if-else yapısını kullanarak bir koşulun doğru veya yanlış olma durumuna göre iki farklı sonuç üreten programlar yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada günlük hayattan bir karar örneği verilir: &quot;Boyun 120 santimetreden uzunsa trene binebilirsin, değilse binemezsin.&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir programın bu tür kararları if-else yapısıyla verebileceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir problemi çözerken adımları bildiği açıklanır. Bugün bir problemin doğru ve yanlış olmak üzere iki olası sonucunu da düşünüp kodlayarak adım adım ilerlenmesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayarın nasıl karar verdiği anlatılır: Program bir koşulu kontrol eder; koşul doğruysa bir işi, yanlışsa başka bir işi yapar. Akıllı cihazların kararları bu basit doğru-yanlış kontrollerinden oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Girintinin Python&#x27;daki önemi açıklanır: Koşul doğruysa çalışacak satırlar içeriden (dört boşlukla) başlar. Girinti yanlış olursa program hata verir veya yanlış çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Lunaparklarda bir oyuncağa binmek için boy sınırı vardır. Görevli de aslında &quot;boy 120 cm&#x27;den büyükse binebilir, değilse binemez&quot; kuralını uygular.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada if-else yapısı örneklenerek canlı olarak çalıştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "boy = int(input(&quot;Boyunuz (cm): &quot;))  # boyu sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if boy &gt;= 120:                      # 120 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Trene binebilirsiniz.&quot;)  # koşul doğruysa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Bu tren için boyunuz yeterli değil.&quot;)  # koşul yanlışsa"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img036.jpg",
+     "cap": "<b>Şekil 24a: if-else yapısı.</b> 1: Kod. 2: 135 değeri girildiğinde koşul doğru olur ve ilk mesaj yazılır."
+    },
+    {
+     "t": "li",
+     "h": "if ve else satırlarının iki nokta ile bittiği, altlarındaki satırların dört boşluk içeriden başladığı vurgulanır. Farklı değerler girilerek her iki durum da gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan bir puan alıp 70 ve üzerindeyse rozet kazandığını bildiren bir if-else yapısı yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "puan = int(input(&quot;Puanınız: &quot;))     # puanı sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if puan &gt;= 70:                      # 70 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Rozet kazandınız!&quot;)      # koşul doğruysa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Biraz daha çalışmalısınız.&quot;)  # koşul yanlışsa"
+    },
+    {
+     "t": "li",
+     "h": "Kodu 69, 70 ve 71 değerleriyle test eder. Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Girilen sayının pozitif mi negatif mi olduğunu söyleyen ikinci bir program yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: if-else yapısı programınıza ne kazandırdı? Bir problemin iki olası sonucunu düşünmek neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm Python yapılarının birleştirilerek özgün bir konsol uygulaması geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> else bloğunun girintisini veya sözdizimini karıştıran öğrencilerin yanına gidilir. Basit bir if-else yapısı birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel yapıyı hızlı tamamlayan öğrencilere, elif ekleyerek üçüncü bir durumu (örneğin &quot;tam sınırda&quot; notu) değerlendiren bir kod yazma görevi verilir."
+ ]
+}

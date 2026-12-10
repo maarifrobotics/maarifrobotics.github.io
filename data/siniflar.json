@@ -29,7 +29,18 @@
   },
   {
    "sinif": 7,
-   "aktif": false
+   "aktif": true,
+   "hafta": 32,
+   "ck": 6,
+   "etiketler": [
+    "Yapay Zekâ",
+    "Proje",
+    "Byte Kit",
+    "Kodular",
+    "Python",
+    "SOLIDWORKS"
+   ],
+   "alt": "Yapay Zekâ • Robotik Sistemler • Python ile Programlama • 3D Tasarım"
   },
   {
    "sinif": 8,

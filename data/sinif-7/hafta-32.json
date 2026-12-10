@@ -1,0 +1,120 @@
+{
+ "no": 32,
+ "meta": {
+  "Konu": "Proje Fuarı / Yıl Sonu Sergisi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerini zarifçe paylaşır."
+ },
+ "kazanim": [
+  "Geliştirdiği projeyi fuar standında okul topluluğuna sunar."
+ ],
+ "materyal": [
+  "Masa ve panodan oluşan proje standları",
+  "Öğrencilerin tamamladığı donanım prototipleri ve yazılım projeleri",
+  "Geçen hafta hazırlanan proje tanıtım kartları (Çalışma Kâğıdı 6)",
+  "Fuarı gezecek öğrenci, öğretmen ve velilerden oluşan okul topluluğu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuar alanında geçen hafta tamamlanan projeler kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünün dönem boyunca üretilen tüm emeğin paylaşılacağı büyük gün olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettikleri şeyi sadece ortaya koymakla kalmayıp aynı zamanda zarif bir şekilde paylaştığı açıklanır. Bugün ziyaretçilere projelerin anlatılırken sabırlı, nazik ve anlaşılır bir dil kullanılmasının, emeklere gösterilen saygının bir parçası olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Projeyi sunmanın önemi anlatılır: İyi bir proje kadar onu anlaşılır biçimde anlatmak da önemlidir. Dinleyen kişi önce hangi sorunu çözdüğünüzü, sonra projenin nasıl çalıştığını merak eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumda dikkat edilecekler açıklanır: Sunumdan önce proje mutlaka denenmeli, piller ve kablolar kontrol edilmelidir. Bir şey ters giderse sakin kalıp nedenini anlatmak da başarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Teknoloji şirketleri yeni ürünlerini kısa ve anlaşılır sunumlarla tanıtır. TEKNOFEST gibi festivallerde öğrenciler de projelerini stantlarda anlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fuar alanı gezilerek birkaç takımın standında örnek bir sunum yapılmasına rehberlik edilir: Önce problem kısaca anlatılır, sonra çözüm olarak proje gösterilir, ardından kullanılan kod mantığı basitçe özetlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir sunumun karmaşık teknik terimlerle değil, karşısındaki kişinin anlayacağı sade bir dille yapıldığı örneklenerek gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler kendi stantlarında yerlerini alır ve stantlarına gelen diğer sınıflardan öğrencileri, öğretmenleri ve velileri karşılar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler projelerinin çözdüğü problemi, çalışma mantığını ve yazdıkları kodun işlevini ziyaretçilere sade ve anlaşılır bir dille anlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler projelerini canlı olarak çalıştırarak ziyaretçilere gösterir. Örneğin LED yanar, uygulama çalışır veya ekranda mesaj görünür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler gelen soruları nazik ve sabırlı bir üslupla yanıtlar, gerektiğinde takım arkadaşlarıyla iş birliği yaparak sunumu tamamlar.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuar toplu bir değerlendirmeyle kapatılır ve şu sorular sorulur: Projenizi anlatırken en çok hangi anı keyifle paylaştınız? Ziyaretçilerin sorularına yanıt verirken nelere dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm dönem boyunca gösterilen emek ve gelişim için sınıf tebrik edilerek yıl sonu değerlendirmesi kısaca özetlenir.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sunum yaparken çekingen davranan öğrencilerin yanına gidilir. Öğrencinin projenin sadece tek bir bölümünü (örneğin yalnızca nasıl çalıştığını) anlatmasına imkân tanınarak sunumu takım arkadaşlarıyla paylaşması desteklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sunumunu rahatça yapan öğrencilere, projelerini ziyaret eden küçük sınıflara (örneğin 4. ve 5. sınıflara) daha basit bir dille yeniden anlatma ve onlara kısa bir soru-cevap etkinliği yaptırma görevi verilir."
+ ]
+}

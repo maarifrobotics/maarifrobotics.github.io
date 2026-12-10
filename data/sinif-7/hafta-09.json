@@ -1,0 +1,205 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "Byte Kit: Hareket Sensörlü Güvenlik Alarmı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kendisine emanet edilenlere sahip çıkar."
+ },
+ "kazanim": [
+  "Hareket sensörünün çalışma prensibini açıklar.",
+  "Hareket sensöründen gelen veriyi okuyan kod bloklarını kullanır.",
+  "Algılanan harekete göre LED ve buzzer&#x27;ı tetikleyen koşullu bir güvenlik sistemi kurar.",
+  "Geliştirdiği sistemin bir eşyayı veya alanı korumaya nasıl katkı sağladığını açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, hareket sensörü, LED ve Buzzer modülleri",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Buzzer modülü",
+      "Kapı 2"
+     ],
+     [
+      "3",
+      "Hareket sensörü",
+      "Kapı 3"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img014.jpg",
+    "cap": "<b>Şekil 9a: Hareket sensörlü alarm bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, hareket sensörü Kapı 3&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada hareket sensörü modülü öğrencilere gösterilir ve bu sensörün önündeki bir hareketi algılayabildiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta basit bir uyarı sistemi kurulduğu, bugün ise bu sistemin bir &quot;güvenlik alarmı&quot;na dönüştürüleceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfa şu soru sorulur: &quot;Evinizde veya okulunuzda hangi eşyanın ya da alanın güvenliğini önemsersiniz?&quot; Çekmece, dolap veya oda kapısı örnek olarak verilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Güvenilir bireylerin kendisine emanet edilen eşyalara veya alanlara sahip çıktığı açıklanır. Bugün kurulacak sistemin, kendisine veya bir başkasına ait değerli bir eşyayı korumaya yardımcı olacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Hareket sensörünün nasıl çalıştığı anlatılır: PIR sensörü, insan vücudunun yaydığı gözle görülmeyen ısı ışınlarındaki değişimi algılar. Önünden biri geçtiğinde sinyal verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Alarm sisteminin mantığı açıklanır: Sensör hareket algılayınca program buzzer&#x27;ı çaldırır ve ışığı yakar. Alarmın yalnızca istenen zamanlarda çalışması için açma-kapama düğmesi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Apartman merdivenlerinde biri geçince yanan lambalar ve evlerdeki hırsız alarmları hareket sensörü kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Sensörler&quot; kategorisinden &quot;Hareket Sensörü Kapı (3) Oku&quot; bloğu gösterilir. Bloğun yanındaki kutucuk işaretlenerek sensörün değeri sahnede izlenir. Hareket varken değer 1, yokken 0 olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hareket algılandığında LED&#x27;i yakıp buzzer&#x27;ı öttüren kod kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg",
+     "cap": "<b>Şekil 9b: Hareket sensörlü alarm.</b> 1: Koşul: hareket sensörünün değeri 1 mi? 2: Öyleyse LED ve buzzer açılır. 3: Değilse ikisi de kapanır."
+    },
+    {
+     "t": "li",
+     "h": "Sensörün önünde el sallanarak sistemin nasıl tetiklendiği canlı olarak gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte hareket sensörünü, LED&#x27;i ve buzzer&#x27;ı tablodaki kapılara takar (Şekil 9a).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 9b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sistemini çanta, kalemlik veya kutu gibi &quot;korumak istediği&quot; bir eşyanın yanına yerleştirerek test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörün algılama mesafesini ve açısını gözlemleyerek sensörün konumunu ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;3 saniye bekle&quot; bloğuyla alarmın, hareket bittikten sonra 3 saniye daha çalmasını sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz hangi eşyayı veya alanı korumak için tasarlandı? Bu sistem gerçek hayatta bir eşyaya &quot;sahip çıkmanıza&quot; nasıl yardımcı olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta nem sensörüyle bir bitki sulama hatırlatıcısının kurulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Hareket sensörü bağlantısını veya koşullu bloğu kurmakta zorlanan öğrencilerin yanına gidilir. Sadece LED&#x27;in tepki verdiği en basit sistem birlikte kurulur, buzzer daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, hareket algılandığında kuklanın &quot;Dikkat! Hareket algılandı&quot; demesini sağlayan ve kaç kez hareket algılandığını bir değişkende sayıp sahnede gösteren gelişmiş bir güvenlik sistemi kurma görevi verilir."
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Kodular: Özgün Mobil Uygulama Projesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+ },
+ "kazanim": [
+  "Öğrendiği tüm Kodular bileşen ve bloklarını bir arada kullanır.",
+  "Çevresindeki bir ihtiyaca yönelik özgün bir mobil uygulama fikri geliştirir.",
+  "Geliştirdiği fikri çalışan bir mobil uygulamaya dönüştürür.",
+  "Uygulamasını gerçek bir cihazda test ederek düzenler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet",
+  "Çalışma Kâğıdı 3: Mobil Uygulama Proje Fikir Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img024.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son dört haftada öğrenilen tüm Kodular yapıları kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu yapılardan istenilenin seçilerek kendi özgün mobil uygulamalarının tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 3&#x27;teki Mobil Uygulama Proje Fikir Kartı dağıtılarak öğrencilerden çözmek istedikleri bir günlük ihtiyacın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettikleri çözümlerle toplumsal sorunların çözümüne katkı sağladığı açıklanır. Bugün her öğrencinin kendi fikrini gerçek bir mobil uygulamaya dönüştürmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir mobil uygulama projesinin adımları anlatılır: Önce uygulamanın kimin hangi sorununu çözeceği belirlenir, sonra ekranlar kâğıda çizilir, en son bloklar yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir arayüzün özellikleri açıklanır: Düğmeler parmakla rahatça basılacak büyüklükte, yazılar okunaklı olmalıdır. Kullanıcı ne yapacağını düşünmeden anlayabilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok başarılı uygulama, okulda veya mahallede fark edilen küçük bir sorunu çözmek için yapılmış basit uygulamalar olarak başlamıştır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Örneğin öğrencilerin günlük su tüketimini takip eden ve günlük hedefe ulaşıldığında haber veren bir &quot;Su İçme Takip Uygulaması&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi yapılarla gerçekleştirilebileceği sınıfla birlikte planlanır: buton ile su içildiğini kaydetme, değişkenle günlük toplamı tutma, koşulla hedefe ulaşılıp ulaşılmadığını kontrol etme (Şekil 19a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img029.jpg",
+     "cap": "<b>Şekil 19a: Su İçme Takip Uygulaması için örnek bloklar. &quot;bardak&quot; değişkeni</b> her tıklamada 1 artar ve etikette gösterilir. 8 bardağa ulaşıldığında &quot;Günlük hedefe ulaştın!&quot; mesajı yazdırılır."
+    },
+    {
+     "t": "li",
+     "h": "Fikir seçilirken önce gerçek bir ihtiyaca, sonra bu ihtiyacı karşılayacak yapılara odaklanılması önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartları hızlıca kontrol edilerek her öğrencinin bir fikre sahip olduğundan emin olunur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı ihtiyaca uygun buton, etiket ve metin kutusu gibi arayüz bileşenlerini yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fikrini gerçekleştirecek kod bloklarını kurar. En az bir değişken veya bir koşul kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder. Beklenmedik bir sonuçta kodunu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasına ikinci bir buton ve ikinci bir işlev ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arayüzün renk ve yazı düzenini iyileştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fikriniz neydi ve bu fikri hangi Kodular yapılarını kullanarak gerçeğe dönüştürdünüz? Uygulamanız hangi günlük soruna katkı sağlıyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Python programlama dilinin genel yapısının tanıtılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Proje fikri belirlemekte veya birden fazla yapıyı bir araya getirmekte zorlanan öğrencilerin yanına gidilir. Mesaj uygulaması, sayaç veya kıyafet önerisi uygulaması gibi daha önce yapılan örnek projelerden birine küçük bir değişiklik yaparak kendi versiyonunun oluşturulması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Uygulamasını hızlı tamamlayan öğrencilere, birden fazla ekran kullanarak uygulamalarını çok sayfalı bir yapıya dönüştürme görevi verilir."
+ ]
+}

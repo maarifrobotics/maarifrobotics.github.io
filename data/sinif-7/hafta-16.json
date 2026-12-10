@@ -1,0 +1,176 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Kodular: Olay Blokları ve Basit Etkileşim",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Duygu ve düşüncelerini anlaşılır bir şekilde ifade eder."
+ },
+ "kazanim": [
+  "İngilizce adı event olan olay bloğu kavramını açıklar.",
+  "Butona tıklama olayını kullanarak bir etiketin metnini değiştiren kod bloğu kurar.",
+  "Kullanıcıya iletilecek mesajları anlaşılır ve net bir dille yazar.",
+  "Designer adlı Tasarım ekranı ile Blocks adlı Blok ekranı arasındaki ilişkiyi kavrar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet",
+  "Geçen hafta oluşturulan buton/etiket arayüz projesi"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img024.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta oluşturulan arayüz projesi açılır ve bugüne kadar sadece görünen ama işlevi olmayan bir arayüz oluşturulduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Olay&quot; kavramı açıklanır: Olay, kullanıcının bir butona tıklaması gibi uygulamada bir sonucu tetikleyen harekettir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Blok ekranına geçilerek Button1&#x27;e tıklandığında çalışan &quot;when Button1.Click&quot; bloğu gösterilir ve bunun bir olay bloğu olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin duygu ve düşüncelerini anlaşılır bir şekilde ifade ettiği açıklanır. Bugün butona tıklandığında etikette görünecek mesajın, kullanıcının kolayca anlayabileceği net ve anlaşılır bir dille yazılması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Olay kavramı anlatılır: Uygulama, kullanıcının yaptığı her şeyi bir olay olarak algılar: düğmeye dokunma, yazı yazma, telefonu sallama. &quot;Button1&#x27;e tıklanınca&quot; bloğu böyle bir olayı dinler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Olay ile tepkinin ilişkisi açıklanır: Her olayın içine, o olay olduğunda yapılacak işler yerleştirilir. Kullanıcı hiçbir şey yapmazsa bu bloklar çalışmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir mesajlaşma uygulamasında gönder düğmesine basınca mesajın gitmesi, bir olaya verilen tepkidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Blok ekranında &quot;when Button1.Click&quot; bloğu sürüklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;set Label1.Text to&quot; bloğu bu bloğun içine yerleştirilerek bir metin değeri girilir (Şekil 16a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "set Label1.Text to &quot;Merhaba, hoş geldin!&quot;  # etikete yazı yazar"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img026.jpg",
+     "cap": "<b>Şekil 16a: Olay bloğu. </b>Button1&#x27;e tıklandığında Label1&#x27;in yazısı &quot;Merhaba, hoş geldin!&quot; olarak değişir."
+    },
+    {
+     "t": "li",
+     "h": "Companion uygulamasıyla telefonda butona tıklanarak etiketin metninin anında değiştiği canlı olarak gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesajın &quot;Tıklandı&quot; gibi belirsiz bir ifade yerine &quot;Merhaba, hoş geldin!&quot; gibi kullanıcıya net bilgi veren bir dille yazılmasının önemi vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta oluşturduğu projeyi Blok ekranında açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;when Button1.Click&quot; olay bloğunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu bloğun içine etiketin metnini değiştiren kodu yerleştirerek butona tıklandığında görünecek anlaşılır bir mesaj oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir buton ekleyip farklı bir mesaj tanımlayarak iki farklı etkileşim kurar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Butona tıklandığında görünmesini istediğiniz mesajı yazarken nelere dikkat ettiniz? Mesajınız kullanıcı için yeterince anlaşılır mıydı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta değişkenler kullanılarak bir sayaç uygulamasının geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Olay bloğunu bulmakta veya bloğun içine doğru kod yerleştirmekte zorlanan öğrencilerin yanına gidilir. Tek bir buton-mesaj eşleşmesi birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel etkileşimi hızlı tamamlayan öğrencilere, butona tıklandığında hem etiketin metninin değiştiği hem de arka plan renginin değiştiği çoklu bir etkileşim kodu yazma görevi verilir."
+ ]
+}

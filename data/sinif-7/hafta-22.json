@@ -1,0 +1,189 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Python: Değişkenler",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Zamanı etkili ve verimli kullanır."
+ },
+ "kazanim": [
+  "Değişken tanımlama, isimlendirme kuralları ve değer güncelleme mantığını kavrar.",
+  "Aritmetik işlemleri değişkenler üzerinde uygular."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir değişkenin bir kutuya benzediği, içine bir değer konulup daha sonra bu değerin değiştirilebileceği örneklenerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişken isimlerinin sayı ile başlayamayacağı, boşluk içeremeyeceği ve Türkçe karakter kullanılmamasının önerildiği gibi kurallar kısaca açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin zamanını etkili ve verimli kullandığı açıklanır. Bugün değişkenleri doğru isimlendirmenin, ileride kodu tekrar okurken zaman kaybetmemek için önemli olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Değişkenin ne olduğu anlatılır: Değişken, bilgisayarın belleğinde bir bilgiyi saklamak için kullanılan etiketli bir kutu gibidir. Kutunun içindeki değer program çalışırken değişebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkenlere neden anlamlı ad verildiği açıklanır: &quot;a&quot; yerine &quot;puan&quot; gibi bir ad, kodu okuyan herkesin değişkenin ne işe yaradığını anlamasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyunlardaki puan, can sayısı ve süre birer değişkendir. Oyun ilerledikçe bu değişkenlerin değeri sürekli değişir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir &quot;puan&quot; değişkeni oluşturulup aritmetik işlemlerle güncellenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "puan = 0                            # puan 0&#x27;dan başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "puan = puan + 10                    # puana 10 ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(puan)                         # puanı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Kısaltılmış atama operatörü tanıtılarak aynı işlemin daha kısa yazılabileceği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "puan += 10                          # kısa yoldan 10 ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(puan)                         # puanı yazdırır"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir &quot;bakiye&quot; değişkeni tanımlar, üzerinde çıkarma ve toplama yaparak her adımda değerini yazdırır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "bakiye = 100                        # başlangıç parası"
+    },
+    {
+     "t": "kodsatir",
+     "h": "bakiye = bakiye - 20                # 20 harcar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(bakiye)                       # kalanı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "bakiye += 50                        # 50 ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(bakiye)                       # kalanı yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img034.jpg",
+     "cap": "<b>Şekil 22a: Değişkeni güncelleme.</b> 1: Kod. 2: Bakiye önce 80, sonra 130 olur."
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynı işlemleri yalnızca kısaltılmış operatörlerle (-=, +=) yeniden yazar ve sonucun aynı olduğunu kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çarpma (*) ve bölme (/) işlemlerini de dener.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Değişken isimlerini seçerken nelere dikkat ettiniz? Kısaltılmış atama operatörlerini kullanmak kodunuzu nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta input() komutuyla kullanıcıdan veri alınacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> puan = puan + 10 gibi değişken güncellemelerinde zorlanan öğrencilerin yanına gidilir. İşlem tahtada adım adım gösterilir: Önce sağ taraf hesaplanır, sonra sonuç sol taraftaki değişkene atanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel işlemleri hızlı tamamlayan öğrencilere, birden fazla değişkeni bir arada kullanarak basit bir alışveriş toplamı hesaplayan bir kod yazma görevi verilir."
+ ]
+}

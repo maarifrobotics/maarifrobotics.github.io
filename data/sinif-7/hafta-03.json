@@ -1,0 +1,172 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Pinoo Studio: Tanıtım ve Akıllı Geri Dönüşüm Kutusu Simülasyonu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+ },
+ "kazanim": [
+  "Pinoo Studio arayüzünün sahne, kukla, blok kategorileri ve kod alanı gibi temel bölümlerini tanır.",
+  "&quot;Pinoo ML | Görsel ve Ses&quot; eklentisiyle geçen hafta eğittiği modeli projesine yükler.",
+  "Modelin tahminine göre karar veren koşullu bir kod kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+  "Geçen hafta kaydedilen model bağlantısı",
+  "Örnek atık nesneleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılarak derse başlanır. Geçen iki hafta bir yapay zekâ modelinin eğitildiği, bugünden itibaren ise bu modelin bir kodlama ortamında kullanılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta kaydedilen model bağlantısının bugün kodun içine yapıştırılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettikleri çözümlerle toplumsal sorunların çözümüne katkı sağladığı açıklanır. Bugün geliştirilecek simülasyonun, okullarda veya evlerde insanların geri dönüşüm alışkanlığı kazanmasına nasıl yardımcı olabileceğinin düşünülmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Simülasyonun ne olduğu anlatılır: Simülasyon, bir sistemin gerçeğini yapmadan önce bilgisayarda denenmesidir. Böylece hatalar malzeme harcanmadan bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin bir programa nasıl bağlandığı açıklanır: Eğitilen model Pinoo Studio&#x27;ya eklenir; program, modelin tanıdığı atığa göre doğru kutunun kapağını açar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Pilotlar uçmaya başlamadan önce uçuş simülatörlerinde saatlerce eğitim alır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada pinoocode.com açılır. &quot;Pinoo Shield&quot; kartı ve &quot;Dikey Bloklar&quot; seçilerek &quot;Editörü Başlat&quot; düğmesine basılır. Sahne, kukla, blok kategorileri ve kod alanı tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img004.jpg",
+     "cap": "<b>Şekil 3a: Pinoo Studio editörü.</b> 1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Eklenen eklentinin blokları. 6: Kodu başlatan yeşil bayrak. Kartla ilgili düğmeler 8. haftadan itibaren kullanılacaktır."
+    },
+    {
+     "t": "li",
+     "h": "Sol alttaki eklenti düğmesinden &quot;Pinoo ML | Görsel ve Ses&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur. &quot;model kullan&quot; bloğuna geçen hafta kaydedilen bağlantı yapıştırılır ve yeşil bayrağa basılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img005.jpg",
+     "cap": "<b>Şekil 3b: Model ile geri dönüşüm simülasyonu.</b> 1: Model bağlantısı yüklenir. 2: Kamera açılır. 3: Her turda görüntü analiz edilir. 4: Koşul: tahmin &quot;Plastik&quot; mi? 5: Öyleyse kukla &quot;Plastik kutusuna at!&quot; der. 6: Değilse &quot;Kâğıt kutusuna at!&quot; der."
+    },
+    {
+     "t": "li",
+     "h": "&quot;tahmin (…) mı?&quot; bloğunun yuvarlak bir sayı bloğu olduğu, &quot;eğer&quot; bloğuna doğrudan yerleşmediği için 0,5 ile karşılaştırıldığı açıklanır. Model yüklendikten sonra bloğun menüsünde öğrencinin kendi sınıf adlarının göründüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pinoo Studio&#x27;yu açar ve &quot;Pinoo ML | Görsel ve Ses&quot; eklentisini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 3b&#x27;deki kodu kurar. &quot;model kullan&quot; bloğuna kendi model bağlantısını yapıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Atık örneklerini kameraya göstererek kuklanın doğru kutuyu söyleyip söylemediğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cam için üçüncü sınıfa ikinci bir &quot;eğer&quot; bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir &quot;skor&quot; değişkeni oluşturur ve doğru ayrıştırılan her atıkta skoru 1 artırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kuklanın verdiği geri bildirim kullanıcının atığı doğru kutuya atmasına nasıl yardımcı oluyor? Böyle bir sistem okulunuzda kullanılsa geri dönüşüm alışkanlıklarını nasıl etkilerdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Pinoo Studio&#x27;nun konuşma tanıma özelliklerinin keşfedileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Eklentiyi eklemekte veya model bağlantısını yapıştırmakta zorlanan öğrencilerin yanına gidilir. Önce eklenti ekleme, sonra modeli yükleme, en son kamerayı açma adımları ayrı ayrı uygulanarak süreç basamaklandırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, yanlış ayrıştırma yapıldığında skorun azaldığı ve kullanıcıyı düzeltici bir şekilde uyaran gelişmiş bir geri bildirim sistemi ekleme görevi verilir."
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Günlük Hayat Problemi: Geri Dönüşüm Ayrıştırma Modeli",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çevreyi korur."
+ },
+ "kazanim": [
+  "Geri dönüşüm kavramını ve plastik, kâğıt, cam gibi atık türlerini ayırt eder.",
+  "Pinoo ML&#x27;de birden fazla sınıf içeren bir görsel sınıflandırma modeli oluşturur.",
+  "Eğittiği modeli sunucuya yükleyerek model bağlantısını kaydeder.",
+  "Yapay zekâyı toplumsal fayda odaklı bir probleme uygulayarak bir prototip fikri geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Makina Öğrenmesi Ortamı (Pinoo ML)",
+  "Plastik şişe, kâğıt ve cam bardak gibi örnek atık nesneleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geri dönüşüm kutularının görselleri gösterilerek derse başlanır. Geri dönüşümün çevreye olan katkısı kısaca açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birçok geri dönüşüm tesisinde atıkların doğru ayrıştırılmasının hâlâ büyük bir sorun olduğu, bu sorunun yapay zekâ ile çözülebileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çevreyi koruma sorumluluğunu taşıdığı açıklanır. Bugün eğitilecek modelin doğru çalışması durumunda gerçek hayatta atıkların doğru ayrıştırılmasına, dolayısıyla çevrenin korunmasına katkı sağlayabileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir modeli eğitmek için örneklerin nasıl seçildiği anlatılır: Model, her sınıf için gösterilen örneklerden öğrenir. Plastik, kâğıt ve metal için farklı açılardan ve farklı ışıklarda çekilmiş çok sayıda örnek gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin neden yanılabileceği açıklanır: Model yalnızca gördüğü örneklere benzeyen şeyleri tanır. Hep aynı şişeyle eğitilen model başka bir şişeyi tanımayabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Büyük geri dönüşüm tesislerinde kameralı yapay zekâ sistemleri, bant üzerinden geçen atıkları türlerine göre ayırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo ML&#x27;de yeni bir görüntü sınıflandırma projesi açılır. Sınıfların adı &quot;Plastik&quot; ve &quot;Kâğıt&quot; yapılır, &quot;Yeni Sınıf Ekle&quot; düğmesiyle üçüncü sınıf olarak &quot;Cam&quot; eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her sınıf için örnek bir nesne kameraya gösterilerek örnek fotoğraflar toplanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Model eğitilir ve farklı atık türleri kameraya gösterilerek modelin doğru sınıfı tahmin edip etmediği test edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Modeli Sunucuya Yükle&quot; düğmesine basılır. &quot;Model Linki&quot; kutusunda çıkan bağlantının gelecek hafta kodda kullanılacağı açıklanır (Şekil 2a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img003.jpg",
+     "cap": "<b>Şekil 2a: Geri dönüşüm ayrıştırma modelinin adımları (temsili çizim). </b>1: Plastik ve Kâğıt sınıfları adlandırılır, &quot;Yeni Sınıf Ekle&quot; ile Cam sınıfı eklenir. 2: Her sınıf için nesne kameraya farklı açılardan gösterilerek örnek fotoğraflar toplanır. 3: Model eğitilir ve kameraya gösterilen atığın hangi sınıfa ait olduğu oranlarla test edilir. 4: &quot;Modeli Sunucuya Yükle&quot; düğmesine basılır, &quot;Model Linki&quot; kutusunda çıkan bağlantı kaydedilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pinoo ML&#x27;de kendi &quot;geri dönüşüm ayrıştırma&quot; projesini oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az iki atık sınıfı (örneğin plastik ve kâğıt) tanımlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her sınıf için kamerayla farklı açılardan örnek fotoğraflar toplar ve modeli eğitir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelini gerçek atık örnekleriyle test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Modeli Sunucuya Yükle&quot; düğmesine basar ve çıkan model bağlantısını bir metin dosyasına veya defterine kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cam veya organik atık için üçüncü bir sınıf ekleyip modeli yeniden eğitir ve bağlantıyı yeniler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelin karıştırdığı atıkları not alır ve nedenini tartışır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Modeliniz atıkları doğru ayrıştırabildi mi? Böyle bir sistem gerçek hayatta hangi çevresel sorunları çözmeye yardımcı olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Pinoo Studio platformuna giriş yapılarak geri dönüşüm modelinin bir simülasyona dönüştürüleceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sınıfları yönetmekte veya örnek toplamakta zorlanan öğrencilerin yanına gidilir. Yalnızca plastik ve kâğıt sınıflarıyla çalışmaları, örnek fotoğrafları sade bir arka plan önünde çekmeleri önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Modelini hızlı tamamlayan öğrencilere, dördüncü bir sınıf (örneğin &quot;organik atık&quot; veya &quot;pil&quot;) ekleyerek modelin ayrım kapasitesini genişletme görevi verilir."
+ ]
+}

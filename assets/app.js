@@ -15,12 +15,12 @@ const METIN = {
     d_zip: "Tümünü İndir", d_zip_ac: "Ders planı + yıllık plan + tüm çalışma kâğıtları",
     indir: "İndir", sayfa: "sayfa",
     haftalik: "Haftalık Ders Planları", ara: "Konu veya kazanım ara…", hepsi: "Tümü",
-    erdem: "Erdemli İnsan", kazanimlar: "Kazanımlar", materyaller: "Materyaller",
+    erdem: "Erdemli İnsan Nitelikleri", kazanimlar: "Kazanımlar", materyaller: "Materyaller",
     hafta_pdf: "Haftanın Ders Planı", ck_kisa: "ÇK", calisma_kagidi: "Çalışma Kâğıdı",
     ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
     dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
     bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
-    ders: "Robotik Kodlama Dersi", kod_not: "Blokların üzerine gelin veya dokunun: ne işe yaradığını görün.", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
+    ders: "Robotik Kodlama Dersi", baglanti: "Modül Bağlantıları", kod_not: "Blokların üzerine gelin veya dokunun: ne işe yaradığını görün.", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
     incele: "Haftayı İncele", uygulanis: "Etkinliğin Uygulanışı", farklilastirma: "Farklılaştırma",
     onceki: "Önceki hafta", sonraki: "Sonraki hafta", bolumler: "Bu sayfada", kullanilan: "Kullanılan Platform",
     ck_ac: "Bu haftanın çalışma kâğıdı. Yazdırıp öğrencilere dağıtabilirsiniz.", toplam: "Toplam",
@@ -41,12 +41,12 @@ const METIN = {
     d_zip: "Download All", d_zip_ac: "Lesson plan + yearly plan + all worksheets",
     indir: "Download", sayfa: "pages",
     haftalik: "Weekly Lesson Plans", ara: "Search topics or outcomes…", hepsi: "All",
-    erdem: "Virtue", kazanimlar: "Learning Outcomes", materyaller: "Materials",
+    erdem: "Virtuous Person Qualities", kazanimlar: "Learning Outcomes", materyaller: "Materials",
     hafta_pdf: "Weekly Lesson Plan", ck_kisa: "WS", calisma_kagidi: "Worksheet",
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
     dk: "min", dil_uyari: "Note: The downloadable PDF files are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
-    ders: "Robotics & Coding", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
+    ders: "Robotics & Coding", baglanti: "Module Connections", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
     incele: "View Week", uygulanis: "Lesson Flow", farklilastirma: "Differentiation",
     onceki: "Previous week", sonraki: "Next week", bolumler: "On this page", kullanilan: "Platform Used",
     ck_ac: "This week's worksheet. Print it and hand it out to students.", toplam: "Total",
@@ -285,9 +285,23 @@ async function haftaSayfasi() {
   const detayli = d.haftalar.filter((x) => x.detay).map((x) => x.no);
   document.title = `${n}. Sınıf · Hafta ${h} | Maarif Robotics`;
 
+  const kodSatir = (h) => {
+    const bosluk = h.match(/^\s*/)[0];
+    let s = bosluk + c(h.trim());
+    const m = s.match(/(^|\s)(#\s.*)$/);
+    if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
+    return s;
+  };
   const blok = (bl) => {
-    let o = "", ul = false;
+    let o = "", ul = false, kod = false;
     for (const b of bl) {
+      if (b.t === "kodsatir") {
+        if (ul) { o += "</ul>"; ul = false; }
+        if (!kod) { o += '<pre class="kodblok"><code>'; kod = true; }
+        o += kodSatir(b.h) + "\n";
+        continue;
+      }
+      if (kod) { o += "</code></pre>"; kod = false; }
       if (b.t === "li" && b.h.startsWith("<b>Erdemli İnsan Nitelikleri Bağlantısı")) {
         if (ul) { o += "</ul>"; ul = false; }
         o += `<div class="bag"><span>💡</span><div>${c(b.h)}</div></div>`;
@@ -301,7 +315,7 @@ async function haftaSayfasi() {
         else o += `<p>${c(b.h)}</p>`;
       }
     }
-    return o + (ul ? "</ul>" : "");
+    return o + (ul ? "</ul>" : "") + (kod ? "</code></pre>" : "");
   };
 
   ciz = () => {
@@ -322,12 +336,17 @@ async function haftaSayfasi() {
 
     const renkler = RENKLER;
     const toplam = det.akis.reduce((a, p) => a + (p.dk || 0), 0);
-    const menu = [["kazanim", t("kazanimlar") + " & " + t("materyaller")], ["uygulanis", t("uygulanis")],
+    const menu = [["kazanim", t("kazanimlar") + " & " + t("materyaller")], ...(det.baglanti ? [["baglanti", t("baglanti")]] : []), ["uygulanis", t("uygulanis")],
       ...det.akis.map((p, i) => [`asama-${i + 1}`, `<i style="background:${renkler[i % 5]}">${i + 1}</i>${esc(c(p.baslik))}`]),
       ["fark", t("farklilastirma")], ...(w.ck.length ? [["ck", t("ck_baslik")]] : [])];
 
     const araclar = det.araclar.map((a) => `<div class="arac">${a.logo ? `<img src="${kok + a.logo}" alt="">` : ""}<div><div class="ak">${t("kullanilan")}</div><div class="an">${c(a.ad)}</div>${a.aciklama.map((x) => `<div class="aa">${c(x)}</div>`).join("")}</div></div>`).join("");
 
+    const baglanti = det.baglanti ? `<section id="baglanti" class="dkart bagkart"><h3>🔌 ${t("baglanti")}</h3>${det.baglanti.bloklar.map((b) => {
+      if (b.t === "tablo") return `<table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      if (b.t === "img") return `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+      return `<p>${c(b.h)}</p>`;
+    }).join("")}</section>` : "";
     const fark = det.farklilastirma.map(c).map((f, i) => {
       const mm = f.match(/^<b>(.*?):?\s*<\/b>\s*([\s\S]*)$/);
       const bas = mm ? mm[1].replace(/:$/, "") : t("farklilastirma"), govde = mm ? mm[2] : f;
@@ -352,6 +371,7 @@ async function haftaSayfasi() {
           <div class="dkart mt"><h3>🧰 ${t("materyaller")}</h3><ul>${det.materyal.map((k) => `<li>${c(k)}</li>`).join("")}</ul></div>
         </section>
         ${araclar}
+        ${baglanti}
         <section id="uygulanis">
           <h2 class="dbas">${t("uygulanis")}</h2>
           <div class="zaman">${det.akis.map((p, i) => `<a href="#asama-${i + 1}" style="flex:${p.dk || 1};background:${renkler[i % 5]}" title="${esc(c(p.baslik))}"><b>${p.dk} ${t("dk")}</b><span>${esc(c(p.baslik))}</span></a>`).join("")}</div>

@@ -1,0 +1,191 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Kodular: Koşullu İfadeler ile Karar Verme Uygulaması",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Karar alırken seçenekleri değerlendirir."
+ },
+ "kazanim": [
+  "İngilizce adı if-else olan eğer-değilse bloklarının mantığını açıklar.",
+  "Kullanıcı girdisine göre farklı sonuçlar üreten koşullu bir kod yapısı kurar.",
+  "Bir karar verme uygulamasında olası tüm seçenekleri değerlendirerek kodunu tasarlar.",
+  "Büyük, küçük ve eşit gibi karşılaştırma operatörlerini kullanarak sayısal koşullar oluşturur."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img024.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada günlük hayattan bir karar örneği verilir: &quot;Hava sıcaklığı 30 derecenin üzerindeyse şort giy, değilse pantolon giy.&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu tür kararların bir uygulamada &quot;eğer-değilse&quot; bloklarıyla nasıl kodlandığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin kullanıcının girdiği bir sayıya (örneğin sıcaklık) göre farklı bir mesaj üreten bir uygulama geliştirmek olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin karar alırken seçenekleri değerlendirdiği açıklanır. Bugün bir kod yazmadan önce olası tüm durumların (örneğin sıcak hava ve serin hava) düşünülüp her biri için bir seçenek belirlenmesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Uygulamaların nasıl karar verdiği anlatılır: if-else bloğu bir koşulu kontrol eder ve koşulun doğru ya da yanlış olmasına göre farklı bloklar çalıştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcı girdisini kontrol etmenin önemi açıklanır: Kullanıcı kutuyu boş bırakabilir veya sayı yerine harf yazabilir. İyi bir uygulama bu durumda hata vermek yerine kullanıcıyı uyarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hava durumu uygulamaları sıcaklığa göre &quot;Şemsiyeni al&quot; veya &quot;Güneş kremi sür&quot; gibi öneriler verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Blok ekranında &quot;eğer-değilse&quot; bloğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcının girdiği sıcaklığa göre kıyafet öneren örnek kod, &quot;sicaklik&quot; adında bir değişkenle kurulur (Şekil 18a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "set sicaklik to TextBox1.Text       # kutudaki sıcaklığı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if (sicaklik &gt;= 25) then            # 25 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "set Label1.Text to &quot;Tişört giyebilirsin.&quot;  # öneriyi yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else                                # değilse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "set Label1.Text to &quot;Yanına hırka al.&quot;  # öneriyi yazar"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img028.jpg",
+     "cap": "<b>Şekil 18a: Eğer-değilse ile kıyafet önerisi. &quot;sicaklik&quot; değişkeni</b> metin kutusundaki değeri alır. Değer 25 veya üzerindeyse &quot;Tişört giyebilirsin.&quot;, değilse &quot;Yanına hırka al.&quot; yazdırılır."
+    },
+    {
+     "t": "li",
+     "h": "Companion uygulamasında farklı sıcaklıklar girilerek her iki durum da test edilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımcı ekranına bir metin kutusu, bir buton ve bir sonuç etiketi ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Blok ekranında bir değişken oluşturur ve kullanıcının girdiği sıcaklığı bu değişkene aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Eğer-değilse&quot; bloğunu kullanarak girilen değere göre iki farklı öneri üreten kodu tamamlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder. 24, 25 ve 26 değerlerini dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Eğer-değilse eğer-değilse&quot; yapısıyla üçüncü bir durum (örneğin 10 derecenin altı için &quot;Mont giy.&quot;) ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodunuzu yazmadan önce hangi olası durumları, yani seçenekleri düşündünüz? Her bir seçenek için nasıl bir sonuç belirlediniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm Kodular yapılarının birleştirilerek özgün bir mobil uygulama projesinin geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Karşılaştırma operatörünü (&gt;=, &lt;) doğru kullanmakta zorlanan öğrencilerin yanına gidilir. Tek bir basit koşul (örneğin sadece &quot;eşittir&quot;) birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel uygulamayı hızlı tamamlayan öğrencilere, soğuk, serin, ılık ve sıcak olmak üzere dört farklı sıcaklık aralığı için ayrı öneriler üreten gelişmiş bir koşullu yapı kurma görevi verilir."
+ ]
+}

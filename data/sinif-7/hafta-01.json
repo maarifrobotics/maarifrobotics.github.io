@@ -1,0 +1,160 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Tanışma ve Pinoo ML ile Yapay Zekâya Giriş",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Elde ettiği bilgileri sorgular."
+ },
+ "kazanim": [
+  "Robotik kodlama dersinin dönem boyunca işlenecek içeriğini kavrar.",
+  "Pinoo ML adıyla da bilinen Pinoo Makina Öğrenmesi Ortamı&#x27;nda kamera kullanarak görsel sınıflandırma modeli oluşturur.",
+  "Modelin tahminlerini test ederek doğruluğunu sorgular."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Makina Öğrenmesi Ortamı (Pinoo ML): Pinoo Studio → Pinoo Shield → Dikey Bloklar yoluyla açılır"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dersin adı ve yıllık içerik tablosu açılarak derse başlanır. Dönem boyunca kullanılacak Pinoo Studio, Byte Kit, Kodular, Python ve SolidWorks for Kids kısaca tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Laboratuvar ve grup çalışması kuralları kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin elde ettiği bilgiyi olduğu gibi kabul etmediği, sürekli sorguladığı açıklanır. Bugün eğitilecek yapay zekâ modelinin verdiği her tahminin sorgulanarak modelin doğru mu yanlış mı öğrendiğinin birlikte test edileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekânın ne olduğu anlatılır: Yapay zekâ, bilgisayarların örneklerden öğrenerek tanıma ve tahmin yapabilmesidir. İnsan her kuralı tek tek yazmaz; bilgisayar kuralları örneklerden kendisi çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Makine öğrenmesinin adımları açıklanır: Örnekler toplanır, model bu örneklerle eğitilir, sonra hiç görmediği yeni örneklerle test edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon kameraları yüzleri tanıyıp odaklanır, harita uygulamaları trafiği tahmin eder. Bunların hepsi yapay zekâ örnekleridir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio&#x27;da &quot;Pinoo ML | Görsel ve Ses&quot; eklentisi eklenir ve &quot;Pinoo ML&#x27;yi Aç&quot; düğmesine basılır. Açılan sayfada &quot;Görüntü Sınıflandırıcı&quot; seçilip &quot;Modeli Eğitmeye Başla&quot; düğmesine basılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 1a: Pinoo ML görüntü sınıflandırıcı.</b> 1: Tıklanarak değiştirilen sınıf adı. 2: Kamera ile örnek toplama. 3: Dosyadan resim yükleme. 4: Yeni sınıf ekleme. 5: Modeli eğitme. 6: Modeli sunucuya yükleyip bağlantısını alma. 7: Eğitilen modeli kamerayla deneme alanı. Görüntüdeki kırmızı kareler deneme amaçlı örneklerdir."
+    },
+    {
+     "t": "li",
+     "h": "Kameraya bir nesne (örneğin bir kalem) tutularak &quot;Sınıf 1&quot; için örnek fotoğraflar kaydedilir. Farklı bir nesne gösterilerek &quot;Sınıf 2&quot; için örnek fotoğraflar kaydedilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Modeli Eğit!&quot; düğmesine basılarak eğitim başlatılır. &quot;Test Et &amp; İzle&quot; bölümünde modelin tahminleri gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pinoo ML&#x27;de kendi görüntü sınıflandırma projesini açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki sınıfın adını değiştirir (örneğin iki farklı nesne veya iki farklı el hareketi).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her sınıf için kamerayla örnek fotoğraflar toplar ve modeli eğitir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Test Et &amp; İzle&quot; bölümünde modelini dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modeli farklı açılardan ve farklı ışık koşullarında test ederek yanlış tahmin yaptığı durumları not alır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hatalı tahmin edilen sınıfa yeni örnekler ekleyip modeli yeniden eğitir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Modeliniz hangi durumlarda yanlış tahmin yaptı? Modelin doğruluğunu artırmak için ne yapılabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta eğitilen bir modelin geri dönüşüm ayrıştırmaya uygulanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kamera ile veri toplarken veya sınıf oluştururken zorlanan öğrencilerin yanına gidilir. Basit ve net iki nesne (örneğin kalem ve silgi) önerilerek süreç somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Modelini hızlı tamamlayan öğrencilere üçüncü bir sınıf ekleyerek modelin ayrım yapma başarısını test etme görevi verilir."
+ ]
+}

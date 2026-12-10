@@ -1,0 +1,151 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "Python: Özgün Konsol Uygulaması Projesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Değişken, veri tipi ve koşul gibi öğrendiği Python yapılarını bir arada kullanır.",
+  "Kendi belirlediği bir probleme yönelik özgün bir konsol uygulaması tasarlar.",
+  "Yazdığı kodu test ederek hatalarını ayıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı",
+  "Çalışma Kâğıdı 4: Python Proje Fikir Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son beş haftada öğrenilen değişken, veri tipi, input ve koşul yapıları kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu yapılardan istenilenler seçilerek basit oyun, hesaplayıcı veya not defteri gibi özgün bir konsol uygulaması yazılacağı duyurulur. Çalışma Kâğıdı 4&#x27;teki Python Proje Fikir Kartı dağıtılarak geliştirilmek istenen programın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedefler belirlediği açıklanır. Bugün her öğrencinin çok büyük ve karmaşık bir fikir yerine, 40 dakikada gerçekten tamamlanabilecek net ve ulaşılabilir bir hedef belirlemesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Konsol uygulamasının ne olduğu anlatılır: Konsol uygulaması, düğme ve resim yerine yalnızca yazıyla çalışan bir programdır. Kullanıcı soruları klavyeyle cevaplar, program da yazıyla sonuç verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenilenlerin birleştirilmesi açıklanır: Değişken, input ve if-else bir arada kullanılarak test, hesap makinesi veya küçük bir oyun gibi programlar yapılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bilgisayarların ilk yıllarında bütün programlar konsolda çalışırdı. Bugün de yazılımcılar ve sunucu yöneticileri birçok işi konsoldan yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Kullanıcının cevaplarına göre basit bir kişilik testi sonucu veren bir &quot;Mini Kişilik Testi&quot; uygulaması.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi yapılarla gerçekleştirilebileceği sınıfla birlikte planlanır: input ile soru sorma, if-else ile cevaba göre sonuç üretme.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı programı (örneğin mini kişilik testi, basit hesaplayıcı veya kişisel bilgi formu) kodlamaya başlar. Programında en az bir input() ve bir if-else yapısı kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu çalıştırıp test eder. Hata mesajlarını okuyarak düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını proje.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programına ikinci bir soru ve ikinci bir koşul ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "print(&quot;-&quot; * 30) gibi çizgilerle çıktıyı daha okunaklı hâle getirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün kendinize belirlediğiniz hedefe ulaşabildiniz mi? Hedefinizi belirlerken nelere dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta SolidWorks for Kids programının arayüzü ve temel şekillerin tanıtılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Çok büyük bir hedef belirleyip başlangıçta zorlanan öğrencilerin yanına gidilir. Hedef daha küçük, tek bir özelliğe (örneğin sadece tek soruluk bir kişilik testi) indirgenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hedefini hızlı tamamlayan öğrencilere, programlarına ek sorular veya ek koşullar ekleyerek uygulamayı zenginleştirme görevi verilir."
+ ]
+}

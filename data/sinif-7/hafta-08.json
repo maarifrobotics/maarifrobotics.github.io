@@ -1,0 +1,215 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "Byte Kit: Tanıtım ve Akıllı Uyarı Sistemi Kurgusu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+ },
+ "kazanim": [
+  "Byte Kit kartının temel yapısını ve bağlantı kapılarını tanır.",
+  "LED ve buzzer modüllerinin çalışma prensibini açıklar.",
+  "Günlük hayattaki basit bir uyarı ihtiyacını problem olarak tanımlar.",
+  "Belirlediği ihtiyaca uygun bir uyarı sistemi fikri geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, LED ve Buzzer modülleri, bağlantı kabloları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Buzzer modülü",
+      "Kapı 2"
+     ],
+     [
+      "3",
+      "USB kablosu",
+      "Kart ile bilgisayar arasına"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img011.jpg",
+    "cap": "<b>Şekil 8a: LED ve buzzer bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Byte Kit kartı ve üzerindeki port adı da verilen bağlantı kapıları öğrencilere tanıtılır (Şekil 8b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img012.jpg",
+     "cap": "<b>Şekil 8b: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+    },
+    {
+     "t": "li",
+     "h": "Kartın bilgisayardan gönderilen kodları fiziksel dünyada LED yakma veya buzzer çaldırma gibi hareketlere dönüştürdüğü açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfa şu soru sorulur: &quot;Evde veya okulda nasıl basit bir uyarı sistemine ihtiyacımız olabilir?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. Bugünden itibaren beş hafta boyunca geliştirilecek projelerin, çevrede gerçekten fark edilen bir ihtiyaca cevap vermesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı bir sistemin üç parçası anlatılır: Sensör ortamı algılar, kontrol kartı karar verir, çıkış elemanı (LED, buzzer, motor) harekete geçer. Bütün akıllı cihazlar bu üç parçadan oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörün ne olduğu açıklanır: Sensör, ışık, ses, sıcaklık veya hareket gibi bir şeyi algılayıp kontrol kartının anlayacağı bir sinyale çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yanından geçince açılan market kapıları, karanlıkta yanan sokak lambaları ve duman algılayınca öten alarmlar bu üç parçalı sistemlerle çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio&#x27;da &quot;Karta Bağlan&quot; düğmesiyle kart bağlanır ve &quot;Canlı Mod&quot; seçeneğinin işaretli olduğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Led ve Buzzer&quot; kategorisi açılarak &quot;LED Kapı (1) Değeri (1) Ayarla&quot; ve &quot;Buzzer Kapı (2) Değeri (1) Ayarla&quot; blokları gösterilir. Değerin 1 olmasının açık, 0 olmasının kapalı anlamına geldiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;i birer saniye arayla yakıp söndüren kod kurulur ve yeşil bayrağa basılır:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img013.jpg",
+     "cap": "<b>Şekil 8c: LED yakıp söndürme.</b> 1: LED yanar. 2: Bir saniye beklenir. 3: LED söner. 4: Bir saniye beklenir. Bloklar &quot;sürekli tekrarla&quot; içinde olduğu için işlem durmadan yinelenir."
+    },
+    {
+     "t": "li",
+     "h": "Buzzer bloğu eklenerek LED yanarken buzzer&#x27;ın da öttüğü gösterilir. İki modülün birlikte nasıl daha dikkat çekici bir uyarı oluşturduğu açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte kartı bilgisayara bağlar. LED ve buzzer modüllerini tablodaki kapılara takar (Şekil 8a).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 8c&#x27;deki kodu kurar ve yeşil bayrağa basarak LED&#x27;in yanıp söndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bekleme sürelerini değiştirerek LED&#x27;in yanıp sönme hızını ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED yanarken buzzer&#x27;ın da ötmesini, LED sönünce susmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Defterine, bu uyarı sisteminin evde veya okulda hangi ihtiyaç için kullanılabileceğini yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Çevrenizde hangi ihtiyacı fark ettiniz ve bunun için nasıl bir uyarı sistemi düşündünüz? LED ve buzzer&#x27;ı birlikte kullanmak uyarı sisteminin etkisini nasıl artırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta hareket sensörüyle bir güvenlik alarmı sisteminin kurulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kart bağlantısı veya temel kodu kurmakta zorlanan öğrencilerin yanına gidilir. Sadece LED yakma-söndürme kodu birlikte adım adım kurulur, buzzer eklemesi daha sonra yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, LED&#x27;i farklı hızlarda yanıp söndürüp buzzer&#x27;ı farklı aralıklarla öttürerek (örneğin kısa-kısa-uzun) daha karmaşık bir uyarı deseni tasarlama görevi verilir."
+ ]
+}

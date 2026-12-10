@@ -1,0 +1,184 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Python'a Giriş: Kurulum ve İlk Kod",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrenme motivasyonuna sahiptir."
+ },
+ "kazanim": [
+  "Python programlama dilinin genel yapısını ve kullanım alanlarını açıklar.",
+  "print() komutunu kullanarak ekrana çıktı verir.",
+  "Değişken tanımlama ve değer atama mantığını kavrar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bugüne kadar Pinoo Studio ve Kodular gibi blok tabanlı platformlarla çalışıldığı hatırlatılır. Bugünden itibaren gerçek bir metin tabanlı programlama diline, Python&#x27;a geçileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Python&#x27;un dünyada yapay zekâ, web geliştirme ve veri analizinde en çok kullanılan dillerden biri olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin öğrenme motivasyonuna sahip olduğu açıklanır. Blok tabanlı kodlamadan metin tabanlı kodlamaya geçişin başlangıçta farklı hissettirebileceği, ancak bu yeni beceriyi öğrenmeye istekli ve motivasyonlu yaklaşılması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Programlama dilinin ne olduğu anlatılır: Bilgisayar yalnızca kendisine verilen komutları yapar. Python, bu komutları İngilizceye benzeyen kısa sözcüklerle yazmamızı sağlayan bir programlama dilidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Blok kodlamadan yazılı koda geçiş açıklanır: Bloklarla yapılan her şey yazarak da yapılabilir. Yazılı kodda bir harf veya tırnak işareti eksik olursa program çalışmaz; bu yüzden dikkatli yazmak gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: YouTube, Instagram ve birçok oyunun arkasındaki sistemlerin bir bölümü Python ile yazılmıştır. NASA da bilimsel hesaplarında Python kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;nin thonny.org adresinden ücretsiz indirilip kurulduğu kısaca gösterilir. Okul bilgisayarlarında program ders öncesinde kurulmuş olmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Thonny açılır. Kodun üstteki düzenleyiciye yazıldığı, yeşil &quot;Çalıştır&quot; düğmesine (F5) basılınca sonucun alttaki Konsol bölümünde göründüğü gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba, Dünya!&quot;)            # ekrana yazı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Bir değişken tanımlanarak değişkenin bir değeri nasıl sakladığı açıklanır ve ekrana yazdırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "isim = &quot;Elif&quot;                       # isim değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba,&quot;, isim)             # selam ve ismi yazdırır"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "print() komutuyla kendi ismini içeren bir karşılama mesajı yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir &quot;isim&quot; ve bir &quot;yas&quot; değişkeni tanımlayarak bu değişkenleri print() komutunda kullanır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "isim = &quot;Deniz&quot;                      # isim değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = 12                            # yaş değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(isim, yas, &quot;yaşındadır.&quot;)     # cümleyi yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img032.jpg",
+     "cap": "<b>Şekil 20a: Thonny penceresi.</b> 1: Çalıştır düğmesi (F5). 2: Kaydet düğmesi. 3: Kodun yazıldığı düzenleyici. 4: Sonucun göründüğü Konsol."
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını ilk_kod.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodda bilerek tırnak işaretini veya parantezi silerek küçük bir yazım hatası yapar, hata mesajını okur ve hatayı düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sevdiği üç şeyi üç ayrı print() satırıyla yazdırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Blok tabanlı kodlamadan metin tabanlı kodlamaya geçerken neler hissettiniz? print() komutuyla değişken kullanmak size ne kolaylık sağladı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sayı, metin ve mantıksal veri tiplerinin ayırt edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tırnak ve parantez gibi sözdizimi hatalarında zorlanan öğrencilerin yanına gidilir. Tek bir print() komutu birlikte harf harf yazdırılarak sözdizimi somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel kodları hızlı tamamlayan öğrencilere, birden fazla değişken kullanarak kısa bir &quot;kendini tanıtma&quot; metni oluşturan ve bunu tek bir print() komutunda birleştiren bir kod yazma görevi verilir. Metinleri bu şekilde birleştirmeye concatenation denir."
+ ]
+}

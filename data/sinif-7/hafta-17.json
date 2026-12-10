@@ -1,0 +1,188 @@
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Kodular: Değişkenler ve Sayaç Uygulaması",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "Değişken oluşturma ve kullanma mantığını kavrar.",
+  "Butona her tıklandığında bir değişkenin değerini artıran bir kod yapısı kurar.",
+  "Değişkenin değerini etikette gösteren bir sayaç uygulaması geliştirir.",
+  "Bir problemi küçük adımlara bölerek çözer."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img024.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir sayaç örneği (örneğin içilen su bardağını veya atılan basketi sayan bir uygulama) gösterilerek bugünkü hedefin buna benzer bir sayaç geliştirmek olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Saymak için önce sayının bir yerde saklanması, sonra her tıklamada bir artırılması, en son ekranda gösterilmesi gerektiği açıklanarak problem adımlara bölünür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir problemi çözerken adımları bildiği açıklanır. Bugün sayaç kodu yazılmadan önce &quot;önce ne saklanacak, sonra ne değişecek, en son ne gösterilecek&quot; sorularının sırayla cevaplanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Uygulamada değişkenin neden gerektiği anlatılır: Uygulama, düğmeye kaç kez basıldığı gibi bilgileri aklında tutmak için değişken kullanır. Global değişken, uygulamanın her yerinden kullanılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayaç mantığı açıklanır: Sayaç, her olayda kendi değerine 1 ekleyen bir değişkendir. &quot;sayac = sayac + 1&quot; işlemi bütün sayaçların temelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Adım sayar uygulamaları, her adımda bir sayacı artırır. Sosyal medyadaki beğeni sayıları da benzer şekilde çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Tasarımcı ekranına bir buton ve bir etiket eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Blok ekranında &quot;sayac&quot; adında bir değişken &quot;initialize global&quot; bloğuyla oluşturulur ve başlangıç değeri 0 yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butona tıklandığında değişkeni bir artıran ve etikette gösteren kod kurulur (Şekil 17a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "initialize global sayac to 0        # sayaç değişkeni, başta 0"
+    },
+    {
+     "t": "kodsatir",
+     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "set sayac to (sayac + 1)            # sayacı 1 artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "set Label1.Text to sayac            # sayacı etikette gösterir"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img027.jpg",
+     "cap": "<b>Şekil 17a: Sayaç blokları. &quot;sayac&quot; değişkeni</b> 0 değeriyle oluşturulur. Her tıklamada 1 artırılır ve Label1&#x27;de gösterilir."
+    },
+    {
+     "t": "li",
+     "h": "Companion uygulamasında butona art arda tıklanarak sayının her seferinde bir arttığı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımcı ekranına bir buton ve bir sonuç etiketi ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Blok ekranında bir sayaç değişkeni oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Butona tıklandığında değişkeni bir artıran ve etikette gösteren kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayacı sıfırlayan ikinci bir buton ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayacı bir azaltan üçüncü bir buton ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sayaç kodunu yazmadan önce problemi hangi adımlara böldünüz? Değişken kullanmasaydınız sayıyı nerede saklardınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta koşullu ifadelerle kullanıcı girdisine göre farklı sonuçlar üreten bir uygulamanın geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Değişken oluşturmakta veya değerini artırmakta zorlanan öğrencilerin yanına gidilir. Önce değişkenin değerini etikette gösteren kod birlikte kurulur, artırma adımı daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sayacı hızlı tamamlayan öğrencilere, iki ayrı sayaç (örneğin iki takımın skoru) tutan bir skor tabelası uygulaması geliştirme görevi verilir."
+ ]
+}

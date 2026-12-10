@@ -325,3 +325,22 @@ footer b { color: #fff; }
 .kb-ipucu b { display: block; font-size: 15px; font-weight: 900; margin-bottom: 2px; color: #FFD27A; }
 .kb-ipucu:after { content: ""; position: absolute; left: var(--ok, 50%); bottom: -7px; margin-left: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: var(--lacivert); }
 .kb-ipucu.alta:after { bottom: auto; top: -7px; border-top: 0; border-bottom: 7px solid var(--lacivert); }
+
+/* ---------- MODÜL BAĞLANTILARI ---------- */
+.bagkart { margin-top: 18px; scroll-margin-top: 100px; }
+.bagkart p { margin: 6px 0 10px; }
+.btablo { width: 100%; border-collapse: separate; border-spacing: 0; margin: 8px 0 12px; font-size: 15px; }
+.btablo th { background: var(--lacivert); color: #fff; text-align: left; padding: 9px 14px; font-weight: 800; }
+.btablo th:first-child { border-top-left-radius: 10px; } .btablo th:last-child { border-top-right-radius: 10px; }
+.btablo td { padding: 9px 14px; border-bottom: 1px solid var(--cizgi); }
+.btablo td:first-child { font-weight: 900; color: var(--turuncu); width: 48px; }
+.bagkart figure { margin: 12px 0 0; }
+.bagkart figure img { max-width: 100%; border-radius: 12px; border: 1px solid var(--cizgi); cursor: zoom-in; display: block; }
+.bagkart figcaption { font-size: 14px; color: var(--soluk); margin-top: 6px; }
+.bagkart figcaption b { color: var(--lacivert); }
+
+/* ---------- KOD ÖRNEKLERİ ---------- */
+.kodblok { background: #1d2b3a; color: #e8f1f5; border-radius: 12px; padding: 14px 18px; margin: 12px 0 16px; overflow-x: auto;
+  font: 500 14px/1.6 Consolas, "SFMono-Regular", Menlo, monospace; }
+.kodblok code { font: inherit; white-space: pre; }
+.kodblok .ym { color: #8fd3d8; }

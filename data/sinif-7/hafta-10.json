@@ -1,0 +1,211 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "Byte Kit: Akıllı Bitki Sulama Hatırlatıcısı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "Yaşadığı çevreye karşı duyarlı hareket eder."
+ },
+ "kazanim": [
+  "Toprak nem sensörünün çalışma prensibini açıklar.",
+  "Nem sensöründen gelen veriyi okuyan kod bloklarını kullanır.",
+  "Nem değerine göre bir bitkinin sulanma ihtiyacını bildiren koşullu bir sistem kurar.",
+  "Geliştirdiği sistemin bitki gibi bir canlıyı korumaya nasıl katkı sağladığını açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, toprak nemi algılayıcı, LED ve Buzzer modülleri. İleri seviye görevi için LCD ekran modülü",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+  "Gerçek veya örnek bir saksı bitkisi, bir bardak su"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Buzzer modülü",
+      "Kapı 2"
+     ],
+     [
+      "3",
+      "Toprak nemi algılayıcı",
+      "Kapı 7 (analog kapı)"
+     ],
+     [
+      "4",
+      "İleri seviye görevi için LCD ekran modülü",
+      "Kapı 10"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img016.jpg",
+    "cap": "<b>Şekil 10a: Bitki sulama hatırlatıcısı bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, toprak nemi algılayıcı kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. İleri seviye görevi için LCD ekran Kapı 10&#x27;a takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada toprak nem sensörü öğrencilere gösterilir ve bu sensörün topraktaki nem miktarını ölçtüğü açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta bir eşyayı korumaya yönelik bir sistem kurulduğu, bugün ise bitki gibi canlı bir varlığın bakımına duyarlı bir sistem kurulacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Unutulan bitkilerin susuz kalıp kuruyabildiği, bu sorunun teknolojiyle nasıl önlenebileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Merhametli bireylerin yaşadığı çevreye karşı duyarlı davrandığı açıklanır. Bugün kurulacak sistemin bir bitkinin ihtiyacını zamanında fark ederek ona karşı duyarlı davranılmasına yardımcı olacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Toprak nem sensörünün nasıl çalıştığı anlatılır: Sensörün iki ucu toprağa batırılır. Toprak ıslakken elektrik kolay geçer, kuruyken zor geçer. Sensör bu farka göre nem değeri verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hatırlatıcı sistemin faydası açıklanır: Bitkinin ne zaman sulanacağını tahmin etmek yerine sensör toprağın gerçekten kuruduğunu söyler. Böylece bitki ne susuz kalır ne de fazla sulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Akıllı tarım sistemleri tarladaki toprak nemine göre sulamayı kendisi başlatır ve su tasarrufu sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Sensörler&quot; kategorisinden &quot;Toprak Nemi Algılayıcı Kapı (7) Oku&quot; bloğu gösterilir. Kutucuğu işaretlenerek sensörün değeri sahnede izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensör kuru bir ortamdan nemli bir ortama taşınarak değerin nasıl değiştiği gösterilir. Kuru ve ıslak durumdaki değerler tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Nem değeri eşiğin altına düştüğünde LED&#x27;i yakıp buzzer&#x27;ı öttüren kod kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img017.jpg",
+     "cap": "<b>Şekil 10b: Bitki sulama hatırlatıcısı.</b> 1: Koşul: nem değeri 300&#x27;den küçük mü? 2: Öyleyse sulama gerektiği için LED ve buzzer açılır. 3: Değilse ikisi de kapanır. 300 örnek bir eşiktir. Sınıfta ölçülen değerlere göre değiştirilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte toprak nemi algılayıcıyı, LED&#x27;i ve buzzer&#x27;ı tablodaki kapılara takar (Şekil 10a).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 10b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sensörü kuru toprakta ve nemli toprakta deneyerek değerleri not eder. Eşik değerini bu iki değerin arasına ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buzzer&#x27;ın sürekli ötmek yerine birer saniye arayla ötmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Nem değerini &quot;de&quot; bloğuyla kuklaya söyleterek ekranda izler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz bitkinin susuz kaldığını nasıl anladı? Bu tür bir sistem çevrenize karşı duyarlılığınızı nasıl artırabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta eğim ve darbe sensörüyle bir erken uyarı sisteminin kurulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sensör değerini okumakta veya eşik değerini belirlemekte zorlanan öğrencilerin yanına gidilir. Sabit bir eşik değeriyle (örneğin 300) başlanıp sonuç birlikte gözlemlenerek ince ayar yapılmasına rehberlik edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, LCD ekran ekleyerek anlık nem değerini ve &quot;Sulama Gerekli&quot; veya &quot;Bitki İyi Durumda&quot; mesajını ekranda gösteren gelişmiş bir izleme sistemi kurma görevi verilir."
+ ]
+}

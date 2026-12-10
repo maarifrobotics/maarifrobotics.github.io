@@ -1,0 +1,236 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Şekil Düzenleme Araçları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Box şeklini tasarım ekranına ekler ve seçer.",
+  "X, Y, Z eksenlerini temsil eden okları kullanarak bir şekli farklı yönlerde konumlandırır.",
+  "Sarı konik uçları kullanarak bir şeklin boyutunu değiştirir.",
+  "Bir şeklin yüzeyini parçalara bölerek seçili alan üzerinde ekleme ve çıkarma işlemleri yapar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta eklenen şekiller açılarak derse başlanır. Bir tasarımın rastgele boyutlarda ve konumlarda değil, doğru ve hassas ölçülerle yapılması gerektiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, bir şekli tasarım ekranında istenilen konuma taşımak, boyutunu hassas şekilde ayarlamak ve yüzeyi üzerinde ekleme/çıkarma işlemleri yapmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin kaynaklarını israf etmeden verimli kullandığı açıklanır. Bugün ölçülerin, konumların ve yüzey işlemlerinin doğru ayarlanmasının, gerçek bir üretimde malzeme israfını önleyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Basit şekillerden karmaşık nesneler yapılabileceği anlatılır: Küp, silindir ve küre gibi temel şekiller birleştirilerek, kesilerek veya büyütülüp küçültülerek her türlü nesne tasarlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçünün önemi açıklanır: Tasarımdaki her parçanın boyu doğru olmalıdır. Aksi hâlde parçalar birbirine uymaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir LEGO parçası bile milimetrelik ölçülerle tasarlanır; bu sayede yıllar önce üretilmiş parçalar yenileriyle birleşebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Shape It&quot; seçeneğine tıklanarak yeni proje ekranı açılır. Açılan ekranda alt alanda bulunan butonlarla araçların nasıl aktif edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekranın alt alanında bulunan &quot;Shapes&quot; butonuna tıklanır. Bu butona tıklandığında şekil penceresi açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Box&quot; şekli tasarım ekranına eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Box şeklini tasarım ekranında konumlandırmak ya da boyutunu artırmak için fare ile şeklin tamamının seçilmesi gerektiği belirtilir. Farenin sol tuşuna basılı tutarak şeklin tamamı seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şekli tasarım ekranında farklı yerlere hareket ettirmek ve konumlandırmak için okların kullanılması gerektiği açıklanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mavi renkli ok Z eksenini temsil eder. Z ekseni, şeklin yukarı ya da aşağı hareket edeceği anlamına gelir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil renkli ok X eksenini temsil eder. X ekseni, şeklin sağa ya da sola hareket edeceği anlamına gelir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kırmızı renkli ok Y eksenini temsil eder. Y ekseni, şeklin ileri ya da geri hareket edeceği anlamına gelir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Mavi okun üzerine fare ile gelinip sol tuşa basılı tutularak fare ileri doğru hareket ettirilir. Nesnenin yukarı hareket ettiği, bu işlemin tersinin ise nesneyi aşağı doğru hareket ettirdiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Okların etrafında bulunan yarım daireyi andıran şekle fareyle basıldığında, bu şeklin okların yaptığı tüm işlemleri tek başına yapabildiği, farkının ise üç eksende birden hareket ettirdiği için tek eksende hareketin kolay yapılamaması olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şekli boyutlandırmak için okların uç noktasında bulunan sarı konik uçlara fare ile basılıp, sol tuş basılı tutularak fare hareket ettirildiğinde şeklin boyutunun değiştiği gösterilir (Şekil 27a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img043.jpg",
+     "cap": "<b>Şekil 27a: Taşıma ve boyutlandırma adımları. </b>Mavi ok (Z) yukarı-aşağı, yeşil ok (X) sağa-sola, kırmızı ok (Y) ileri-geri taşır. Sarı konik uçlar boyutu değiştirir. Soluk renkli kutu şeklin önceki yerini ve boyutunu gösterir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ekranında boş bir alana fareyle bir kere tıklanarak, eklenen şeklin üzerinde bulunan siyah çizgilerin şekli parçalara böldüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bölünmüş parçalardan bir kareye tıklanır. Tıklanan alan için konum ve boyutlandırma araçlarının ortaya çıktığı, bu araçların kullanılması durumunda işlemin sadece seçilen alana uygulanacağı vurgulanır (Şekil 27c).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ekranının alt orta bölgesinde bulunan araçlardan &quot;Add Material&quot; aracının, seçilen alan üzerine aynı türde bir materyal ekleme işlemi yaptığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynı bölgede bulunan &quot;Remove Material&quot; aracının ise seçilen alan üzerinden aynı türde bir materyal silme işlemi yaptığı açıklanır (Şekil 27b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.jpg",
+     "cap": "<b>Şekil 27b: Add Material aracı. </b>Yüzeyde seçilen kareye aynı türde materyal eklenerek bir çıkıntı oluşturulmuştur. Araç, ekranın alt ortasındaki butonlardan biridir. Fare üzerine gelindiğinde adı görünür."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.jpg",
+     "cap": "<b>Şekil 27c: Yüzeyde ekleme ve çıkarma adımları. </b>Önce yüzey karelere bölünür, sonra bir kare seçilir. Add Material seçili kareyi dışarı uzatır, Remove Material içeri doğru oyar. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SolidWorks for Kids programını açar. &quot;+&quot; simgesine ve &quot;Shape It&quot; seçeneğine tıklayarak tasarım ekranını açar. &quot;Shapes&quot; butonundan &quot;Box&quot; şeklini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Farenin sol tuşuna basılı tutarak şeklin tamamını seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Z eksenini gösteren mavi, X eksenini gösteren yeşil ve Y eksenini gösteren kırmızı okları kullanarak şekli farklı yönlerde hareket ettirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Okların ucundaki sarı konik uçlara basarak şeklin boyutunu değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şeklin yüzeyindeki karelerden birine tıklar. &quot;Add Material&quot; ile seçili alana materyal ekler, &quot;Remove Material&quot; ile materyal çıkarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yüzeyin farklı alanlarında eklemeler ve çıkarmalar yaparak basamaklı bir merdiven şekli oluşturur (Şekil 27d).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img046.jpg",
+     "cap": "<b>Şekil 27d: Ek etkinlik örneği: basamaklı merdiven. </b>Üst yüzeyin soldaki karelerine iki kez, ortadaki karelerine bir kez Add Material uygulanarak üç basamak elde edilmiştir."
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: X, Y ve Z eksenlerini kullanarak şeklinizi konumlandırmak size ne kolaylık sağladı? &quot;Add Material&quot; ve &quot;Remove Material&quot; araçlarını kullanarak yüzeyde yaptığınız değişiklikler tasarımınızı nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta fare ile ekranda gezinmenin ve çizgi düzenleme araçlarının öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> X, Y, Z eksenlerini birbirine karıştıran veya yüzey üzerinde alan seçmekte zorlanan öğrencilerin yanına gidilir. Tek bir eksen ve tek bir yüzey alanı ile birlikte adım adım denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel işlemleri hızlı tamamlayan öğrencilere, yüzeyin birden fazla bölgesinde &quot;Add Material&quot; ve &quot;Remove Material&quot; araçlarını sırayla kullanarak desenli bir yüzey oluşturma görevi verilir."
+ ]
+}

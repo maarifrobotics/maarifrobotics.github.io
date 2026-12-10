@@ -1,0 +1,165 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "Pinoo Studio ile Nesne Tanıma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "&quot;Nesne Tanıma&quot; eklentisini projesine ekler.",
+  "Kameraya gösterilen günlük eşyaları tanıyıp buna göre tepki veren bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+  "Kalem, telefon ve kitap gibi tanınacak günlük eşyalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada market kasalarındaki otomatik ürün tanıma sistemlerinin veya geri dönüşüm robotlarının nasıl çalıştığı örneklenerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, kameraya gösterilen günlük eşyaları tanıyan bir sistem kurmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Bugün kurulacak nesne tanıma sisteminin, günümüzde birçok endüstride kullanılan güncel bir teknolojiyi temsil ettiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Nesne tanımanın ne olduğu anlatılır: Nesne tanıma, bir görüntüdeki nesnelerin ne olduğunu ve nerede olduğunu bulmaktır. Model aynı anda birden fazla nesneyi tanıyabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hazır modellerin nasıl çalıştığı açıklanır: Pinoo Studio&#x27;daki nesne tanıma modeli, milyonlarca fotoğrafla önceden eğitilmiştir. Bu yüzden günlük nesneleri biz eğitmeden tanıyabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otonom arabalar yoldaki yayaları, araçları ve trafik işaretlerini nesne tanıma ile algılar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır ve sol alttaki eklenti düğmesinden &quot;Nesne Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftalarda öğrencinin kendi eğittiği modelin kullanıldığı, bu eklentinin ise önceden eğitilmiş hazır bir modelle onlarca günlük nesneyi tanıdığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılır. Kameraya bir telefon gösterilip çekilerek kuklanın tepkisi izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img008.jpg",
+     "cap": "<b>Şekil 6a: Nesne tanıma.</b> 1: Her turda görüntü analiz edilir. 2: Koşul: cep telefonu algılandı mı? 3: Algılandıysa kukla &quot;Telefon görüyorum!&quot; der. 4: Algılanmadıysa &quot;Telefon yok.&quot; der."
+    },
+    {
+     "t": "li",
+     "h": "Nesne menüsündeki kitap, şişe ve fincan gibi diğer seçenekler gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Nesne Tanıma&quot; eklentisini ekler ve Şekil 6a&#x27;daki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Nesneyi kameraya gösterip çekerek sistemin tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Menüden başka bir günlük eşya seçerek sistemi yeniden dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir &quot;eğer&quot; bloğuyla iki farklı nesne için iki farklı tepki tanımlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;nesne sayısını al&quot; bloğuyla kameradaki toplam nesne sayısını kuklaya söyletir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz hangi nesneleri doğru tanıdı? Nesne tanıma teknolojisi günlük hayatta hangi alanlarda kullanılabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm Pinoo Studio yapay zekâ bloklarının birleştirilerek özgün bir proje geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Eklentiyi eklemekte veya sonucu ekranda göstermekte zorlanan öğrencilerin yanına gidilir. Tek bir nesnenin tanındığı basit bir kod birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, tanınan nesneye göre farklı bir ses veya animasyon tetikleyen gelişmiş bir sistem kurma görevi verilir."
+ ]
+}

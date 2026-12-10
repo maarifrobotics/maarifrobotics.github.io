@@ -1,0 +1,210 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "Byte Kit: Deprem/Titreşim Sensörlü Erken Uyarı Sistemi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Davranışlarının sonuçlarını bilir."
+ },
+ "kazanim": [
+  "Eğim ve darbe sensörünün titreşimi algılama prensibini açıklar.",
+  "Sensörden gelen veriyi okuyarak ani bir sarsıntıyı algılayan kod bloklarını kullanır.",
+  "LCD ekranda uyarı mesajı gösteren kod bloklarını kullanır.",
+  "Kuracağı erken uyarı sisteminin, sarsıntı anında insanların doğru davranmasına nasıl katkı sağlayabileceğini açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, eğim ve darbe sensörü, LCD ekran ve Buzzer modülleri",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Buzzer modülü",
+      "Kapı 2"
+     ],
+     [
+      "2",
+      "Eğim ve darbe sensörü",
+      "Kapı 3"
+     ],
+     [
+      "3",
+      "LCD ekran modülü",
+      "Kapı 10"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img018.jpg",
+    "cap": "<b>Şekil 11a: Sarsıntı uyarı sistemi bağlantıları. </b>Buzzer Kapı 2&#x27;ye, eğim ve darbe sensörü Kapı 3&#x27;e, LCD ekran arka yüzdeki Kapı 10&#x27;a takılır. Kodda &quot;LCD Kapı (10) Hazırla&quot; bloğundaki kapı numarası, LCD&#x27;nin takıldığı kapıyla aynı olmalıdır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Eğim ve Darbe Sensörü modülü öğrencilere gösterilir ve bu sensörün ani sarsıntı veya eğilme hareketlerini algılayabildiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta bir bitkinin ihtiyacına duyarlı bir sistem kurulduğu, bugün ise insanların güvenliğine yönelik bir erken uyarı sistemi kurulacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Deprem gibi durumlarda birkaç saniyelik erken uyarının bile insanların masanın altına girme veya kapıdan uzaklaşma gibi güvenli bir davranış sergilemesine yardımcı olabileceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin davranışlarının sonuçlarını bildiği açıklanır. Bugün kurulacak sistemin, insanlara sarsıntı anında doğru davranışı zamanında hatırlatarak olası bir sonucu önlemeye yardımcı olabileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Depremlerde erken uyarının önemi anlatılır: Deprem dalgaları yer altında belirli bir hızla ilerler. Merkeze yakın sensörler sarsıntıyı algılayıp uzak bölgelere birkaç saniye önceden haber verebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Titreşim sensörünün nasıl çalıştığı açıklanır: Sensörün içindeki küçük bir parça sarsıntıyla hareket eder ve sinyal üretir. Program bu sinyali algılayınca alarm verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı ülkelerde deprem erken uyarı sistemleri trenleri otomatik olarak yavaşlatır ve telefonlara uyarı mesajı gönderir. Türkiye&#x27;de de AFAD deprem izleme istasyonlarıyla sarsıntıları sürekli izler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Sensörler&quot; kategorisinden &quot;Eğim ve Darbe Sensörü Kapı (3) Oku&quot; bloğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Ekranlar&quot; kategorisinden &quot;LCD Kapı (10) Hazırla&quot; ve &quot;LCD&#x27;yi Temizle ve Yaz&quot; blokları tanıtılır. LCD&#x27;nin bir satırına 16 karakter sığdığı ve ç, ğ, ı, ö, ş, ü gibi Türkçe karakterleri göstermeyebileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sarsıntı algılandığında LCD&#x27;de uyarı gösteren ve buzzer&#x27;ı öttüren kod kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img019.jpg",
+     "cap": "<b>Şekil 11b: Sarsıntı uyarı sistemi.</b> 1: LCD kullanılmadan önce bir kez hazırlanır. 2: Koşul: eğim ve darbe sensörünün değeri 1 mi? 3: Öyleyse LCD&#x27;ye &quot;SARSINTI!&quot; yazılır ve buzzer öter. 4: Değilse &quot;Sistem normal&quot; yazılır ve buzzer susar."
+    },
+    {
+     "t": "li",
+     "h": "Sensöre hafifçe vurularak sistemin nasıl tetiklendiği canlı olarak gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte eğim ve darbe sensörünü, LCD ekranı ve buzzer&#x27;ı tablodaki kapılara takar (Şekil 11a).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 11b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sistemini hafif vuruşlarla test ederek uyarının doğru çalıştığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LCD&#x27;nin ikinci satırına 16 karakteri geçmeyen &quot;Masanin altina gir&quot; gibi kısa bir güvenlik talimatı ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uyarının, sarsıntı bittikten sonra 3 saniye daha ekranda kalmasını sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz sarsıntıyı algıladığında ekranda ne gösterdi? Böyle bir erken uyarı sistemi, insanların davranışlarının sonucunu nasıl olumlu etkileyebilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm sensör ve modüllerin birleştirilerek özgün bir günlük hayat problemi projesinin geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;LCD Kapı (10) Hazırla&quot; bloğunu eklemeyi unutan veya koşullu bloğu kurmakta zorlanan öğrencilerin yanına gidilir. Önce sadece sensör algılandığında buzzer&#x27;ın çalmasını sağlayan basit bir sistem birlikte kurulur, LCD mesajı daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, sarsıntı sayısını bir değişkende tutup LCD&#x27;nin ikinci satırında gösteren bir sayaç ekleme görevi verilir."
+ ]
+}

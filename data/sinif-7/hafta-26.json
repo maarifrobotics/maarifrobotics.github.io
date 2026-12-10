@@ -1,0 +1,185 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Giriş",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "SolidWorks for Kids&#x27;te yeni bir proje sayfası açar.",
+  "Arayüzdeki Şekiller anlamına gelen Shapes butonunu ve Primitive Shapes kategorisini tanır.",
+  "Fare yardımıyla çalışma alanına şekil ekler ve siler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada SolidWorks for Kids programı açılarak derse başlanır. Bugüne kadar yapay zekâ projeleri, robotik sistemler, mobil uygulamalar ve Python programları geliştirildiği, bugünden itibaren ise üç boyutlu mühendislik tasarımına geçileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek mühendislerin bir ürünü üretmeden önce bilgisayarda üç boyutlu olarak tasarladığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin yeni bir programın tüm araçlarını meraklı bir gözle keşfettiği açıklanır. Bugün SolidWorks for Kids&#x27;in şekil kütüphanesi ve temel araçlarının meraklı bir kâşif edasıyla tek tek denenerek keşfedileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayarda üç boyutlu tasarımın ne olduğu anlatılır: Kâğıt üzerindeki çizimlerde yalnızca en ve boy vardır. Üç boyutlu tasarımda derinlik de eklenir ve nesne her yönden döndürülerek incelenebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SolidWorks&#x27;ün nerelerde kullanıldığı açıklanır: SolidWorks, mühendislerin makine parçaları ve ürünler tasarlamak için kullandığı bir programdır. SolidWorks for Kids, aynı mantığın çocuklar için basitleştirilmiş hâlidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlar, oyuncaklar, mutfak eşyaları ve araba parçaları üretilmeden önce bilgisayarda üç boyutlu olarak tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada proje yapmaya başlamak için yeni bir proje sayfası açılması gerektiği belirtilir. Ekranın sağ üst köşesinde bulunan &quot;+&quot; simgesine tıklanarak yeni proje sayfası açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Shape It&quot; seçeneğine tıklanarak yeni proje ekranı açılır. Açılan ekranda alt alanda bulunan butonlarla araçların nasıl aktif edildiği gösterilir (Şekil 26a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img039.jpg",
+     "cap": "<b>Şekil 26a: Yeni proje için açılan Apps penceresi. </b>Bu derslerde Shape It kullanılır."
+    },
+    {
+     "t": "li",
+     "h": "Ekranın alt alanında bulunan &quot;Shapes&quot; butonuna tıklanır. Bu butona tıklandığında açılan pencerede &quot;Primitive Shapes&quot; kategorisinin altında bulunan şekillerle tasarım yapılacağı, &quot;My Stuff&quot; seçeneğinin daha önce yapılan projelerin görülebildiği bir alan olduğu, &quot;Public&quot; seçeneğinin ise başka tasarımcılar tarafından yapılan projelerin görülebileceği alan olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eklenmek istenen şeklin üzerine fare ile gelinip sol tuşa bir defa tıklandığında şeklin tasarım ekranına otomatik olarak geldiği gösterilir. Birden fazla şekil eklenebileceği, fakat ilk şekilden sonra eklenen her şeklin üst üste dizildiği vurgulanır (Şekil 26b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img040.jpg",
+     "cap": "<b>Şekil 26b: Shapes paneli ve eklenen Box şekli. </b>Sağdaki panelde Primitive Shapes kategorisindeki şekiller, altında My Stuff ve Public bölümleri yer alır. Seçili şeklin üzerinde X, Y, Z okları ve sarı konik uçlar görünür. Araç butonları ekranın alt ortasındadır."
+    },
+    {
+     "t": "li",
+     "h": "Bir şeklin nasıl silineceği gösterilir: silinmek istenen şeklin üzerine fare ile gelinip sol tuşa bir defa tıklanır, ardından klavyeden Delete tuşuna basılır (Şekil 26c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img041.jpg",
+     "cap": "<b>Şekil 26c: Adım adım ilk şekiller. </b>Yeni proje açılır, Shape It seçilir, Shapes panelinden şekiller eklenir ve istenmeyen şekil Delete tuşuyla silinir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SolidWorks for Kids programını açar. &quot;+&quot; simgesine ve &quot;Shape It&quot; seçeneğine tıklayarak tasarım ekranını açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ekranın alt alanındaki &quot;Shapes&quot; butonuna tıklayarak &quot;Primitive Shapes&quot; kategorisini görüntüler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kutu anlamına gelen Box, silindir anlamına gelen Cylinder, koni anlamına gelen Cone ve küre anlamına gelen Globe şekillerini tek tek dener. Her şeklin üzerine fare ile gelip sol tuşa tıklayarak tasarım ekranına ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İstemediği bir şekli, üzerine tıklayıp Delete tuşuna basarak siler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eklediği şekillerle basit bir kule veya ev kompozisyonu oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekillerin üst üste dizilme durumunu gözlemler ve arkadaşına anlatır (Şekil 26d).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img042.jpg",
+     "cap": "<b>Şekil 26d: Ek etkinlik örneği: ev kompozisyonu. </b>Box gövde, dört yüzlü Cone çatı, Cylinder baca ve küçük bir Globe ile hazırlanmış basit bir ev."
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arayüzü keşfederken en çok hangi aracı merak ettiniz? Kendi eklediğiniz ekstra şekiller tasarımınızı nasıl zenginleştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta şekillerin taşınacağı, boyutlandırılacağı ve yüzeylerine ekleme-çıkarma yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Yeni proje sayfası açmakta veya &quot;Shapes&quot; butonunu bulmakta zorlanan öğrencilerin yanına gidilir. &quot;+&quot; simgesinden başlanarak tüm adımlar birlikte tek tek uygulanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Arayüzü hızlı kavrayan öğrencilere, farklı şekilleri yan yana dizip silerek deneme yapan ve üst üste dizilme durumunu fark eden daha büyük ve özgün bir kompozisyon oluşturma görevi verilir."
+ ]
+}

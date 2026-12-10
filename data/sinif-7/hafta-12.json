@@ -1,0 +1,168 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "Byte Kit: Özgün Günlük Hayat Problemi Projesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+ },
+ "kazanim": [
+  "Öğrendiği Byte Kit sensör ve modüllerini bir arada kullanır.",
+  "Günlük hayattan gerçek bir problemi çözmeye yönelik özgün bir proje fikri geliştirir.",
+  "Geliştirdiği fikri donanım ve kod bloklarını birleştirerek çalışan bir prototipe dönüştürür.",
+  "Kendi tasarladığı sistemin sınama ve düzeltme sürecini yürütür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı ve tüm modüller: LED, buzzer, hareket sensörü, toprak nemi algılayıcı, eğim ve darbe sensörü, LCD ekran",
+  "Çalışma Kâğıdı 2: Byte Kit Proje Fikir Kartı",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son dört haftada kullanılan LED, buzzer, hareket sensörü, nem sensörü, eğim ve darbe sensörü ve LCD ekran modülleri kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu modüllerden istenilenin seçilerek kendi özgün robotik projelerinin tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 2&#x27;deki Byte Kit Proje Fikir Kartı dağıtılarak öğrencilerden çözmek istedikleri günlük bir problemin kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettikleri çözümlerle toplumsal sorunların çözümüne katkı sağladığı açıklanır. Bugün her öğrencinin kendi fikrini gerçek bir robotik prototipe dönüştürerek küçük ölçekte de olsa bir soruna katkı sağlaması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Özgün proje geliştirmenin adımları anlatılır: Sorun seçilir, kullanılacak sensör ve çıkış elemanları belirlenir, çizim yapılır, kod yazılır ve test edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Test etmenin önemi açıklanır: Proje bir kez çalıştı diye bitmiş sayılmaz. Farklı durumlarda denenmeli ve hatalar düzeltilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir oyun piyasaya çıkmadan önce yüzlerce kişi tarafından oynanır ve bulunan hatalar düzeltilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Örneğin hareket sensörü ve LCD ekranla bir odaya girişleri sayan ve LCD&#x27;de gösteren bir &quot;Ziyaretçi Sayacı&quot; sistemi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi modüllerle gerçekleştirilebileceği sınıfla birlikte planlanır: Hareket sensörü ile algılama, bir sayaç değişkeni, LCD ekranda gösterim.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikir seçilirken önce gerçek bir günlük soruna, sonra bu sorunu çözecek sensör ve modüllere odaklanılması önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartları hızlıca kontrol edilerek her öğrencinin bir fikre sahip olduğundan emin olunur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte, belirlediği probleme uygun sensör ve modülleri karta takar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardaki kodlardan birini temel alarak sensör okuma, koşul ve LED, buzzer, LCD gibi çıkış bloklarını kendi fikrine göre düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Prototipini Canlı Mod&#x27;da test eder. Beklenmedik bir sonuçta bağlantıyı veya kodu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesine ikinci bir çıkış modülü ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir sayaç değişkeni ekleyerek olayın kaç kez gerçekleştiğini LCD&#x27;de gösterir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fikriniz neydi ve bu fikri hangi sensör ve modülleri kullanarak gerçeğe dönüştürdünüz? Prototipiniz hangi günlük soruna katkı sağlıyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta robot arabanın hareket ettirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Proje fikri belirlemekte zorlanan öğrencilerin yanına gidilir. Güvenlik alarmı, bitki sulama hatırlatıcısı veya deprem uyarı sistemi gibi daha önce yapılan örnek projelerden birine küçük bir değişiklik yaparak kendi versiyonunun oluşturulması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan öğrencilere, birden fazla sensörü (örneğin hem hareket hem nem) aynı projede birleştiren gelişmiş bir versiyon geliştirme görevi verilir."
+ ]
+}

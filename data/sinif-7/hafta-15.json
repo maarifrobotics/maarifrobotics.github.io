@@ -1,0 +1,171 @@
+{
+ "no": 15,
+ "meta": {
+  "Konu": "Kodular'a Giriş: Arayüz ve Tasarım Ekranı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Yenilikçi fikirler üretir."
+ },
+ "kazanim": [
+  "Kodular platformunun Tasarımcı ve Blok ekranlarını tanır.",
+  "Buton ve etiket gibi temel bileşenleri arayüze yerleştirir.",
+  "Bileşenlerin özelliklerini düzenler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img024.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodular platformu açılır ve bugüne kadar bilgisayar ekranında çalışılan projelerden farklı olarak, artık telefonlarda çalışan gerçek mobil uygulamaların geliştirileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hesap makinesi, hatırlatıcı ve not defteri gibi günlük hayatta kullanılan mobil uygulamalardan örnekler verilir. Bu uygulamaların da buton, yazı ve resim gibi benzer bileşenlerle oluşturulduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;ın iki temel ekranı olduğu belirtilir: Arayüzün oluşturulduğu Tasarımcı ekranı ve kodların yazıldığı Blok ekranı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin yenilikçi fikirler ürettiği açıklanır. Bugün oluşturulacak arayüzün sıradan değil, kullanıcıyı düşündüren, yenilikçi bir tasarım anlayışıyla hazırlanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Mobil uygulamanın ne olduğu anlatılır: Telefondaki her uygulama bir ekran tasarımı ve bu ekranda bir şey olunca ne yapılacağını söyleyen koddan oluşur. Kodular, bu ikisini kod yazmadan bloklarla hazırlamayı sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ve blok ekranlarının farkı açıklanır: Tasarım ekranında düğme, yazı ve resim gibi bileşenler yerleştirilir. Blok ekranında ise bu bileşenler bir şey yaptığında ne olacağı belirlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hesap makinesi, alarm ve not defteri gibi telefon uygulamaları da düğmeler, yazı kutuları ve bunların arkasındaki kodlardan oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodular&#x27;da yeni bir proje oluşturulur ve Tasarımcı ekranı açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sol taraftaki bileşen paletinden bir Buton ve bir Etiket bileşeni sürüklenerek ekrana yerleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sağ taraftaki özellikler panelinden butonun rengi, yazı boyutu ve metni değiştirilerek bileşenlerin nasıl özelleştirildiği gösterilir (Şekil 15a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img025.jpg",
+     "cap": "<b>Şekil 15a: Kodular&#x27;ın Designer adlı Tasarımcı ekranı. </b>Solda bileşen paleti, ortada telefon önizlemesi, sağda bileşen listesi ve seçili Button1 bileşeninin özellikler paneli bulunur. Sağ üstteki Designer ve Blocks düğmeleriyle iki ekran arasında geçilir."
+    },
+    {
+     "t": "li",
+     "h": "Telefona Kodular Companion uygulaması açılarak QR kod ile proje canlı olarak telefonda test edilir ve tasarımın telefonda nasıl göründüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımcı ekranına en az bir buton ve bir etiket bileşeni ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bileşenlerin renk, yazı tipi, boyut ve konumunu kendi fikrine göre düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arayüze bir resim veya arka plan rengi ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bileşenleri yatay veya dikey yerleşim sağlayan bir düzen bileşeninin içine alarak hizalar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arayüzünüzü tasarlarken hangi yenilikçi fikri denediniz? Bilgisayar ekranında gördüğünüz tasarım telefonda nasıl göründü?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta butona tıklandığında etiketin değişmesini sağlayan olay bloklarının öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bileşenleri sürükleyip bırakmakta veya özellik panelini kullanmakta zorlanan öğrencilerin yanına gidilir. Yalnızca bir buton birlikte adım adım eklenip özelleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Arayüzünü hızlı tamamlayan öğrencilere, birden fazla ekran (Screen) ekleyerek çok sayfalı bir uygulama arayüzü tasarlama görevi verilir."
+ ]
+}

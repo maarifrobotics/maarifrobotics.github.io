@@ -1,0 +1,192 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Gözlük Tasarımı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "SolidWorks for Kids programında yeni bir tasarım projesi başlatır.",
+  "Halka biçimindeki Torus şeklini kullanarak gözlük camının çerçevesini oluşturur.",
+  "&quot;Split Face&quot; aracını kullanarak bir yüzeyi bölümlere ayırır.",
+  "Okları ve sarı konik uçları kullanarak seçilen yüzeyleri iter, uzatır ve şekillendirir.",
+  "&quot;Mirror&quot; aracını kullanarak simetrik bir parçanın ayna yansımasını oluşturur."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir gözlük fotoğrafı gösterilerek derse başlanır. Bir gözlüğün çerçeve, burun kısmındaki köprü ve saplardan oluştuğu sınıfa hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, halka şeklinden yola çıkarak adım adım özgün bir gözlük modeli tasarlamak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. Bugün gözlüğün çerçeve ve sap oranlarına dikkat edilerek göze hoş görünen bir tasarım üretilmesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kullanıcıya göre tasarım anlatılır: Gözlük tasarlanırken yüzün genişliği, burnun yeri ve kulakların konumu düşünülür. İyi bir tasarım güzel görünmenin yanında rahat da olmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Simetrinin tasarımdaki yeri açıklanır: Gözlüğün sağ ve sol tarafı birbirinin aynısıdır. Bir taraf tasarlanıp yansıtma aracıyla diğer tarafa kopyalanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Gözlük firmaları yeni çerçeveleri önce bilgisayarda tasarlar; bazıları kişinin yüzüne özel çerçeveleri üç boyutlu yazıcıyla üretir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada SolidWorks for Kids programına giriş yapılır. Ekranın sağ üst köşesindeki &quot;+&quot; ikonuna tıklanır ve açılan menüden &quot;Shape It&quot; seçeneğine tıklanarak yeni bir tasarım projesi başlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şekil kütüphanesinden halka biçimindeki &quot;Torus&quot; şekli eklenerek gözlüğün ilk cam çerçevesi oluşturulur. Torus şeklinin orta çizgisine çift tıklanarak tüm çizgi seçilir ve çöp kutusu simgesine basılarak bu çizgi silinir (Şekil 29a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img051.jpg",
+     "cap": "<b>Şekil 29a: Torus şekli ve seçilen orta çizgi. </b>Çift tıklanan çizgi mavi renkle vurgulanır. Açılan araç çubuğundaki çöp kutusu simgesi çizgiyi siler."
+    },
+    {
+     "t": "li",
+     "h": "Silinen çizginin bıraktığı alana tıklanarak açılan menüden &quot;Split Face&quot; seçeneği seçilir. Ayrılan alan, açılan oklardan biri kullanılarak dışarı doğru itilir ve burun boşluğu ayarlanır. Yüzey seçildiğinde oklar o yüzeyin yönüne göre döner. Bu yüzden hangi okun kullanılacağı ekrana bakılarak seçilir (Şekil 29b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img052.jpg",
+     "cap": "<b>Şekil 29b: Yüzey araç çubuğu. </b>Seçilen yüzeyin araç çubuğunda yüzeyi bölen Split Face ve hemen yanında ayna işlevi gören Mirror seçeneği bulunur. Fare üzerine gelindiğinde adları görünür."
+    },
+    {
+     "t": "li",
+     "h": "&quot;Split Face&quot; seçeneği tekrar uygulanarak ayrılan başka bir parça ok ile uzatılır. Uzatıldıktan sonra yüzeyin araç çubuğundaki &quot;Mirror&quot; seçeneğine tıklanarak parçanın ayna yansıması önüne eklenir (Şekil 29c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img053.jpg",
+     "cap": "<b>Şekil 29c: Mirror uygulandıktan sonra. </b>Split Face ile ayrılıp ok ile dışarı çekilen yüzeye Mirror uygulandığında halkanın ayna yansıması eklenir. Böylece gözlüğün iki camı oluşur."
+    },
+    {
+     "t": "li",
+     "h": "Fare yardımıyla gözlüğün orta alanı seçilerek burun kısmındaki köprü belirlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gözlüğün sapını oluşturmak için bir alan seçilir ve açılan pencereden &quot;Split Face&quot; seçeneği uygulanır. İki parça birbirinin ayna görüntüsü olduğu için aynı işlem karşı taraftaki daire için de tekrarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sapların yüzeyi seçilip ok ile dışarı doğru çekilerek gözlüğün her iki sapı da uzatılıp kulağa takılabilir hâle getirilir (Şekil 29d).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img054.jpg",
+     "cap": "<b>Şekil 29d: Gözlük tasarımı adım adım. </b>Torus eklenir, orta çizgisi silinir, Split Face ile ayrılan yüzey okla itilerek köprü oluşturulur, Mirror ile ikinci cam eklenir, son olarak saplar Split Face ve ok ile geriye uzatılır. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SolidWorks for Kids&#x27;te &quot;+&quot; simgesine ve &quot;Shape It&quot; seçeneğine tıklayarak yeni bir proje başlatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil kütüphanesinden halka biçimindeki bir &quot;Torus&quot; şekli ekleyerek gözlüğün ilk camını oluşturur. Orta çizgisini silip &quot;Split Face&quot; aracını uygular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Okları kullanarak ayrılan yüzeyi iter ve uzatır. &quot;Mirror&quot; aracıyla parçanın ayna yansımasını oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gözlüğün sap kısmını &quot;Split Face&quot; aracıyla oluşturur ve her iki sapı da ok ile dışarı doğru uzatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendi seçtiği ek şekillerle gözlük tasarımını özgün ayrıntılarla zenginleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: &quot;Split Face&quot; aracını kullanmak bir yüzeyi şekillendirmenize nasıl yardımcı oldu? Kendi eklediğiniz ekstra şekiller gözlük tasarımınızı nasıl zenginleştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yıl sonu proje fuarı için takımların kurulacağı ve proje fikirlerinin planlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;Split Face&quot; aracını uygulamakta veya okları doğru yönde kullanmakta zorlanan öğrencilerin yanına gidilir. Tek bir bölme ve itme işlemi birlikte adım adım tekrarlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel gözlük modelini hızlı tamamlayan öğrencilere, kare ve oval gibi farklı çerçeve şekilleri deneyerek özgün bir model koleksiyonu oluşturma görevi verilir. Bu öğrenciler ayrıca yeni bir projede silindir anlamına gelen Cylinder şekli ekleyip üst yüzeyini seçerek &quot;Remove Material&quot; aracıyla içini oyarak içi boş bir çöp kutusu tasarlayabilir."
+ ]
+}

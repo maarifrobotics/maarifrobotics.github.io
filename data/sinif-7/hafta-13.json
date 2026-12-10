@@ -1,0 +1,171 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Byte Kit Araba: Motor Sürücüler ve Hareket",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "İki tekerlekli robot arabanın DC motor mekanizmasını tanır.",
+  "Arabanın ileri gitmesini, dönmesini ve durmasını sağlayan &quot;PINOO Bot&quot; bloklarını kullanır.",
+  "Arabanın hareket sırasını önceden planlayarak kodunu buna göre oluşturur."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Şasi, iki DC motor ve Pinoo Shield kontrol kartından oluşan monte edilmiş Byte Kit Araba, USB kablosu",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Byte Kit Araba öğrencilere gösterilir ve iki tekerleğin ayrı ayrı motorlarla döndüğü açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki motorun aynı yönde dönmesinin arabayı düz ilerlettiği, farklı yönde veya farklı hızda dönmesinin ise arabayı döndürdüğü açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin arabayı ileri, geri, sağa ve sola hareket ettiren temel bir kod seti oluşturmak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin bir çalışmaya başlamadan önce plan yaptığı açıklanır. Bugün arabayı çalıştırmadan önce hangi tekerleğin hangi yöne döneceğini ve kodun hangi sırayla çalışacağını planlamaları istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "DC motorun nasıl çalıştığı anlatılır: Motora elektrik verildiğinde içindeki mıknatıslar sayesinde mili döner. Elektriğin yönü ters çevrilirse motor da ters yöne döner.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Motor sürücünün neden gerektiği açıklanır: Kontrol kartı motoru döndürecek kadar güçlü akım veremez. Motor sürücü, karttan gelen küçük sinyale göre motora güçlü akım verir ve yönünü değiştirir. Araba, iki tekerleği farklı hızlarda döndürerek sağa veya sola döner.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyuncak arabalar, elektrikli scooterlar ve robot süpürgeler DC motorlarla hareket eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Motor Blokları&quot; kategorisinden &quot;PINOO Bot (İleri) Hız (100)&quot; ve &quot;PINOO Bot Dur&quot; blokları gösterilir. İleri, Geri, Sol ve Sağ yön seçenekleri ile 0, 100, 180, 200 ve 255 hız seçenekleri tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arabayı iki saniye ileri götüren, bir saniye sağa döndüren ve durduran kod kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img021.jpg",
+     "cap": "<b>Şekil 13a: Robot arabanın temel hareketleri.</b> 1: Araba 100 hızıyla ileri gider. 2: İki saniye beklenir. 3: Araba sağa döner. 4: Araba durur."
+    },
+    {
+     "t": "li",
+     "h": "Dönüş sırasında tekerlekler izlenerek bir tekerleğin diğerinden farklı döndüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Defterine arabanın izleyeceği üç adımlık bir hareket planı yazar (örneğin ileri git, sağa dön, dur).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 13a&#x27;daki kodu kurar ve yeşil bayrağa basarak tekerleklerin planına uygun döndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bekleme sürelerini değiştirerek hareketin süresini ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Koduna geri gitme ve sola dönme hareketlerini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İleri git, sağa dön, ileri git ve dur hareketlerini birleştirerek bir güzergâh oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğretmen izin verirse arabayı yere koyarak USB kablosunun yettiği kadar kısa bir mesafede dener.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arabanın hareket sırasını kodlamadan önce nasıl planladınız? Planınız ile tekerleklerin gerçekte yaptığı hareket örtüştü mü?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta aynı arabaya sensör eklenerek engelde duran bir akıllı kurtarma aracının kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sağ ve sol motor kavramlarını veya yön bloklarını karıştıran öğrencilerin yanına gidilir. Arabaya elle dokunularak hangi tekerleğin &quot;sağ&quot;, hangisinin &quot;sol&quot; olduğu fiziksel olarak gösterilir ve yalnızca ileri hareket birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel hareketleri hızlı tamamlayan öğrencilere, &quot;4 defa tekrarla&quot; bloğuyla arabanın ileri gidip sağa dönerek bir kare çizmesini sağlayan bir kod yazma görevi verilir."
+ ]
+}

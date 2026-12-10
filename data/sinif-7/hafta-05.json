@@ -1,0 +1,154 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Pinoo Studio ile Yüz Sayma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "&quot;Yüz Tanıma&quot; eklentisini projesine ekler.",
+  "Kameradan algılanan görüntüdeki yüzleri sayan bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir grup fotoğrafı gösterilerek fotoğraftaki kişi sayısının bir bilgisayar tarafından nasıl otomatik sayılabileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güvenlik kameralarının veya etkinlik yönetim sistemlerinin bir alandaki insan sayısını nasıl takip ettiği örneklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Bugün geliştirilecek yüz tanıma sisteminin, günümüzde güvenlik ve etkinlik yönetiminde yaygın olarak kullanılan güncel bir teknolojiyi temsil ettiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yüz algılamanın nasıl çalıştığı anlatılır: Yapay zekâ bir görüntüde göz, burun ve ağız gibi yüzün parçalarını arar. Bunları bir arada bulduğunda orada bir yüz olduğuna karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yüz algılama ile yüz tanımanın farkı açıklanır: Yüz algılama yalnızca &quot;burada bir yüz var&quot; der. Yüz tanıma ise &quot;bu yüz kime ait&quot; sorusunu cevaplar. Yüz, kişisel bir bilgidir ve izinsiz kullanılmamalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Fotoğraf makineleri yüzleri algılayıp onlara odaklanır. Bazı mağazalar içerideki kişi sayısını kameralarla sayar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır ve sol alttaki eklenti düğmesinden &quot;Yüz Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılır. Kameranın önüne bir, ardından iki kişi geçerek kuklanın söylediği sayı izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img007.jpg",
+     "cap": "<b>Şekil 5a: Yüz sayma.</b> 1: Kamera açılır. 2: Her turda görüntü analiz edilir. 3: Kukla o anda görülen yüz sayısını söyler."
+    },
+    {
+     "t": "li",
+     "h": "Bu kodun kişileri tanımadığı, yalnızca görüntüdeki yüzleri saydığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yüz Tanıma&quot; eklentisini ekler ve Şekil 5a&#x27;daki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Tek başına ve bir arkadaşıyla birlikte kameraya bakarak sayının doğruluğunu test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yüz sayısı 0 olduğunda kuklanın &quot;Kimse yok&quot; demesini sağlayan bir &quot;eğer-değilse&quot; bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;sınırlayıcı kutu (göster)&quot; bloğunu ekleyerek algılanan yüzlerin çerçevesini sahnede görür.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz doğru sayıda yüz algıladı mı? Bu tür bir teknoloji hangi gerçek hayat senaryolarında kullanılabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Pinoo Studio&#x27;nun nesne tanıma özelliğinin keşfedileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Eklentiyi eklemekte veya blokları iç içe yerleştirmekte zorlanan öğrencilerin yanına gidilir. Kod birlikte adım adım kurulur ve tek kişiyle denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, belirli bir kişi sayısına ulaşıldığında (örneğin 3 kişi) özel bir mesaj veya ses veren bir kod ekleme görevi verilir."
+ ]
+}

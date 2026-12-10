@@ -1,0 +1,200 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Python: Veri Tipleri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Doğru ve güvenilir bilgiyi ayırt eder."
+ },
+ "kazanim": [
+  "int ve float sayı, string metin ve boolean mantıksal veri tiplerini ayırt eder.",
+  "type() komutuyla bir verinin tipini kontrol eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada 5 gibi bir sayının, &quot;beş&quot; gibi bir yazının ve Doğru/Yanlış gibi bir mantıksal ifadenin birbirinden farklı olduğu örneklenerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bilgisayarların bu farklı veri türlerini birbirinden ayırt etmesi gerektiği, aksi hâlde yanlış işlemler yapabileceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin doğru ve güvenilir bilgiyi ayırt ettiği açıklanır. Bugün bir verinin hangi türde olduğunu doğru tespit etmenin, güvenilir bir program yazmanın ilk adımı olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Veri tiplerinin ne olduğu anlatılır: Bilgisayar sayıları, metinleri ve doğru-yanlış bilgilerini farklı saklar. Tam sayılar int, ondalıklı sayılar float, metinler str, doğru-yanlış değerleri bool olarak adlandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tipin neden önemli olduğu açıklanır: &quot;5&quot; metni ile 5 sayısı farklıdır. Metinlerle toplama yapılamaz; bu yüzden hesap yapmadan önce bilginin türü bilinmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir formun yaş kutusuna harf yazıldığında form hata verir. Program, girilen bilginin türünü kontrol etmektedir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada farklı türde değerler değişkenlere atanır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = 5                            # tam sayı (int)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ondalik = 5.5                       # ondalıklı sayı (float)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "metin = &quot;merhaba&quot;                   # metin (str)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "mantik = True                       # doğru/yanlış (bool)"
+    },
+    {
+     "t": "li",
+     "h": "type() komutu kullanılarak her değişkenin veri tipi (int, float, str, bool) ekrana yazdırılır ve sonuçlar sınıfla incelenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(sayi))                   # sayının türünü yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(metin))                  # metnin türünü yazdırır"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dört farklı veri tipinde değişken tanımlar ve type() ile her birinin tipini yazdırır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = 10                           # tam sayı (int)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ondalik = 3.14                      # ondalıklı sayı (float)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "isim = &quot;Zeynep&quot;                     # isim değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dogru_mu = False                    # doğru/yanlış (bool)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(sayi))                   # sayının türünü yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(ondalik))                # türünü yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(isim))                   # türünü yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(dogru_mu))               # türünü yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img033.jpg",
+     "cap": "<b>Şekil 21a: Veri tiplerini yazdırma.</b> 1: Kod. 2: Çıktıda sırasıyla int, float, str ve bool görünür."
+    },
+    {
+     "t": "li",
+     "h": "Değerleri değiştirerek (örneğin 10 yerine &quot;10&quot;) tipin nasıl değiştiğini gözlemler. Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir sayı ile bir metni toplamayı dener (örneğin 5 + &quot;5&quot;) ve ortaya çıkan hata mesajını inceler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: type() komutuyla kontrol ettiğiniz değişkenlerden hangileri beklediğiniz gibi çıktı? Farklı veri tiplerini karıştırmaya çalıştığınızda ne oldu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta değişkenlerin isimlendirme kuralları ve aritmetik işlemlerin öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Veri tiplerini birbirinden ayırt etmekte zorlanan öğrencilerin yanına gidilir. Yalnızca sayı ve metin tipleriyle başlanıp type() komutunun sonucu birlikte yorumlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel kontrolleri hızlı tamamlayan öğrencilere, int() ve str() fonksiyonlarını kullanarak bir veri tipini başka bir tipe dönüştüren kod yazma görevi verilir. Bu işleme type casting denir."
+ ]
+}

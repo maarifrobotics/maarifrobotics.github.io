@@ -1,0 +1,181 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Python: Kullanıcıdan Veri Alma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "input() komutuyla kullanıcıdan veri alır.",
+  "Alınan sayısal veriyi int() ile tam sayıya dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta yazılan değişken kodları hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir programın her zaman aynı çıktıyı vermek yerine kullanıcıdan veri alarak kişiselleştirilmiş sonuçlar üretebileceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir problemi çözerken adımları bildiği açıklanır. Bugün kullanıcıdan veri alma işleminin, önce verinin alınması, sonra tipinin kontrol edilmesi, en son doğru işlemin seçilmesi gibi sıralı adımlardan oluştuğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kullanıcıdan bilgi almanın önemi anlatılır: input() komutu programın durup kullanıcının yazmasını beklemesini sağlar. Böylece program her kullanıcıya farklı cevap verebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Girilen bilginin metin olarak geldiği açıklanır: input() ile alınan her şey metindir. Sayı olarak kullanılacaksa int() ile sayıya çevrilmesi gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bankamatik önce şifreyi, sonra çekilecek tutarı sorar. Program kullanıcıdan aldığı bu bilgilere göre çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada input() komutuyla kullanıcıdan veri alan bir kod yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "isim = input(&quot;Adınız nedir? &quot;)      # kullanıcıya adını sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba,&quot;, isim)             # selam ve ismi yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "input() ile alınan verinin her zaman str tipinde, yani metin olarak geldiği, sayı olarak kullanılacaksa int() ile dönüştürülmesi gerektiği örneklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# bir fazlasını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Gelecek yıl&quot;, yas + 1, &quot;yaşında olacaksın.&quot;)"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "input() komutuyla ad ve yaş bilgisi alır. Yaş bilgisini int() ile sayıya dönüştürür ve kişiselleştirilmiş bir mesaj yazdırır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "isim = input(&quot;Adınız: &quot;)            # adı sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba&quot;, isim + &quot;,&quot;, yas, &quot;yaşındasın.&quot;)  # cümleyi yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 23a: Kullanıcıdan veri alma.</b> 1: Kod. 2: Kullanıcının yazdığı yanıtlar mavi görünür. 3: Programın ürettiği mesaj."
+    },
+    {
+     "t": "li",
+     "h": "Kodunu farklı bilgilerle test eder ve dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şehir bilgisini de sorarak mesajı genişletir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "int() dönüşümünü silerek yaşa 1 eklemeyi dener ve ortaya çıkan hatayı inceler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: input() ile veri almak programınızı nasıl kişiselleştirdi? int() dönüştürmesini unuttuğunuzda ne tür bir hatayla karşılaştınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta if-else yapısıyla iki farklı sonuç üreten programlar yazılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> input() ile alınan veriyi int() ile dönüştürmeyi unutan öğrencilerin yanına gidilir. Hata mesajı birlikte okunarak neden dönüştürme gerektiği somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel kodu hızlı tamamlayan öğrencilere, ad, yaş ve şehir gibi birden fazla bilgi alıp bunları düzenli bir cümlede birleştiren bir kod yazma görevi verilir."
+ ]
+}

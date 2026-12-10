@@ -1,0 +1,149 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "Pinoo Studio: Özgün Proje",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Pinoo ML, Konuşma Tanıma, Yüz Tanıma ve Nesne Tanıma gibi öğrendiği yapay zekâ eklentilerinden birini seçerek özgün bir proje geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Kameralı ve mikrofonlu öğrenci bilgisayarları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar",
+  "Çalışma Kâğıdı 1: Yapay Zekâ Proje Fikir Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Pinoo ML makine öğrenmesi ortamı da buradan açılır.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son dört haftada kullanılan Pinoo ML, Konuşma Tanıma, Yüz Tanıma ve Nesne Tanıma eklentileri kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu bloklardan istenilenin seçilerek kendi özgün projelerinin tasarlanacağı duyurulur. Çalışma Kâğıdı 1&#x27;deki Yapay Zekâ Proje Fikir Kartı dağıtılarak çevrede fark edilen bir ihtiyacın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin aklındaki fikri sadece düşünce olarak bırakmadığı, onu somut bir ürüne dönüştürdüğü açıklanır. Bugün her öğrencinin kendi fikrini gerçek bir Pinoo Studio projesine dönüştürmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kendi yapay zekâ projesini tasarlamanın adımları anlatılır: Önce çözülecek bir sorun seçilir, sonra modelin neyi tanıyacağı belirlenir, örnekler toplanır, model eğitilir ve programa eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje fikrinin neden önemli olduğu açıklanır: Yapay zekâ bir amaç için kullanılır. &quot;Bu proje kimin işine yarar?&quot; sorusu iyi bir projenin başlangıcıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Görme engelliler için çevredeki nesneleri sesli söyleyen uygulamalar, yapay zekânın insanlara yardım etmek için kullanıldığı projelerdir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Örneğin okulda unutkan öğrencilerin ödevlerini hatırlaması için &quot;ödev&quot; kelimesini duyduğunda hatırlatma mesajı veren bir &quot;Hatırlatıcı Asistan&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin Pinoo ML, Konuşma Tanıma, Yüz Tanıma veya Nesne Tanıma eklentilerinden hangileriyle gerçekleştirilebileceği sınıfla birlikte planlanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı ihtiyaca uygun eklentiyi projesine ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardaki kodlardan birini temel alarak koşulu ve kuklanın tepkisini kendi fikrine göre değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini test eder. Beklenmedik bir sonuçta kodunu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikrine uygun kukla ve sahne görsellerini seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesine ikinci bir koşul veya bir skor değişkeni ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Çevrenizde fark ettiğiniz ihtiyaç neydi ve bu ihtiyacı hangi kod bloklarıyla çözmeye çalıştınız? Projenizde en çok hangi bloğu kullanmaktan keyif aldınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit kartıyla fiziksel elektronik devreler kurulmaya başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İhtiyaç veya proje fikri belirlemekte zorlanan öğrencilerin yanına gidilir. Geri dönüşüm kutusu, ses algılama veya nesne tanıma gibi daha önce yapılan örnek projelerden birine küçük bir değişiklik yaparak kendi versiyonunun oluşturulması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan öğrencilere, birden fazla yapay zekâ eklentisini (örneğin hem konuşma tanıma hem nesne tanıma) aynı projede birleştiren gelişmiş bir versiyon geliştirme görevi verilir."
+ ]
+}
