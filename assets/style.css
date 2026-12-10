@@ -311,3 +311,17 @@ footer b { color: #fff; }
 .toast span { color: #bfe9ec; }
 .toast.gor { opacity: 1; transform: translate(-50%, 0); }
 .diller button[data-lang="fr"] { opacity: .55; }
+.govde figure:not(:has(figcaption)) img { max-width: 300px; }
+
+/* ---------- KOD BLOKLARI ---------- */
+.kodalan { margin: 14px 0 16px; background: #fbfcfe; border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px 16px 10px;
+  background-image: radial-gradient(#dfe7ee 1px, transparent 1px); background-size: 16px 16px; overflow-x: auto; }
+.kodsvg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.kb { cursor: help; outline: none; transition: filter .15s; }
+.kb:hover, .kb.secili, .kb:focus-visible { filter: brightness(1.08) drop-shadow(0 3px 6px rgba(22, 70, 120, .35)); }
+.kod-not { font-size: 13px; color: var(--soluk); font-weight: 700; margin-top: 6px; }
+.kb-ipucu { position: absolute; z-index: 150; display: none; max-width: 300px; background: var(--lacivert); color: #fff;
+  border-radius: 12px; padding: 10px 14px; box-shadow: 0 10px 28px rgba(0, 0, 0, .25); font-size: 14px; line-height: 1.45; pointer-events: none; }
+.kb-ipucu b { display: block; font-size: 15px; font-weight: 900; margin-bottom: 2px; color: #FFD27A; }
+.kb-ipucu:after { content: ""; position: absolute; left: var(--ok, 50%); bottom: -7px; margin-left: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: var(--lacivert); }
+.kb-ipucu.alta:after { bottom: auto; top: -7px; border-top: 0; border-bottom: 7px solid var(--lacivert); }

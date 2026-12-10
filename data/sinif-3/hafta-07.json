@@ -1,0 +1,178 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "Yön Tuşlarıyla Kuklamı Hareket Ettiriyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "İlkeli",
+  "Davranış Göstergesi": "Başladığı işi bitirmede sebat eder."
+ },
+ "kazanim": [
+  "Klavye yön tuşlarına bağlı olay bloklarını kullanır.",
+  "Olay bloğu ile hareket bloğunu birbirine kenetleyerek çalışan bir kod oluşturur.",
+  "Kukla ile sahne sınırları arasındaki ilişkiyi fark eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta oluşturulan proje açılarak, hareket bloklarına çift tıklanarak kuklanın hareket ettirildiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin fareyle tıklamak yerine klavyedeki yön tuşlarına basarak kuklayı kontrol etmek olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sarı renkli &quot;Olaylar” kategorisindeki &quot;tuşuna basıldığında&quot; bloğu gösterilir. Bu bloğun bir tetikleyici olduğu, açılır listeden hangi tuşun seçildiğini kontrol ettiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, ilkeli bireylerin başladığı bir işi bitirmede sebat gösterdiğini sınıfa açıklar. Öğretmen, bugün dört yön tuşunu da bağlarken ilk denemede çalışmayan bir blok karşılarına çıkabileceğini, ama pes etmeden düzeltmeye devam ederek işi tamamlamaları gerektiğini vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Olay bloğunun ne olduğu anlatılır: Olay blokları, bir şey olduğunda kodun başlamasını sağlar. &quot;Yukarı ok tuşuna basıldığında&quot; bloğu, tuşa basılmasını bekler ve basılınca altındaki kodu çalıştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Klavyenin bir girdi aracı olduğu açıklanır: Bilgisayara bilgi verdiğimiz araçlara girdi aracı denir. Klavye, fare ve dokunmatik ekran birer girdi aracıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bilgisayar oyunlarında karakterler çoğunlukla yön tuşlarıyla hareket ettirilir; oyun her tuşa basıldığında bir olay algılar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Olaylar&quot; kategorisinden &quot;yukarı ok tuşuna basıldığında&quot; bloğu kod alanına sürüklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Hareket&quot; kategorisinden &quot;yukarı git&quot; bloğu bu olay bloğunun altına kenetlenir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "tus",
+       "yon": "yukari"
+      },
+      {
+       "k": "git",
+       "yon": "yukari",
+       "n": "1"
+      }
+     ],
+     "src": "gorseller/img011.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklanarak proje çalıştırılır ve klavyeden yukarı ok tuşuna basılarak kuklanın yukarı hareket ettiği gösterilir (Şekil 7a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img012.jpg",
+     "cap": "<b>Şekil 7a: Yön tuşlarıyla hareket. </b>Her sarı &quot;tuşuna basıldığında&quot; bloğunun yanına aynı yöndeki mavi hareket bloğu kenetlenmiştir. Tuş, sarı bloğun altındaki açılır listeden seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler, aynı mantıkla aşağı, sağ ve sol ok tuşları için de birer blok çifti daha ekleyerek dört yönü tamamlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuklanın sahne kenarına ulaştığında dışarı çıkmaya çalıştığı gösterilir ve bunun bir sonraki haftalarda nasıl engellenebileceği merak konusu olarak bırakılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek geçen hafta oluşturulan projeyi açar ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yukarı ok tuşuna basıldığında&quot; bloğunu ekleyip altına &quot;yukarı git&quot; bloğunu kenetler ve test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aynı adımları aşağı, sağ ve sol yön tuşları için de tekrarlayarak dört yönün tamamını çalışır hale getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklayıp klavyeyle kuklalarını sahne üzerinde dört yöne hareket ettirerek test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuklanın sahne kenarından çıkmaması için sarı &quot;kenara değdiğinde&quot; olay bloğunu dener ve kuklayı geri döndüren bir hareket bloğu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Dört yönü de çalıştırırken karşılaştığınız bir sorun oldu mu, onu nasıl çözdünüz? Kodunuz ilk seferde çalışmadığında ne yaptınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kuklaların konuşma balonlarıyla birbirleriyle diyalog kuracağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Olay ve hareket bloklarını doğru kenetlemekte zorlanan öğrencilerin yanına gidilir. Öğretmen yalnızca yukarı yönü birlikte adım adım kurar, diğer üç yönü öğrenci kendi başına aynı mantıkla tamamlar.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Dört yönü hızlı tamamlayan öğrencilere, her yön tuşuna basıldığında kuklanın gittiği yöne dönmesini sağlayan ek dönüş blokları ekleme görevi verilir. Örneğin kukla yukarı giderken yukarı bakar."
+ ]
+}

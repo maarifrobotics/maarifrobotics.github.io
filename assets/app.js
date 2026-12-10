@@ -20,7 +20,7 @@ const METIN = {
     ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
     dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
     bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
-    ders: "Robotik Kodlama Dersi", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
+    ders: "Robotik Kodlama Dersi", kod_not: "Blokların üzerine gelin veya dokunun: ne işe yaradığını görün.", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
     incele: "Haftayı İncele", uygulanis: "Etkinliğin Uygulanışı", farklilastirma: "Farklılaştırma",
     onceki: "Önceki hafta", sonraki: "Sonraki hafta", bolumler: "Bu sayfada", kullanilan: "Kullanılan Platform",
     ck_ac: "Bu haftanın çalışma kâğıdı. Yazdırıp öğrencilere dağıtabilirsiniz.", toplam: "Toplam",
@@ -46,7 +46,7 @@ const METIN = {
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
     dk: "min", dil_uyari: "Note: The downloadable PDF files are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
-    ders: "Robotics & Coding", kurum: "Educational Technologies Coordination Office",
+    ders: "Robotics & Coding", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
     incele: "View Week", uygulanis: "Lesson Flow", farklilastirma: "Differentiation",
     onceki: "Previous week", sonraki: "Next week", bolumler: "On this page", kullanilan: "Platform Used",
     ck_ac: "This week's worksheet. Print it and hand it out to students.", toplam: "Total",
@@ -296,7 +296,8 @@ async function haftaSayfasi() {
         o += `<li class="l${Math.min(b.lv || 0, 1)}">${c(b.h)}</li>`;
       } else {
         if (ul) { o += "</ul>"; ul = false; }
-        if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
+        else if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else o += `<p>${c(b.h)}</p>`;
       }
     }
@@ -363,6 +364,7 @@ async function haftaSayfasi() {
         ${ckler ? `<section id="ck"><h2 class="dbas">${t("ck_baslik")}</h2>${ckler}</section>` : ""}
         ${gez}
       </div>`;
+    if (typeof KodBloklari !== "undefined") KodBloklari.bagla(document.getElementById("hicerik"));
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);
