@@ -197,8 +197,15 @@ const KodBloklari = (() => {
   const yeniDokunma = () => Date.now() - dokunma < 1000;
   function bagla(kok) {
     kok.querySelectorAll(".kb").forEach((el) => {
-      el.addEventListener("mouseenter", () => goster(el));
-      el.addEventListener("mouseleave", () => { if (!yeniDokunma()) gizle(); });
+      // iç içe bloklarda en içteki bloğun açıklaması gösterilir
+      el.addEventListener("mouseover", (e) => { e.stopPropagation(); if (!el.classList.contains("secili")) goster(el); });
+      el.addEventListener("mouseout", (e) => {
+        e.stopPropagation();
+        const hedef = e.relatedTarget && e.relatedTarget.closest ? e.relatedTarget.closest(".kb") : null;
+        if (hedef && hedef !== el) { goster(hedef); return; }
+        if (hedef === el) return;
+        if (!yeniDokunma()) gizle();
+      });
       el.addEventListener("focus", () => goster(el));
       el.addEventListener("blur", () => { if (!yeniDokunma()) gizle(); });
       el.addEventListener("click", (e) => { e.stopPropagation(); goster(el); });

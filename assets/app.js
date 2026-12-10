@@ -296,7 +296,7 @@ async function haftaSayfasi() {
     if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
     return [s, ham];
   };
-  let kodNo = 0;
+  let kodNo = 0, sbSpecler = [];
   const kodPencere = (satirlar, hamlar) => {
     const kod = hamlar.join("\n");
     const python = !hamlar.some((l) => /^\s*(when|set|initialize)\s/.test(l));
@@ -331,6 +331,7 @@ async function haftaSayfasi() {
       } else {
         if (ul) { o += "</ul>"; ul = false; }
         if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil, c)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
+        else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div><div class="kod-not">👆 ${t("kod_not")}</div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else o += `<p>${c(b.h)}</p>`;
       }
@@ -347,7 +348,7 @@ async function haftaSayfasi() {
       return;
     }
     const m = det.meta;
-    kodNo = 0;
+    kodNo = 0; sbSpecler = [];
     const et = w.etiketler.map((e) => etiketHTML(e, renk[e])).join("");
     document.getElementById("hhero").innerHTML = `
       <a class="geri" href="${link("sinif.html", "&s=" + n + "#hafta-" + h)}">← ${sinifAd(n)} · ${t("haftalik")}</a>
@@ -406,6 +407,9 @@ async function haftaSayfasi() {
         ${ckler ? `<section id="ck"><h2 class="dbas">${t("ck_baslik")}</h2>${ckler}</section>` : ""}
         ${gez}
       </div>`;
+    if (typeof PinooBloklari !== "undefined") document.querySelectorAll(".sbkod").forEach((k) => {
+      try { PinooBloklari.ciz(k, sbSpecler[+k.dataset.i], dil); } catch (e) { console.error(e); }
+    });
     if (typeof KodBloklari !== "undefined") KodBloklari.bagla(document.getElementById("hicerik"));
     if (typeof PythonCalistir !== "undefined") PythonCalistir.bagla(document.getElementById("hicerik"), t);
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {

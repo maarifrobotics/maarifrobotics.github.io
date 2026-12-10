@@ -135,8 +135,32 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img017.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Toprak Nemi Algılayıcı Kapı [7 v] Oku :: #ff7f1a) < (300)>\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <(read soil moisture sensor port [7 v] :: #ff7f1a) < (300)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend",
+      "bloklar": [
+       "bayrak",
+       "surekli",
+       "egerdegilse",
+       {
+        "k": "kucuk",
+        "no": 1
+       },
+       "toprak",
+       {
+        "k": "led",
+        "no": 2
+       },
+       "buzzer",
+       {
+        "k": "led",
+        "no": 3
+       },
+       "buzzer"
+      ]
+     },
      "cap": "<b>Şekil 10b: Bitki sulama hatırlatıcısı.</b> 1: Koşul: nem değeri 300&#x27;den küçük mü? 2: Öyleyse sulama gerektiği için LED ve buzzer açılır. 3: Değilse ikisi de kapanır. 300 örnek bir eşiktir. Sınıfta ölçülen değerlere göre değiştirilir."
     }
    ]

@@ -84,8 +84,34 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img008.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[cep telefonu v] algılandı mı? :: #0fbd8c>\n[Telefon görüyorum!] de\ndeğilse\n[Telefon yok.] de\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <is [cell phone v] detected? :: #0fbd8c> then\nsay [I see a phone!]\nelse\nsay [No phone.]\nend\nend",
+      "bloklar": [
+       "bayrak",
+       "video",
+       "surekli",
+       {
+        "k": "nesne_analiz",
+        "no": 1
+       },
+       "egerdegilse",
+       {
+        "k": "algilandi",
+        "no": 2
+       },
+       {
+        "k": "de",
+        "no": 3
+       },
+       {
+        "k": "de",
+        "no": 4
+       }
+      ]
+     },
      "cap": "<b>Şekil 6a: Nesne tanıma.</b> 1: Her turda görüntü analiz edilir. 2: Koşul: cep telefonu algılandı mı? 3: Algılandıysa kukla &quot;Telefon görüyorum!&quot; der. 4: Algılanmadıysa &quot;Telefon yok.&quot; der."
     },
     {

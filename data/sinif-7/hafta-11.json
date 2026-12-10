@@ -129,8 +129,36 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img019.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nsürekli tekrarla\neğer <(Eğim ve Darbe Sensörü Kapı [3 v] Oku :: #ff7f1a) = (1)>\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [SARSINTI!] :: #d4b21c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Sistem normal] :: #d4b21c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nforever\nif <(read tilt and shock sensor port [3 v] :: #ff7f1a) = (1)> then\nclear LCD and write row [1 v] column [1 v] [SARSINTI!] :: #d4b21c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nclear LCD and write row [1 v] column [1 v] [Sistem normal] :: #d4b21c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend",
+      "bloklar": [
+       "bayrak",
+       {
+        "k": "lcd_hazir",
+        "no": 1
+       },
+       "surekli",
+       "egerdegilse",
+       {
+        "k": "esit",
+        "no": 2
+       },
+       "egim",
+       {
+        "k": "lcd_yaz",
+        "no": 3
+       },
+       "buzzer",
+       {
+        "k": "lcd_yaz",
+        "no": 4
+       },
+       "buzzer"
+      ]
+     },
      "cap": "<b>Şekil 11b: Sarsıntı uyarı sistemi.</b> 1: LCD kullanılmadan önce bir kez hazırlanır. 2: Koşul: eğim ve darbe sensörünün değeri 1 mi? 3: Öyleyse LCD&#x27;ye &quot;SARSINTI!&quot; yazılır ve buzzer öter. 4: Değilse &quot;Sistem normal&quot; yazılır ve buzzer susar."
     },
     {

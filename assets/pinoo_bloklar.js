@@ -1,0 +1,168 @@
+// ================= PINOO STUDIO / DİKEY KOD BLOKLARI =================
+// Pinoo Studio'daki dikey blokları (Scratch tarzı) scratchblocks ile çizer,
+// her bloğa açıklama balonu ve görseldeki numaraları ekler.
+const PinooBloklari = (() => {
+  // Açıklamalar: [başlık, açıklama]
+  const A = {
+    tr: {
+      bayrak: ["Yeşil bayrak tıklandığında", "Olay bloğu. Yeşil bayrağa tıklanınca altındaki bloklar sırayla çalışmaya başlar."],
+      surekli: ["Sürekli tekrarla", "Kontrol bloğu. İçindeki blokları program durdurulana kadar tekrar tekrar çalıştırır."],
+      egerdegilse: ["Eğer … değilse", "Kontrol bloğu. Koşul doğruysa üst bölümdeki bloklar, yanlışsa \"değilse\" bölümündeki bloklar çalışır."],
+      de: ["… de", "Görünüm bloğu. Kuklanın üstünde konuşma balonu açar ve içindeki metni ya da değeri gösterir."],
+      bekle: ["… saniye bekle", "Kontrol bloğu. Bir sonraki bloğa geçmeden önce yazılan süre kadar bekler."],
+      buyuk: ["… > …", "Operatör bloğu. Soldaki değer sağdakinden büyükse doğru, değilse yanlış sonucunu verir."],
+      kucuk: ["… < …", "Operatör bloğu. Soldaki değer sağdakinden küçükse doğru, değilse yanlış sonucunu verir."],
+      esit: ["… = …", "Operatör bloğu. İki değer birbirine eşitse doğru, değilse yanlış sonucunu verir."],
+      ml_model: ["Model kullan", "Pinoo ML'de eğitilip sunucuya yüklenen modeli projeye yükler. Kutuya modelin bağlantısı (Model Linki) yapıştırılır."],
+      video: ["Videoyu sahnede aç", "Bilgisayarın kamerasını açar ve görüntüyü sahnede gösterir. Listeden kapatma seçeneği de seçilebilir."],
+      ml_analiz: ["Görüntüyü analiz et", "Sahnedeki kamera görüntüsünü modele gönderir; model görüntünün hangi sınıfa ait olduğunu tahmin eder. Döngü içinde olduğu için her turda yeniden yapılır."],
+      ml_tahmin: ["Tahmin … mı?", "Görüntünün listeden seçilen sınıfa (burada Plastik) ait olma olasılığını 0 ile 1 arasında bir sayı olarak verir."],
+      dil: ["Dili … olarak ayarla", "Konuşma tanımanın hangi dili dinleyeceğini seçer. Türkçe için listeden Turkish seçilir."],
+      dinle: ["Dinlemeyi başlat", "Mikrofonu açar ve söylenenleri dinlemeye başlar."],
+      duyunca: ["… ifadesini duyduğumda", "Olay bloğu. Mikrofonda kutuya yazılan söz duyulduğunda altındaki bloklar çalışır."],
+      yuz_analiz: ["Görüntüyü analiz et", "Sahnedeki kamera görüntüsünde yüzleri arar. Döngü içinde olduğu için her turda yeniden yapılır."],
+      yuz_sayi: ["Yüz sayısını al", "Son analiz edilen görüntüde algılanan yüz sayısını verir. Kişileri tanımaz, yalnızca sayar."],
+      nesne_analiz: ["Görüntüyü analiz et", "Sahnedeki kamera görüntüsündeki nesneleri önceden eğitilmiş hazır modelle tanır. Döngü içinde olduğu için her turda yeniden yapılır."],
+      algilandi: ["… algılandı mı?", "Koşul bloğu. Listeden seçilen nesne (burada cep telefonu) görüntüde varsa doğru, yoksa yanlış sonucunu verir."],
+      led: ["LED Kapı … Değeri … Ayarla", "Seçilen kapıya takılı LED'i yakar veya söndürür. Değer 1 ise LED yanar, 0 ise söner."],
+      buzzer: ["Buzzer Kapı … Değeri … Ayarla", "Seçilen kapıya takılı buzzer'ı öttürür veya susturur. Değer 1 ise öter, 0 ise susar."],
+      hareket: ["Hareket Sensörü Kapı … Oku", "Seçilen kapıdaki hareket sensörünün değerini okur: hareket varsa 1, yoksa 0 verir."],
+      toprak: ["Toprak Nemi Algılayıcı Kapı … Oku", "Seçilen analog kapıdaki toprak nemi algılayıcının değerini okur. Bu derste değer 300'ün altına düşünce toprak kuru kabul edilir."],
+      egim: ["Eğim ve Darbe Sensörü Kapı … Oku", "Seçilen kapıdaki sensörün değerini okur: sarsıntı veya eğilme algılanırsa 1, algılanmazsa 0 verir."],
+      mesafe: ["Mesafe Sensörü Kapı … Oku", "Seçilen kapıdaki mesafe sensörünün önündeki engele olan uzaklığı santimetre olarak verir."],
+      lcd_hazir: ["LCD Kapı … Hazırla", "Seçilen kapıya takılı LCD ekranı kullanıma hazırlar. LCD'ye yazı yazmadan önce bir kez çalıştırılır."],
+      lcd_yaz: ["LCD'yi Temizle ve Yaz", "Ekrandaki eski yazıyı siler ve kutudaki metni seçilen satır ve sütundan başlayarak yazar. Bir satıra 16 karakter sığar."],
+      bot: ["PINOO Bot … Hız …", "Robot arabayı seçilen yönde (İleri, Geri, Sol, Sağ) ve seçilen hızda hareket ettirir. Araba durdurulana kadar hareket etmeye devam eder."],
+      bot_dur: ["PINOO Bot Dur", "Robot arabanın iki motorunu da durdurur."],
+    },
+    en: {
+      bayrak: ["When green flag clicked", "Event block. When the green flag is clicked, the blocks below it start running in order."],
+      surekli: ["Forever", "Control block. Runs the blocks inside it again and again until the program is stopped."],
+      egerdegilse: ["If … else", "Control block. If the condition is true, the blocks in the top part run; if not, the blocks in the \"else\" part run."],
+      de: ["Say …", "Looks block. Opens a speech bubble above the sprite and shows the text or value in it."],
+      bekle: ["Wait … seconds", "Control block. Waits for the given time before moving on to the next block."],
+      buyuk: ["… > …", "Operator block. Gives true if the left value is greater than the right one, otherwise false."],
+      kucuk: ["… < …", "Operator block. Gives true if the left value is less than the right one, otherwise false."],
+      esit: ["… = …", "Operator block. Gives true if the two values are equal, otherwise false."],
+      ml_model: ["Use model", "Loads into the project the model trained in Pinoo ML and uploaded to the server. The model's link (Model Link) is pasted into the box."],
+      video: ["Turn video on stage", "Turns on the computer's camera and shows the image on the stage. The off option can also be chosen from the list."],
+      ml_analiz: ["Analyze the image", "Sends the camera image on the stage to the model; the model predicts which class the image belongs to. Because it is inside the loop, this is repeated every round."],
+      ml_tahmin: ["Prediction is …?", "Gives the probability, as a number between 0 and 1, that the image belongs to the class chosen from the list (here Plastik)."],
+      dil: ["Set language to …", "Chooses which language speech recognition listens for. For Turkish, Turkish is chosen from the list."],
+      dinle: ["Start listening", "Turns on the microphone and starts listening to what is said."],
+      duyunca: ["When I hear …", "Event block. When the word written in the box is heard through the microphone, the blocks below it run."],
+      yuz_analiz: ["Analyze the image", "Looks for faces in the camera image on the stage. Because it is inside the loop, this is repeated every round."],
+      yuz_sayi: ["Get face count", "Gives the number of faces detected in the last analyzed image. It does not recognize people, it only counts."],
+      nesne_analiz: ["Analyze the image", "Recognizes the objects in the camera image on the stage with a ready-made, pre-trained model. Because it is inside the loop, this is repeated every round."],
+      algilandi: ["Is … detected?", "Condition block. Gives true if the object chosen from the list (here a cell phone) is in the image, otherwise false."],
+      led: ["Set LED port … value …", "Turns the LED plugged into the selected port on or off. Value 1 turns it on, 0 turns it off."],
+      buzzer: ["Set buzzer port … value …", "Makes the buzzer plugged into the selected port sound or stop. Value 1 makes it sound, 0 stops it."],
+      hareket: ["Read motion sensor port …", "Reads the value of the motion sensor on the selected port: 1 if there is motion, 0 if not."],
+      toprak: ["Read soil moisture sensor port …", "Reads the value of the soil moisture sensor on the selected analog port. In this lesson, the soil counts as dry when the value falls below 300."],
+      egim: ["Read tilt and shock sensor port …", "Reads the value of the sensor on the selected port: 1 if a shake or tilt is detected, 0 if not."],
+      mesafe: ["Read distance sensor port …", "Gives the distance, in centimeters, from the distance sensor on the selected port to the obstacle in front of it."],
+      lcd_hazir: ["Prepare LCD port …", "Prepares the LCD screen plugged into the selected port for use. It is run once before writing on the LCD."],
+      lcd_yaz: ["Clear LCD and write", "Deletes the old text on the screen and writes the text in the box starting from the selected row and column. 16 characters fit on one row."],
+      bot: ["PINOO Bot … speed …", "Moves the robot car in the chosen direction (Forward, Backward, Left, Right) at the chosen speed. The car keeps moving until it is stopped."],
+      bot_dur: ["PINOO Bot stop", "Stops both motors of the robot car."],
+    },
+  };
+
+  let dilHazir = false;
+  function dilleriYukle() {
+    if (dilHazir) return;
+    const en = scratchblocks.allLanguages.en;
+    const tr = JSON.parse(JSON.stringify(en));
+    Object.assign(tr.commands, {
+      EVENT_WHENFLAGCLICKED: "@greenFlag tıklandığında",
+      CONTROL_FOREVER: "sürekli tekrarla",
+      CONTROL_IF: "eğer %1",
+      CONTROL_ELSE: "değilse",
+      LOOKS_SAY: "%1 de",
+      CONTROL_WAIT: "%1 saniye bekle",
+    });
+    tr.aliases = {};
+    tr.name = "Pinoo TR";
+    scratchblocks.loadLanguages({ pinootr: tr });
+    dilHazir = true;
+  }
+
+  // Bir <g> öğesi blok mu? (girdi kutuları ve etiketler değil)
+  function blokMu(g) {
+    const ilk = g.firstElementChild;
+    if (!ilk || (ilk.tagName !== "path" && ilk.tagName !== "rect")) return false;
+    const cls = ilk.getAttribute("class") || "";
+    if (!/sb3-/.test(cls) || /sb3-input|sb3-label/.test(cls)) return false;
+    return [...g.children].some((x) => x.tagName === "text");
+  }
+
+  function ciz(kap, spec, dil) {
+    if (typeof scratchblocks === "undefined") return false;
+    dilleriYukle();
+    const en = dil === "en";
+    const doc = scratchblocks.parse(en ? spec.en : spec.tr, { languages: en ? ["en"] : ["pinootr"] });
+    const svg = scratchblocks.render(doc, { style: "scratch3", scale: 0.9 });
+    kap.innerHTML = "";
+    kap.appendChild(svg);
+    // scratchblocks sınıfla renk verdiği için özel renkleri stil olarak uygula
+    svg.querySelectorAll("[fill]").forEach((e) => {
+      e.style.fill = e.getAttribute("fill");
+      if (e.getAttribute("stroke")) e.style.stroke = e.getAttribute("stroke");
+    });
+
+    const metinler = A[en ? "en" : "tr"];
+    const gruplar = [...svg.querySelectorAll("g")].filter(blokMu);
+    if (gruplar.length !== spec.bloklar.length) console.warn("Blok sayısı uyuşmuyor", gruplar.length, spec.bloklar.length);
+
+    const svgKutu = svg.getBoundingClientRect();
+    const olcek = svgKutu.width / (svg.width.baseVal.value || svgKutu.width);
+    let maxX = svg.width.baseVal.value;
+    const numaralar = [];
+    gruplar.forEach((g, i) => {
+      const s = spec.bloklar[i];
+      if (!s) return;
+      const k = typeof s === "string" ? s : s.k;
+      const [bas, ac] = metinler[k] || ["", ""];
+      g.classList.add("kb");
+      g.setAttribute("tabindex", "0");
+      g.dataset.b = bas;
+      g.dataset.a = ac;
+      g.setAttribute("aria-label", `${bas}: ${ac}`);
+      if (s.no) {
+        const r = g.getBoundingClientRect();
+        // blok içine yerleşmiş girdi bloklarında numara, dış bloğun sağına konur
+        let dis = g;
+        while (dis.parentNode && dis.parentNode.classList && dis.parentNode.classList.contains("kb")) dis = dis.parentNode;
+        let sag = dis.getBoundingClientRect().right;
+        if (dis !== g) {
+          // C bloklarında yalnızca üst satırın genişliği: aynı satırdaki metinlere bak
+          sag = r.right;
+          dis.querySelectorAll(":scope > text, :scope > g").forEach((x) => {
+            const q = x.getBoundingClientRect();
+            if (q.bottom > r.top && q.top < r.bottom) sag = Math.max(sag, q.right);
+          });
+          sag += 14 * olcek;
+        }
+        const yuk = Math.min(r.height, 52 * olcek);
+        numaralar.push({ no: s.no, x: (sag - svgKutu.left) / olcek + 8, y: (r.top - svgKutu.top) / olcek + yuk / olcek / 2 });
+      }
+    });
+    const NS = "http://www.w3.org/2000/svg";
+    numaralar.forEach(({ no, x, y }) => {
+      const c = document.createElementNS(NS, "g");
+      c.setAttribute("class", "sb-no");
+      c.innerHTML = `<circle cx="${x + 11}" cy="${y}" r="11" fill="#d62828"/><text x="${x + 11}" y="${y + 4.5}" text-anchor="middle" font-size="13" font-weight="900" fill="#fff" font-family="Nunito,sans-serif">${no}</text>`;
+      svg.appendChild(c);
+      maxX = Math.max(maxX, x + 26);
+    });
+    const vb = (svg.getAttribute("viewBox") || "").split(/\s+/).map(Number);
+    const w0 = svg.width.baseVal.value;
+    if (vb.length === 4 && maxX > w0) {
+      svg.setAttribute("viewBox", `${vb[0]} ${vb[1]} ${(vb[2] * maxX) / w0} ${vb[3]}`);
+      svg.setAttribute("width", Math.ceil(maxX));
+    }
+    return true;
+  }
+
+  return { ciz };
+})();

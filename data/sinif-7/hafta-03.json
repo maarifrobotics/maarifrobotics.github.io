@@ -91,8 +91,42 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img005.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nMLE model kullan [https://test.pinoocode.com/mle/models/0d2855a2/model.json] :: #0fb5e8\nMLE videoyu sahnede [aç v] :: #0fb5e8\nsürekli tekrarla\nMLE [sahne v] 'den gelen görüntüyü analiz et :: #0fb5e8\neğer <(MLE tahmin [Plastik v] mı? :: #0fb5e8) > (0.5)>\n[Plastik kutusuna at!] de\ndeğilse\n[Kağıt kutusuna at!] de\nend\nend",
+      "en": "when @greenFlag clicked\nMLE use model [https://test.pinoocode.com/mle/models/0d2855a2/model.json] :: #0fb5e8\nMLE turn video [on v] on stage :: #0fb5e8\nforever\nMLE analyze image from [stage v] :: #0fb5e8\nif <(MLE prediction is [Plastik v]? :: #0fb5e8) > (0.5)> then\nsay [Put it in the plastic bin!]\nelse\nsay [Put it in the paper bin!]\nend\nend",
+      "bloklar": [
+       "bayrak",
+       {
+        "k": "ml_model",
+        "no": 1
+       },
+       {
+        "k": "video",
+        "no": 2
+       },
+       "surekli",
+       {
+        "k": "ml_analiz",
+        "no": 3
+       },
+       "egerdegilse",
+       {
+        "k": "buyuk",
+        "no": 4
+       },
+       "ml_tahmin",
+       {
+        "k": "de",
+        "no": 5
+       },
+       {
+        "k": "de",
+        "no": 6
+       }
+      ]
+     },
      "cap": "<b>Şekil 3b: Model ile geri dönüşüm simülasyonu.</b> 1: Model bağlantısı yüklenir. 2: Kamera açılır. 3: Her turda görüntü analiz edilir. 4: Koşul: tahmin &quot;Plastik&quot; mi? 5: Öyleyse kukla &quot;Plastik kutusuna at!&quot; der. 6: Değilse &quot;Kâğıt kutusuna at!&quot; der."
     },
     {

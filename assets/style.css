@@ -319,6 +319,12 @@ footer b { color: #fff; }
 .kodsvg { display: block; max-width: 100%; height: auto; overflow: visible; }
 .kb { cursor: help; outline: none; transition: filter .15s; }
 .kb:hover, .kb.secili, .kb:focus-visible { filter: brightness(1.08) drop-shadow(0 3px 6px rgba(22, 70, 120, .35)); }
+.sbalan { margin: 14px 0 16px; background: #fbfcfe radial-gradient(#dfe6ef 1px, transparent 1px) 0 0/16px 16px; border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px 16px 10px; }
+.sbkod { overflow-x: auto; padding-bottom: 4px; }
+.sbkod svg { display: block; max-width: none; }
+.sbkod g.kb:hover { filter: none; }
+.sbkod g.kb.secili { filter: brightness(1.1) drop-shadow(0 2px 4px rgba(22, 70, 120, .45)); }
+.sbalan figcaption { margin-top: 8px; }
 .kod-not { font-size: 13px; color: var(--soluk); font-weight: 700; margin-top: 6px; }
 .kb-ipucu { position: absolute; z-index: 150; display: none; max-width: 300px; background: var(--lacivert); color: #fff;
   border-radius: 12px; padding: 10px 14px; box-shadow: 0 10px 28px rgba(0, 0, 0, .25); font-size: 14px; line-height: 1.45; pointer-events: none; }

@@ -78,8 +78,29 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img007.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\n(yüz sayısını al :: #0fbd8c) de\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nsay (get face count :: #0fbd8c)\nend",
+      "bloklar": [
+       "bayrak",
+       {
+        "k": "video",
+        "no": 1
+       },
+       "surekli",
+       {
+        "k": "yuz_analiz",
+        "no": 2
+       },
+       {
+        "k": "de",
+        "no": 3
+       },
+       "yuz_sayi"
+      ]
+     },
      "cap": "<b>Şekil 5a: Yüz sayma.</b> 1: Kamera açılır. 2: Her turda görüntü analiz edilir. 3: Kukla o anda görülen yüz sayısını söyler."
     },
     {

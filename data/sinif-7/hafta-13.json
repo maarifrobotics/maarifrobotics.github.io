@@ -85,8 +85,32 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img021.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\n(2) saniye bekle\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot Dur :: #e5483b",
+      "en": "when @greenFlag clicked\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nwait (2) seconds\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot stop :: #e5483b",
+      "bloklar": [
+       "bayrak",
+       {
+        "k": "bot",
+        "no": 1
+       },
+       {
+        "k": "bekle",
+        "no": 2
+       },
+       {
+        "k": "bot",
+        "no": 3
+       },
+       "bekle",
+       {
+        "k": "bot_dur",
+        "no": 4
+       }
+      ]
+     },
      "cap": "<b>Şekil 13a: Robot arabanın temel hareketleri.</b> 1: Araba 100 hızıyla ileri gider. 2: İki saniye beklenir. 3: Araba sağa döner. 4: Araba durur."
     },
     {

@@ -78,8 +78,28 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img006.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[merhaba] ifadesini duyduğumda :: hat #0fbd8c\n[Merhaba, hoş geldin!] de",
+      "en": "when @greenFlag clicked\nset language to [Turkish v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [merhaba] :: hat #0fbd8c\nsay [Hello, welcome!]",
+      "bloklar": [
+       "bayrak",
+       {
+        "k": "dil",
+        "no": 1
+       },
+       "dinle",
+       {
+        "k": "duyunca",
+        "no": 2
+       },
+       {
+        "k": "de",
+        "no": 3
+       }
+      ]
+     },
      "cap": "<b>Şekil 4a: Konuşma tanıma ile kukla tepkisi.</b> 1: Dil Türkçe seçilir ve dinleme başlatılır. 2: &quot;merhaba&quot; sözü duyulduğunda çalışan blok. 3: Kukla &quot;Merhaba, hoş geldin!&quot; der."
     },
     {
