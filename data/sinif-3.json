@@ -148,7 +148,8 @@
    "ck": [
     2,
     3
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 3,
@@ -193,7 +194,8 @@
    "sayfa": 3,
    "ck": [
     4
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 4,
@@ -288,7 +290,8 @@
    "dosya": "haftalar/Hafta_05.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 6,
@@ -336,7 +339,8 @@
    "dosya": "haftalar/Hafta_06.pdf",
    "mb": 0.4,
    "sayfa": 4,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 7,
@@ -432,7 +436,8 @@
    "dosya": "haftalar/Hafta_08.pdf",
    "mb": 0.4,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 9,
@@ -479,7 +484,8 @@
    "dosya": "haftalar/Hafta_09.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 10,
@@ -527,7 +533,8 @@
    "dosya": "haftalar/Hafta_10.pdf",
    "mb": 0.4,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 11,
@@ -578,7 +585,8 @@
    "dosya": "haftalar/Hafta_11.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 12,
@@ -626,7 +634,8 @@
    "dosya": "haftalar/Hafta_12.pdf",
    "mb": 0.3,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 13,
@@ -674,7 +683,8 @@
    "dosya": "haftalar/Hafta_13.pdf",
    "mb": 0.4,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 14,
@@ -726,7 +736,8 @@
    "sayfa": 3,
    "ck": [
     5
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 15,
@@ -777,7 +788,8 @@
    "dosya": "haftalar/Hafta_15.pdf",
    "mb": 0.5,
    "sayfa": 4,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 16,
@@ -828,7 +840,8 @@
    "dosya": "haftalar/Hafta_16.pdf",
    "mb": 0.6,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 17,
@@ -879,7 +892,8 @@
    "dosya": "haftalar/Hafta_17.pdf",
    "mb": 0.1,
    "sayfa": 2,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 18,
@@ -926,7 +940,8 @@
    "dosya": "haftalar/Hafta_18.pdf",
    "mb": 0.5,
    "sayfa": 4,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 19,
@@ -974,7 +989,8 @@
    "dosya": "haftalar/Hafta_19.pdf",
    "mb": 0.3,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 20,
@@ -1022,7 +1038,8 @@
    "dosya": "haftalar/Hafta_20.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 21,
@@ -1070,7 +1087,8 @@
    "dosya": "haftalar/Hafta_21.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 22,
@@ -1118,7 +1136,8 @@
    "dosya": "haftalar/Hafta_22.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 23,
@@ -1164,7 +1183,8 @@
    "sayfa": 4,
    "ck": [
     6
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 24,
@@ -1210,7 +1230,8 @@
    "sayfa": 3,
    "ck": [
     7
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 25,
@@ -1258,7 +1279,8 @@
    "dosya": "haftalar/Hafta_25.pdf",
    "mb": 0.6,
    "sayfa": 4,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 26,
@@ -1306,7 +1328,8 @@
    "dosya": "haftalar/Hafta_26.pdf",
    "mb": 0.3,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 27,
@@ -1354,7 +1377,8 @@
    "dosya": "haftalar/Hafta_27.pdf",
    "mb": 0.3,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 28,
@@ -1402,7 +1426,8 @@
    "dosya": "haftalar/Hafta_28.pdf",
    "mb": 0.3,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 29,
@@ -1451,7 +1476,8 @@
    "dosya": "haftalar/Hafta_29.pdf",
    "mb": 0.2,
    "sayfa": 3,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 30,
@@ -1496,7 +1522,8 @@
    "sayfa": 3,
    "ck": [
     8
-   ]
+   ],
+   "detay": true
   },
   {
    "no": 31,
@@ -1542,7 +1569,8 @@
    "dosya": "haftalar/Hafta_31.pdf",
    "mb": 0.1,
    "sayfa": 2,
-   "ck": []
+   "ck": [],
+   "detay": true
   },
   {
    "no": 32,
@@ -1590,7 +1618,8 @@
    "sayfa": 3,
    "ck": [
     9
-   ]
+   ],
+   "detay": true
   }
  ],
  "calisma_kagitlari": [

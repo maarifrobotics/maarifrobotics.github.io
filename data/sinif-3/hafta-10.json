@@ -1,0 +1,186 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "Dans Eden Kuklam: PictoBlox'ta Döngüler",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "&quot;Sürekli tekrarla&quot; ve &quot;... kez tekrarla&quot; döngü bloklarının işlevlerini ve aralarındaki farkı açıklar.",
+  "Hareket ve görünüm bloklarını bir döngü içine yerleştirerek tekrarlayan bir hareket dizisi oluşturur.",
+  "Bir döngüyü kullanarak aynı kod bloklarını tekrar tekrar yazmaktan kaçınır.",
+  "Hareket dizisini tasarlarken estetik bir bütünlük gözetir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta Code.org&#x27;da keşfedilen döngü mantığı hatırlatılır ve bugün bu mantığın PictoBlox&#x27;ta gerçek bir kuklaya uygulanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir hareketi tek tek dört kez art arda yazmanın uzun ve tekrarlı olduğu, bunun yerine bir &quot;döngü&quot; bloğunun aynı işi kısaca yaptığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Turuncu renkli &quot;Kontrol&quot; kategorisindeki &quot;... kez tekrarla&quot; ve &quot;sürekli tekrarla&quot; blokları gösterilir. &quot;... kez tekrarla&quot; bloğu içine aldığı blokları belirtilen sayıda tekrarlar. &quot;sürekli tekrarla&quot; bloğu ise içine aldığı blokları hiç durmadan tekrarlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, üretken bireylerin ürettikleri şeylerde estetik bakış açısını gözettiğini sınıfa açıklar. Öğretmen, bugün kuklalarının dans hareketini tasarlarken rastgele değil, göze hoş görünen, akıcı bir hareket dizisi oluşturmaya özen göstermelerini ister.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İki döngü türü anlatılır: &quot;10 kez tekrarla&quot; bloğu belli bir sayıda tekrar edip durur. &quot;Sürekli tekrarla&quot; bloğu ise program durdurulana kadar hiç durmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Döngüyle hareket oluşturma açıklanır: Kuklanın sağa ve sola gidip gelmesi döngünün içine konunca kukla dans ediyormuş gibi görünür. Hareketler arasındaki &quot;bekle&quot; bloğu dansın hızını belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Dönme dolap, oyuncak tren ve vantilatör aynı hareketi sürekli tekrar eder; bu, gerçek hayattaki döngülere örnektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bayrak bloğunun yanına &quot;sürekli tekrarla&quot; bloğu eklenir. Bu bloğun içine sırasıyla &quot;sağa git&quot;, &quot;1 saniye bekle&quot;, &quot;sola git&quot;, &quot;1 saniye bekle&quot; blokları yerleştirilir. Junior modunda bloklar soldan sağa dizilir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "bayrak"
+      },
+      {
+       "k": "surekli",
+       "ic": [
+        {
+         "k": "git",
+         "yon": "sag",
+         "n": "3"
+        },
+        {
+         "k": "bekle",
+         "n": "1"
+        },
+        {
+         "k": "git",
+         "yon": "sol",
+         "n": "3"
+        },
+        {
+         "k": "bekle",
+         "n": "1"
+        }
+       ]
+      }
+     ],
+     "src": "gorseller/img018.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklanarak kuklanın durmadan sağa sola gidip geldiği, yani bir dans hareketi gibi göründüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Sürekli tekrarla&quot; yerine dans bloklarını içine alan bir &quot;10 kez tekrarla&quot; bloğu kullanıldığında kuklanın belirli bir süre sonra dansı bırakacağı gösterilerek iki döngü türü arasındaki fark somutlaştırılır (Şekil 10a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img019.jpg",
+     "cap": "<b>Şekil 10a: İki döngü türü. </b>Üstteki betikte &quot;sürekli tekrarla&quot; bloğu sağa-sola gitme ve bekleme bloklarını içine almıştır. Kukla sağa-sola gidip gelmeyi durmadan tekrarlar. Alttaki betikte turuncu &quot;10 kez tekrarla&quot; bloğu, içine aldığı dönme bloğunu 10 kez tekrarlar."
+    },
+    {
+     "t": "li",
+     "h": "Döngü içine saat yönünde dönen bir dönüş bloğu da eklenerek dansın nasıl daha zengin görünebileceği örneklenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, geçen hafta oluşturulan projeye veya yeni bir kuklaya döngü ekleyerek sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir &quot;sürekli tekrarla&quot; ya da &quot;... kez tekrarla&quot; bloğunun içine en az iki farklı hareket bloğu yerleştirerek bir dans hareketi dizisi oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hareketler arasına &quot;bekle&quot; blokları ekleyerek dansın çok hızlı veya çok yavaş görünmesini ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İsteğe bağlı olarak kostüm değiştirme bloklarını da döngüye ekleyerek dansı daha estetik ve akıcı hale getirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Dans hareketinizi tasarlarken hangi blokları hangi sırayla dizmeye karar verdiniz? &quot;Sürekli tekrarla&quot; ile &quot;kez tekrarla&quot; bloğu arasındaki fark neydi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Code.org&#x27;da &quot;eğer … ise&quot; gibi koşullu yapılarla karar verme mekanizmalarının keşfedileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Blokları döngü içine doğru yerleştirmekte zorlanan öğrencilerin yanına gidilir. Öğretmen yalnızca &quot;sağa git&quot; bloğunu döngü içine koyup çalıştırarak mantığı somutlaştırır, ardından ikinci hareket eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Dansını hızlı tamamlayan öğrencilere, döngü içindeki adım sayısını veya bekleme süresini değiştirerek biri hızlı, biri yavaş iki ayrı dans versiyonu oluşturma görevi verilir."
+ ]
+}

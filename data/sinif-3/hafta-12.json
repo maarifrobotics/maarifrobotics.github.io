@@ -1,0 +1,199 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "Akıllı Kuklalar: PictoBlox'ta Mesajlarla Haberleşme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Davranışlarının sonuçlarını bilir."
+ },
+ "kazanim": [
+  "Olaylar kategorisindeki &quot;mesaj gönder&quot; ve &quot;mesajı aldığında&quot; bloklarının işlevlerini açıklar.",
+  "Bir kuklanın gönderdiği mesajı, başka bir kuklanın nasıl algılayıp tepki verdiğini kavrar.",
+  "Kontrol kategorisindeki &quot;dur&quot; bloğunu kullanarak bir kuklanın kodunu durdurur.",
+  "Kodladığı mesajlaşma sisteminin hangi kuklada hangi sonucu üreteceğini bilir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta oluşturulan döngülü dans projesi açılarak, bugün iki kuklanın birbirine &quot;haber vererek&quot; birlikte çalışacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sarı &quot;Olaylar&quot; kategorisindeki zarf simgeli bloklar gösterilir. Ok işaretli zarf olan &quot;mesaj gönder&quot; bloğu bir haber gönderir, açık mektup olan &quot;mesaj alındığında&quot; bloğu o haberi dinleyip harekete geçer. Junior modunda mesajların adı yoktur. Mesajlar mavi, kırmızı ve yeşil gibi renkleriyle ayırt edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayatta birine bir haber verildiğinde, örneğin &quot;Hadi başlayalım!&quot; dendiğinde, karşıdakinin buna göre bir tepki verdiği, kodda da bunun aynı mantıkla çalıştığı örneklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, bilinçli bireylerin davranışlarının hangi sonucu doğuracağını bildiğini sınıfa açıklar. Bugün bir kuklanın gönderdiği mesajın diğer kuklada hareket, konuşma veya durma gibi hangi tepkiyi tetikleyeceğini önceden bilerek kod yazmalarını ister.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Mesajlaşmanın ne olduğu anlatılır: Kuklalar birbirine mesaj göndererek haberleşebilir. Bir kukla mesaj gönderince, o mesajı bekleyen kukla hemen harekete geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesajların neden kullanıldığı açıklanır: Mesajlar, farklı kuklaların işlerini doğru sırayla yapmasını sağlar. Böylece bir kuklanın işi bitince diğerinin başlaması kolaylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir koşu yarışında hakem düdük çaldığında koşucular koşmaya başlar. Düdük sesi koşuculara gönderilen bir mesaj gibidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada birinci kuklaya bayrağa tıklandığında bir mesaj gönderen kod eklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "bayrak"
+      },
+      {
+       "k": "bekle",
+       "n": "2"
+      },
+      {
+       "k": "mesaj_gonder"
+      }
+     ],
+     "src": "gorseller/img023.jpg"
+    },
+    {
+     "t": "li",
+     "h": "İkinci kuklaya &quot;mavi mesaj alındığında&quot; bloğu eklenerek mesaj geldiğinde dans etmeye başladığı kod kurulur. Hareket blokları &quot;sürekli tekrarla&quot; bloğunun içine yerleştirilir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "mesaj_al"
+      },
+      {
+       "k": "surekli",
+       "ic": [
+        {
+         "k": "git",
+         "yon": "sag",
+         "n": "3"
+        },
+        {
+         "k": "git",
+         "yon": "sol",
+         "n": "3"
+        }
+       ]
+      }
+     ],
+     "src": "gorseller/img024.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklanarak birinci kuklanın 2 saniye beklediği, sonra mesaj gönderdiği ve bu anda ikinci kuklanın dansa başladığı gösterilir (Şekil 12a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img025.jpg",
+     "cap": "<b>Şekil 12a: Kuklalar arası mesajlaşma. </b>Tobi 2 saniye bekleyip mavi mesajı gönderir. Hazel mavi mesajı alınca sağa-sola giderek dans eder. Gönderen ve alan bloklarda aynı renk seçilmelidir."
+    },
+    {
+     "t": "li",
+     "h": "Kontrol kategorisindeki kırmızı &quot;dur&quot; bloğu gösterilerek, üçüncü bir kukla veya bir tuşa basıldığında tüm kuklaların kodunun durdurulabileceği örneklenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek geçen hafta oluşturulan projeye ikinci bir kukla ekler ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birinci kuklaya, bayrak tıklandıktan ve birkaç saniye beklendikten sonra mesaj gönderen kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci kuklaya aynı renkteki &quot;mesaj alındığında&quot; bloğunu ekleyerek mesaj geldiğinde harekete geçen bir kod kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projelerini yeşil bayrakla test ederek mesajın doğru kuklaya doğru zamanda ulaşıp ulaşmadığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İsteğe bağlı olarak &quot;dur&quot; bloğunu kullanarak belirli bir süre sonra veya bir tuşa basıldığında dansın durmasını sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bir kukla mesaj gönderdiğinde diğer kuklada ne oldu? Bu mesajlaşma sistemini kodlamadan önce hangi kuklanın hangi tepkiyi vereceğini nasıl bildiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kuklalara ses ve söz eklenerek onların daha canlı ve duygulu hale getirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Mesaj gönderme ve alma bloklarını doğru kuklalara yerleştirmekte zorlanan öğrencilerin yanına gidilir. Öğretmen tek yönlü basit bir mesaj ile adım adım kurar.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, ikinci bir mesaj ekleyerek dansın belirli bir olayda durmasını sağlayan gelişmiş bir mesajlaşma zinciri kurma görevi verilir."
+ ]
+}

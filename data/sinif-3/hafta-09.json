@@ -1,0 +1,133 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "Kodlamada Kısa Yollar: Döngüleri Keşfediyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "Kodlama yapısında tekrarlayan komut dizilerini fark ederek döngü kavramının mantığını açıklar.",
+  "Karakterlerini hedefe ulaştırmak için tekrarla bloğu gibi döngü bloklarını kullanır.",
+  "Aynı işi daha az kod bloğu kullanarak yapmanın yenilikçi ve akıllı bir çözüm olduğunu kavrar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Pre-reader Express (2025): Ders 6 &quot;Loops with Scrat&quot; ve Ders 7 &quot;Loops with Laurel&quot;",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Code.org Pre-reader Express kursu. Okuma gerektirmeyen sürükle-bırak bulmacalarıyla kodlama.",
+    "<a href=\"https://studio.code.org/courses/pre-express-2025/units/1?redirect_warning=true\" target=\"_blank\">https://studio.code.org/courses/pre-express-2025/units/1?redirect_warning=true</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tahtaya yan yana 5 tane sağ ok resmi çizilir: [sağ] [sağ] [sağ] [sağ] [sağ]. Tahtaya 5 kere aynı okun çizilmesinin hem zaman aldığı hem de tahtada çok yer kapladığı belirtilir. Bunun yerine yalnızca bir ok çizip altına &quot;Bunu 5 defa yap&quot; yazmanın daha kolay olup olmayacağı sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, üretken bireylerin ürettikleri çözümlerde yenilikçi yöntemlerden istifade ettiğini açıklar. Alt alta sürekli aynı kodları dizmek yerine &quot;Tekrarla&quot; yani &quot;Döngü&quot; bloklarını kullanmanın, aynı sonucu çok daha akıllı ve yenilikçi bir yöntemle üretmek anlamına geldiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Döngünün ne olduğu anlatılır: Döngü, aynı komutun art arda birçok kez çalışmasını sağlayan bloktur. Aynı bloğu tekrar tekrar eklemek yerine bir kez yazıp kaç kez tekrar edileceği söylenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Döngünün kodu kısalttığı açıklanır: Beş tane &quot;Doğuya Git&quot; bloğu yerine, içinde bir tane blok olan &quot;5 kez tekrarla&quot; bloğu kullanılır. Kod kısalır ve okunması kolaylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Saat her gün aynı 24 saati tekrar eder; çamaşır makinesi de çamaşırı aynı hareketle defalarca döndürür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden Code.org platformu açılarak Scrat ile Döngüler bölümünden bir seviye seçilir (Şekil 9a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img017.jpg",
+     "cap": "<b>Şekil 9a: Code.org – Scrat ile Döngüler. </b>Pembe &quot;bu işlemleri 4&quot; bloğu, içine konan ok bloğunu 4 kez tekrarlar. Bu seviyede öğrenciden eksik bloğu ekleyerek Scrat&#x27;ı palamuda ulaştırması istenir."
+    },
+    {
+     "t": "li",
+     "h": "Sincap Scrat&#x27;ın palamuda ulaşması için gereken 5 adımlık düz yol önce geleneksel yöntemle 5 adet [Doğuya Git] bloğu alt alta dizilerek çalıştırılır. Çalışma alanındaki blok sınırının aşıldığı ve ekranın kalabalıklaştığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ardından bu kodlar kenara çekilip pembe renkli [... Kez Tekrar Et] döngü bloğu getirilir. İçindeki sayı &quot;5&quot; yapılır ve içine sadece 1 tane [Doğuya Git] bloğu yerleştirilir. İki yöntemin de aynı sonucu verdiği ama ikincisinin çok daha temiz ve yenilikçi olduğu keşfettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Bilgisayarların başına geçilerek Code.org platformundaki Scrat ile Döngüler ve ardından gelen Laurel ile Döngüler seviyeleri açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler, her seviyede sağ üst köşede yer alan blok sınırına dikkat ederek seviyeleri tamamlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Laurel seviyelerini de bitiren öğrenci, her seviyeyi en az blokla çözüp çözmediğini kontrol eder ve gerekirse kodunu kısaltır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodlamada döngü kullanmak, aynı sonucu üretmek için nasıl daha yenilikçi bir yol oldu? Döngü kullanmadan önce ve sonra kodunuz nasıl değişti?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu döngülerin PictoBlox&#x27;a taşınarak kuklaların dans ettirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Döngü bloğunun mantığını kavramakta zorlanan ve ısrarla blokları eski yöntemle alt alta dizmeye çalışan öğrencilerin yanına gidilir. Öğretmen, öğrencinin masasında 4 kez alkış yapmasını ister. &quot;Bak, her seferinde &#x27;alkış yap&#x27; demedim, &#x27;4 kez alkış yap&#x27; dedim. Şimdi aynısını bilgisayara söyleyelim&quot; diyerek döngü içine tek blok koyma mantığını somutlaştırır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Verilen seviyeleri blok sınırının da altında, en kısa biçimde bitiren öğrencilere ek meydan okuma bölümleri açılır. Bu bölümlerde iki farklı yön içeren merdiven basamağı biçimindeki yollar tek bir döngüyle çözülür. Döngünün içine önce [Sağa Git], sonra [Aşağı Git] bloğu yerleştirilir."
+ ]
+}

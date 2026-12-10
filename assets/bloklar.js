@@ -3,6 +3,7 @@
 // Her bloğun üzerine gelince (veya dokununca) ne işe yaradığı gösterilir.
 const KodBloklari = (() => {
   const H = 60, R = 9, TAB = 9;
+  let CEVIR = (x) => x;
 
   const RENK = {
     olay: ["#FFD500", "#D9B400"], hareket: ["#4C97FF", "#3373CC"], kontrol: ["#FFAB19", "#CF8B17"],
@@ -95,7 +96,7 @@ const KodBloklari = (() => {
   const metinGen = (s, px = 8.6) => Math.max(40, Math.round(String(s).length * px) + 26);
 
   function genislik(b) {
-    if (b.k === "de") return 58 + metinGen(b.metin) + 12;
+    if (b.k === "de") return 58 + metinGen(CEVIR(b.metin)) + 12;
     if (b.k === "ses" && b.ad) return 58 + metinGen(b.ad) + (b.liste ? 18 : 0) + 10;
     if (sapka(b.k)) return 74;
     if (b.k.startsWith("p_")) return 80;
@@ -111,7 +112,7 @@ const KodBloklari = (() => {
     const ix = hat ? 22 : 12;
     let ic = `<g transform="translate(${ix} ${H / 2 - 20})">${SIMGE[b.k](b)}</g>`;
     if (b.k === "de" || (b.k === "ses" && b.ad)) {
-      const yazi = b.k === "de" ? b.metin : b.ad;
+      const yazi = b.k === "de" ? CEVIR(b.metin) : b.ad;
       const pw = w - 58 - 12;
       const beyaz = b.k === "de";
       ic += `<rect x="54" y="${H / 2 - 15}" width="${pw}" height="30" rx="15" fill="${beyaz ? "#fff" : "#B944B9"}" stroke="${beyaz ? cizgi : "none"}"/>
@@ -153,7 +154,8 @@ const KodBloklari = (() => {
     return { w, svg: govde + parca, yuk: UST };
   }
 
-  function ciz(bloklar, dil = "tr") {
+  function ciz(bloklar, dil = "tr", cevir = (x) => x) {
+    CEVIR = cevir;
     if (!ACIKLAMA[dil]) dil = "tr";
     const etiketli = bloklar.some((b) => ETIKET[dil][b.k]);
     const dongu = bloklar.some((b) => b.k === "surekli");

@@ -1,0 +1,175 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "Byte Kit Dünyasına Giriş ve Işık Saçan Robot",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "Byte Kit kontrol kartını, bağlantı portlarını ve temel donanım yapısını tanır.",
+  "Yatay blok tabanlı kodlama yazılımı ile kontrol kartını başarılı bir şekilde eşleştirir.",
+  "Harici LED modülünü kart üzerine bağlayarak yatay simgelerle yakıp söndürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Byte Kit: kontrol kartı, USB bağlantı kablosu ve LED modülü"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio – yatay blok tabanlı robotik kodlama yazılımı",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Byte Kit kartını yatay bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com/\" target=\"_blank\">https://pinoocode.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bugüne kadar bilgisayar ekranındaki karakterlerin yönetildiği hatırlatılır. Bugün ise elde gerçek, fiziksel bir robot beyninin bulunduğu, etraftaki akıllı cihazların, sokak lambalarının, otomatik kapıların bu tarz küçük bilgisayar kartlarıyla çalıştığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, bilinçli bir çocuğun çağının teknolojik gelişmelerinin farkında olduğunu ve bu teknolojilerin nasıl çalıştığını merak ettiğini açıklar. Bugün sadece teknoloji tüketen değil, o teknolojiyi üreten tarafa geçeceklerini belirterek Byte Kit ile ilk gerçek donanım üretimini başlatacaklarını vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı bir sistemin parçaları anlatılır: Kontrol kartı robotun beyni gibidir. Kartın üzerindeki numaralı yuvalara (portlara) LED, buzzer ve sensör gibi modüller takılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;in ne olduğu açıklanır: LED, elektrik verildiğinde ışık saçan küçük bir lambadır. Çok az elektrik harcar ve uzun süre bozulmadan çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Televizyon kumandasının ışığı, bilgisayarın açık lambası ve sokaklardaki yeni lambalar LED&#x27;dir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinde Byte Kit kontrol kartı tanıtılır. Kartın üzerindeki numaralı bağlantı yuvalarının, yani portların ne işe yaradığı gösterilir. Yatay bloklarda her modül simgesinin üzerinde, takılacağı portun numarası yazar. Pinoo yazılımında varsayılan olarak LED 1, buzzer 2, buton 4, ışık sensörü 9 numaralı porta takılır (Şekil 25a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 25a: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı portlar bulunur. Her portun altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu portlara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+    },
+    {
+     "t": "li",
+     "h": "Tarayıcıda pinoocode.com açılır. Kart, örneğin Pinoo One, ve &quot;Yatay Bloklar&quot; seçilir. Kartın canlı modda çalışması için bir kereliğe mahsus &quot;Kart Yazılımı Yükle&quot; adımıyla firmware yüklenir. Bilgisayar kartı görmüyorsa CH341 USB sürücüsü kurulur (Şekil 25b). Ardından &quot;Editörü Başlat&quot; ile yatay blok ekranı açılır, kart bilgisayara bağlanır ve ilk LED modülü 1 numaralı porta takılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img050.jpg",
+     "cap": "<b>Şekil 25b: Pinoo Studio – Yatay Bloklar sayfası. </b>&quot;Kart Yazılımı Yükle&quot; düğmesi karta bir kez yapılacak yüklemeyi başlatır. &quot;Editörü Başlat&quot; yatay blok ekranını açar. Bilgisayar kartı görmezse sağdaki CH341 sürücüsü kurulur."
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "p_basla"
+      },
+      {
+       "k": "p_isik_ac",
+       "n": "1"
+      },
+      {
+       "k": "p_bekle",
+       "n": "1"
+      },
+      {
+       "k": "p_isik_kapat",
+       "n": "1"
+      }
+     ],
+     "src": "gorseller/img051.png"
+    },
+    {
+     "t": "li",
+     "h": "Başla (▶) bloğunun yanına Sürekli Tekrarla bloğu eklenir. Bu bloğun içine LED&#x27;i Yak, 1 saniye Bekle, LED&#x27;i Söndür ve 1 saniye Bekle simgeleri yan yana dizilir (Şekil 25c). Kart üzerindeki LED&#x27;in nasıl ışık saçtığı canlı olarak izletilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img052.jpg",
+     "cap": "<b>Şekil 25c: LED&#x27;i yakıp söndüren yatay blok programı. </b>Başla (▶) bloğundan sonra gelen sürekli tekrarla bloğu; LED&#x27;i yak (1. port), 1 sn bekle, LED&#x27;i söndür ve 1 sn bekle bloklarını içine alır ve bunları durmadan tekrarlar. Altta yeşil Çıkış kategorisinin LED, buzzer ve RGB LED blokları görünür."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. 2&#x27;şerli takımlar halinde Byte Kitlerinin ve cihazların başına geçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öncelikle kontrol kartları USB kablosu yardımıyla bilgisayara veya tablete bağlanır, yatay blok yazılımı üzerinden kart eşleştirme adımı tamamlanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Port numarasına dikkat edilerek LED modülü doğru porta takılır (Şekil 25d). Ardından arayüzdeki yatay simgeler yan yana dizilerek LED modüllerini 1 saniye aralıklarla yakıp söndüren ilk donanım algoritmaları başarıyla çalıştırılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img053.jpg",
+     "cap": "<b>Şekil 25d: LED modülünün bağlantısı. </b>Kart USB kablosuyla bilgisayara bağlanır. LED modülü bir bağlantı kablosuyla kartın ön yüzündeki 1 numaralı porta takılır. Kablonun bir ucu kartın portuna, diğer ucu modülün kırmızı başlığındaki yuvaya &quot;klik&quot; sesi gelene kadar itilir."
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bekleme sürelerini değiştirerek LED&#x27;in daha hızlı ya da daha yavaş yanıp sönmesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bilgisayar ekranındaki bir ikona bastığınızda masanızdaki gerçek bir ışığın yanması size nasıl hissettirdi? Etrafımızdaki hangi cihazlarda buna benzer ışık sistemleri var?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu ışık saçan robota bir de ses modülü eklenerek kendi acil durum sinyalizasyon sisteminin kurulacağı Neşeli Trafik Işıkları ve Sinyal Sesi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kart eşleştirme adımında bağlantı sorunu yaşayan veya kabloları yanlış portlara takan öğrencilere öğretmen sıraları gezerek birebir rehberlik eder. Port numarası kuralı tekrar hatırlatılarak LED&#x27;in doğru çalışması sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> LED modülünü sorunsuz yakıp söndüren öğrencilere ritim değiştirme görevleri verilir. Yatay blok ekranındaki bekleme süresini değiştirerek LED&#x27;in bir flaşör gibi çok daha hızlı yanıp sönmesini sağlarlar."
+ ]
+}

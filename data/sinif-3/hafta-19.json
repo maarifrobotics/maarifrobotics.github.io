@@ -1,0 +1,149 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Karakterimi Seçiyorum ve Hareket Ettiriyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Yeni öğrenmelere isteklidir."
+ },
+ "kazanim": [
+  "3D oyun ortamına yeni karakterler ekler ve bu karakterlerin özelliklerini özelleştirir.",
+  "Kural tabanlı programlamanın temel mantığı olan &quot;EĞER... YAP...&quot; yapısını kavrar.",
+  "Karakterine klavye ok tuşları vasıtasıyla üç boyutlu düzlemde hareket komutu yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Önceki hafta tasarlanan arazi haritaları"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab Yazılımı",
+   "logo": "gorseller/img036.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta tasarlanan boş dağlık arazi açılarak derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dünyanın kurulduğu, dağların ve nehirlerin yapıldığı ama bu dünyada henüz hiç hayat olmadığı hatırlatılır. Burayı canlandıracak karakterlere ihtiyaç duyulduğu, bugün haritaya Kodu&#x27;nun ekleneceği ve ona yürümenin, keşfetmenin öğretileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, geleceğin teknoloji dünyasında söz sahibi olacak bir girişimci adayının en önemli özelliğinin merak duygusu olduğunu belirtir. Sürekli yeni öğrenmelere istekli olmanın, bilmediğimiz programların içine girmekten korkmamakla başladığını vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "EĞER-YAP kuralının mantığı anlatılır: Kodu&#x27;daki her kural iki parçadan oluşur. EĞER kısmı &quot;ne olursa?&quot; sorusunu, YAP kısmı &quot;o zaman ne yapılsın?&quot; sorusunu cevaplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karakterlere neden kural yazıldığı açıklanır: Oyundaki karakterler kendiliğinden hareket etmez. Ne zaman ne yapacaklarını onlara kurallarla biz söyleriz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Trafik ışıkları da bir kurala göre çalışır: Işık kırmızı olursa arabalar durur, yeşil olursa geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden &quot;Nesne Aracı&quot; aracılığıyla haritaya yeni bir karakterin nasıl ekleneceği gösterilir. Karakterin üzerine sağ tıklanarak renginin ve boyutunun nasıl değiştirileceği keşfettirilir (Şekil 19a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img040.jpg",
+     "cap": "<b>Şekil 19a: Nesne ekleme menüsü. </b>Nesne Aracı seçilip zemine tıklanınca açılır. Kodu, Gezgin, elma, kaya, ağaç, boru, sualtı nesneleri ve diğer karakter grupları buradan eklenir."
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun kodlama penceresi açılır. Programın temel mantığı olan iki önemli kısım gösterilir: EĞER (WHEN) ve YAP (DO).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;EĞER Klavye -&gt; Ok Tuşlarına basılırsa / YAP -&gt; Hareket et (Çabuk)&quot; satırı adım adım yazılarak Kodu&#x27;nun akıllı tahtada nasıl canlandığı ve hareket ettiği izletilir (Şekil 19b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img041.jpg",
+     "cap": "<b>Şekil 19b: Kodu programlama ekranı. </b>Her satır bir kuraldır: solda EĞER (WHEN) koşulu, sağda YAP (DO) eylemi bulunur. 1. satır: &quot;klavye – Oklar&quot; basılırsa &quot;hareket et&quot;. Karolar, &quot;+&quot; simgesine tıklanınca açılan menüden seçilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Bilgisayarların başına geçilerek geçen hafta kaydedilen haritalar açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk olarak &quot;Nesne Aracı&quot; yardımıyla haritanın istenilen bir yerine &quot;Kodu&quot; veya tekerlekli robot &quot;Rover&quot; karakteri eklenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Robotun üzerine gelip sağ tıklanarak &quot;Programla&quot; penceresi açılır. 1. satırda EĞER bölümüne &quot;klavye&quot; ve &quot;Oklar&quot;, YAP bölümüne &quot;hareket et&quot; karoları yerleştirilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karakterin üzerine sağ tıklayarak rengini ve boyutunu değiştirir. İkinci bir karakter ekleyip ona da hareket kodu yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodu dünyasındaki &quot;EĞER&quot; ve &quot;YAP&quot; mantığı günlük hayattaki hangi kararlara benziyor? Yeni bir kod bloğu öğrenip karakterinizi kendi komutlarınızla yürütmek size ne hissettirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu hareketli dünyanın içine toplanacak sihirli nesneler ve gizli görevler eklenerek, yani &quot;Nesnelerle Görevli Oyun Sahnesi&quot; konusuna geçileceği belirtilerek ders sonlandırılır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;WHEN&quot; ve &quot;DO&quot; bölümlerine doğru blokları yerleştirmekte ya da menüler arasında kaybolup heyecanını kaybeden öğrencilere öğretmen birebir rehberlik eder. Yeni öğrenme isteğini canlı tutmak için &quot;Bak şimdi buraya tıklarsan ne çıkacak, hadi beraber deneyelim&quot; şeklinde yönlendirmeler yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Karakterini başarıyla hareket ettiren öğrencilere ek görevler verilir. Boşluk tuşuna basıldığında Kodu&#x27;nun &quot;zıpla&quot; karosuyla zıplaması veya rengini değiştirmesi için 2. ve 3. satırları kendi kendilerine keşfedip eklerler."
+ ]
+}

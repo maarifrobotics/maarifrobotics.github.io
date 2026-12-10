@@ -1,0 +1,116 @@
+{
+ "no": 32,
+ "meta": {
+  "Konu": "Proje Fuarı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerini zarifçe paylaşır."
+ },
+ "kazanim": [
+  "Dönem boyunca edindiği tüm robotik ve kodlama kazanımlarını yansıtan özgün projesini büyük bir topluluk önünde başarıyla sunar.",
+  "Ziyaretçilerle etkili, nazik ve açık bir iletişim kurarak projesinin çalışma mantığını ve toplumsal faydasını aktarır.",
+  "Kendi ürettiği teknolojik çözümü ve grup emeğini zarif, özgüvenli ve saygılı bir sunum diliyle sergiler."
+ ],
+ "materyal": [
+  "Okul genelinde hazırlanan fuar/sergi alanı ve stand masaları",
+  "Öğrencilerin tamamladığı projeler",
+  "Takım afişleri, posterler ve kullanıcı kılavuzları",
+  "Çalışma Kâğıdı 9: Fuar Ziyaretçi Kartları (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuar alanında tüm sınıf bir araya getirilerek son konuşma yapılır. Yıl boyunca algoritmalar kurulduğu, sensörlerin keşfedildiği, 3D dünyaların inşa edildiği hatırlatılır. Şimdi bu emeğin, üretilen çözümlerin okulla, öğretmenlerle ve ailelerle paylaşılma zamanı olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, üretken bireylerin ürettikleri değerli şeyleri zarifçe paylaştığını açıklar. Standa gelen misafirleri güler yüzle karşılamanın, projeyi sabırla ve nezaketle anlatmanın, emeği zarif bir dille sunmanın önemi vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Projeyi anlatmanın önemi anlatılır: İyi bir proje kadar onu anlaşılır biçimde anlatmak da önemlidir. Dinleyen kişi önce hangi sorunu çözdüğünüzü, sonra projenin nasıl çalıştığını merak eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumda dikkat edilecekler açıklanır: Sunumdan önce proje mutlaka denenmeli, kablolar ve bağlantılar kontrol edilmelidir. Bir şey ters giderse sakin kalıp nedenini anlatmak da başarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST gibi festivallerde öğrenciler projelerini stantlarda ziyaretçilere anlatır ve sorularını cevaplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fuar alanındaki son kontroller yapılır, bilgisayarların ve donanım kartlarının bağlantıları takımlarla birlikte gözden geçirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ziyaretçiler standlara gelmeden önce, prototip sunumlarının nasıl yapılacağı ve misafirlerin sorularına, örneğin &quot;Bu sensör ne işe yarıyor?&quot;, nasıl açıklayıcı cevaplar verilmesi gerektiği takımlara son kez gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Standlardaki afişler ve materyaller son bir kontrolle düzenlenerek yerlere geçilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Büyük Robotik ve Kodlama Proje Fuarı resmi olarak başlar. Okul topluluğu, öğretmenler ve veliler fuar alanını ziyarete gelirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Standlara gelen misafirlere projeler sunulur. Animasyonlar oynatılır, Kodu Game Lab oyunları deneyimletilir ve Byte Kit ile yapılan akıllı ev/kasaba sistemleri çalıştırılarak gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grup üyeleri sunumlarını yaparak projenin engelliler, sokak hayvanları veya çevre verimliliği gibi hangi toplumsal soruna nasıl bir teknolojik çözüm ürettiğini misafirlerine nezaket kuralları çerçevesinde aktarır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuarın tamamlanmasının ardından öğretmen sınıfla mini bir değerlendirme çemberi oluşturur ve dersi şu sorularla kapatır: Bugün ürettiğiniz projeleri ziyaretçilerle paylaşmak ve onların beğenilerini görmek size nasıl hissettirdi? Bir yıl boyunca robotik kodlama dünyasında birer mucit olmak hayatınıza neler kattı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm öğrenciler sergiledikleri üretimler ve emekleri için tebrik edilerek eğitim yılı tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Stand alanındaki kalabalık karşısında heyecanlanan, projesini sunarken çekingenlik yaşayan veya konuşmakta zorlanan öğrencilerin yanına öğretmen gider. Ziyaretçilerle olan iletişimi başlatarak öğrencinin robottaki butona basmasını veya kodu çalıştırmasını isteyip sunuma zarifçe katılmasına rehberlik eder.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Sunum becerileri gelişmiş olan öğrencilere, sadece kendi projelerini sunmakla kalmayıp, standa gelen küçük yaş gruplarındaki öğrencilere yatay blok kodlamanın veya sensörlerin mantığını basitçe öğretecek mini birer &quot;Akran Öğretmen&quot; rolü ve görevi verilir."
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "Konuşan Kuklalarla Hikâye Oluşturuyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Muhatabına uygun iletişim dili kullanır."
+ },
+ "kazanim": [
+  "PictoBlox&#x27;taki Görünüm kategorisindeki &quot;de&quot; konuşma balonu bloğunu kullanır.",
+  "Konuşma balonundaki hazır metni kendi cümlesiyle değiştirir.",
+  "Bekleme bloklarını kullanarak iki kukla arasında sıralı bir diyalog kurgular.",
+  "Hikayesindeki karakterlerin konuşmalarında muhataba uygun, nazik bir dil kullanır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta oluşturulan yön tuşu kontrollü proje açılarak, bugünden itibaren kuklaların sadece hareket etmeyeceği, aynı zamanda konuşabileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sol alttaki mor renkli &quot;Görünüm&quot; kategori ikonuna tıklanarak bu kategorideki bloklar açılır ve içinde &quot;Hello!&quot; yazan konuşma balonu şeklindeki blok gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu bloğun kuklanın üzerinde bir konuşma balonu çıkardığı, balonun içindeki &quot;Hello!&quot; yazısının tıklanarak değiştirilebildiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, girişimci bireylerin karşısındaki kişiye uygun bir iletişim dili kullandığını sınıfa açıklar. Öğretmen, bugün kuklalarının birbirleriyle konuşurken nazik ve anlaşılır cümleler kurmalarını, karşılarındakine uygun bir dil seçmelerini ister.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Konuşma balonunun nasıl çalıştığı anlatılır: &quot;De&quot; bloğu kuklanın üstünde bir konuşma balonu açar. Balonun içine istenilen cümle yazılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bekle bloğunun önemi açıklanır: İki kukla aynı anda konuşursa yazılar üst üste biner. &quot;Bekle&quot; bloğu, bir kuklanın konuşması bitene kadar diğerinin beklemesini sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Çizgi romanlarda karakterlerin konuşmaları balonlarla gösterilir ve balonlar okunma sırasına göre dizilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir kuklaya &quot;de&quot; bloğu eklenir ve içindeki &quot;Hello!&quot; yazısına tıklanarak &quot;Merhaba, bugün nasılsın?&quot; olarak değiştirilir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "bayrak"
+      },
+      {
+       "k": "de",
+       "metin": "Merhaba, bugün n…"
+      }
+     ],
+     "src": "gorseller/img013.jpg"
+    },
+    {
+     "t": "li",
+     "h": "İkinci kuklaya geçilerek &quot;Kontrol&quot; kategorisinden bir &quot;bekle&quot; bloğu eklenir, ardından bir &quot;de&quot; bloğuyla kendi cevabı yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "bayrak"
+      },
+      {
+       "k": "bekle",
+       "n": "2"
+      },
+      {
+       "k": "de",
+       "metin": "İyiyim, teşekkür…"
+      }
+     ],
+     "src": "gorseller/img014.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklanarak iki kuklanın sırayla konuştuğu gösterilir (Şekil 8a) ve konuşmaların üst üste binmemesi için &quot;bekle&quot; bloğunun önemi vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg",
+     "cap": "<b>Şekil 8a: Konuşan kukla. </b>Bayrak tıklandığında Tobi &quot;Merhaba, bugün nasılsın?&quot; der ve 2 saniye bekler. Konuşma balonu sahnede görünür. İkinci kukla Hazel cevabını kendi kod alanında verir."
+    },
+    {
+     "t": "li",
+     "h": "&quot;De&quot; bloğunun sadece metni gösterip hemen bir sonraki komuta geçtiği, bu yüzden balonun ekranda kalması için ek bir &quot;bekle&quot; bloğuna ihtiyaç duyulabileceği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "de",
+       "metin": "Merhaba!"
+      },
+      {
+       "k": "bekle",
+       "n": "1"
+      }
+     ],
+     "src": "gorseller/img016.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Kaba veya anlaşılmaz bir cümleyle nazik bir cümle arasındaki fark örneklenerek muhataba uygun dilin ne demek olduğu somutlaştırılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek geçen hafta oluşturulan projeye ikinci bir kukla ekler ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk kuklaya bir &quot;de&quot; bloğu ekleyerek &quot;Hello!&quot; yazısını kendi selamlama veya soru cümlesiyle değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci kuklaya bir &quot;bekle&quot; bloğu ve ardından bir &quot;de&quot; bloğu ekleyerek ilk kuklaya nazik bir cevap verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projelerini yeşil bayrakla test ederek konuşmaların doğru sırayla ve okunabilir bir şekilde göründüğünü kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Konuşma balonunun ekranda yeterince kalması için &quot;de&quot; bloklarının arasına birer &quot;bekle&quot; bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İsteğe bağlı olarak diyaloğu üçüncü veya dördüncü bir cümleyle uzatır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kuklalarınızın konuşmalarını yazarken nasıl bir dil seçmeye özen gösterdiniz? &quot;Bekle&quot; bloğunu kullanmasaydınız konuşmalarda ne olurdu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta döngüler öğrenilerek tekrar eden işlerin daha kısa yoldan yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;De&quot; ve &quot;bekle&quot; bloklarını doğru sırayla kenetlemekte zorlanan öğrencilerin yanına gidilir. Öğretmen tek bir kuklanın tek bir cümle söylediği en basit hâli birlikte kurar, ikinci kukla daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Diyaloğunu hızlı tamamlayan öğrencilere, Görünüm kategorisindeki kostüm değiştirme bloklarını kullanarak kuklanın konuşurken görünümünü de değiştirmesini sağlama görevi verilir."
+ ]
+}

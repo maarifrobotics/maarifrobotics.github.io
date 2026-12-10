@@ -1,0 +1,149 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Nesnelerle Görevli Oyun Sahnesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "Yaşadığı çevreye karşı duyarlı hareket eder."
+ },
+ "kazanim": [
+  "3D oyun ortamına toplanabilir nesneler ekler.",
+  "Karakter ile nesnelerin temas etme durumunu kodlar.",
+  "Belirli bir nesneyle temas edildiğinde o nesneyi yok etme algoritması oluşturur."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Önceki hafta kodlanan hareketli karakterli haritalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab Yazılımı",
+   "logo": "gorseller/img036.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodu karakterinin etrafına saçılmış elmalar ve plastik atık/çöp görselleri olan bir oyun sahnesi açılarak derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sevimli robot Kodu&#x27;nun dünyada tek başına gezdiği, etrafta toplanması gereken elmalar ve doğaya zarar veren bazı çöpler bulunduğu belirtilir. Kodu&#x27;nun bu dünyayı temizlemesine ve karnını doyurmasına yardım edilip edilmeyeceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, merhametli bir bireyin sadece insanlara değil, yaşadığı çevreye ve doğaya karşı da duyarlı hareket ettiğini açıklar. Bugün Kodu karakterinin çevresindeki atıkları temizlemesini sağlayarak, teknolojinin doğaya duyarlı bir şekilde nasıl kullanılabileceğini deneyimleyecekleri vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Nesnelerin oyundaki görevi anlatılır: Oyundaki elmalar, kayalar ve ağaçlar birer nesnedir. Karakter bu nesnelere çarptığında ne olacağını kurallarla biz belirleriz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Klonlamanın ne olduğu açıklanır: Klonlama, bir nesnenin aynısından birçok kopya yapmaktır. Böylece haritaya tek tek nesne eklemek yerine hızlıca çok sayıda nesne konur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Çevre temizliği oyunları, çöpleri toplamayı eğlenceli hâle getirerek çocuklara geri dönüşümün önemini öğretir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden &quot;Nesne Aracı&quot; yardımıyla haritanın farklı yerlerine elmaların ve kayaların/çöplerin nasıl ekleneceği gösterilir. Klonlama yöntemiyle nesneler hızlıca etrafa saçılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun kodlama penceresine gidilir ve hareket kodunun altına 2. satır eklenir: EĞER (WHEN) ve YAP (DO) mantığı tekrar hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;EĞER Çarparsa -&gt; Nesne -&gt; Elma / YAP -&gt; Ye&quot; kod satırı adım adım yazılarak Kodu&#x27;nun elmaya çarptığı an elmanın sahneden nasıl kaybolduğu keşfettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynı mantıkla çöpleri temsil eden kayalar için ikinci bir kural eklenir: &quot;EĞER çarp kaya YAP ye&quot;. Kodu çarptığı her çöpü ortadan kaldırarak çevreyi temizler (Şekil 20a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img042.jpg",
+     "cap": "<b>Şekil 20a: Elma ve çöp kuralları. </b>2. satır: elmaya çarparsa ye. 3. satır: çöpü temsil eden kayaya çarparsa ye. Kodu&#x27;nun Türkçe arayüzünde &quot;çarp&quot; karosu Bump, &quot;ye&quot; karosu Eat karşılığıdır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek Kodu Game Lab&#x27;ı açar ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk olarak haritanın çeşitli yerlerine &quot;Nesne Aracı&quot; ile en az 5-6 tane elma veya madeni para yerleştirilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu karakterinin kodlama ekranı açılarak 2. satıra gelinir: &quot;EĞER Çarparsa -&gt; Nesne -&gt; Elma / YAP -&gt; Ye&quot; blokları birbirine kilitlenir ve oyun test edilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya çöpleri temsil eden 2-3 kaya ekler. 3. satıra &quot;EĞER Çarparsa -&gt; Nesne -&gt; Kaya / YAP -&gt; Ye&quot; bloklarını yerleştirerek Kodu&#x27;nun çöpleri de temizlemesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodu yerdeki nesneleri toplayıp çevreyi temizlediğinde dünya nasıl göründü? Kod yazarken bir karaktere çevre bilinci kazandırmak size ne hissettirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta toplanan bu elmaların oyuna kazanç sağlayacağı, yani oyuna skor mekanizması eklenecek &quot;Oyun Kuralları ve Puanlama Ekliyorum&quot; konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Çarpışma bloğunu bulmakta ya da nesneleri çok uzağa koyduğu için karakterle ulaşmakta zorlanan öğrencilere öğretmen birebir rehberlik eder. Elma nesneleri Kodu&#x27;nun hemen başlangıç konumunun yakınına yerleştirilerek kodun çalıştığını hızlıca görmeleri sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Çarpışma ve yeme kodunu başarıyla tamamlayan öğrencilere ek görevler verilir. Elmayı yediğinde Kodu&#x27;nun sevinçten bir ses çıkarması veya her elma yediğinde gövdesinin yeşile boyanması için yeni kurallar yazarlar."
+ ]
+}

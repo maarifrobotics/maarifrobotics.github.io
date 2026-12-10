@@ -1,0 +1,144 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Düşmanlar ve Engel Kodlama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olası sorunları öngörür."
+ },
+ "kazanim": [
+  "3D oyun sahnesine kendi kendine hareket eden düşman karakterler ve engeller ekler.",
+  "Karakterin düşmanla karşılaştığında veya bir engele çarptığında yaşayabileceği olumsuz durumları kodlar.",
+  "Oyunun zorluk dengesini tasarlarken risk faktörlerini hesaplar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Önceki hafta puanlama sistemi eklenmiş olan oyun projeleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab Yazılımı",
+   "logo": "gorseller/img036.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta yapılan dünya açılarak derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunun iyi gittiği, elma toplanıp puan alındığı hatırlatılır. Hayatta ve oyunlarda her şeyin her zaman kolay olup olmadığı, yola hiç engel çıkıp çıkmayacağı sorulur. Gerçek bir oyun tasarımcısının, oyuncunun karşısına çıkabilecek zorlukları önceden düşünmesi gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, girişimci bireylerin olası sorunları önceden öngördüğünü açıklar. Kod yazarken de yalnızca kazanma anını değil, yolda karşımıza çıkabilecek tehlikeleri ve engelleri önceden hesaplayıp ona göre kodlarla önlem almamız gerektiğini vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Can sisteminin ne işe yaradığı anlatılır: Can, karakterin oyunda ne kadar dayanabileceğini gösterir. Karakter bir engele veya rakibe çarptıkça canı azalır, can bitince oyun sona erer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunun bitiş kuralının önemi açıklanır: İyi bir oyunda ne zaman kazanılacağı ve ne zaman kaybedileceği önceden belirlenmelidir. Bu kurallar oyunu heyecanlı yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok oyunda ekranın köşesindeki kalpler veya yeşil çubuk, karakterin kalan canını gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden Nesne Aracı seçilerek haritaya robotlar grubundan bir &quot;ufo&quot; eklenir. Bu karakterin kod ekranı açılır. Kendi kendine etrafta gezinmesi için EĞER kısmı boş bırakılır ve YAP kısmına &quot;hareket et gezin&quot; yazılır. EĞER boş bırakıldığında kural her an çalışır (Şekil 22a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.jpg",
+     "cap": "<b>Şekil 22a: Kendi kendine gezinen düşman. </b>Ufonun 1. satırında EĞER kısmı boştur, bu yüzden kural sürekli çalışır: &quot;hareket et – gezin&quot; ile ufo haritada rastgele dolaşır. &quot;gezin&quot; karosu, &quot;hareket et&quot;in yanındaki &quot;+&quot; menüsünden seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Ardından Kodu karakterinin programlama ekranına geri dönülür ve düşmanla karşılaşma sorununa karşı şu hasar kuralı eklenir: &quot;EĞER çarp ufo YAP hasar ben 10 puan&quot;. Bu kural Kodu&#x27;ya 10 puan hasar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun can barının azaldığı ve olası bir yenilgi durumunun nasıl kodlandığı adım adım keşfettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek kendi Kodu oyunlarını açar ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk olarak haritanın boş bir bölgesine &quot;Nesne Aracı&quot; ile bir düşman botu yerleştirilir. Onun kendi kendine rastgele gezinmesi için EĞER kısmı boş bırakılıp YAP kısmına &quot;hareket et gezin&quot; yazılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Olası sorunlar öngörülerek Kodu karakterinin programlama ekranı açılır. Yeni bir satıra, düşmana çarpıldığında puan düşmesi için &quot;EĞER çarp ufo YAP çıkar kırmızı 1 puan&quot; kuralı yazılır. İstenirse bunun yerine can azaltan &quot;hasar&quot; karosu kullanılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Düşman botun hızını ayarlarından değiştirerek oyunun zorluğunu dengeler ve arkadaşına test ettirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oyununuza bir düşman veya engel eklemek planlarınızı nasıl değiştirdi? Gerçek hayatta karşımıza çıkabilecek olası sorunları önceden tahmin etmek bize ne kazandırır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm araç ve kodların bir araya getirileceği &quot;Kendi Oyunumu Tasarlıyorum: Proje Geliştirme&quot; konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Düşman botun hareket kodunu yazmakta zorlanan ya da düşmanı Kodu&#x27;nun çok yakınına koyduğu için oyunu anında kaybeden öğrencilere öğretmen birebir rehberlik eder. Olası sorunları daha kolay yönetebilmeleri için düşman karakter haritanın en uzak köşesine taşıttırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Engelleri ve hasar kodlarını başarıyla tamamlayan öğrencilere bir programlama görevi verilir. Düşman bot rastgele gezinmek yerine Kodu&#x27;yu gördüğü anda ona doğru hızla gider: &quot;EĞER gör kodu YAP hareket et -e doğru&quot;."
+ ]
+}

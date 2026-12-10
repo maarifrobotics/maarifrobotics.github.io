@@ -1,0 +1,185 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Ses ve Sözle Canlanan Kuklalar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "İnsanların duygu durumlarını bilerek hareket eder."
+ },
+ "kazanim": [
+  "Ses kategorisindeki hazır ses efekti bloklarını kullanır.",
+  "Konuşma balonu bloğunu ses efektiyle birlikte kullanarak kuklaya bir duygu ifadesi kazandırır.",
+  "Farklı duygu durumlarına uygun ses ve söz eşleştirmeleri yapar.",
+  "Kuklasının ifadesini tasarlarken karşısındakinin duygu durumunu bilerek hareket eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta oluşturulan mesajlaşma projesi açılarak, bugün kuklalara ses eklenip onların daha &quot;canlı&quot; hale getirileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pembe renkli &quot;Ses&quot; kategorisindeki hazır ses efekti bloğu, örneğin &quot;Grunt&quot;, gösterilir ve bu bloğun kuklaya bir ses çaldırdığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "8. haftada mor &quot;Görünüm&quot; kategorisinde kullanılan &quot;Hello!&quot; konuşma balonu bloğu hatırlatılır. &quot;Ses&quot; kategorisindeki &quot;T Hello!&quot; bloğunun ise yazılan metni sesli okuduğu gösterilir. Sesle sözü birlikte kullanmanın bir kuklaya nasıl duygu kazandırabileceği örneklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Merhametli bireylerin karşısındaki insanların duygu durumlarını bilerek hareket ettiğini sınıfa açıklar. Öğretmen, bugün kuklalarına seçecekleri ses ve sözlerin, projeyi izleyen arkadaşlarında nasıl bir duygu uyandıracağını düşünerek seçim yapmalarını ister.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ses ve konuşmanın birlikte kullanılması anlatılır: Bir kukla hem ses çıkarıp hem konuşma balonu gösterebilir. Böylece kuklanın mutlu veya üzgün olduğu daha kolay anlaşılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Duyguların uyumlu ifade edilmesi açıklanır: Neşeli bir ses üzgün bir cümleyle birlikte garip durur. Seçilen ses ve söz, anlatılmak istenen duyguya uygun olmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Çizgi filmlerde karakter sevindiğinde neşeli bir müzik, üzüldüğünde yavaş bir müzik çalar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir kuklaya hem ses efekti hem konuşma balonu eklenerek bir &quot;mutlu&quot; ifade kodu kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "bayrak"
+      },
+      {
+       "k": "ses",
+       "ad": "Grunt"
+      },
+      {
+       "k": "de",
+       "metin": "Harika bir gün, …"
+      }
+     ],
+     "src": "gorseller/img026.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Aynı kuklaya farklı bir olayda &quot;üzgün&quot; bir ifade kodu daha ekler:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "tus",
+       "yon": "asagi"
+      },
+      {
+       "k": "de",
+       "metin": "Üzgünüm, biraz y…"
+      }
+     ],
+     "src": "gorseller/img027.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Ses ve söz seçimlerinin birbiriyle uyumlu olması gerektiği, örneğin neşeli bir sesle üzgün bir cümlenin birlikte garip durabileceği tartışılarak sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklanıp farklı tuşlara basılarak kuklanın farklı duygu durumlarını nasıl ifade ettiği canlı olarak gösterilir (Şekil 13a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img028.jpg",
+     "cap": "<b>Şekil 13a: Ses ve sözle duygu. </b>Bayrak tıklandığında &quot;Grunt&quot; sesi çalar ve kukla neşeli cümlesini söyler. Aşağı ok tuşuna basıldığında üzgün cümlesini söyler. Altta pembe Ses kategorisinin ses çal, nota ve metni sesli oku blokları görünür."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek geçen hafta oluşturulan projedeki bir kuklayı kullanır veya yeni bir kukla ekler. Ardından sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuklalarına en az iki farklı duygu durumu için ayrı ayrı ses efekti ve konuşma balonu bloklarını eşleştirerek kodlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projelerini test ederek seçtikleri ses ve sözlerin duygu durumuyla uyumlu olup olmadığını değerlendirir, gerekirse değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her duygu durumunu farklı tuşlara basılması veya bir mesaj alınması gibi farklı bir olaya bağlayarak kuklanın duruma göre değişen ifadeler sergilemesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kuklanıza hangi duygu durumlarını kazandırdınız, ses ve sözü seçerken nelere dikkat ettiniz? Farklı bir ses veya söz seçseydiniz izleyenlerde nasıl bir duygu uyandırırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm blokların birleştirilerek kendi mini projelerinin oluşturulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ses ve konuşma bloklarını doğru olaya bağlamakta zorlanan öğrencilerin yanına gidilir. Öğretmen önce yalnızca mutlu duygu durumunu birlikte adım adım kurar, ikinci duygu durumu daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İki duygu durumunu hızlı tamamlayan öğrencilere, üçüncü veya dördüncü bir duygu durumu ekleyerek kuklanın daha zengin bir duygusal repertuvara sahip olmasını sağlama görevi verilir."
+ ]
+}

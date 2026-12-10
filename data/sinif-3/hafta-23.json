@@ -1,0 +1,125 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Kendi Oyunumu Tasarlıyorum: Proje Geliştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Probleme yönelik alternatif çözüm önerileri geliştirir."
+ },
+ "kazanim": [
+  "Kodu Game Lab ortamında öğrendiği tüm nesne, arazi ve kodlama yapılarını içeren özgün bir 3D oyun tasarlar.",
+  "Oyun tasarımı sırasında karşılaştığı teknik sorunlara yönelik alternatif çözüm önerileri geliştirir.",
+  "Belirlediği oyun senaryosunu mantıksal bir sıra halinde kod dizilimlerine dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Çalışma Kâğıdı 6: Oyun Planlama ve Algoritma Taslağı (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kodu dünyasında öğrenilen araçlar, karakterler ve kodlar hatırlatılır. Bugünden itibaren tüm bu öğrenilenler bir araya getirilerek özgün bir 3D oyun geliştirme projesine başlanacağı, bu hafta oyunların arazilerinin kurulacağı, karakterlerin ekleneceği ve kuralların yazılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, girişimci bireylerin karşılaştığı karmaşık problemler karşısında hemen pes etmediğini, alternatif çözüm önerileri geliştirdiğini açıklar. Kod yazarken veya oyun tasarlarken bazı şeylerin istediğimiz gibi çalışmayabileceğini, önemli olanın durup düşünmek ve o problemi çözecek farklı yollar aramak olduğunu vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir oyun projesinin adımları anlatılır: Önce oyunun amacı belirlenir, sonra dünya tasarlanır, ardından karakterlere kurallar yazılır. En son oyun oynanarak denenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hataları düzeltmenin yolu açıklanır: Oyun beklenmeyen bir şey yaparsa kurallar tek tek kontrol edilir. Bir kural değiştirilip yeniden denenir; buna hata ayıklama denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyun şirketlerinde bazı çalışanların tek işi oyunu oynayıp hataları bulmaktır. Bu kişilere oyun test uzmanı denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada boş bir Kodu dünyası açılır. Bir oyun projesine başlarken adımların nasıl olması gerektiği kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce oyunun amacının ne olacağı, ardından bu amaca uygun bir arazi yapısının nasıl kurulacağı ve son olarak karakterlerin EĞER ve YAP mantığıyla nasıl kodlanacağı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodlama esnasında oluşabilecek olası bir hata örnek gösterilerek, bu hatayı çözmek için kod satırlarında nasıl alternatif yollar denenebileceği somut olarak anlatılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek Kodu Game Lab programında kendi özgün oyun projelerini başlatır ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce ders planının sonundaki &quot;Oyun Planlama ve Algoritma Taslak Kâğıdı&quot; doldurulur. Oyunun amacı, karakterler, arazi taslağı ve EĞER–YAP kuralları kâğıda yazılıp çizilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hayal edilen oyun senaryosuna göre dağlar, nehirler, patikalar eklenerek benzersiz bir arazi inşa edilir. Kodu, Gezgin veya farklı karakterler eklenerek oyunun kuralları yazılmaya başlanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunlara puan toplama, can kaybetme ve seviye geçme gibi dinamikler eklenirken karşılaşılan kodlama tıkanıklıklarında probleme yönelik alternatif çözüm önerileri geliştirilerek projeler adım adım tamamlanır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oyununuzu tasarlarken karşılaştığınız en büyük sorun neydi ve bu sorunu çözmek için nasıl bir alternatif yol buldunuz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tamamlanan oyunların arkadaşlara sunulacağı, birbirlerinin oyunlarının test edilip yapıcı fikirler paylaşılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Oyun senaryosu kurmakta veya karmaşık kod bloklarını tasarlamakta zorlanan öğrencilerin yanına gidilir. Oyun mekanizması daha basit bir elma toplama veya labirentten kaçma formatına indirilerek alternatif çözümler üretmelerine rehberlik edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Oyununun temel yapısını ve kodlarını çok hızlı bir şekilde bitiren öğrencilere, oyunlarına gizli yollar, zaman sınırı veya yapay zekaya sahip hareketli düşman karakterler ekleyerek projelerinin derinliğini artırma görevi verilir."
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Kendi Oyun Konsolumu Tasarlıyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+ },
+ "kazanim": [
+  "Karton, alüminyum folyo ve oyun hamuru gibi iletken malzemeleri kullanarak fiziksel bir oyun kumandası tasarlar.",
+  "Tasarladığı kumandayı PictoBlox&#x27;ta kodladığı bir oyunla uyumlu hale getirir.",
+  "Çevresinde gördüğü bir ihtiyaca yönelik çözüm üretir.",
+  "Tasarımını sınıf arkadaşlarıyla iş birliği içinde test eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Makey Makey kiti ve krokodil kablolar",
+  "Karton, alüminyum folyo, oyun hamuru, bant gibi el işi malzemeleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox uygulaması",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen iki haftada dokunarak ses ve nota çaldıran sistemler hatırlatılır ve bugün bu bilginin kullanılarak gerçek bir oyun kumandası tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir oyunun klavye yerine kendi yapılan bir kumandayla oynanmasının nasıl olacağı sorulur. Günlük hayatta karşılaşılabilecek bir ihtiyaç fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karton, alüminyum folyo ve oyun hamuru gibi malzemelerin bir kumandanın tuşlarını oluşturmak için nasıl kullanılabileceği kısaca gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği sınıfa açıklanır. Bugün tasarlanacak kumandanın kimin işine yarayabileceği düşünülerek tasarım yapılması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kumandanın ne olduğu anlatılır: Kumanda, bir cihazı uzaktan veya kolayca kontrol etmemizi sağlayan araçtır. Makey Makey ile folyodan kendi kumandamızı yapabiliriz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıya göre tasarım açıklanır: Bir kumanda, onu kullanacak kişiye göre tasarlanmalıdır. Küçük çocuklar için büyük ve renkli tuşlar, el hareketi zor olanlar için ayakla basılan tuşlar yapılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyun konsollarının kolları, ellerin rahat tutabileceği şekilde tasarlanır. Bazı özel kumandalar da engelli bireylerin oyun oynayabilmesi için üretilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada PictoBlox&#x27;ta basit bir oyun kodu gösterilir: yön tuşlarıyla hareket eden bir kukla.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Alüminyum folyodan dört küçük parça kesilerek karton üzerine yapıştırılır ve her biri krokodil kablolarıyla Makey Makey&#x27;in yön tuşu girişlerine bağlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Folyo parçalarına dokunularak kuklanın yukarı, aşağı, sağa ve sola hareket ettiği gösterilir. Artık klavyeye değil, kendi yapılan kumandaya dokunularak oyunun kontrol edildiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kumandanın tasarımının kullanan kişiye göre değişebileceği, örneğin küçük çocuklar için daha büyük ve renkli tuşlar tasarlanabileceği örneklenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Gruplar halinde karton, alüminyum folyo ve diğer malzemeler kullanılarak kendi oyun kumandaları tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler, kumandalarındaki her tuşu krokodil kablolarıyla Makey Makey&#x27;in farklı tuş girişlerine bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler, PictoBlox&#x27;ta önceki haftalarda öğrendikleri yön tuşu kontrollü bir oyunu açarak kumandalarını bu oyunla test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kumandalar arkadaşlara da denetletilerek geri bildirim alınır ve gerekirse tasarımlarda küçük iyileştirmeler yapılır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kumandanızı tasarlarken kimin ihtiyacını düşündünüz? Kumandanız oyunla test edildiğinde nasıl çalıştı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Kodu Game Lab adlı yeni bir üç boyutlu platforma geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kumanda tasarımını planlamakta veya bağlantıları kurmakta zorlanan öğrencilerin yanına gidilir. Öğretmen tek bir tuşlu basit bir kumandayı birlikte adım adım tasarlar.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Dört tuşlu kumandasını hızlı tamamlayan öğrencilere, kumandaya beşinci bir tuş ekleyerek tasarımı zenginleştirme görevi verilir."
+ ]
+}

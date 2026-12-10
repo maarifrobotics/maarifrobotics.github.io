@@ -1,0 +1,160 @@
+{
+ "no": 14,
+ "meta": {
+  "Konu": "Mini Projem: Kendi PictoBlox Hikâyem",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Önceki haftalarda öğrendiği blokları PictoBlox&#x27;ta tek bir özgün projede birleştirir.",
+  "Fikrini planlı bir şekilde küçük adımlara bölerek gerçekleştirir.",
+  "Ortaya çıkan projesini fikirlerinin bir ürünü olarak sunar.",
+  "Projesini oluştururken karşılaştığı küçük sorunları kendi başına çözmeye çalışır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Çalışma Kâğıdı 5: Proje Fikir Kartı (haftanın sonunda yer alır)"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen haftalarda öğrenilen tüm bloklar kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu bloklardan istenilenlerin seçilerek kendi özgün mini projelerinin oluşturulacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı dağıtılarak, projelerde hangi karakterlerin yer alacağının ve ne olacağının kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, üretken bireylerin aklındaki fikri sadece düşünce olarak bırakmadığını, onu somut bir ürüne dönüştürdüğünü sınıfa açıklar. Öğretmen, bugün her öğrencinin kendi fikrini gerçek bir PictoBlox projesine dönüştürmesini ister.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir hikâyenin bölümleri anlatılır: Her hikâyenin bir başlangıcı, bir olayı ve bir sonucu vardır. Kod yazmadan önce hikâyenin bu üç bölümü planlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenilen blokların bir projede birleştirilmesi açıklanır: Hareket, konuşma, ses, döngü ve mesaj blokları birlikte kullanıldığında küçük bir animasyon filmi ortaya çıkar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Animasyon filmleri yapılmadan önce her sahne kâğıda çizilir. Bu çizimlere hikâye taslağı denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir mini proje fikri sunulur: örneğin bir kuklanın yön tuşlarıyla hareket ederek arkadaşına ulaştığında mesaj gönderdiği, arkadaşının da sevinçli bir ses ve sözle karşılık verdiği kısa bir hikaye.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi bloklarla gerçekleştirilebileceği sınıfla birlikte planlanır: yön tuşu blokları ile hareket, mesaj gönder/al ile haberleşme, ses ve &quot;de&quot; bloğu ile duygu ifadesi, döngü ile tekrar eden bir hareket.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikirler seçilirken önce başlangıç, olay ve sonuçtan oluşan basit bir olay örgüsüne, sonra bu örgüyü kodlayacak bloklara odaklanılması önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartları hızlıca kontrol edilerek her öğrencinin bir fikre sahip olduğundan emin olunur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, PictoBlox&#x27;ta yeni bir proje açarak veya önceki haftalardaki projelerden birini geliştirerek sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi belirledikleri hikayeye uygun kukla ve sahne görsellerini seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fikirlerini gerçekleştirecek kod bloklarını bir araya getirerek projelerini adım adım oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projelerini yeşil bayrakla test eder ve beklenmedik bir sonuçla karşılaştıklarında bloklarını gözden geçirerek düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesine ikinci bir sahne ekleyip turuncu &quot;sahneye geç&quot; bloğuyla hikâyesini iki bölüme ayırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğretmen sınıfı gezerek her öğrencinin fikrini teknik olarak nasıl kodlayabileceği konusunda bireysel destek sağlar.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projenizin fikri neydi ve bu fikri hangi bloklarla gerçeğe dönüştürdünüz? Projenizde en çok hangi bloğu kullanmaktan keyif aldınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Makey Makey adlı yeni bir donanımla tanışılacağı ve dokunuşlarla kod tetikleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Proje fikri belirlemekte zorlanan öğrencilerin yanına gidilir. Öğretmen, daha önce yapılan örnek projelerden birine küçük bir değişiklik yaparak kendi versiyonunu oluşturmasını önerir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan öğrencilere, hikayesine üçüncü bir kukla ekleyerek veya farklı duygu durumları arasında geçiş yapan daha karmaşık bir mesajlaşma zinciri kurarak projesini zenginleştirme görevi verilir."
+ ]
+}

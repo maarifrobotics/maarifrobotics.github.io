@@ -1,0 +1,154 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Oyun Kuralları ve Puanlama Ekliyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Karşılaştığı durum ve olaylarda adil davranır."
+ },
+ "kazanim": [
+  "Kodlama dünyasındaki &quot;değişken&quot; kavramını oyun içi skor/puan sistemi üzerinden kavrar.",
+  "Karakter bir nesne topladığında skora puan ekleme algoritması yazar.",
+  "Belirli bir puan hedefine ulaşıldığında oyunun kazanılması kuralını koyarak oyunu sonlandırır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Önceki hafta kodlanan nesne toplama projeleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab Yazılımı",
+   "logo": "gorseller/img036.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada köşesinde kocaman bir &quot;0&quot; yazan boş bir skor tabelası görseli açılarak derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta Kodu ile yerdeki tüm elmaların toplandığı ama kaç tane elma toplandığının unutulduğu hatırlatılır. Bir oyunu oynarken ne kadar başarılı olunduğunu, kurallara uyulup uyulmadığını gösteren en önemli şeyin skor tabelası olduğu belirtilir. Bugün oyuna adil çalışan bir puanlama sistemi ekleneceği anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, güvenilir bir oyun tasarımcısı olmanın en temel kuralının karşılaştığı durum ve olaylarda adil davranmak olduğunu açıklar. Bir oyunda hile olmaması için her elma toplandığında skora hak edilen puanın tam olarak yansıması gerektiğini, adaletin ve güvenilirliğin dijital kurallarla nasıl korunduğunu vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sayacın ne olduğu anlatılır: Sayaç, oyunda bir şeyin kaç kez olduğunu aklında tutan bir sayıdır. Her elma toplandığında sayı bir artar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişken kavramı açıklanır: Oyun boyunca değeri değişen bu sayıya değişken denir. Puan, süre ve can sayısı birer değişkendir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Basketbol maçlarındaki skor tabelası da her basketten sonra artan bir sayaçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden Kodu&#x27;nun geçen haftaki elma yeme kodu açılır. Elma yendiğinde puan da kazanılması için aynı koşulla yeni bir satır ekleneceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni satıra &quot;EĞER çarp elma YAP skor kırmızı&quot; kuralı yazılır. &quot;skor&quot; karosu &quot;oyun&quot; grubunun içindedir. Her elma 1 puan kazandırır ve puan ekranın sağ üst köşesinde kırmızı renkle görünür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ardından oyunun bitiş kuralı için yeni bir satır açılır ve &quot;EĞER skor yaptı kırmızı eşit 5 puan YAP kazan&quot; kuralı yazılır (Şekil 21a). 5 elma toplanınca oyunun zaferle bittiği keşfettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img043.jpg",
+     "cap": "<b>Şekil 21a: Puan ve kazanma kuralları. </b>4. satır: elmaya çarparsa kırmızı skora 1 puan ekle. 5. satır: kırmızı skor 5 puana eşit olursa oyunu kazan."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, bilgisayarların başına geçerek kendi Kodu oyunlarını açar ve sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk olarak haritada tam olarak 5 adet elma olduğundan emin olunur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun kodlama ekranına gelinerek elma yeme satırının altına yeni bir satır olarak puan ekleme kodu eklenir: EĞER → çarp → elma / YAP → skor → kırmızı.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hemen altına oyunun bitiş kuralını tanımlayan yeni satır yazılır: EĞER → skor yaptı → kırmızı → eşit → 5 puan / YAP → kazan.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyun başlatılıp her elma adil bir şekilde toplandığında ekranın sağ üst köşesinde puanın artışı ve 5 puana ulaşıldığında ekranda beliren &quot;KAZANDIN&quot; yazısı izlenir. Sınıf gezilerek skor adaleti denetlenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya birkaç elma daha ekleyip kazanma puanını değiştirerek, örneğin 8 puan, oyunu daha zor hale getirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oyuna puan eklemek onu daha heyecanlı hale getirdi mi? Dijital dünyada kuralların herkes için aynı ve adil olması neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu dünyaya yolu kesmeye çalışacak hareketli engeller ve gizli tehlikeler eklenerek, yani &quot;Düşmanlar ve Engel Kodlama&quot; konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;skor&quot; ve &quot;kazan&quot; karolarını bulmakta zorlanan ya da puan limitini çok yüksek tuttuğu için oyunu bitiremeyen öğrencilere öğretmen birebir rehberlik eder.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Puanlama ve kazanma sistemini adil bir şekilde tamamlayan öğrencilere, eğer yanlışlıkla haritadaki kırmızı renkli bir kayaya çarparlarsa skordan &quot;-1 Puan&quot; eksilmesi için oyuna yeni bir ceza/zorluk kuralı ekleme görevi verilir."
+ ]
+}

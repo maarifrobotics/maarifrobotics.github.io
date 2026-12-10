@@ -1,0 +1,144 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Gece Lambası: Işığa Duyarlı Robot",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Byte Kit içerisindeki LDR ışık sensörünün çalışma prensibini ve çevreyle etkileşimini açıklar.",
+  "Ortamdaki ışık miktarındaki değişime göre donanım elemanlarının vereceği tepkileri kodlar.",
+  "Teknolojik araçları enerji tasarrufu ve kaynak verimliliği bilinciyle kullanmanın önemini kavrar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Byte Kit: kontrol kartı, bağlantı kabloları, LED ve LDR sensör modülleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio – yatay blok tabanlı robotik kodlama yazılımı",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Byte Kit kartını yatay bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com/\" target=\"_blank\">https://pinoocode.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıftaki ışıklar kısa bir süreliğine kapatılıp açılır. Gündüz vakti güneş ışığı varken evdeki lambalar açık bırakılırsa ne olacağı, sokak lambalarının hava aydınlandığında kendi kendine nasıl söndüğü, robotların etrafın aydınlık mı yoksa karanlık mı olduğunu nasıl anlayabileceği sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, bilinçli bir insanın çevresindeki kaynakları israf etmeden verimli kullandığını açıklar. Bugün robota LDR sensörü adı verilen bir ışık algılama gözü takılacağını vurgular. Bu sayede robot yalnızca karanlık olduğunda ışık yakar ve enerjiyi israf etmeyen akıllı bir gece lambası üretilmiş olur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Işık sensörünün nasıl çalıştığı anlatılır: Işık sensörü, ortamdaki ışığa göre farklı bir sayı verir. Ortam karardıkça sayı değişir ve program buna bakarak karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eşik değerinin ne olduğu açıklanır: Eşik değeri, programın &quot;karanlık&quot; ile &quot;aydınlık&quot; arasındaki sınırı belirlemek için kullandığı sayıdır. Sınıfın ışığına göre bu sayı değiştirilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Sokak lambaları ve bazı arabaların farları, hava kararınca ışık sensörü sayesinde kendiliğinden yanar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Byte Kit yazılımı açılır ve LDR ışık sensörü modülü tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yatay blok ekranındaki mavi &quot;Sensörler&quot; kategorisinde ışık sensörü için iki koşul bloğu gösterilir. Biri ışık değeri belirlenen sayıdan küçükse (&lt;), diğeri büyük ya da eşitse (&gt;=) içindeki komutları çalıştırır. Sensörün üzeri elle kapatılarak karanlık, telefon ışığı tutularak aydınlık ortam oluşturulur ve sahnedeki değer göstergesinin nasıl değiştiği izletilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yatay ikonlar yan yana dizilir: Başla -&gt; Sürekli Tekrarla [ışık &lt; 300 ise: LED&#x27;i Yak] [ışık &gt;= 300 ise: LED&#x27;i Söndür] (Şekil 28a). İki koşul bloğu da Sürekli Tekrarla bloğunun içine yerleştirilir. Eşik değerinin (300) sınıftaki ışığa göre ayarlanması gerektiği somut örneklerle keşfettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img058.jpg",
+     "cap": "<b>Şekil 28a: Işık sensörüyle otomatik lamba. </b>Işık değeri 300&#x27;den küçükse ortam karanlık sayılır ve LED yanar. Değer 300 veya daha büyükse ortam aydınlıktır ve LED söner. İki koşul bloğunu da içine alan sürekli tekrarla bloğu sensörün sürekli okunmasını sağlar. Sahnenin sol üstünde sensör değeri izlenebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar halinde donanımların başına geçilir. LDR ışık sensörü ve LED modülü kart üzerindeki doğru portlara yerleştirilir (Şekil 28b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img059.jpg",
+     "cap": "<b>Şekil 28b: LED modülü ve LDR ışık sensörünün bağlantısı. </b>LED modülü kartın ön yüzündeki 1 numaralı porta, LDR ışık sensörü ise kartın arka yüzündeki 9 numaralı porta takılır. Sensörün üzeri açık kalacak şekilde yerleştirilmesi, ışığı doğru ölçmesini sağlar."
+    },
+    {
+     "t": "li",
+     "h": "Yatay blok kodlama ekranında, sensörden gelen veriye göre çalışacak algoritmalar kurulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parmaklarla LDR sensörünün üzeri kapatıldığında LED modülünün otomatik olarak yandığı, parmaklar çekildiğinde ise ışığın hemen söndüğü fiziksel olarak test edilip gözlemlenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eşik değerini (300) değiştirerek lambanın hangi ışık seviyesinde yandığını gözlemler ve sınıf için en uygun değeri bulur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: LDR sensörünün üzerini kapattığınızda robotunuz nasıl bir tepki verdi? Teknolojik araçlarda bu tarz akıllı sensörler kullanmak kaynaklarımızı verimli kullanmamıza nasıl yardımcı olur?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bugüne kadar öğrenilen LED, buzzer, buton ve LDR gibi tüm donanım elemanlarının tek bir büyük çalışmada birleştirileceği &quot;Benim Akıllı Evim / Kasabam&quot; proje haftasına geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> LDR sensörünün tetikleme mantığını yatay ikon ekranında kurmakta zorlanan veya ışık durumuna göre LED eylemini ters bağlayan öğrencilerin yanına gidilir. Öğretmen rehberliğinde LDR simgeleri tek tek incelenerek doğru eşleştirme yapılması sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Akıllı gece lambasını başarıyla çalıştıran öğrencilere iki modüllü bir görev verilir. Sensör kapatılıp hava karardığında LED yanar ve buzzer modülünden kısa bir &quot;gece oldu&quot; melodisi duyulur."
+ ]
+}

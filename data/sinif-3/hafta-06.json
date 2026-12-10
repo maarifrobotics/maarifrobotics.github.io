@@ -1,0 +1,204 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "PictoBlox'a Giriş: Sahne ve Kukla Seçimi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "PictoBlox platformunun arayüzünü tanır.",
+  "Hazır kukla kütüphanesinden kendi karakterini seçerek sahneye ekler.",
+  "Sahne kütüphanesinden kendi hikayesine uygun bir ortam seçer.",
+  "Hareket kategorisindeki temel blokları  tanıyarak işlevlerini açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox – Junior Blocks modu",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada PictoBlox platformu açılarak, bugüne kadar Code.org ve kağıt üzerinde çalışılan algoritma mantığının artık gerçek bir kodlama ortamında hayat bulacağı duyurulur. Açılış ekranında &quot;Block Coding&quot; başlığı altındaki &quot;Junior Blocks&quot; seçeneği seçilir. Bu modda bloklar yazı yerine simgelerle gösterilir ve soldan sağa yan yana dizilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekranın üst kısmındaki File, Edit, Board ve Connect menüleri, orta kısımdaki büyük beyaz sahne, sağ taraftaki kukla ve sahne listesi ve en alttaki renkli kod blokları gösterilerek arayüz tanıtılır (Şekil 6a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img009.jpg",
+     "cap": "<b>Şekil 6a: PictoBlox Junior Blocks arayüzü. </b>Solda kod alanı, altta kategori düğmeleri ve seçili kategori olan mavi Hareket kategorisinin blokları, sağda sahne, Tobi ve Hazel kuklalarının bulunduğu kukla listesi ve sahne kartı bulunur. Yeşil bayrak sağ alttadır."
+    },
+    {
+     "t": "li",
+     "h": "Alttaki mavi renkli blokların &quot;Hareket&quot; kategorisine ait olduğu, sol tarafta kategori seçme düğmelerinin bulunduğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, araştırmacı bireylerin yeni bir ortamla karşılaştığında merak duygusuyla yaklaştığını sınıfa açıklar. Öğretmen, bugün PictoBlox&#x27;u ilk kez kullanırken düğmelere tıklayıp &quot;Bu ne işe yarıyor?&quot; diye merak ederek keşfetmelerini teşvik eder.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kukla ve sahne kavramları anlatılır: PictoBlox&#x27;ta kodla hareket ettirilen karakterlere kukla, kuklaların bulunduğu arka plana sahne denir. Bir projede birden fazla kukla olabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hareket bloklarının nasıl çalıştığı açıklanır: Hareket blokları kuklayı sağa, sola, yukarı veya aşağı götürür. Bloktaki sayı büyüdükçe kukla daha fazla adım atar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Çizgi filmlerdeki karakterler de bilgisayarda hazırlanır ve hangi sahnede nereye gideceklerini animasyoncular belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada sağ alttaki kukla listesinden &quot;+&quot; simgesine tıklanarak kukla kütüphanesi açılır ve hazır bir karakter seçilerek sahneye eklenir (Şekil 6b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img010.jpg",
+     "cap": "<b>Şekil 6b: Choose a Sprite adlı kukla kütüphanesi. </b>Üstteki düğmelerle kuklalar Hayvanlar, İnsanlar, Spor gibi türlere göre süzülebilir. Seçilen kukla sahneye eklenir."
+    },
+    {
+     "t": "li",
+     "h": "Sahne kartının sol üstündeki resim simgesine tıklanarak Choose a Backdrop adlı arka plan kütüphanesi açılır ve arka plan değiştirilir. Sahne listesindeki &quot;+&quot; simgesinin ise projeye yeni ve boş bir sahne eklediği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Alttaki mavi hareket blokları tek tek gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Sağa git (→ 1):</b> Kuklayı sağa doğru, kutucuktaki sayı kadar adım hareket ettirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Sola git (← 1):</b> Kuklayı sola doğru hareket ettirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Yukarı git (↑ 1):</b> Kuklayı yukarı doğru hareket ettirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Aşağı git (↓ 1):</b> Kuklayı aşağı doğru hareket ettirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Saat yönünde/tersine dön (3):</b> Kuklayı belirtilen derece kadar döndürür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Konuma git:</b> Kuklayı sahnedeki belirli bir x-y koordinatına anında taşır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bloğun üzerindeki sayı kutucuğuna tıklanıp değer 1’den 5’e değiştirilerek kuklanın daha fazla adım attığı canlı olarak gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir hareket bloğuna çift tıklandığında kuklanın sahnede hemen hareket ettiği, henüz bayrak gibi bir olay bloğuna bağlı olmasa da tek başına çalışabildiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler, PictoBlox&#x27;ta yeni bir proje açarak sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kukla kütüphanesinden kendi hikayelerinde kullanmak istedikleri bir karakteri seçerek sahneye ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sahne kütüphanesinden karakterlerine uygun bir arka plan seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Sağa git&quot;, &quot;sola git&quot;, &quot;yukarı git&quot;, &quot;aşağı git&quot; bloklarına tek tek çift tıklayarak kuklalarının sahnede farklı yönlere hareket ettiğini dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Adım sayısı kutucuğundaki değeri değiştirerek kuklanın daha az veya daha çok hareket etmesini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birkaç hareket bloğunu yeşil bayrak bloğunun yanına kenetleyerek kuklasına sahnede kısa bir yol izletir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hareket bloklarını denerken en çok neyi merak ettiniz? Adım sayısını değiştirdiğinizde kuklanızda ne değişti?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu hareket bloklarının klavye yön tuşlarına bağlanarak kuklanın tuşlarla kontrol edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kütüphaneden karakter/sahne seçmekte kararsız kalan veya hareket bloklarını bulmakta zorlanan öğrencilerin yanına gidilir. Öğretmen sol alttaki mavi &quot;Hareket&quot; kategorisi ikonuna birlikte tıklayarak blokları bulmalarına rehberlik eder.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı ilerleyen öğrencilere, farklı hareket bloklarını art arda kenetleyerek kuklanın sahnede kare veya üçgen çizen bir rota izlemesini sağlama görevi verilir."
+ ]
+}

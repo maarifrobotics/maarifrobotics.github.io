@@ -1,0 +1,184 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Kağıttan Piyano",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "Kurşun kalem grafitinin elektriksel iletkenlik özelliğini deneyimler.",
+  "Kağıt üzerine çizilen şekillerin Makey Makey ile birer tuşa dönüştüğünü fark eder.",
+  "PictoBlox&#x27;ta her tuşa farklı bir müzik notası sesi atayarak çalan bir piyano sistemi kurar.",
+  "Kağıt ve elektronik bir devreyi bir araya getirerek yenilikçi bir üretim yöntemi sergiler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Makey Makey kiti, USB bağlantı kablosu ve krokodil kablolar",
+  "Kurşun kalem ve kalın beyaz kağıtlar"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox uygulaması",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta metal ve meyve gibi nesnelerle yapılan iletkenlik denemesi hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün çok daha basit bir malzemeyle, sıradan bir kurşun kalemle aynı deneyin yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kurşun kalemin ucundaki grafitin aslında bir tür karbon olduğu ve karbonun elektriği ilettiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Üretken bireylerin ürettiklerinde yenilikçi yöntemlerden istifade ettiği sınıfa açıklanır. Bugün sıradan bir kağıt ve kalemin, gerçek çalışan bir müzik aletine dönüştürülerek yenilikçi bir üretim yapılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Grafitin elektriği ilettiği anlatılır: Kurşun kalemin ucundaki grafit, elektriği ileten bir maddedir. Kâğıda kalın ve koyu çizilen şekiller bu yüzden Makey Makey&#x27;e bağlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devrenin nasıl tamamlandığı açıklanır: Elektriğin akması için kapalı bir yol gerekir. Bir elle toprak kablosunu tutup diğer elle kâğıttaki tuşa dokununca bu yol tamamlanır ve nota çalar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonların dokunmatik ekranları da parmağımızdaki çok küçük elektriği algılayarak nereye dokunduğumuzu anlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir kağıda kalın, koyu bir şekilde beş veya altı tuş şekli çizilir, her tuşun üzeri defalarca karalanarak grafit tabakası yoğunlaştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir krokodil kablosu tuşun karalanmış kısmına, diğeri toprak hattına bağlanarak devre tamamlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "PictoBlox&#x27;ta &quot;boşluk tuşuna basıldığında&quot; bloğunun altına bir müzik notası çalma bloğu eklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "tusbas"
+      },
+      {
+       "k": "nota",
+       "n": "C(3)"
+      }
+     ],
+     "src": "gorseller/img033.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Kağıttaki tuşa bir elle dokunulurken diğer elle toprak kablosu tutularak notanın çaldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her tuşa farklı bir müzik notası atanarak kağıdın gerçek bir piyanoya dönüştüğü örneklenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Gruplar halinde kağıtlara kalın kurşun kalemle beş veya altı piyano tuşu çizilir ve her tuş iyice karalanarak iletken hale getirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Krokodil kabloları her tuşa ve Makey Makey&#x27;in farklı tuş girişlerine bağlanır. Toprak kablosu öğrencinin elinde tutulur (Şekil 16a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img034.jpg",
+     "cap": "<b>Şekil 16a: Kâğıttan piyanonun bağlantısı. </b>Kurşun kalemle karalanmış beş tuşun her biri ayrı bir girişe bağlanır: Do sol ok, Re yukarı ok, Mi aşağı ok, Fa sağ ok, Sol ise SPACE girişine. Siyah kablo EARTH şeridinden öğrencinin eline gider."
+    },
+    {
+     "t": "li",
+     "h": "PictoBlox&#x27;ta her tuş için ayrı bir &quot;tuşuna basıldığında&quot; bloğu eklenerek her birine farklı bir müzik notası atanır (Şekil 16b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 16b: Kâğıt piyanonun PictoBlox kodu. </b>Her &quot;tuşuna basıldığında&quot; bloğuna bir nota bloğu kenetlenir. Sol ok Do (C3), yukarı ok Re (D3), aşağı ok Mi (E3), sağ ok Fa (F3), boşluk tuşu Sol (G3) notasını çalar. Tuş ve nota, blokların altındaki kutucuklardan seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Devreler test edilerek kağıttaki her tuşa dokunulduğunda doğru notanın çalıp çalmadığı kontrol edilir ve iletken bağlantı gerekirse güçlendirilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kâğıt piyanoya bir tuş daha ekleyerek kendi bestelediği kısa bir melodiyi arkadaşına çalar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kağıttan bir piyano yaparken hangi yenilikçi adımları izlediniz? Kurşun kalemin elektriği iletmesi sizi en çok neyiyle şaşırttı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu bilgi kullanılarak kendi özgün oyun konsollarının tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tuşları yeterince karalamadığı için devrenin çalışmadığı öğrencilerin yanına gidilir. Öğretmen tek bir tuşu birlikte daha koyu karalayarak iletkenliğin nasıl arttığını gösterir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Beş tuşu hızlı tamamlayan öğrencilere, kağıda daha fazla tuş ekleyerek kısa bir melodi çalabilecekleri genişletilmiş bir piyano tasarlama görevi verilir."
+ ]
+}

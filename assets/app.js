@@ -296,7 +296,7 @@ async function haftaSayfasi() {
         o += `<li class="l${Math.min(b.lv || 0, 1)}">${c(b.h)}</li>`;
       } else {
         if (ul) { o += "</ul>"; ul = false; }
-        if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
+        if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil, c)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
         else if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else o += `<p>${c(b.h)}</p>`;
       }

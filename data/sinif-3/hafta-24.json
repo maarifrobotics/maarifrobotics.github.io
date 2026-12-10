@@ -1,0 +1,115 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Kendi Oyunumu Sunuyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olumsuz durum ve eleştirilere karşı yapıcı bir dil kullanır."
+ },
+ "kazanim": [
+  "Geliştirdiği 3D dijital oyun projesini, tasarım ve kodlama adımlarıyla topluluk önünde açıklar.",
+  "Akranlarının projelerini tarafsız bir gözle test ederek nezaket kuralları çerçevesinde geri bildirim verir.",
+  "Kendisine yönelik yapılan yapıcı eleştirileri anlayışla karşılayarak projesini geliştirme fırsatı olarak görür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Çalışma Kâğıdı 7: Genç Tasarımcı Geri Bildirim Kartları (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Haftalardır kendi arazilerin inşa edilip karakterlerin yürütüldüğü, oyunlara yeni kurallar ve engeller eklendiği hatırlatılır. Bugün üretilen bu özgün oyunların arkadaşlarla paylaşılacağı ve birbirlerinin oyun dünyalarının keşfedileceği zaman olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, girişimci bireylerin bir ürünü sadece üretmekle kalmayıp onu sunabildiğini ve gelen yorumları dinleyebildiğini açıklar. Bugün arkadaşlarımızın oyunlarını oynarken ve kendi oyunumuz hakkında yorumlar alırken olumsuz durum ve eleştirilere karşı daima yapıcı bir dil kullanmamız gerektiğini vurgular. Geliştirici eleştirilerin bizi pes ettirmediğini, aksine projemizi büyüteceğini anlatır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapıcı geri bildirimin ne olduğu anlatılır: Yapıcı geri bildirim, önce bir işin güzel yanını söyleyip sonra nasıl daha iyi olabileceğine dair nazik bir öneri vermektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geri bildirimi dinlemenin önemi açıklanır: Arkadaşlarımızın önerileri, kendi göremediğimiz eksikleri fark etmemize yardım eder. Öneriye teşekkür etmek iyi bir takım arkadaşı olmanın parçasıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyun şirketleri yeni bir oyunu satmadan önce oyunculara denetir ve onların önerilerine göre oyunu düzeltir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir öğrenci projesi açılarak bir sunumun nasıl yapılması gerektiği modellenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunum esnasında dünyayı tasarlarken hangi fikirden yola çıkıldığı, kodlama yaparken karşılaşılan bir hatanın nasıl çözüldüğü ve oyuna eklenen kuralların neler olduğu kısaca anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arkadaşının oyununu test eden bir öğrencinin, &quot;bu oyun çok kötü olmuş&quot; demek yerine yapıcı bir dille &quot;oyun güzel olmuş, ancak düşman bot biraz daha yavaş hareket ederse oyuncu için daha dengeli bir problem çözme alanı olabilir&quot; şeklinde nasıl geri bildirim vereceği sınıfla paylaşılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfta Girişimci Tasarımcılar Pazarı etkinliği başlatılır. Bilgisayarlarda oyunlar tam ekran moduna getirilerek hazır tutulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf iki gruba ayrılır. İlk 7 dakika A grubu kendi bilgisayarının başında durarak gelen arkadaşlarına oyununu sunar ve onları oynatır. B grubu ise sınıfta dolaşarak akranlarının oyunlarını test eder. 7 dakikanın ardından gruplar rolleri değişir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oynanan oyunun sahibine yapıcı bir dil kullanılarak Genç Tasarımcı Geri Bildirim Kartı üzerinden yıldızlar ve küçük öneriler verilir. Bu süreçte kurulan iletişim dili ve eleştirilere karşı verilen yapıcı tepkiler yakından gözlemlenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu soruyla kapatılır: Bugün arkadaşlarınızın geri bildirimlerini dinlerken ve onlara yapıcı tavsiyeler verirken bir tasarımcı olarak kendinizi nasıl geliştirdiğinizi fark ettiniz mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit adlı yeni bir donanımla tanışılıp ışık saçan bir robot kodlanacağı belirtilerek Kodu Game Lab konusu tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Topluluk önünde konuşmaktan veya projesini sunmaktan çekinen, eleştirili alma konusunda kaygı yaşayan öğrencilere öğretmen eşlik eder. Süreç boyunca sergiledikleri olumlu çaba öne çıkarılarak, geri bildirimlerin sadece birer tavsiye olduğu hatırlatılır ve yapıcı dil kullanmaları için cesaretlendirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Arkadaşlarından gelen yapıcı eleştirileri hızlı analiz eden öğrencilere, sunum süresi bitmeden hemen kod ekranına geri dönüp o eleştiriler doğrultusunda düşmanın hızını ayarlama veya puan sınırını güncelleme gibi anlık projenin iyileştirilmesi görevleri verilir."
+ ]
+}

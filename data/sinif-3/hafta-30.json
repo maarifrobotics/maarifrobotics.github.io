@@ -1,0 +1,115 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları: Fikir Geliştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Yıl boyunca edindiği tüm yazılımsal ve donanımsal bilgi birikimini harmanlayarak toplumsal bir soruna çözüm üreten özgün bir proje fikri tasarlar.",
+  "Takım arkadaşlarıyla etkili iş birliği kurarak projenin kapsamını, hedeflerini ve çalışma takvimini belirler.",
+  "İnsanlığın ve çevrenin yararına olacak teknolojik çözümler üretebilmek için yaratıcı hayaller kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Çalışma Kâğıdı 8: Proje Tasarım ve Beyin Fırtınası (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Koca bir yılın geride bırakıldığı, şimdi okulda düzenlenecek büyük bilim fuarı için herkesin kendi hayalindeki projeyi başlatacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, girişimci bireylerin sadece kendi kazancı için değil, kendisi ve insanlığın faydası için hayaller kurduğunu açıklar. Bugün üretecekleri fuar projelerinde engelli bireylerin hayatını kolaylaştırmak, sokak hayvanlarını korumak veya çevre kirliliğini önlemek gibi insani amaçlar doğrultusunda hayal kurmalarının toplumsal fayda odaklı bir girişimcilik anlayışının bir parçası olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevremizdeki bir sorundan çıkar. &quot;Okulda, evde veya mahallede insanlar neyle zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıda çizilir; hangi malzemelerin kullanılacağı ve takımda kimin ne yapacağı yazılır. Plan, zamanın boşa gitmesini önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mucitler de önce bir sorun fark eder. Örneğin bisiklet kaskı, düşüşlerde başı korumak için icat edilmiştir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir projenin sorun tespiti, hayal edilen çözüm ve kullanılan teknoloji basamakları somut örneklerle gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf 3 ya da 4&#x27;erli küçük &quot;Mucit Takımları&quot; haline getirilir. Her takıma büyük bir fon kartonu ve renkli post-it notları dağıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlardan, insanlığa fayda sağlayacak hangi sorunu çözmek istedikleri konusunda karar vermeleri ve bu konudaki ilk hayallerini post-it notlarına yazarak kartona yapıştırmaları istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Takımlar halinde beyin fırtınası masalarının başına geçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İnsanlığın faydası gözetilerek hayaller kurulur ve projelerde hangi teknolojinin kullanılacağı kararlaştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje kartonunun üzerine projenin adı, amacı, çözdüğü problem ve yapılacak maketin kaba taslak çizimi gerçekleştirilir. Masalar tek tek dolaşılarak takımların fikirlerini fuar standartlarına göre olgunlaştırmalarına rehberlik edilir ve onay alan takımlar çalışma planını kesinleştirir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Grubunuzla birlikte insanlığın faydası için nasıl bir proje hayal ettiniz? Kurduğunuz bu hayali gerçeğe dönüştürmek için gelecek hafta hangi adımları atacaksınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu haftaki fikirlerin kodlarının yazılacağı, maketlerin tamamlanıp posterlerin hazırlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Toplumsal bir sorun bulmakta veya hayal ettiği fikri teknolojiyle nasıl bağdaştıracağını çözemeyen grupların yanına gidilir. Öğretmen rehberliğinde akıllı ev, akıllı otopark veya otomatik hayvan yemliği gibi daha somut ve uygulanabilir fikir havuzları sunularak hayal kurmalarına destek olunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Fikrini hızlı tamamlayan gruplara bir proje planlama görevi verilir. Proje yalnızca tek bir parçadan oluşmaz, Byte Kit ile hazırlanan bir donanımı ve onu tanıtan bir PictoBlox animasyonunu birlikte kullanır."
+ ]
+}

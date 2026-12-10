@@ -1,0 +1,144 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Sihirli Buton: Bas ve Çalıştır",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Byte Kit içerisindeki harici buton modülünün çalışma mantığını ve girdi elemanı kavramını açıklar.",
+  "Butona basılma durumu ile robotun vereceği tepki arasında mantıksal bir ilişki kurar.",
+  "Yatay blok sistemindeki buton koşul bloğunu kullanarak etkileşimli bir donanım algoritması yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Byte Kit: kontrol kartı, bağlantı kabloları, LED, buzzer ve buton modülleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio – yatay blok tabanlı robotik kodlama yazılımı",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Byte Kit kartını yatay bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com/\" target=\"_blank\">https://pinoocode.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Lambanın anahtarına basılarak ışığın açılıp kapatıldığı gösterilir. Anahtar da bir butondur. Butona basıldığında ışığın neden yandığı, basılmadığında ne olduğu sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, meraklı bir araştırmacının bir butona basıldığında arkada ne gibi bir değişim olduğunu merak ettiğini ve neden sonuç ilişkisi kurduğunu açıklar. Bugün robotumuza dışarıdan bir etki vermeyi öğreteceklerini, kuracakları neden sonuç ilişkisi sayesinde butona basılma eyleminin robotta bir sonucu tetikleyeceğini belirtir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Girdi ve çıktı kavramları anlatılır: Buton bir girdi elemanıdır; karta bilgi verir. LED ve buzzer ise çıktı elemanıdır; karta göre bir iş yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butonun nasıl çalıştığı açıklanır: Butona basıldığında kart 1 değerini, bırakıldığında 0 değerini okur. Program bu değere bakarak ne yapacağına karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Asansör düğmeleri, kapı zilleri ve oyun kumandalarındaki tuşlar birer butondur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Byte Kit arayüzü açılır. Set içerisinden yeni komponent olan Buton modülü tanıtılır ve bunun bir girdi elemanı olduğu basitçe anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yatay blok ekranının altındaki mavi &quot;Sensörler&quot; kategorisinden buton bloğu çalışma alanına sürüklenir. Bu blok bir koşul bloğudur. İçine konan komutlar yalnızca butona basıldığında, yani değer 1 olduğunda çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Başla bloğunun yanına &quot;Sürekli Tekrarla&quot; bloğu eklenir. Bu bloğun içine önce buton bloğu yerleştirilir ve buton bloğunun içine sırasıyla &quot;LED&#x27;i Yak&quot; ve &quot;Buzzer&#x27;ı Çal&quot; komutları konur. Ardından &quot;1 saniye Bekle&quot; ve &quot;LED&#x27;i Söndür&quot; blokları yine &quot;Sürekli Tekrarla&quot; bloğunun içine eklenir (Şekil 27a). Butona basılması ile ışığın yanması ve sesin çıkması arasındaki dijital köprü canlı olarak keşfettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img056.jpg",
+     "cap": "<b>Şekil 27a: Buton koşul bloğu. </b>4. porta bağlı ve değeri 1 olan mavi buton bloğu, içine aldığı LED ve buzzer komutlarını yalnızca butona basıldığında çalıştırır. Tüm bloklar sürekli tekrarla bloğunun içindedir. Altta Sensörler kategorisinin koşul blokları görünür."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar halinde donanımların başına geçilir. Buton modülü ve önceki haftalardan bilinen LED ile Buzzer modülleri karta uygun portlardan bağlanır (Şekil 27b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img057.jpg",
+     "cap": "<b>Şekil 27b: LED, buzzer ve buton modüllerinin bağlantısı. </b>LED modülü 1, buzzer modülü 2, buton modülü 4 numaralı porta takılır. Buton bir girdi elemanıdır: karta bilgi gönderir. LED ve buzzer ise çıktı elemanıdır: karttan gelen komutla ışık ve ses üretir."
+    },
+    {
+     "t": "li",
+     "h": "Yatay blok kodlama ekranında Başla (▶) bloğundan sonra &quot;Sürekli Tekrarla&quot; bloğu, onun içine de buton koşul bloğu yerleştirilir. Böylece buton her an kontrol edilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Butona basıldığında okul zilinin çalması veya gizli bir geçidin ışığının yanması sağlanan algoritmalar neden sonuç ilişkisine dikkat edilerek yan yana dizilir ve fiziksel olarak test edilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butona basılmadığında LED&#x27;in sönük kalması için değeri 0 olan ikinci bir buton bloğu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Butona bastığınızda ve elinizi çektiğinizde robotunuzda nasıl bir neden sonuç ilişkisi gözlemlediniz? Günlük hayatımızda kullandığımız hangi akıllı araçlar bir buton vasıtasıyla çalışır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta robota göz kazandıracak, etraftaki ışığı algılayabilen çok özel bir sensörle tanışılacağı Gece Lambası: Işığa Duyarlı Robot konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Butona basılmasına rağmen kodları çalıştıramayan veya blokları &quot;Sürekli Tekrarla&quot; bloğunun içine yerleştirmeyi unutan öğrencilerin yanına gidilir. Neden sonuç ilişkisini kavramaları için buton bloğunun içine hangi komutların gireceği öğretmen rehberliğinde birlikte yerleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Buton projesini başarıyla tamamlayan öğrencilere iki yönlü bir görev verilir. Butona basılı tutulduğunda LED yanar, buton bırakıldığında ise LED söner ve buzzerdan kısa bir uyarı sesi gelir. İpucu olarak değeri 1 ve 0 olan iki ayrı buton bloğu kullanılabileceği söylenir."
+ ]
+}

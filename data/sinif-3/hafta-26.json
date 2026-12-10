@@ -1,0 +1,144 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Neşeli Trafik Işıkları ve Sinyal Sesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Byte Kit içerisindeki harici LED ve Buzzer modüllerinin işlevlerini açıklar.",
+  "Birden fazla donanım modülünü kontrol kartı üzerinde doğru portlara planlı bir şekilde bağlar.",
+  "Yatay ikon bloklarını kullanarak hem görsel hem de işitsel uyarı veren eş zamanlı bir algoritma tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Byte Kit: kontrol kartı, bağlantı kabloları, LED ve buzzer modülleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio – yatay blok tabanlı robotik kodlama yazılımı",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Byte Kit kartını yatay bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com/\" target=\"_blank\">https://pinoocode.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir itfaiye aracının yoldan geçerken neden hem kırmızı ışıklarını yaktığı hem de yüksek sesle siren çaldığı, sadece ışık yaksa veya sadece ses çıkarsa ne olacağı sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, sorumluluk sahibi bir mühendisin veya yazılımcının bir sistemi kurmadan önce her adımı dikkatle planlayarak gerçekleştirdiğini belirtir. Bugün şehir hayatındaki güvenliğimizi sağlayan acil durum uyarı ve trafik lambası sistemlerini modelleyeceklerini, bu yüzden kabloları ve kod simgelerini sorumluluk bilinciyle, planlı bir şekilde dizmeleri gerektiğini vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Buzzer&#x27;ın ne olduğu anlatılır: Buzzer, elektrik verildiğinde ses çıkaran küçük bir hoparlördür. Farklı değerler verilerek farklı notalar çaldırılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Işık ve sesin birlikte kullanılması açıklanır: Bir uyarının hem görülmesi hem duyulması daha güvenlidir. Bu yüzden birçok cihaz ışık ile sesi aynı anda kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mikrodalga fırınlar yemek ısınınca öter, yaya geçitlerindeki trafik ışıkları da görme engelliler için ses çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Byte Kit yazılımı ve kontrol kartı hazır tutulur. Set içerisinden yeni donanım elemanı olan ses modülü buzzer tanıtılır ve sesin nasıl kontrol edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yatay blok ekranında yan yana dizilen simgelerle bir akış planlanır: Başla → Sürekli Tekrarla [LED&#x27;i Yak → Buzzer&#x27;ı Çal (300) → 1 saniye Bekle → LED&#x27;i Söndür → 1 saniye Bekle] (Şekil 26a). Tüm simgeler Sürekli Tekrarla bloğunun içine yerleştirilir. Buzzer bloğundaki sayının sesin inceliğini, yani frekansını belirlediği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img054.jpg",
+     "cap": "<b>Şekil 26a: Işık ve ses birlikte. </b>LED yanarken buzzer 300 frekansında öter. 1 saniye sonra LED söner. Bu blokların hepsi sürekli tekrarla bloğunun içinde olduğu için döngü baştan başlar."
+    },
+    {
+     "t": "li",
+     "h": "Işık ve sesin aynı anda senkronize bir şekilde çalışması için yatay ikonların nasıl sıralanması gerektiği canlı olarak keşfettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar halinde Byte Kitlerinin başına geçilerek kart bağlantıları yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlı bir şekilde hareket edilerek LED modülü bir porta, Buzzer modülü ise diğer bir porta, örneğin 2 numaralı port, dikkatlice yerleştirilir (Şekil 26b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img055.jpg",
+     "cap": "<b>Şekil 26b: LED ve buzzer modüllerinin bağlantısı. </b>LED modülü 1 numaralı porta, buzzer modülü 2 numaralı porta takılır. Her modül ayrı bir bağlantı kablosuyla karta bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "Yatay simgeler yan yana dizilerek bir trafik lambası veya acil durum uyarısı algoritması kurulur. Kırmızı ışık yandığında buzzerdan bip sesi gelen, yeşil ışık yandığında ise sesin sustuğu ritmik bir güvenlik sistemi kodlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buzzer bloğundaki sayıyı değiştirerek iki farklı ses tonuyla, örneğin 300 ve 600, bir uyarı melodisi oluşturur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hem sesi hem de ışığı aynı anda çalıştırmak için kodlarınızı nasıl planladınız? Günlük hayatımızda sorumluluklarımızı planlayarak gerçekleştirmek işlerimizin kalitesini nasıl artırır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu sisteme dışarıdan müdahale edilebileceği, bastığında robotu çalıştıracak bir tetikleyici eklenecek Sihirli Buton: Bas ve Çalıştır konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İki farklı modülün kablolarını karta bağlarken port numaralarını karıştıran veya yatay kod ekranında ses ve ışık ikonlarını yanlış sıraya dizen öğrencilere öğretmen birebir eşlik eder. Adımlar basitleştirilerek kodların planlı dizilmesine yardımcı olunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Uyarı sistemini hatasız ve planlı bir şekilde çalıştıran öğrencilere, yatay blok arayüzündeki nota/frekans değerlerini değiştirerek farklı tonlarda, örneğin daha ince veya daha kalın itfaiye sireni sesi, özgün sinyal sesleri üretme görevleri verilir."
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Code.org ile Labirent Bulmacaları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Zorluklar karşısında pes etmez."
+ },
+ "kazanim": [
+  "Problem çözme sürecinde karşılaştığı engelleri aşmak için alternatif adımlar dener.",
+  "Görevlerdeki karmaşık labirentleri çözmek için sıralı algoritmalar yazar.",
+  "Hatalı çalışan bir kodu pes etmeden, adım adım inceler ve düzeltir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Öğretmen gösterimi için projeksiyon veya akıllı tahta"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Pre-reader Express (2025): Ders 3 &quot;Programming with Angry Birds&quot; ve Ders 5 &quot;Programming with Harvester&quot;",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Code.org Pre-reader Express kursu. Okuma gerektirmeyen sürükle-bırak bulmacalarıyla kodlama.",
+    "<a href=\"https://studio.code.org/courses/pre-express-2025/units/1?redirect_warning=true\" target=\"_blank\">https://studio.code.org/courses/pre-express-2025/units/1?redirect_warning=true</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada kızgın bir Angry Birds kuşu ve karşısında karmaşık, virajlı bir labirentin arkasına saklanmış hedefin görseli açılarak derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuşun hedefe ulaşmak istediği ama yolun uzun ve virajlı olduğu, ilk denemede başarısız olunduğunda hemen vazgeçilip vazgeçilmeyeceği, gerçek bir yazılımcının işler ilk seferde yolunda gitmediğinde ne yaptığı sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, girişimci bireylerin en önemli özelliğinin zorluklar karşısında pes etmemek olduğunu açıklar. Bugün kod yazarken bazı seviyelerin çok zor gelebileceğini, kuşumuzun yanlış yere gidebileceğini veya çiftçimizin mahsulü ıskalayabileceğini belirtir. Önemli olanın kodu tekrar tekrar incelemek, hatayı aramak ve pes etmeden yeni yollar denemek olduğunu vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Problem çözmenin adımları anlatılır: Önce hedef belirlenir, sonra kaç adım gerektiği sayılır, ardından bloklar dizilir ve denenir. Olmazsa hata bulunup düzeltilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hatanın öğrenmenin bir parçası olduğu açıklanır: Programcılar da kodlarını ilk seferde doğru yazamaz. Denemek, hatayı bulmak ve düzeltmek kodlamanın en önemli parçasıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Navigasyon uygulamaları da bir arabanın hedefe ulaşması için hangi yollardan, hangi yönlere dönmesi gerektiğini adım adım hesaplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Code.org Angry Birds labirent seviyelerinden biri açılarak ilk gösterim yapılır. Kuşun hedefe ulaşması için hangi yön oklarının (K, G, D, B) hangi sırayla ve kaçar kez kullanılması gerektiği sınıfla birlikte tartışılarak kod blokları dizilir (Şekil 5a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img007.jpg",
+     "cap": "<b>Şekil 5a: Code.org – Angry Birds ile Programlama. </b>Kuşu domuza ulaştırmak için önce bir kez yukarıyı gösteren K, sonra iki kez sağı gösteren D bloğu dizilmiştir. Çalışma alanının üstünde kullanılan ve izin verilen blok sayısı (4 / 4) görünür."
+    },
+    {
+     "t": "li",
+     "h": "Ardından öğretmen, Harvester adlı Çiftçi bölümlerine geçişi gösterir. Çiftçi karakterinin sadece yürümekle kalmadığını, ekinlerin üzerine geldiğinde [Topla] bloğunu da kullanması gerektiğini somut olarak gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi bilgisayarların başına geçilerek Code.org platformunda bu iki temalı bölümler kendi hızında çözülmeye başlanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Kodlar çalıştırıldığında hata yapılabilir. Bu durumlarda ekranın altındaki &quot;Adım Adım&quot; butonunun kullanılması önerilir. Bu sayede kodun tam olarak hangi satırında hata yapıldığı görülerek kodlar güncellenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karakterleri hedefe ulaştırana kadar algoritma blokları pes edilmeden, sabırla söküp yeniden takılarak denemeler yapılmaya devam edilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Angry Birds seviyelerini bitiren öğrenci, Ders 5: Harvester seviyelerine geçerek [Topla] bloğunu da kullanır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kuşunuz veya çiftçiniz ilk denemede hedefe ulaşamadığında ne yaptınız, pes etmeden hangi adımları izlediniz? &quot;Adım Adım&quot; butonunu kullanmak hatanızı bulmanıza nasıl yardımcı oldu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta PictoBlox programına giriş yapılacağı ve kendi sahne/kuklaların seçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Labirentteki dönüş yönlerini karıştırıp üst üste başarısız olunca motivasyonu kırılan öğrencilerin yanına gidilir. Ekrandaki karakterin bakış açısına göre sağın ve solun neresi olduğu, gerekirse el hareketleriyle veya öğrencinin kendi vücudunu o yöne döndürmesi sağlanarak somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Angry Birds ve Harvester bölümlerini hızla bitiren ve pes etmeden tüm aşamaları geçen öğrencilere, Code.org içindeki &quot;Çalışma Alanı&quot; sınırına dikkat etme görevi verilir. Onlardan, kod tablosunda izin verilen maksimum blok sayısını aşmadan, en az kodla ve en kusursuz mimariyle seviyeleri yeniden tasarlamaları istenir."
+ ]
+}

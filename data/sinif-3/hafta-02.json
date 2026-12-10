@@ -1,0 +1,141 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Günlük Hayatta Algoritma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Algoritma kavramını ve mantığını günlük hayat örnekleriyle açıklar.",
+  "Belirli bir amaca ulaşmak için gerekli olan adımları mantıksal olarak sıralar.",
+  "Sıralama hatası yapıldığında ortaya çıkabilecek sonuçları tahmin eder."
+ ],
+ "materyal": [
+  "Hedef nesne olarak kullanılacak hazine sandığı görseli",
+  "Projeksiyon veya akıllı tahta",
+  "Çalışma Kâğıdı 2: Günlük Yaşam Algoritma Kartları (haftanın sonunda yer alır)",
+  "Çalışma Kâğıdı 3: Labirent Zemin Kartları (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada yanlış sırada dizilmiş bir &quot;Sabah Okula Hazırlanma&quot; görsel dizisiyle derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görsellerdeki adımların sırasının doğru olup olmadığı, bir işi yaparken adımların sırası karıştırılırsa ne gibi zorluklarla karşılaşılabileceği sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, iyi bir araştırmacı olmanın, etrafımızdaki olayları incelerken neden-sonuç ilişkisi kurmakla başladığını açıklar. Bilgisayarların ve robotların da tıpkı bizler gibi kafasının karışmaması için işleri adım adım ve doğru bir sırayla yapması gerektiğini, bu mantıklı adımlar zincirine &quot;Algoritma&quot; dendiğini belirtir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Algoritmanın ne olduğu anlatılır: Algoritma, bir işi yapmak için sırayla izlenen adımlardır. Bilgisayarlar da her işi adım adım verilen komutlarla yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sıranın önemi açıklanır: Adımların sırası karışırsa iş yapılamaz. Örneğin ekmeğe peynir koymadan önce tost makinesini kapatırsak tost yapamayız.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yemek tarifleri, oyuncakların kurulum kitapçıkları ve sabah okula hazırlanırken yaptıklarımız birer algoritmadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Günlük hayattan örnekler vererek algoritma mantığını keşfettirmek üzere sınıf 4&#x27;erli küçük gruplara ayrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her gruba karışık sırada verilmiş olan &quot;Tost Yapma Algoritması&quot; veya &quot;Diş Fırçalama Algoritması&quot; gibi günlük hayattan algoritma kartları dağıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gruplardan, bu adımları mantıklı bir sıra haline getirmeleri istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grup içinde kartlar yan yana dizilip yerleri değiştirilerek tartışılır. Adımların neden o sırada olması gerektiği, sırayı bozmanın nasıl bir neden-sonuç ilişkisi doğuracağı birbirine açıklanarak doğru algoritma keşfedilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kart sıralama etkinliğinin ardından, öğrenilen mantıksal sıralama becerisini büyütmek için sınıfın ortasında boş bir alan açılır. Zemin kartları kullanılarak fiziksel bir labirent rotası oluşturulur ve rotanın sonuna hedef nesne olan hazine sandığı yerleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıftan bir öğrenci &quot;Robot&quot;, bir öğrenci ise &quot;Programcı&quot; olarak seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programcı, Robot olan arkadaşına sırayla sadece şu üç komutu verebilir: &quot;İleri Git&quot;, &quot;Sağa Dön&quot;, &quot;Sola Dön&quot;. Robot, programcının komutlarını harfiyen ve sırasıyla uygulamak zorundadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eğer programcı yönleri karıştırırsa, robotun duvara çarpacağı veya hedeften uzaklaşacağı gösterilerek adımların sırasındaki neden-sonuç ilişkisi somutlaştırılır. Görev başarıyla tamamlanana kadar birkaç farklı öğrenciyle etkinlik tekrarlanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fiziki labirent oyununda programcı rolünü üstlenenler, arkadaşını hedefe ulaştırmak için komutları hangi mantığa göre sıraladıklarını sınıfla paylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Labirentte hata yapılan anlar üzerinden tüm sınıfla birlikte bir beyin fırtınası gerçekleştirilir. Sıralamada yapılan bir yön hatasının nasıl bir sonuca yol açtığı neden-sonuç ilişkisi kurularak açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dersin sonunda, bir problemi çözmek için doğru adımların doğru sırayla dizilmesi gerektiği, sıradaki en ufak bir değişikliğin tüm sonucu etkileyeceği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kareli kâğıt üzerinde ok ve boya simgeleriyle resim çizdiren algoritmaların yazılacağı &quot;Kağıt Üzerinde Algoritma Etkinlikleri&quot; konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fiziki labirentte veya kart sıralama etkinliğinde sağ-sol yönünü ya da mantıksal sırayı karıştırarak zorluk yaşayan öğrencilerin yanına gidilir. Kendi vücut yönleri üzerinden komutlar somutlaştırılarak rehberlik edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kart sıralama görevini hızlı bitiren gruplara, algoritmanın içine &quot;Eğer macun bittiyse yeni macun aç&quot; veya &quot;Eğer ekmek yoksa bakkala git&quot; gibi algoritmayı biraz daha detaylandıracak ara adımlar eklemeleri için yeni bir araştırma görevi verilir."
+ ]
+}

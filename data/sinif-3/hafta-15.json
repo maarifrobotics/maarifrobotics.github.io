@@ -1,0 +1,180 @@
+{
+ "no": 15,
+ "meta": {
+  "Konu": "Sihirli Dokunuşlar: Makey Makey",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Makey Makey devre kartının temel bileşenlerini tanır.",
+  "Çevresindeki malzemelerin elektrik akımını iletip iletmediğini deneyler yaparak sorgular.",
+  "Fiziksel bir nesneye dokunmanın bilgisayarda bir tuş girdisine nasıl dönüştüğünü fark eder.",
+  "PictoBlox&#x27;ta &quot;tuşuna basıldığında&quot; olay bloğunu ses çalma bloğuyla birleştirerek dokunmatik bir ses sistemi kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Makey Makey kiti, USB bağlantı kablosu ve krokodil kablolar",
+  "Sınıf içi iletkenlik testi için nesneler: oyun hamuru, metal kaşık, su dolu bardak, plastik cetvel, kuru tahta kalem, meyve"
+ ],
+ "araclar": [
+  {
+   "ad": "PictoBlox uygulaması",
+   "logo": "gorseller/img008.jpg",
+   "aciklama": [
+    "Blok tabanlı kodlama uygulaması. Bilgisayara kurulabilir veya tarayıcıdan kullanılabilir.",
+    "<a href=\"https://pictoblox.ai/\" target=\"_blank\">https://pictoblox.ai/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Makey Makey kartı gösterilerek, bunun bir klavye gibi davranan, ama tuşları yerine krokodil kablolarla bağlanan nesneleri kullanan sihirli bir kart olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartın üzerindeki yön okları, boşluk tuşu ve &quot;toprak&quot; bağlantısı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devrenin tamamlanması için bir elin toprak hattına, diğer elin ise bağlı nesneye dokunması gerektiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Araştırmacı bireylerin karşılaştığı yeni bir durumda &quot;Bu nasıl çalışıyor?&quot; diye sorular sorduğu sınıfa açıklanır. Bugün hangi nesnelerin elektriği ilettiği, hangilerinin iletmediğinin merak edilerek deneyip sorgulanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Makey Makey&#x27;in nasıl çalıştığı anlatılır: Makey Makey bilgisayara klavye gibi bağlanır. Bir kişi toprak kablosunu tutup başka bir kabloya bağlı nesneye dokununca, bilgisayara bir tuşa basılmış gibi sinyal gider.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İletken ve yalıtkan maddeler açıklanır: Elektriği geçiren maddelere iletken, geçirmeyenlere yalıtkan denir. Metal, meyve, su ve insan vücudu iletkendir; plastik, tahta ve kâğıt yalıtkandır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Elektrik kablolarının içi elektriği iletmesi için metalden, dışı bizi korumak için plastikten yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Makey Makey bilgisayara USB ile bağlanır ve krokodil kablosunun bir ucu toprak hattına, diğer ucu bir metal nesneye bağlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir elle toprak kablosu tutulup diğer elle nesneye dokunularak bilgisayarda bir tuşa basılmış gibi bir tepki olduğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynı deneme plastik cetvel gibi yalıtkan bir nesneyle tekrarlanarak hiçbir tepki alınamadığı gösterilir ve nesnenin neden çalışmadığı sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "PictoBlox&#x27;ta yeni bir proje açılarak &quot;boşluk tuşuna basıldığında&quot; bloğu eklenir ve Ses kategorisinden bir ses çalma bloğu bu olayın altına kenetlenir:",
+     "lv": 0
+    },
+    {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "tusbas"
+      },
+      {
+       "k": "ses",
+       "ad": "Grunt",
+       "liste": true
+      }
+     ],
+     "src": "gorseller/img030.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Makey Makey&#x27;in boşluk tuşuna bağlı kablosuna bir meyveyle dokunularak sesin PictoBlox üzerinden çaldığı canlı olarak gösterilir (Şekil 15a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img031.jpg",
+     "cap": "<b>Şekil 15a: Makey Makey ile meyveden ses çıkarma. </b>Mavi kablo SPACE girişinden meyveye, siyah kablo EARTH şeridinden öğrencinin eline bağlanır. Öğrenci diğer eliyle meyveye dokunduğunda devre vücudu üzerinden tamamlanır ve bilgisayar boşluk tuşuna basılmış gibi davranır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Gruplar halinde Makey Makey kartı bilgisayarlara bağlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıftaki oyun hamuru, kaşık, su dolu bardak, kalem ve meyve gibi farklı nesneler timsah ağızlı kablolarla teker teker Makey Makey&#x27;e bağlanır ve dokunularak iletken olup olmadıkları test edilir (Şekil 15b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img032.jpg",
+     "cap": "<b>Şekil 15b: Farklı nesnelerle iletkenlik testi. </b>Oyun hamuru, metal kaşık, su dolu bardak ve elma ayrı ok tuşlarına bağlanır. EARTH kablosunu tutan öğrenci nesnelere tek tek dokunur. Plastik cetvel elektriği iletmediği için dokunulduğunda hiçbir tuş çalışmaz."
+    },
+    {
+     "t": "li",
+     "h": "&quot;Tuşuna basıldığında&quot; bloğu ile bir ses çalma bloğu kenetlenerek, iletken bir nesneye dokunulduğunda bir ses çalan basit bir sistem kurulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Farklı nesneler farklı tuşlara bağlanarak birden fazla nesnenin farklı sesler çaldığı küçük bir sistem oluşturulur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hangi nesnelerin elektriği ilettiğini, hangilerinin iletmediğini merak ederek nasıl keşfettiniz? Dokunduğunuzda ses çalan sisteminiz nasıl çalıştı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kurşun kalemle çizilen kağıt tuşlarla gerçek bir piyano yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Toprak kablosu ile nesne arasında devrenin tamamlanması mantığını kavramakta zorlanan öğrencilerin yanına gidilir. Öğretmen yalnızca metal kaşıkla devreyi birlikte adım adım tamamlayarak mantığı somutlaştırır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, dört farklı nesneyi dört farklı yön tuşuna bağlayarak her birinin farklı bir ses çaldığı küçük bir &quot;ses paleti&quot; oluşturma görevi verilir."
+ ]
+}

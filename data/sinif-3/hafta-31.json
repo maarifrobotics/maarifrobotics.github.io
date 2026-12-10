@@ -1,0 +1,111 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları: Maket ve Kodlama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Sorumluluklarını zamanında yerine getirir."
+ },
+ "kazanim": [
+  "Tasarladığı fuar projesinin fiziksel maketini, kodlarını ve sunum materyallerini eksiksiz bir şekilde tamamlar.",
+  "Grup içindeki görev dağılımına sadık kalarak sorumluluklarını zaman yönetimi kurallarına uygun şekilde yürütür.",
+  "Prototip üzerinde karşılaştığı teknik aksaklıkları gidererek ürünü sergiye hazır hale getirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Byte Kitleri, Makey Makey kitleri ve el işi malzemeleri",
+  "Önceki hafta doldurulan Çalışma Kâğıdı 8"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geri sayım yapan bir dijital saat açılır. Büyük fuara sadece bir hafta kaldığı, geçen hafta hayallerin kurulup planların yapıldığı hatırlatılır. Bugün o planların gerçeğe dönüştürüleceği ve standın hazırlanacağı, iyi bir mucidin projesini yarım bırakmayıp zamanında bitirdiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, sorumluluk sahibi bir takım üyesinin üzerine düşen görevleri zamanında yerine getirdiğini açıklar. Fuar gününde standın eksiksiz ve hazır olması için her öğrencinin maket yapımı, kod yazımı veya sunum afişi hazırlığı gibi kendi görevini titizlikle ve zamanı iyi kullanarak tamamlaması gerektiğini vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototipin ne olduğu anlatılır: Prototip, bir fikrin ilk denemesidir. Kusursuz olması gerekmez; amacı fikrin işe yarayıp yaramadığını görmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata bulmanın yolu açıklanır: Proje çalışmazsa her şeyi birden değiştirmek yerine parçalar tek tek denenir: önce kablolar, sonra kod, sonra sensörler. Kodlardaki hatalara &quot;bug&quot; denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı satışa çıkarmadan önce deneme araçları üretir ve onları farklı yollarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir projenin sergilenirken nasıl görünmesi gerektiğini gösteren bir stand düzeni şablonu paylaşılır. Sol tarafta projenin amacı, ortada çalışan robotik veya dijital model, sağ tarafta ise takım üyelerinin isimlerinin yer alacağı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Donanım ve yazılım testlerini yaparken dikkat edilmesi gereken son adımlar hatırlatılır. Kodlardaki bug adı verilen hataların fuardan önce temizlenmesi için simülasyonların üst üste denenmesi gerektiği somut örneklerle keşfettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kendi çalışma masalarının başına geçilir. Grup içindeki görev paylaşımına göre herkes kendi sorumluluğunu üstlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodlamadan sorumlu olanlar projede seçilen platformun başına geçerek algoritmaları son haline getirir ve test eder. Tasarımdan sorumlu olanlar ise kartonlar ve renkli malzemelerle projenin fiziksel maketini ve tanıtım kartlarını oluşturur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zamanı verimli kullanarak yardımlaşma içinde çalışılır. Dersin sonuna doğru kodlar maketlerle birleştirilerek çalışan ilk eksiksiz prototip fuar sunumu için hazır hale getirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün grubunuzda aldığınız sorumlulukları zamanında yerine getirmek için nasıl bir yol izlediniz? Projenizin eksiksiz bir şekilde tamamlanması bir tasarımcı olarak size nasıl bir güven verdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tüm bu emeklerin, üretilen projelerin velilere, öğretmenlere ve arkadaşlara sunulacağı büyük Proje Fuarı gününün geleceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Zaman yönetiminde zorlanan, maket veya kod aşamasında tıkanıp sorumluluğunu yetiştirmekte kaygı yaşayan grupların yanına gidilir. Projenin karmaşık adımları öğretmen tarafından daha basit ve hızlı bitirilebilir parçalara bölünerek grubun zamanında başarıya ulaşmasına destek olunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kendi projesinin kodlarını ve maketini zamanından önce kusursuzca tamamlayan sorumluluk sahibi öğrencilere, stand tasarımlarına eklemek üzere projenin nasıl çalıştığını adım adım anlatan yaratıcı bir dijital kullanıcı kılavuzu veya piktogram posteri hazırlama görevi verilir."
+ ]
+}

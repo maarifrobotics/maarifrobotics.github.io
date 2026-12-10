@@ -1,0 +1,146 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "Code.org ile Şartlı Durumlar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Eğer ... ise mantıksal koşul yapısını ve karar mekanizmalarını açıklar.",
+  "Code.org Arı bulmacalarında &quot;eğer çiçekte → nektarı al&quot; koşul bloğunu kullanarak şarta bağlı algoritmalar tasarlar.",
+  "Çiçek olan ve olmayan kareler için programın farklı sonuç vermesi arasında neden sonuç ilişkisi kurarak problem çözer."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Express Course (2025), Ders 17: &quot;If/Else with Bee&quot; yani Arı ile Eğer/Değilse",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Code.org Express kursu, Ders 17. Arı ile eğer/değilse bloklarını kullanarak nektar ve bal toplanır.",
+    "<a href=\"https://studio.code.org/courses/express-2025/units/1/lessons/17/levels/1\" target=\"_blank\">https://studio.code.org/courses/express-2025/units/1/lessons/17/levels/1</a>"
+   ]
+  },
+  {
+   "ad": "İleri seviyedeki öğrenciler için Code.org – Express Course (2025), Ders 21: &quot;Harvesting with Conditionals&quot;",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Code.org Express kursu, Ders 21. Koşullu bloklarla hasat bulmacaları; hızlı bitiren öğrenciler için.",
+    "<a href=\"https://studio.code.org/courses/express-2025/units/1/lessons/21/levels/1\" target=\"_blank\">https://studio.code.org/courses/express-2025/units/1/lessons/21/levels/1</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada iki farklı yol ayrımı olan bir karakter görseli açılarak derse başlanır. Yağmurlu bir havada dışarı çıkarken yanımıza ne almamız gerektiği sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, meraklı bir araştırmacının karşılaştığı olaylar arasında neden sonuç ilişkisi kurduğunu belirtir. Bilgisayarların da tıpkı insanlar gibi kararlar alabilmesi için belirli şartlara ihtiyaç duyduğunu, bu şarta bağlı yapılara koşul dendiğini açıklar. Bugün bilgisayara belirli durumlarda ne yapması gerektiğini öğreteceklerini vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Koşulun ne olduğu anlatılır: Koşul, bilgisayarın bir şeyi kontrol edip ona göre karar vermesidir. &quot;Eğer çiçekteyse nektarı al&quot; bloğu yalnızca arı çiçeğin üstündeyse çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Koşulun neden gerekli olduğu açıklanır: Bilgisayar ne olacağını önceden bilemez. Koşul bloğu, programın farklı durumlara uygun davranmasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yağmur yağıyorsa şemsiye alırız, yağmıyorsa almayız. Günlük hayatta da sürekli koşullara göre karar veririz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden Code.org Arı bulmacası açılır. Arının bal yapmak için çiçeklerden nektar toplaması gerektiği, bazı karelerin bulutla kaplı olduğu ve bulutun altında çiçek olup olmadığının ancak arı oraya gidince anlaşılacağı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;eğer çiçekte / yap nektarı al&quot; bloğu gösterilir: arı çiçeğin üzerindeyse nektar alır, değilse hiçbir şey yapmadan yoluna devam eder. Bu bloğun bir tekrar döngüsünün içine konarak her karede yeniden kontrol yapıldığı canlı olarak izletilir (Şekil 11a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img022.jpg",
+     "cap": "<b>Şekil 11a: Code.org – Arı ile Koşullar, Ders 17. </b>&quot;7 kez tekrarla&quot; döngüsünün içinde arı her adımda bir kare ilerler. &quot;eğer çiçekte&quot; koşulu doğruysa nektar alır. Soru işaretli bulutların altında çiçek olup olmadığı program çalışınca ortaya çıkar."
+    },
+    {
+     "t": "li",
+     "h": "Koşul bloğu kaldırılıp yalnızca &quot;nektarı al&quot; bloğu kullanıldığında, çiçek olmayan karede programın hata verdiği gösterilir. Böylece koşulun neden gerekli olduğu keşfettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Bilgisayarların başına geçilerek Code.org Express Course (2025) içindeki Ders 17: &quot;If/Else with Bee&quot; seviyeleri açılır. Seviye yönergeleri İngilizcedir. Bloklar Türkçe görünür, öğretmen yönergeyi sesli olarak Türkçe açıklar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler, bulutlu karelerde &quot;eğer çiçekte → nektarı al&quot; bloğunu kullanarak arının yalnızca çiçek olan yerlerde nektar toplamasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler, karakterlerin hamleleri ile oyunun kuralları arasında neden sonuç ilişkisi kurarak seviyeleri sırayla tamamlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders 17&#x27;yi bitiren öğrenci, Ders 21: &quot;Harvesting with Conditionals&quot; bulmacalarına geçer.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodlamada eğer komutunu kullanmak oyunlarımıza nasıl bir özellik kazandırdı? Günlük hayatımızda kararlar alırken neden sonuç ilişkisi kurmak neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu mantık yapılarının PictoBlox&#x27;a taşınarak kuklaların birbirine mesaj göndermesinin sağlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Eğer yapısının mantığını anlamakta zorlanan ve şarta bağlı eylemi doğru bloğun içine yerleştiremeyen öğrencilerin yanına gidilir. Günlük hayattan somut sözlü örnekler verilerek kod bloklarının yerleşimi öğretmen rehberliğinde düzenlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Arı seviyelerini hızla tamamlayan öğrenciler, Ders 21: &quot;Harvesting with Conditionals&quot; bulmacalarına yönlendirilir. Burada çiftçi, tarlada hangi ürün bulunduğuna göre farklı bir hasat bloğu seçer. Böylece birden fazla koşulun nasıl kullanıldığı keşfedilir."
+ ]
+}

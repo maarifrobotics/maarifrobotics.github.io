@@ -1,0 +1,152 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Kodu Dünyasına Giriş",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "Üç boyutlu (3D) tasarım arayüzünü ve temel kamera kontrol araçlarını keşfeder.",
+  "Arazi oluşturma, yükseltme ve zemin fırçası araçlarını kullanarak kendi sanal dünyasını tasarlar.",
+  "Teknolojik bir tasarım aracını, amacına ve kurallarına uygun bir şekilde kullanma becerisi geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab Yazılımı",
+   "logo": "gorseller/img036.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodu Game Lab ortamında tasarlanmış, içinde dağlar, nehirler ve ağaçlar olan rengarenk, üç boyutlu bir dünya haritası gösterilerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugüne kadar iki boyutlu, yani düz ekranlarda kodlama yapıldığı hatırlatılır. Kendi üç boyutlu oyun dünyasını sıfırdan kurup o dünyanın mimarı olmanın nasıl bir şey olacağı sorulur. Bugün profesyonel oyun tasarımcıları gibi kendi dünyalarını inşa etmeye başlayacakları belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, günümüz dünyasında teknolojinin çok hızlı ilerlediğini ve çağının teknolojik gelişmelerinin farkında olmanın önemini anlatır. Bilgisayarların sadece oyun oynamak için değil, kendi hayallerimizi üretebileceğimiz birer tasarım aracı olduğunu vurgular. Teknolojik araçları amacına uygun kullanarak birer tüketici değil, üretici olmamız gerektiğinin altını çizer.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Oyun dünyası tasarlamanın ne olduğu anlatılır: Bir bilgisayar oyunu önce boş bir dünya olarak başlar. Tasarımcı bu dünyaya zemin, dağ, su ve yollar ekleyerek oyunun geçeceği yeri hazırlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç boyutun ne demek olduğu açıklanır: Kodu dünyasında en ve boyun yanında yükseklik de vardır. Kamera döndürülerek dünyaya her yönden bakılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Sevilen bilgisayar oyunlarındaki dağlar, nehirler ve şehirler de tasarımcılar tarafından bilgisayarda böyle tek tek hazırlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahta üzerinden Kodu Game Lab programı açılarak ana menü tanıtılır (Şekil 18a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img037.jpg",
+     "cap": "<b>Şekil 18a: Kodu Game Lab ana menüsü. </b>Program Türkçe arayüzle açılır. &quot;Yeni Dünya&quot; boş bir dünya başlatır, &quot;Dünya Yükle&quot; kaydedilmiş dünyaları açar."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img038.jpg"
+    },
+    {
+     "t": "li",
+     "h": "&quot;Dünya Taşıma Aracı&quot; ile üç boyutlu dünyada nasıl sağa, sola dönüleceği, yukarıdan ve aşağıdan nasıl bakılacağı fare yardımıyla gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Şekil 18b: Kodu Game Lab araç çubuğu. </b>1: Ana Menü. 2: Oyunu Başlat. 3: Kamerayı Hareket Ettir. 4: Nesne Aracı. 5: Patika Aracı. 6: Zemin Fırçası. 7: Yukarı/Aşağı. 8: Düzleştir. 9: Engebelileştir. 10: Su Aracı. Fare bir aracın üzerine getirildiğinde adı ekranın altında yazar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Zemin Fırçası&quot; ile (Şekil 18b) yere nasıl toprak veya çim döküleceği, &quot;Yükseltme/Alçaltma&quot; araçlarıyla nasıl devasa dağlar, vadiler ve su havzaları oluşturulacağı uygulamalı olarak keşfettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img039.jpg",
+     "cap": "<b>Şekil 18c: Düzenleme araç çubuğu. </b>Alttaki araç çubuğunda soldan sağa Ana Menü, Çalıştır, el simgeli Kamerayı Hareket Ettir, Nesne Aracı, Patika Aracı, Zemin Fırçası, yükseltme ve alçaltma araçları, Su Aracı, Silme Aracı ve Dünya Ayarları bulunur. Fare bir aracın üzerine gelince adı ve sol üstte kısayolları görünür."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Bilgisayarların başına geçilerek Kodu Game Lab programında &quot;Yeni Dünya&quot; seçeneği başlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Verilen yönergeler doğrultusunda, ilk olarak zemin fırçaları kullanılarak geniş bir çalışma alanı boyanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ardından yükseltme aracı kullanılarak haritanın kenarlarına yüksek dağlar çizilir, orta kısma bir vadi yapılıp içi su aracıyla doldurularak bir göl oluşturulur. Son olarak nesne aracı kullanılarak dünyaya ağaçlar, kayalar ve su bitkileri yerleştirilir. Bu sırada sınıf gezilerek araçların doğru ve amacına uygun kullanılıp kullanılmadığı kontrol edilir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bilgisayarı sadece bir oyun oynamak yerine kendi dünyanızı tasarlamak için kullanmak nasıl bir duyguydu? Üç boyutlu bir alanda çalışırken en çok hangi aracı kullanmayı sevdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu sanal dünyaya akıllı bir karakter eklenip bu karakterin klavyeyle nasıl yönlendirileceği, yani &quot;Karakterimi Seçiyorum ve Hareket Ettiriyorum&quot; konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Üç boyutlu alanda farenin sağ ve sol tuş kombinasyonlarını karıştırarak kamerayı döndürmekte veya dağ oluşturmakta zorlanan öğrencilere öğretmen birebir rehberlik eder. Fırça boyutu küçültülerek daha kontrollü boyama yapmalarına yardım edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Haritasını kurallara uygun olarak hızla tamamlayan ve araçları bilinçli şekilde kullanan öğrencilere, arazinin rengini değiştirmeleri, dağların tepelerine karlar eklemeleri ve nesne aracını kullanarak dünyalarına farklı türde bitki örtüleri yerleştirmeleri için ekstra tasarım görevleri verilir."
+ ]
+}

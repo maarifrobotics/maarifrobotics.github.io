@@ -1,0 +1,135 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Benim Akıllı Evim/ Kasabam",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "Yaşadığı çevreye karşı duyarlı hareket eder."
+ },
+ "kazanim": [
+  "Byte Kit bünyesinde yıl boyunca öğrendiği tüm donanım modüllerini tek bir projede birleştirir.",
+  "Farklı giriş ve çıkış elemanlarını yatay blok yapısında birbirini engellemeyecek şekilde entegre kodlar.",
+  "Yaşadığı çevrenin güvenliğini, konforunu ve doğayı korumayı hedefleyen duyarlı bir akıllı sistem modeli geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Byte Kit: kontrol kartı, kablolar, LED, buzzer, buton ve LDR modülleri",
+  "Karton ev maketleri veya el işi kağıtlarından yapılmış küçük kasaba ögeleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio – yatay blok tabanlı robotik kodlama yazılımı",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Byte Kit kartını yatay bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com/\" target=\"_blank\">https://pinoocode.com/</a>"
+   ]
+  }
+ ],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Küçük bir karton ev maketi masanın üzerine konur. Bu evde yaşayan insanların ve dışarıdaki sokak hayvanlarının kışın karanlıkta kalmaması veya ev kapısının güvenli olması için neler yapılabileceği sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, merhametli bir insanın sadece kendisini değil, yaşadığı çevreyi, insanları ve tüm canlıları koruyup onlara karşı duyarlı hareket ettiğini açıklar. Bugün robotik yeteneklerimizi etrafımıza fayda sağlamak için kullanacaklarını anlatır. Hem kapısına basıldığında çalan bir yardım zili hem de hava karardığında sokakları aydınlatan akıllı sistemler kurarak çevreye duyarlı bir kasaba modeli üreteceklerini vurgular.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı evin ne olduğu anlatılır: Akıllı ev, ışıkların, kapıların ve alarmların kendiliğinden veya bir düğmeyle çalıştığı evdir. Sensörler ortamı algılar, kontrol kartı da ona göre karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birden fazla modülün birlikte çalışması açıklanır: Her modülün kartta kendi yuvası vardır. Kablolar doğru numaralı yuvaya takılmazsa sistem çalışmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı evlerde hava kararınca ışıklar kendiliğinden yanar, kapı zili çalınca telefona bildirim gelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Byte Kit arayüzü açılır. Dört farklı donanım elemanının aynı anda karta nasıl bağlanacağı port numaralarına dikkat çekilerek gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm bu modüllerin bir arada, birbirinin akışını bozmadan nasıl uyumla çalıştırılacağı canlı olarak keşfettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar halinde masalardaki karton ev maketlerinin ve Byte Kitlerinin başına geçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm komponentler kart üzerindeki ilgili numaralı portlara dikkatlice yerleştirilir (Şekil 29a). Kablolar karton evin pencerelerinden ve kapısından geçirilerek fiziksel olarak monte edilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img060.jpg",
+     "cap": "<b>Şekil 29a: Akıllı ev projesinin bütün bağlantıları. </b>LED modülü 1, buzzer modülü 2, buton modülü 4 numaralı porta, LDR ışık sensörü ise arka yüzdeki 9 numaralı porta takılır. Portlar Pinoo yazılımındaki varsayılan numaralarla aynı olduğu için kodda ayrıca port değiştirmeye gerek kalmaz."
+    },
+    {
+     "t": "li",
+     "h": "Evin kapısındaki butona basıldığında içerideki buzzerın çalması sağlanırken, aynı anda evin çatısındaki LDR sensörünün üzeri kapatıldığında sokak lambası görevi gören harici LED&#x27;in otomatik yanmasını sağlayan entegre sistem başarıyla kodlanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Evine üçüncü bir özellik ekler. Örneğin butona basıldığında LED&#x27;in birkaç kez yanıp sönerek alarm vermesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Tasarladığınız akıllı evde tüm parçaların bir arada çalışmasını sağlamak için kodlarınızı nasıl birleştirdiniz? Teknolojiyi kullanarak yaşadığımız çevreye karşı duyarlı çözümler üretmek neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu zamana kadar yapılan çalışmaların okuldaki diğer arkadaşlara, öğretmenlere ve velilere sergilenmesi için Proje Fuarı Hazırlıkları haftasına geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Dört modülü aynı anda karta bağlarken port karmaşası yaşayan veya yatay blok ekranında buton ve LDR gibi iki farklı tetikleyiciyi karıştıran öğrencilerin yanına gidilir. Proje önce yalnızca buton ve buzzer ikilisine indirgenir, ardından LDR ve LED bağlantısı öğretmen rehberliğinde aşamalı olarak eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Akıllı ev/kasaba projesini eksiksiz ve hızlıca çalıştıran öğrencilere, kasaba sistemine acil bir durum butonu ekleme görevi verilir. Bu butona basıldığında hem LED&#x27;lerin flaşör gibi hızlıca yanıp sönmesini hem de buzzerın kesik kesik bir alarm sesi vermesini sağlayacak gelişmiş bir kasaba güvenlik ağı kurmaları istenir."
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Kağıt Üzerinde Algoritma Etkinlikleri (Graph Paper Programming)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Kodlama yapmadan belirli simgeleri kullanarak algoritmik akışlar tasarlar.",
+  "Verilen bir görsel deseni oluşturmak için gerekli olan adımları kağıt üzerinde planlar.",
+  "Arkadaşının yazdığı algoritmayı takip ederek doğru görseli hatasız bir şekilde çizer."
+ ],
+ "materyal": [
+  "Çalışma Kâğıdı 4: Kareli Kâğıtta Programlama (haftanın sonunda yer alır)",
+  "Kurşun kalem ve silgi",
+  "Projeksiyon veya akıllı tahta"
+ ],
+ "araclar": [],
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada boş bir kareli matris ve yanında 5 temel komut simgesi gösterilerek derse başlanır. Bu komutlar bir sağa geç, bir sola geç, bir yukarı geç, bir aşağı geç ve bulunduğun kareyi boyamayı anlatan Yıldırım/Boya sembolüdür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma kâğıdındaki örnek görsellere benzer basit bir şekil tahtada gösterilir. Yıldız işaretinin sol üst köşeden başladığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tahtada canlı olarak adımlar yazılır. Böylece [Boya] -&gt; [Sağ Ok] -&gt; [Boya] şeklinde kod satırının mantığı somut olarak gösterilir ve algoritmanın nasıl yazıldığı anlaşılır kılınır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Öğretmen, sorumluluk sahibi bir programcının, kodlarını rastgele değil, önceden dikkatlice planlayarak gerçekleştirdiğini vurgular. Yanlış bir ok işaretinin tüm resmi değiştireceğini belirterek öğrencileri planlı çalışmaya yönlendirir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kodun ne olduğu anlatılır: Kod, bir algoritmanın bilgisayarın veya bir arkadaşımızın anlayacağı işaretlerle yazılmasıdır. Oklar ve simgeler de bir kod olabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Komutların açık ve net olmasının önemi açıklanır: Bilgisayar tahmin yapamaz; ona ne söylenirse onu yapar. Bir ok eksik olursa çizilen resim de yanlış olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Halı ve kumaş desenleri de kareli kâğıtlara çizilen kodlara bakılarak dokunur; usta her karede ne yapacağını bu çizimden okur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf ikişerli gruplara ayrılır ve her öğrenciye &quot;Kareli Kâğıtta Programlama&quot; çalışma yaprağı dağıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma yaprağının üst kısmında Resim 1’den Resim 6’ya kadar 6 farklı hazır görsel model yer alır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kural açıklanır: sıra arkadaşlarının görmeyeceği şekilde yukarıdaki 6 resimden birinin gizlice seçilmesi istenir. Seçilen resmin arkadaşa söylenmemesi gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her öğrenci gizlice seçtiği resmin algoritmasını, kâğıdın &quot;1) Programını Yaz&quot; başlıklı 1. maddesindeki boş kod tablosuna adım adım simgeleri kullanarak yazar.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kod yazma işlemi bittiğinde, öğrenciler kağıtlarını birbirleriyle değiştirirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kağıdın sağ tarafında bulunan boş alandaki yıldız simgesinden başlanarak arkadaşının yazdığı kodlar sırasıyla okunur. Oklara göre karelerde ilerlenip, boyama simgesi görülen kareler kurşun kalemle boyanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodları takip ederek çizimi bitiren öğrenciler, ortaya çıkan resmin arkadaşının en başta gizlice seçtiği resimle eşleşip eşleşmediğini kontrol ederler.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Çizimleri hatalı çıkan öğrencilerle kısa bir analiz yapılır: hatanın kod yazan öğrenciden mi yoksa kodu okuyan öğrenciden mi kaynaklandığı sorusu üzerinden neden-sonuç ilişkisi kurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders özetlenir: Bilgisayarların da tıpkı bir arkadaşın kodları okuduğu gibi çalıştığı, planlanıp yazılan şeyin bilgisayar tarafından çizildiği veya yapıldığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu kağıt üzerindeki okların bilgisayar ekranına taşınarak Code.org platformu ile &quot;Sürükle, Bırak ve Sırala&quot; dünyasına ilk dijital adımın atılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ok işaretlerinin yönünü kağıt üzerinde takip etmekte veya akış sırasını karıştırmakta zorluk çeken öğrencilerin yanına gidilir. Öğretmen parmağıyla kod tablosundaki adımları tek tek gösterip, kareli alanda kurşun kalemi birlikte hareket ettirerek rehberlik eder.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İlk turu hızla ve hatasız bitiren öğrenciler için sayfanın altındaki &quot;Tekrar Oyna!&quot; kısmı devreye sokulur. Bu öğrenciler yukarıdaki 6 resimden daha zor olan bir diğerini seçerek veya tamamen kendilerinin uydurduğu özgün bir  desen tasarlayarak oyunu ikinci kez, daha karmaşık kodlarla oynarlar."
+ ]
+}
