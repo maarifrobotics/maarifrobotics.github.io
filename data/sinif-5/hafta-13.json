@@ -1,0 +1,210 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Byte Kit: Çoklu LED ve Çoklu Buton",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Byte Kit kontrol kartındaki kapılara buton gibi giriş ve LED gibi çıkış modüllerinin nasıl bağlandığını açıklar.",
+  "İki butonun durumunu ayrı ayrı denetleyen koşul blokları yazar.",
+  "Bağlantı planı yaparak birden fazla modülü birbirine karışmadan çalıştırır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: Pinoo Shield kontrol kartı, USB kablosu, biri kırmızı biri yeşil 2 LED modülü, 2 buton modülü ve bağlantı kabloları",
+  "Pinoo Studio: Pinoo Shield &gt; Dikey Bloklar seçilir"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Buton modülü 1",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Buton modülü 2",
+      "Kapı 2"
+     ],
+     [
+      "3",
+      "Kırmızı LED modülü",
+      "Kapı 3"
+     ],
+     [
+      "4",
+      "Yeşil LED modülü",
+      "Kapı 4"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img024.jpg",
+    "cap": "<b>Şekil 13a: Modüllerin karta bağlanışı. </b>Birinci buton Kapı 1&#x27;e, ikinci buton Kapı 2&#x27;ye, kırmızı LED Kapı 3&#x27;e, yeşil LED Kapı 4&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta bağlanır. Kart, mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa kontrol kartı, LED ve buton modülleri gösterilir (Şekil 13b). Asansör panellerinde veya trafik ışıklarında birden fazla düğme ve ışığın birlikte çalıştığı örneklenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img025.jpg",
+     "cap": "<b>Şekil 13b: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+    },
+    {
+     "t": "li",
+     "h": "Bugün iki butonun iki ayrı LED&#x27;i birbirine karışmadan kontrol edeceği bir kontrol paneli yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin çalışmalarını önceden planladığı açıklanır. Kabloları takmadan önce hangi modülün hangi kapıya bağlanacağının planlanmasının hataları önleyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kontrol kartının kapılarının (portlarının) önemi anlatılır: Her modül karttaki numaralı bir kapıya takılır. Koddaki kapı numarası ile kablonun takıldığı kapı aynı olmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birden fazla buton ve LED&#x27;in nasıl kullanıldığı açıklanır: Her butonun ve her LED&#x27;in kendi kapısı vardır. Program hangi butona basıldığını kapı numarasından anlar ve ona ait LED&#x27;i yakar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Asansörlerde her kat için ayrı bir düğme vardır ve hangi düğmeye basılırsa o katın ışığı yanar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır. &quot;Karta Bağlan&quot; düğmesiyle kart bağlanır ve &quot;Canlı Mod&quot; seçeneğinin işaretli olduğu gösterilir (Şekil 13c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img026.jpg",
+     "cap": "<b>Şekil 13c: Pinoo Studio editörü. </b>1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak."
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı tablosu tahtaya çizilir. Modüllerin kablolarının kart üzerindeki numaralı kapılara takıldığı gösterilir (Şekil 13a).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Led ve Buzzer&quot; kategorisindeki &quot;LED Kapı ( ) Değeri ( ) Ayarla&quot; bloğu ile &quot;Sensörler&quot; kategorisindeki &quot;Buton Kapı ( ) Değeri Oku&quot; bloğu tanıtılır. Butona basıldığında değerin 1, basılmadığında 0 olduğu gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modülleri bağlantı tablosuna göre karta takar ve kartı bilgisayara bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Birinci buton basılıyken kırmızı LED&#x27;i yakan, basılı değilken söndüren &quot;eğer … ise / değilse&quot; bloğunu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu bloğun içine değil altına, ikinci buton ile yeşil LED için aynı yapıyı ekler (Şekil 13d):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img027.jpg",
+     "cap": "<b>Şekil 13d: İki butonla iki LED kontrolü. </b>Kapı 1&#x27;deki birinci buton basılıyken Kapı 3&#x27;teki kırmızı LED, Kapı 2&#x27;deki ikinci buton basılıyken Kapı 4&#x27;teki yeşil LED yanar. İki koşul alt alta yazıldığı için birbirini etkilemez."
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklayıp butonlara ayrı ayrı ve birlikte basarak iki hattın birbirini etkilemediğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki butona birlikte basıldığında iki LED&#x27;in de yanıp sönmesini sağlayan bir koşulu &quot;ve&quot; bloğuyla ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu &quot;Yükleme Modu&quot;na geçerek karta yükler ve kartı bilgisayardan bağımsız çalıştırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: İki butonun iki LED&#x27;i ayrı ayrı kontrol etmesi için blokları nasıl sıraladınız? Kabloları takmadan önce bağlantı planı yapmak işinizi nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta potansiyometre ile RGB LED&#x27;in rengini değiştirmenin öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kodda yanlış kapı numarası seçen öğrencilerin yanına gidilir. Önce yalnızca bir buton ve bir LED ile çalışılır, kapı numaraları bağlantı tablosundan birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Paneli hızlı tamamlayan öğrencilere, birinci butona her basıldığında LED&#x27;in durumunu değiştiren bir kod yazma görevi verilir. Bu kodda LED yanıyorsa söner, sönükse yanar."
+ ]
+}

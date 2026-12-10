@@ -1,0 +1,161 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Minecraft: Ajan'ı Hareket Ettirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Ajan&#x27;ı ileri, geri, sağa ve sola hareket ettiren blokları kullanır.",
+  "Ajan&#x27;ın dönerken yerinde kaldığını, yalnızca baktığı yönün değiştiğini açıklar.",
+  "Bir parkurda hedefe ulaşmak için adım sayılarını ve dönüşleri önceden planlayan bir algoritma yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı",
+  "Çalışma Kâğıdı 2: Ajan Rota Planı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada kareli bir zemin üzerinde başlangıç ve hedef noktası gösterilir. Geçen hafta Ajan&#x27;ın yalnızca çağrıldığı hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kargo robotlarının veya otonom araçların rotalarının önceden planlandığı anlatılarak bugün Ajan&#x27;a bir parkurda yürümenin öğretileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin çalışmalarını önceden planlayarak yaptığı açıklanır. Bugün Ajan&#x27;ın adımlarının önce kâğıt üzerinde planlanıp sonra kodlanacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın hareket mantığı anlatılır: Ajan ileri, geri, sağa ve sola hareket edebilir. Dönme bloğu Ajan&#x27;ı yerinde döndürür; ilerlemesi için ardından bir hareket bloğu gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalıştırmadan önce düşünmenin önemi açıklanır: Ajan&#x27;ın gideceği yol önce kafada veya kâğıtta planlanırsa kod daha az hatayla yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Depolarda çalışan robotlar da raflara ulaşmak için belirli sayıda ileri gider ve belirli yerlerde döner.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;istemci (ileri) yönünde (1) kadar ilerlesin&quot; ve &quot;istemci (sağ) yönüne dönsün&quot; blokları tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dönme bloğunun Ajan&#x27;ı yerinde döndürdüğü, ilerlemek için ardından bir hareket bloğu gerektiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce 3 adım ileri, sonra sağa dönüp 2 adım ileri giden bir kod birlikte yazılır ve çalıştırılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dünyasında blok yerleştirerek iki dönüşlü basit bir parkur yapar ve hedefe bir altın blok koyar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın başlangıç noktasından hedefe kadar atacağı adımları ve dönüşleri Çalışma Kâğıdı 2&#x27;deki kareli alana çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Planına göre &quot;yuru&quot; komutunun kodunu yazar (Şekil 20a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img040.jpg",
+     "cap": "<b>Şekil 20a: Parkur kodu. </b>Ajan 5 adım ileri gider, sola döner, 3 adım ilerler, sağa döner ve 2 adım daha ilerleyerek hedefe ulaşır."
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalıştırır. Ajan hedefe ulaşmazsa planındaki adım sayılarını ve dönüş yönlerini kontrol edip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Parkura bir basamak ekleyerek &quot;istemci (yukarı) yönünde … kadar ilerlesin&quot; bloğunu kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ı hedeften başlangıca geri getiren &quot;don&quot; komutunu yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ajan&#x27;ın yönünü değiştirirken dönme ve ilerleme bloklarını nasıl sıraladınız? Rotayı önce kâğıtta planlamak işinizi nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Ajan&#x27;ın blok yerleştirip kazı yapmasının öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ajan&#x27;ın sağını ve solunu karıştıran öğrencilerin yanına gidilir. Oyuncu karakteri Ajan&#x27;ın arkasına geçirilerek onunla aynı yöne bakılır ve dönüş yönü birlikte bulunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Parkuru hızlı tamamlayan öğrencilere, arkadaşının yaptığı parkuru yalnızca planına bakarak tek seferde geçen bir kod yazma görevi verilir."
+ ]
+}

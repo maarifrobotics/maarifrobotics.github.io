@@ -4,32 +4,36 @@
  "alt": "Algoritma • Blok Tabanlı Kodlama • Robotik Uygulamalar",
  "etiketler": [
   {
-   "ad": "Code.org",
-   "renk": "#164678"
+   "ad": "Kodsuz Etkinlik",
+   "renk": "#00B0BA"
   },
   {
-   "ad": "Makey Makey",
-   "renk": "#E23B3B"
+   "ad": "Code.org",
+   "renk": "#164678"
   },
   {
    "ad": "Kodu Game Lab",
    "renk": "#2E9E5B"
   },
   {
-   "ad": "Byte Kit",
-   "renk": "#F05A24"
-  },
-  {
-   "ad": "Scratch",
-   "renk": "#F2A100"
+   "ad": "Proje",
+   "renk": "#B5478A"
   },
   {
    "ad": "micro:bit",
    "renk": "#00A39A"
   },
   {
-   "ad": "Proje",
-   "renk": "#B5478A"
+   "ad": "Scratch",
+   "renk": "#F2A100"
+  },
+  {
+   "ad": "Makey Makey",
+   "renk": "#E23B3B"
+  },
+  {
+   "ad": "Byte Kit",
+   "renk": "#F05A24"
   }
  ],
  "dosyalar": {
@@ -63,12 +67,7 @@
    "erdem": "Girişimci",
    "gosterge": "Muhatabına uygun iletişim dili kullanır.",
    "etiketler": [
-    "Code.org",
-    "Makey Makey",
-    "Kodu Game Lab",
-    "Byte Kit",
-    "Scratch",
-    "micro:bit"
+    "Kodsuz Etkinlik"
    ],
    "kazanimlar": [
     "Robotik kodlama dersinin amacını ve dönem boyunca yapılacak çalışmaları genel hatlarıyla açıklar.",

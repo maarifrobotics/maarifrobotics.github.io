@@ -1,0 +1,159 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Tinkercad ile 3D Tasarım: İsimli Anahtarlık",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Metin şeklini kullanarak kendi adını üç boyutlu bir yazıya dönüştürür.",
+  "Metni bir zeminle birleştirip &quot;Delik&quot; aracıyla askı deliği ekleyerek kullanılabilir bir anahtarlık tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir anahtarlık görseli gösterilir. Üzerinde kendi adı yazan bir anahtarlığın nasıl tasarlanabileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin kendi adını üç boyutlu bir yazıya dönüştürüp bir zemin üzerine yerleştirerek kullanılabilir bir anahtarlık tasarlamak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin fikirlerini gerçekleştirmek için ulaşılabilir hedefler belirlediği açıklanır. Bugün her öğrencinin gerçekten kullanılabilecek bir ürün hedefiyle çalışacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kişiye özel tasarımın ne olduğu anlatılır: Kişiye özel ürünler, kullanan kişinin adına veya isteğine göre tasarlanır. Bilgisayarda tasarım bunu kolaylaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Metin eklemenin ve askı deliğinin önemi açıklanır: Yazının zeminden biraz yüksek olması okunmasını kolaylaştırır. Askı deliği, anahtarlığın halkaya takılması için gereklidir ve kenara çok yakın açılmamalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hediyelik eşya dükkânlarında isimli kupalar ve anahtarlıklar, bilgisayarda tasarlanıp makinelerde üretilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şekil kütüphanesinden &quot;Metin&quot; şekli çalışma düzlemine eklenir. Sağdaki paneldeki metin kutusuna bir ad yazılır ve yazı tipi ile yükseklik ayarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İnce bir kutu zemin olarak eklenir. Metin zeminin üstüne yerleştirilir ve &quot;Hizala&quot; aracıyla ortalanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zeminin bir köşesine küçük bir silindir konup &quot;Delik&quot; moduna çevrilir ve tüm parçalar gruplanarak askı deliği açılır (Şekil 29a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img055.jpg",
+     "cap": "<b>Şekil 29a: Gruplanmış isimli anahtarlık. </b>Metin şekliyle yazılan isim, köşeleri yuvarlatılmış ince bir zeminin üzerine yerleştirilmiş ve farklı bir renk verilmiştir. Köşedeki &quot;Delik&quot; silindiriyle birlikte gruplanınca askı deliği açılmış, anahtar halkası bu delikten geçirilmiştir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Metin&quot; şeklini ekleyerek kendi adını yazar ve yüksekliğini ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İnce bir zemin ekleyip metni zeminin üzerine hizalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Zeminin bir köşesine &quot;Delik&quot; moduna çevirdiği küçük bir silindir koyarak askı deliği açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tüm parçaları gruplayarak anahtarlığını tamamlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zeminin köşelerini yuvarlatılmış bir şekille değiştirir veya zemine bir çerçeve ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımını &quot;Dışa Aktar&quot; menüsünden STL dosyası olarak indirir. 3D yazıcı varsa bu dosya basım için kullanılır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Anahtarlığınızın kullanılabilir olması için hangi ayrıntılara dikkat ettiniz? Metin şekli tasarımınızı nasıl kişiselleştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yıl sonu proje fuarı için fikir geliştirme çalışmasına başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Metni zeminle hizalamakta zorlanan öğrencilerin yanına gidilir. İki-üç harfli kısa bir metinle adımlar birlikte uygulanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Anahtarlığını hızlı tamamlayan öğrencilere, metnin harflerini &quot;Delik&quot; moduna çevirerek zemine oyulmuş bir yazı tasarlama görevi verilir."
+ ]
+}

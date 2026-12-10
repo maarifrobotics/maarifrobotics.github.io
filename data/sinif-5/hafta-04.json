@@ -1,0 +1,170 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Kodu Game Lab: İleri Seviye Dünyalar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Yenilikçi fikirler üretir."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;in zemin, yükseltme, düzleştirme ve su araçlarının işlevlerini açıklar.",
+  "Tepeler, vadiler ve su alanları içeren katmanlı bir oyun dünyası tasarlar.",
+  "Karakterin hareket edebileceği alanları ve engelleri dünyayı düzenleyerek belirler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Windows için Kodu Game Lab yazılımı"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodu Game Lab&#x27;de boş bir dünya açılır ve tamamen düz zemin gösterilir. Sevdikleri oyunların haritalarının düz mü olduğu, yoksa tepeler, mağaralar ve nehirler mi içerdiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün oyuncuyu zorlayacak, tepeleri ve suları olan katmanlı bir dünya tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin herkesin yaptığı sıradan tasarımlarla yetinmeyip yenilikçi fikirler ürettiği açıklanır. Bugün her öğrencinin kendine özgü yeryüzü şekilleriyle farklı bir oyun dünyası tasarlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Oyun dünyası tasarlamanın ne olduğu anlatılır: Bir bilgisayar oyunu önce boş bir dünya olarak başlar. Tasarımcı bu dünyaya zemin, dağ, su ve yollar ekleyerek oyunun geçeceği yeri hazırlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç boyutun ne demek olduğu açıklanır: Kodu dünyasında en ve boyun yanında yükseklik de vardır. Kamera döndürülerek dünyaya her yönden bakılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Sevilen bilgisayar oyunlarındaki dağlar, nehirler ve şehirler de tasarımcılar tarafından bilgisayarda böyle tek tek hazırlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Alttaki araç çubuğu tanıtılır: &quot;Zemin Fırçası&quot; ile zemin eklenir ve boyanır. &quot;Yukarı/Aşağı&quot; aracıyla tepe ve vadi oluşturulur. &quot;Düzleştir&quot; aracıyla tepelerin üstü düzleştirilir. &quot;Engebelileştir&quot; aracıyla zemin pürüzlü yapılır. &quot;Su Aracı&quot; ile çukurlar suyla doldurulur (Şekil 4a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img006.jpg",
+     "cap": "<b>Şekil 4a: Kodu Game Lab araç çubuğu. </b>1: Ana Menü. 2: Oyunu Başlat. 3: Kamerayı Hareket Ettir. 4: Nesne Aracı. 5: Patika Aracı. 6: Zemin Fırçası. 7: Yukarı/Aşağı. 8: Düzleştir. 9: Engebelileştir. 10: Su Aracı. Fare bir aracın üzerine getirildiğinde adı ekranın altında yazar."
+    },
+    {
+     "t": "li",
+     "h": "Fırça boyutunun ve şeklinin değiştirilebildiği gösterilir. Fırça çok büyükken tıklandığında bütün zemin birlikte yükselir. Bu yüzden önce küçük, yuvarlak bir fırça seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dünyaya bir Kodu karakteri eklenir ve oyun başlatılarak karakterin dik yamaçlara tırmanamadığı, suda ise farklı hareket ettiği izlenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir boş dünya açar ve zemin fırçasıyla bir ada oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yukarı/Aşağı&quot; aracıyla en az bir tepe ve bir vadi, &quot;Su Aracı&quot; ile adayı çevreleyen bir su alanı yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Düzleştir&quot; aracıyla bir tepenin üstünü düzleştirerek ulaşılması zor bir oyun alanı açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dünyaya bir Kodu karakteri ekler, karaktere klavyeyle hareket kodunu verir ve araziyi gezerek dener:",
+     "lv": 1
+    },
+    {
+     "t": "p",
+     "h": "EĞER  klavye  Oklar     YAP  hareket et",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dünyasını kendi adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Vadiler arasına karakterin geçebileceği dar bir patika bırakır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Haritaya ağaç ve kaya gibi nesneler yerleştirerek doğal engeller oluşturur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Dünyanıza hangi yeryüzü şekillerini eklediniz? Karakterinizin hareket edebileceği ve edemeyeceği alanları nasıl belirlediniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu dünyada belirli yollarda devriye gezen koruyucu karakterlerin kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kamerayı döndürmekte veya araçları seçmekte zorlanan öğrencilerin yanına gidilir. Önce yalnızca Zemin Fırçası ve Yukarı/Aşağı aracıyla küçük bir tepe yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Dünyasını hızlı tamamlayan öğrencilere, farklı su türleri ve zemin renkleri kullanarak bölgeleri birbirinden ayıran bir harita tasarlama görevi verilir."
+ ]
+}

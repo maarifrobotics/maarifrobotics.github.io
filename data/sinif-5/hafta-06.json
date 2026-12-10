@@ -1,0 +1,164 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "Kodu Game Lab: Çoklu Sayaçlar ve Skor",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Zamanı etkili ve verimli kullanır."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;de farklı renkteki puanların birbirinden bağımsız sayaçlar olarak kullanıldığını açıklar.",
+  "Oyuna toplanan nesnelere göre artan puan sayaçları ekler.",
+  "Zaman sınırı koyarak oyunun bitişini zamana bağlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodu dünyasına birkaç elma yerleştirilir ve Kodu ile toplanır. Kaç elma toplandığının hiçbir yerde görünmemesinin ve oyunun hiç bitmemesinin oyunu nasıl etkileyeceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunlarda bir amaç olması gerektiği, bunun puan sayaçları ve süre sınırıyla sağlanabileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin zamanını etkili ve verimli kullandığı açıklanır. Bugün oyuncunun sınırlı bir sürede en yüksek puanı toplamaya çalışacağı bir oyun tasarlanacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birden fazla sayacın kullanılması anlatılır: Kodu&#x27;da her renk ayrı bir sayaçtır. Kırmızı puan toplanan elmaları, yeşil puan kalan süreyi gösterebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geri sayımın nasıl çalıştığı açıklanır: Süre sayacı başta 30 yapılır ve her saniye 1 azaltılır. Sayaç sıfıra inince oyun biter.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Basketbol maçlarında hem skor hem kalan süre ayrı tabelalarda gösterilir; mikrodalga fırınlar da geriye doğru sayar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun programlama ekranı açılır. Puanların renklerle ayrıldığı, her rengin ayrı bir sayaç gibi çalıştığı ve ekranın üstünde göründüğü anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu bir elmaya çarptığında kırmızı puanı 1 artıran ve elmayı yiyen kural gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img010.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Ardından süreyi gösteren yeşil sayaç kurulur. Oyun başladığında yeşil puan bir kez 30 yapılır, her saniye 1 azaltılır ve 30 saniye dolduğunda oyun biter. Kodu&#x27;da 30 gibi sayılar tek bir karoyla değil, karolar yan yana eklenerek (20 + 10) yazılır (Şekil 6a):",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img011.jpg",
+     "cap": "<b>Şekil 6a: Kodu&#x27;da puan ve süre sayacı kuralları. </b>Kırmızı puan toplanan elmaları sayar. Yeşil puan oyun başında bir kez 20 ve 10 toplanarak 30 yapılır, her saniye 1 azalır ve 30 saniye dolunca &quot;bitir&quot; karosu oyunu sonlandırır. Sağdaki açıklama kutusu, fare bir karonun üzerine gelince açılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritasına Kodu karakterini ve en az beş elma yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun elmalara çarptığında elmayı yemesini ve kırmızı puanı 1 artırmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil puanı süre sayacı olarak kurar ve her saniye 1 azalmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "30 saniye dolduğunda oyunun bitmesini sağlayan kuralı ekler ve oyunu oynayarak test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya daha değerli bir nesne, örneğin yıldız, ekler ve bu nesne toplandığında mavi puanı 5 artırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kırmızı puan belirli bir sayıya ulaştığında oyunu kazanmayı sağlayan &quot;EĞER skor yaptı kırmızı 10 puan YAP kazan&quot; kuralını ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Puanı ve süreyi birbirine karıştırmadan nasıl gösterdiniz? Süre sınırı oyunun heyecanını nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta karakterlere can puanı ve sınırlı atış hakkı ekleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Puan ve süre için aynı rengi kullanıp sayaçları karıştıran öğrencilerin yanına gidilir. Her rengin ayrı bir sayaç olduğu iki sayaç üzerinden birlikte gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Oyunu hızlı tamamlayan öğrencilere, siyah bir nesneye çarpıldığında süreden 3 saniye düşen bir ceza kuralı ekleme görevi verilir."
+ ]
+}

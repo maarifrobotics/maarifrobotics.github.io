@@ -1,0 +1,154 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "3D Kalem ile Üç Boyutlu Modellemeye Giriş ve El Becerileri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "3D kalemin parçalarını ve çalışma mantığını açıklar.",
+  "3D kalemin sıcak ucu ve eriyen filament ile ilgili güvenlik kurallarına uyar.",
+  "İki boyutlu bir şablonu izleyerek düzgün çizgilerle ilk üç boyutlu kalem çalışmasını üretir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "3D kalemler ve adaptörleri",
+  "Farklı renklerde PLA filament",
+  "Masalar için ısıya dayanıklı silikon matlar",
+  "Çalışma Kâğıdı 3: 3D Kalem Şablonları",
+  "Şablonların üzerine konacak şeffaf asetat veya fırın kâğıdı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Normal bir kalemle havada çizgi çizilmeye çalışılarak kalemin kâğıt olmadan iz bırakamadığı gösterilir. Bugün eriyen plastikle üç boyutlu çizim yapan bir kalemin kullanılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kalemin ucunun çok sıcak olduğu, uca ve yeni çıkan plastiğe dokunulmaması gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde estetik bir bakış açısı gözettiği açıklanır. Bugün şablon çizgilerini düzgün ve dikkatli izlemenin ürünün güzelliğini belirleyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "3D kalemin nasıl çalıştığı anlatılır: 3D kalem, plastik çubuğu (filamenti) ısıtarak eritir ve ucundan ince bir çizgi hâlinde çıkarır. Plastik havayla temas edince hızla soğuyup sertleşir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güvenli kullanım açıklanır: Kalemin ucu çok sıcaktır ve dokunulmamalıdır. Kalem kullanılmadığında standına konur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Üç boyutlu yazıcılar da aynı yöntemle, eritilmiş plastiği katman katman üst üste dökerek nesneler üretir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "3D kalemin parçaları gösterilir: filament giriş yuvası, ileri/geri besleme düğmeleri, hız ayarı ve sıcak uç (Şekil 25a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img046.jpg",
+     "cap": "<b>Şekil 25a: 3D kalemin parçaları. </b>Filament giriş yuvasından takılan PLA filament kalemin içinde eriyerek sıcak uçtan çıkar. Hız ayarı plastiğin çıkış hızını, ileri/geri düğmeleri filamentin beslenmesini ve geri alınmasını sağlar. Hazır ışığı yanmadan besleme düğmesine basılmaz. Sıcak uca ve yeni çıkan plastiğe dokunulmaz."
+    },
+    {
+     "t": "li",
+     "h": "Filamentin kaleme nasıl takıldığı ve kalemin hazır ışığı yandığında besleme düğmesine basılarak plastiğin çıktığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şablonun üzerine asetat konur. Kalemin ucu kâğıda bastırılmadan çizgi boyunca yavaşça hareket ettirilir ve köşelerde bir saniye beklenerek plastiğin donması sağlanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güvenlik kurallarını tekrar eder ve kalemini silikon mat üzerinde kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir şablon seçer, üzerine asetat koyar ve şeklin dış çizgilerini kalemle çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şeklin içini zikzak hareketlerle boşluk bırakmadan doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Plastik soğuduktan sonra şekli asetattan dikkatlice ayırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki parçayı, örneğin kelebeğin iki kanadını, ayrı çizip kenarlarından kalemle birleştirerek üç boyutlu bir şekil yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Farklı renkte filamentle şekline desen ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kalemi kullanırken hangi güvenlik kurallarına dikkat ettiniz? Şablon çizgilerini düzgün izlemek ürününüzün görünüşünü nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Tinkercad&#x27;de bilgisayar ortamında üç boyutlu tasarıma başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Hız ayarını yüksek tuttuğu için çizgileri taşıran öğrencilerin yanına gidilir. Hız en düşüğe alınır ve kare veya yıldız gibi kalın hatlı basit bir şablonla başlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Şeklini düzgün bitiren öğrencilere, şablon kullanmadan kendi tasarladığı küçük bir figürü üç boyutlu olarak üretme görevi verilir."
+ ]
+}

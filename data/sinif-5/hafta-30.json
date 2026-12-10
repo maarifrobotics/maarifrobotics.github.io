@@ -1,0 +1,121 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları ve Fikir Geliştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Çevre, engelli bireyler veya hayvanlar gibi toplumsal fayda sağlayacak bir sorunu inceleyerek bir proje fikri geliştirir.",
+  "Yıl boyunca öğrendiği en az iki platformu veya seti birleştiren bir çözüm planlar.",
+  "Takım arkadaşlarıyla fikrini bir şema ve kod taslağı hâline getirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Çalışma Kâğıdı 4: Proje Planlama Formu",
+  "Fon kartonları ve renkli kalemler"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yıl sonu proje fuarı hazırlıklarının başladığı duyurulur. Yıl boyunca kullanılan Code.org, Kodu, micro:bit, Byte Kit, Minecraft, 3D kalem ve Tinkercad gibi platformlar ve setler hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin kendisi ve insanlığın yararı için hayaller kurduğu ve bu hayalleri gerçekleştirmek için sorumluluk aldığı açıklanır. Bugün takımların insanlara fayda sağlayacak fikirler üzerinde çalışacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevremizdeki bir sorundan çıkar. &quot;Okulda, evde veya mahallede insanlar neyle zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıda çizilir; hangi malzemelerin kullanılacağı ve takımda kimin ne yapacağı yazılır. Plan, zamanın boşa gitmesini önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mucitler de önce bir sorun fark eder. Örneğin bisiklet kaskı, düşüşlerde başı korumak için icat edilmiştir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tahtaya iki teknolojiyi birleştiren bir örnek yazılır. Problem: Görme engelli bir bireyin evde engellere çarpması. Çözüm: Byte Kit&#x27;in mesafe sensörü ve buzzer&#x27;ıyla engel yaklaşınca öten bir uyarı cihazı. Cihazın gövdesi Tinkercad&#x27;de tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kod yazmaya başlamadan önce sistemin sensörlerden oluşan girişlerinin, &quot;eğer … ise&quot; ile kurulan kararlarının ve LED, buzzer gibi çıkışlarının kâğıda şema olarak çizilmesi gerektiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıf 3–4 kişilik takımlara ayrılır. Takımlar sırayla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Toplumsal bir sorun seçer. Örneğin orman yangınlarının erken fark edilmesi, bitkilerin sulanmasının unutulması veya yaşlıların ilaçlarını zamanında almayı unutması seçilebilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çözümde kullanacakları platformları ve modülleri Çalışma Kâğıdı 4&#x27;e yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sistemin giriş–karar–çıkış şemasını ve kod taslağını çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Takım içinde görev dağılımı yapar: kod sorumlusu, maket tasarımı sorumlusu ve sunum sorumlusu.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Takımınız hangi soruna çözüm üretmeyi seçti, neden? Kodu yazmadan önce şemayı kâğıtta çizmek size nasıl yardımcı olacak?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta şemaların kodlanıp prototiplerin üretileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan takımların yanına gidilir. 13. ve 16. haftalarda yapılan buton-LED paneli veya park sensörü hatırlatılarak bu projelerden birini geliştirmeleri önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Planını hızlı tamamlayan takımlara, projelerine micro:bit radyosuyla başka bir odaya uyarı gönderen ikinci bir parça ekleme görevi verilir."
+ ]
+}

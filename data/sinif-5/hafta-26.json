@@ -1,0 +1,165 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Tinkercad ile 3D Tasarıma Giriş: Temel Araçlar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Tinkercad çalışma alanının çalışma düzlemi, şekil kütüphanesi ve araç çubuğu gibi temel bölümlerini tanır.",
+  "Temel geometrik şekilleri çalışma düzlemine ekleyip boyutlarını, konumlarını ve açılarını değiştirir.",
+  "Birden fazla şekli hizalama ve gruplama araçlarıyla tek bir nesneye dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Tinkercad açılır. Geçen hafta 3D kalemle elde üretim yapıldığı, bugün bilgisayarda sanal bir atölyede tasarım yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kutu, silindir, koni ve küre gibi hazır şekillerin çalışma düzleminin üzerine sürüklenip bırakılabileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin yeni bir programın araçlarını merakla keşfettiği açıklanır. Bugün Tinkercad&#x27;in araçlarının tek tek denenerek keşfedileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayarda üç boyutlu tasarımın ne olduğu anlatılır: Kâğıt üzerindeki çizimlerde yalnızca en ve boy vardır. Tinkercad&#x27;de derinlik de eklenir ve nesne her yönden döndürülerek incelenebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Basit şekillerden karmaşık nesneler yapılabileceği açıklanır: Kutu, silindir ve küre gibi şekiller birleştirilip gruplanarak her türlü nesne tasarlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyuncaklar, telefon kılıfları ve mutfak eşyaları üretilmeden önce bilgisayarda üç boyutlu olarak tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şekil kütüphanesinden bir kutu çalışma düzlemine sürüklenir. Köşelerdeki beyaz kare tutamaçlarla boyutun, kavisli oklarla açının değiştirildiği, üstteki siyah koni ile şeklin yukarı kaldırıldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sağdaki panelden şeklin renginin değiştirildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci şekil olarak bir silindir eklenir. İki şekil birlikte seçilip &quot;Hizala&quot; aracıyla ortalanır, ardından &quot;Grupla&quot; düğmesiyle tek bir nesne yapılır (Şekil 26a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 26a: Kutu ve silindiri hizalayıp gruplama. </b>Solda çalışma düzlemine rastgele bırakılmış bir kutu ve bir silindir görülür. İki şekil birlikte seçilip &quot;Hizala&quot; aracıyla ortalandıktan ve silindir kutunun üstüne kaldırıldıktan sonra &quot;Grupla&quot; düğmesiyle sağdaki tek nesneye dönüşür."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf koduyla Tinkercad&#x27;e giriş yapar ve yeni bir tasarım açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kutu, silindir ve koni ekler. Her birinin boyutunu ve rengini değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekilleri taşıyıp döndürerek araçları dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki şekli &quot;Hizala&quot; aracıyla ortalayıp &quot;Grupla&quot; düğmesiyle birleştirir ve tasarımına bir ad verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dört veya daha fazla şekli birleştirerek ev, roket veya robot gibi basit bir yapı tasarlar (Şekil 26b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img050.jpg",
+     "cap": "<b>Şekil 26b: Temel şekillerden tasarlanmış basit bir ev. </b>Gövde sarı bir kutudan, çatı kırmızı &quot;Çatı&quot; şeklinden, kapı ve pencere ince kutulardan, baca ise gri bir silindirden oluşur. Beş şekil yerleştirildikten sonra gruplanarak tek bir nesne yapılmıştır."
+    },
+    {
+     "t": "li",
+     "h": "Bir şekli seçip ok tuşlarıyla hassas şekilde taşımayı dener.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bir şeklin boyutunu, açısını ve yüksekliğini hangi tutamaçlarla değiştirdiniz? Hizalama ve gruplama iki şekli birleştirmenize nasıl yardımcı oldu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta şekillerin içinin oyulacağı ve aynalanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tutamaçları karıştıran öğrencilerin yanına gidilir. Tek bir kutu üzerinde boyut, döndürme ve yükseltme işlemleri sırayla birlikte denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Araçları hızlı kavrayan öğrencilere, sağdaki panelde ölçüleri sayıyla girerek tam olarak 20 mm × 20 mm × 40 mm boyutunda bir kutu oluşturma görevi verilir."
+ ]
+}

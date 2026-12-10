@@ -1,0 +1,185 @@
+{
+ "no": 15,
+ "meta": {
+  "Konu": "Byte Kit: Mesafe Sensörü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Ultrasonik mesafe sensörünün ses dalgalarıyla uzaklık ölçme mantığını açıklar.",
+  "Mesafe sensöründen gelen santimetre değerini okuyup bir değişkene aktarır.",
+  "Ölçülen mesafeye göre farklı tepki veren koşullu bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablo, mesafe sensörü modülü ve bağlantı kablosu",
+  "Pinoo Studio"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Mesafe sensörü modülü",
+      "Kapı 5"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img030.jpg",
+    "cap": "<b>Şekil 15a: Mesafe sensörünün bağlantısı. </b>Ultrasonik mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır. Sensörün iki &quot;gözü&quot; önündeki engele dönük olacak şekilde yerleştirilir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Gözler kapalıyken bir yere çarpmadan yürümek için neye ihtiyaç duyulacağı sorulur. Yarasaların karanlıkta ses dalgalarının yankısıyla yön bulduğu anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün robotlara benzer bir yetenek kazandıran ultrasonik mesafe sensörünün kullanılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin doğadaki sistemleri merak ettiği ve bunların teknolojiye nasıl uyarlandığını araştırdığı açıklanır. Mesafe sensörünün yarasaların yön bulma yöntemine benzediği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Mesafe sensörünün nasıl çalıştığı anlatılır: Sensör insan kulağının duyamayacağı bir ses gönderir ve sesin bir engele çarpıp geri dönmesini bekler. Ses ne kadar geç dönerse engel o kadar uzaktadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçümün santimetre olarak verildiği açıklanır: Sensör, sesin gidip gelme süresini hesaplayarak engelin kaç santimetre uzakta olduğunu bulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yarasalar karanlıkta yollarını bu şekilde, çıkardıkları seslerin yankısını dinleyerek bulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörün iki &quot;gözü&quot; gösterilir: biri insan kulağının duyamayacağı bir ses dalgası gönderir, diğeri engelden yansıyan yankıyı alır. Yankının dönme süresinden uzaklığın hesaplandığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Sensörler&quot; kategorisindeki &quot;Mesafe Sensörü Kapı (5) Oku&quot; bloğuna tıklanır. Sensörün önüne el yaklaştırılıp uzaklaştırılarak değerin santimetre olarak değiştiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Canlı Mod&#x27;da kuklanın &quot;de&quot; bloğuyla mesafeyi sahnede söyleyebildiği gösterilir. Kukla blokları yalnızca Canlı Mod&#x27;da çalışır. Karta yüklenen kodda kullanılmaz.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesafe sensörünü Kapı 5&#x27;e takar (Şekil 15a) ve &quot;mesafe&quot; adında bir değişken oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Döngü içinde mesafe değerini değişkene aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Mesafe 20 santimetreden küçükse kuklaya uyarı söyleten, değilse ölçülen mesafeyi söyleten kodu yazar (Şekil 15b):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img031.jpg",
+     "cap": "<b>Şekil 15b: Mesafe ölçer kodu. </b>Mesafe 20 santimetreden küçükse kukla uyarı verir, değilse ölçülen mesafeyi söyler. Kukla blokları Canlı Mod&#x27;da çalışır."
+    },
+    {
+     "t": "li",
+     "h": "Sensörün önüne kitap veya cetvel yaklaştırarak kodunu test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "10, 20 ve 50 santimetreyi cetvelle ölçüp sensörün gösterdiği değerlerle karşılaştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "10&#x27;dan küçük, 10–30 arası ve 30&#x27;dan büyük olmak üzere üç aralık için farklı mesajlar söyleten bir kod yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Mesafe sensörü uzaklığı nasıl ölçüyor? Sensörün ölçtüğü değer cetvelle ölçtüğünüz değere ne kadar yakındı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta mesafe sensörüne buzzer eklenerek bir park sensörü yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Değerlerin çok hızlı değiştiğini düşünen öğrencilerin yanına gidilir. Bekleme süresi 0,5 saniyeye çıkarılarak değerler daha rahat okunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kodu hızlı tamamlayan öğrencilere, nesne yaklaştıkça kuklanın boyutunu büyüten bir kod yazma görevi verilir."
+ ]
+}

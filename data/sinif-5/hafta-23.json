@@ -1,0 +1,155 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Minecraft: Gelişmiş Tarım Otomasyonu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Ajan&#x27;ın çevresindeki blokları algılamasını sağlayan &quot;tespit etsin&quot; bloğunu kullanır.",
+  "Döngü, koşul ve envanter bloklarını birlikte kullanarak bir tarım kodu yazar.",
+  "Tohumu israf etmeden yalnızca uygun yerlere ekim yapan bir sistem kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada akıllı tarım makinelerinin görselleri gösterilir. Nüfus arttıkça tarlaları verimli kullanmanın ve tohumu israf etmemenin önemi konuşulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün Ajan&#x27;ın tarlayı süren ve tohum eken bir tarım robotuna dönüşeceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin kaynaklarını israf etmeden kullandığı açıklanır. Ajan&#x27;ın yalnızca yolu açıkken ekim yapmasının tohumların boşa gitmesini önleyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tarımda otomasyonun ne olduğu anlatılır: Otomasyon, bir işin insan yerine makineler tarafından kendiliğinden yapılmasıdır. Ajan da toprağı sürüp tohum ekerek bir çiftçi gibi çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Algılamaya dayalı karar vermenin nasıl çalıştığı açıklanır: Ajan, yanında engel olup olmadığını kontrol edebilir. Engel yoksa ilerler, varsa durur; böylece tarlanın sonuna geldiğini anlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Günümüzde bazı tarlalarda sürücüsüz traktörler toprağı sürer, dronlar da tarlaları ilaçlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;istemci şu yönde (ileri) toprağı sürsün&quot; bloğu ile Ajan&#x27;ın önündeki çimeni sürerek tarlaya çevirdiği, envanterdeki tohumu &quot;istemci şu yönde (ileri) yerleştirsin&quot; bloğuyla ektiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;istemci şunu tespit etsin; (blok) (sol)&quot; bloğunun Ajan&#x27;ın solunda bir blok olup olmadığını söylediği gösterilir. Bu blok &quot;değil&quot; bloğuyla birleştirilerek &quot;solunda engel yoksa&quot; koşulu kurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın her turda bir sola kayıp önündeki toprağı sürdüğü ve tohum ektiği döngü birlikte kurulur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;ekim&quot; komutunda Ajan&#x27;ı yanına çağırır, envanterine tohum koyar ve 1. yuvayı seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "8 kez tekrarlanan bir döngü kurar. Döngünün içinde Ajan&#x27;ın solunda engel yoksa sola kaymasını, önündeki toprağı sürmesini ve tohum ekmesini sağlar (Şekil 23a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.jpg",
+     "cap": "<b>Şekil 23a: Algılamalı ekim kodu. </b>Ajan&#x27;ın solunda blok yoksa Ajan sola kayar, önündeki toprağı sürer ve tohum eker. Sınır bloğuna geldiğinde koşul sağlanmadığı için ekimi durdurur."
+    },
+    {
+     "t": "li",
+     "h": "Komutu çalıştırır. Ajan&#x27;ın tarla şeridini ektiğini ve sınır bloğuna geldiğinde durduğunu test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "2. yuvaya kemik tozu koyar ve tohumu ektikten sonra kemik tozunu da önüne uygulatarak bitkiyi büyütür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ı bir sıra geri kaydırıp ikinci bir şerit ektiren komutlar ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ajan&#x27;ın engele geldiğinde ekimi durdurmasını hangi blokla sağladınız? Tarımda algılama yapan makineler kaynakları verimli kullanmaya nasıl katkı sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta takımlarla ortak bir dünyada yol, bina ve park kuran bir şehir projesi yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Koşul bloğunu kurmakta zorlanan öğrencilerin yanına gidilir. Önce sola kay, sür ve ek adımlarından oluşan koşulsuz bir sürüm yazılır. Algılama koşulu sonra birlikte eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Ekimi hızlı tamamlayan öğrencilere, tarlanın yanına su kanalı açan ve tarlayı çitle çeviren komutlar ekleme görevi verilir."
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "BBC micro:bit: Radyo Modülü ile Mesajlaşma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "micro:bit kartlarının radyo ile kablosuz iletişim kurmasını ve radyo grubunun işlevini açıklar.",
+  "İki kartın aynı radyo grubunda haberleşmesini sağlayan kodu yazar.",
+  "Bir karttan gönderilen mesajın diğer kartta bir tepkiye yol açmasını sağlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Her ikili için 2 adet BBC micro:bit kartı, USB kabloları ve pil kutuları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img017.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Aralarında kablo olmayan iki micro:bit kartı gösterilir. Televizyon kumandalarının veya telsizlerin kablosuz nasıl haberleştiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün kartların içindeki radyonun kullanılacağı ve kartların telsiz gibi mesajlaşacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin sistemlerin nasıl etkileştiğini incelerken neden-sonuç ilişkisi kurduğu açıklanır. Bugün &quot;bir kartta tuşa basılması&quot; ile &quot;diğer kartta simge belirmesi&quot; arasındaki ilişkinin inceleneceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Radyo dalgalarıyla haberleşme anlatılır: micro:bit kartları birbirine kablo olmadan, görünmeyen radyo dalgalarıyla mesaj gönderebilir. Mesajın ulaşması için iki kartın aynı grup numarasında olması gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gönderen ve alan kavramları açıklanır: Bir kart mesajı gönderir, diğeri alır ve gelen mesaja göre bir iş yapar. Her kart hem gönderen hem alan olabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telsizler, kablosuz kulaklıklar ve televizyon kumandaları da kablosuz sinyallerle haberleşir. Telsizlerde konuşmak için aynı kanalı seçmek gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Radyo kategorisi tanıtılır. Kartların birbirini duyabilmesi için aynı radyo grubunda olması gerektiği anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;A tuşuna basıldığında&quot; bloğuna &quot;radyo dizgi gönder&quot; bloğu eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesajı alan kartta &quot;radyo ile dizgi alındığında&quot; bloğunun gelen mesajı &quot;receivedString&quot; adıyla verdiği ve &quot;eğer&quot; bloğuyla kontrol edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kod iki karta da yüklenir. Her kart hem gönderen hem alan olabilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğuna ikilisine verilen grup numarasıyla &quot;radyo grubunu ayarla&quot; bloğunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "A tuşuna basıldığında &quot;SOS&quot; mesajı gönderen ve gönderildiğini tik simgesiyle gösteren kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Mesaj alındığında, gelen dizgi &quot;SOS&quot; ise ekranda ünlem işareti gösteren kodu yazar (Şekil 10a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img020.jpg",
+     "cap": "<b>Şekil 10a: Radyo ile mesajlaşma kodu. </b>A tuşuna basıldığında kart &quot;SOS&quot; mesajını gönderir ve tik simgesi gösterir. Aynı gruptaki diğer kart mesajı aldığında gelen dizgi &quot;SOS&quot; ise ekranda ünlem işareti belirir."
+    },
+    {
+     "t": "li",
+     "h": "Kodu iki karta yükler, kartları pil kutusuyla çalıştırır ve sınıfın farklı köşelerinden mesajlaşmayı test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "B tuşuyla farklı bir mesaj, örneğin &quot;TAMAM&quot;, gönderir ve bu mesaj için farklı bir simge gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ekranı temizlemek için mesaj gösterildikten 1 saniye sonra &quot;ekranı temizle&quot; bloğunu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bir karttan gönderdiğiniz mesajın diğer kartta doğru simgeyi göstermesini nasıl sağladınız? İki ikili aynı grup numarasını kullansaydı ne olurdu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kartın ivmeölçeriyle bir adım sayar yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Mesajı alamayan ikililerin yanına gidilir. İki karttaki grup numarası ve &quot;SOS&quot; yazımındaki büyük-küçük harfler birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Mesajlaşmayı hızlı tamamlayan ikililere, gelen mesaj sayısını sayan bir değişken ekleyip A+B tuşlarına basıldığında bu sayıyı gösterme görevi verilir."
+ ]
+}

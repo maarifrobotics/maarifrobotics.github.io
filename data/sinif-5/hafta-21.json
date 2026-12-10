@@ -1,0 +1,160 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Minecraft: Blok Yerleştirme ve Kırma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "Ajan&#x27;ın envanterine blok koyan ve kullanacağı yuvayı seçen blokları kullanır.",
+  "Ajan&#x27;ın önüne, arkasına veya altına blok yerleştirmesini sağlayan kodlar yazar.",
+  "Ajan&#x27;a önündeki bloğu kırdırarak yol açtırır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta Ajan&#x27;a yürümenin öğretildiği hatırlatılır. Bugün Ajan&#x27;ın blok yerleştiren bir inşaatçıya ve yol açan bir madenciye dönüşeceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Elle uzun süren inşaat işlerinin kodla saniyeler içinde ve düzenli biçimde yapılabileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde estetik bir bakış açısı gözettiği açıklanır. Bugün Ajan&#x27;a yaptırılacak yapılarda renk ve düzen uyumuna dikkat edileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Envanterin ne olduğu anlatılır: Envanter, Ajan&#x27;ın yanında taşıdığı eşyaların bulunduğu çantadır. Ajan yalnızca envanterinde olan blokları yerleştirebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yerleştirme ve kırma işlemleri açıklanır: Ajan önüne, arkasına, yukarı veya aşağı blok koyabilir ya da var olan bloğu kırabilir. Yön, kodda açıkça belirtilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: İnşaat alanlarında da önce malzemeler getirilir, sonra işçiler ve makineler bu malzemeleri doğru yerlere yerleştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın bir şey yerleştirebilmesi için envanterinde blok bulunması gerektiği anlatılır. &quot;agent blok ayarla veya eşya ( ) sayı (64) yuva (1)&quot; bloğuyla 1. yuvaya tuğla konduğu ve &quot;istemci (1) yuvasını etkin olarak belirlesin&quot; bloğuyla bu yuvanın seçildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;istemci şu yönde (ileri) yerleştirsin&quot; bloğu ile Ajan&#x27;ın önüne blok koyduğu, &quot;istemci şu yönde yok etsin; (ileri)&quot; bloğu ile önündeki bloğu kırdığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yön menüsündeki &quot;düşük&quot; seçeneğinin aşağı yönü belirttiği açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;duvar&quot; komutunda Ajan&#x27;ın envanterine tuğla koyar ve 1. yuvayı seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın önüne blok koyup bir kat yukarı çıkarak üst üste üç blokluk bir sütun ördüğü kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;kaz&quot; komutuyla Ajan&#x27;ın önündeki bloğu kırıp bir adım ilerlemesini sağlar (Şekil 21a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img042.jpg",
+     "cap": "<b>Şekil 21a: Blok yerleştirme ve kırma kodları. </b>&quot;duvar&quot; komutunda Ajan&#x27;ın 1. yuvasına tuğla konur. Ajan önüne blok koyup yukarı çıkarak üç blokluk bir sütun örer. &quot;kaz&quot; komutu önündeki bloğu kırar ve bir adım ilerletir. Yön menüsündeki &quot;düşük&quot; aşağı anlamına gelir."
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın önüne bir taş koyar, &quot;kaz&quot; komutuyla kırdırır. Ardından &quot;duvar&quot; komutuyla sütun ördürerek kodlarını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "2. yuvaya farklı renkte bir blok koyarak sütunun katlarını iki renkli yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ı bir adım sağa kaydırıp ikinci sütunu örerek iki sütunluk bir duvar oluşturur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ajan&#x27;ın blok yerleştirebilmesi için kodun başında neler yapmanız gerekti? Aynı blokları tekrar tekrar yazmanız gerektiğini fark ettiniz mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tekrar eden adımların döngülerle kısaltılarak uzun yollar ve kuleler yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Envantere blok koymayı unuttuğu için Ajan&#x27;ı hiçbir şey yerleştirmeyen öğrencilerin yanına gidilir. Önce yalnızca envanter, yuva seçme ve tek bir yerleştirme bloğu birlikte denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Duvarı hızlı tamamlayan öğrencilere, iki renk blokla dama deseninde bir duvar örme görevi verilir."
+ ]
+}

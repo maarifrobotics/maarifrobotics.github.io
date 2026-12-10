@@ -1,0 +1,166 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Code.org: Dans Partisi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Zorluklar karşısında pes etmez."
+ },
+ "kazanim": [
+  "Belirli bir ölçüden sonra veya her birkaç ölçüde bir çalışan zamana bağlı olay bloklarının çalışma mantığını açıklar.",
+  "Aynı anda çalışan kod gruplarıyla dansçılara eş zamanlı hareketler tanımlar.",
+  "Müziğin ritmine uygun, özgün bir dans gösterisi tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Hoparlör veya kulaklık",
+  "Code.org Dans Partisi (2019) etkinliği"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Dans Partisi (2019)",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Müzik eşliğinde dans eden karakterleri olay bloklarıyla kodlamaya yarayan Code.org etkinliği.",
+    "<a href=\"https://studio.code.org/s/dance-2019\" target=\"_blank\">https://studio.code.org/s/dance-2019</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Dans Partisi açılır ve bir şarkı seçilerek dansçıların müzikle birlikte hareket ettiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir dans gösterisinde dansçıların müziğin belirli anlarında birlikte hareket ettiği, kodlamada bunun &quot;olaylar&quot; ile sağlandığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin işler ilk seferde istediği gibi gitmediğinde pes etmediği açıklanır. Bugün dansçıların ritmi kaçtığında blokları tekrar tekrar düzenleyerek gösterinin iyileştirileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Olay bloklarının müzikle kullanılması anlatılır: &quot;4 ölçüden sonra&quot; bloğu, müzikte belirli bir an geldiğinde kodu çalıştırır. Böylece dansçının hareketleri müzikle uyumlu olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçünün ne olduğu açıklanır: Ölçü, müzikteki vuruşların gruplanmasıdır. Dans koreografları da hareketleri bu ölçülere göre planlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Konserlerdeki ışık gösterileri, müziğin belirli anlarında renklerin değişmesi için bilgisayarla programlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;kurulum&quot; bloğunun altına &quot;… &#x27;de yeni bir … yapın&quot; bloğuyla bir dansçı eklenir ve &quot;arka plan efektini … olarak ayarla&quot; bloğuyla bir arka plan seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Olaylar kategorisindeki &quot;… ölçüler den sonra&quot; ve &quot;her … ölçüler &#x27;de bir&quot; blokları tanıtılır. Bir ölçünün müzikteki bir vuruş grubu olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;4 ölçüler den sonra&quot; bloğunun altına dansçının &quot;bir kere … yap&quot; hareket bloğu ve arka planı değiştiren bir blok eklenir. İki değişikliğin müzikle aynı anda gerçekleştiği izlenir (Şekil 3a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img004.jpg",
+     "cap": "<b>Şekil 3a: Code.org Dans Partisi&#x27;nde zamana bağlı olay blokları. </b>&quot;kurulum&quot; bloğu dansçıları ve arka planı hazırlar. &quot;4 ölçüler den sonra&quot; bloğundaki komutlar müziğin 4. ölçüsünde bir kez, &quot;her 2 ölçüler &#x27;de bir&quot; bloğundaki komut ise her 2 ölçüde bir çalışır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etkinliğin seviyelerini sırayla çözerek dansçı ekleme ve hareket bloklarını kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Serbest seviyede en az iki dansçı ekler ve bir şarkı seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;… ölçüler den sonra&quot; bloğuyla dansçıların belirli bir anda farklı bir harekete geçmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;her … ölçüler &#x27;de bir&quot; bloğuyla arka planın veya dansçıların düzenli aralıklarla değişmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gösteriyi baştan izler. Ritme uymayan yerlerde ölçü sayılarını değiştirerek düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Bir … &#x27;de … &#x27;e yeni … yap&quot; bloğuyla bir dansçı grubunu çember veya sınır gibi belirli bir düzende sahneye yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Klavye ok tuşuna basıldığında dansçıların farklı bir hareket yapmasını sağlayan bir olay bloğu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Dansçılarınızın müziğin belirli bir anında aynı anda hareket etmesini hangi bloklarla sağladınız? Gösteriniz ilk denemede ritme uymadığında ne yaptınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Kodu Game Lab ile üç boyutlu oyun dünyaları tasarlanmaya başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ölçü sayılarını ayarlamakta zorlanan öğrencilerin yanına gidilir. Tek bir dansçı ve iki zaman olayıyla (örneğin 4 ve 8 ölçüden sonra) başlanır ve müzik birlikte sayılarak denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Gösterisini hızlı tamamlayan öğrencilere, müziğin bas veya tiz enerjisine göre dansçıların boyutunu değiştiren blokları keşfetme görevi verilir."
+ ]
+}

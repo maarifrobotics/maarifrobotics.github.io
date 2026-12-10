@@ -1,0 +1,168 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "Kodu Game Lab: Gelişmiş Rakip Karakterler",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Rakip karakterlerin çevreyi algılayarak karar verdiği kuralları açıklar.",
+  "Rakip karakterlere oyuncuyu takip etme ve yakındayken saldırma davranışları tanımlar.",
+  "Kurduğu kurallarda koşul ile davranış arasındaki ilişkiyi açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve geçen hafta kaydedilen oyun"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen haftaki oyun açılır. Rakiplerin yerinde durup rastgele ateş ettiği gösterilir. Oyuncunun yerini bulamayan rakiplerin oyunu ne kadar kolaylaştırdığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün rakiplerin oyuncuyu gördüğünde peşine düşeceği ve yaklaşınca saldıracağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin olaylar arasında neden-sonuç ilişkisi kurduğu açıklanır. Bugün yazılacak her kuralda &quot;oyuncuyu görmek&quot; gibi bir nedenin &quot;takip etmek&quot; gibi bir sonuca yol açacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Rakip karakterin nasıl çalıştığı anlatılır: Rakip de bir karakterdir ve onun da kuralları vardır. &quot;Kodu&#x27;yu görürse ona doğru git&quot; kuralı, rakibin oyuncuyu kovalamasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunda dengenin önemi açıklanır: Rakip çok hızlı olursa oyun çok zor, çok yavaş olursa çok kolay olur. İyi bir oyun tasarımcısı oyunu deneyerek dengeyi bulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyunlardaki bilgisayar rakipleri, tasarımcıların yazdığı kurallara göre hareket eder; bu yüzden her oyunda farklı davranırlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya bir ufo rakibi eklenir ve Kodu&#x27;yu gördüğünde ona doğru gitmesi sağlanır:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img014.jpg"
+    },
+    {
+     "t": "li",
+     "h": "&quot;gör&quot; karosuna &quot;yakın&quot; filtresi eklenerek rakibin yalnızca Kodu yakındayken ateş etmesi sağlanır:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Rakip Kodu&#x27;ya çarptığında canını azaltan kural gösterilir (Şekil 8a):",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img016.jpg",
+     "cap": "<b>Şekil 8a: Kodu&#x27;da ufo rakibinin takip ve saldırı kuralları. </b>Rakip, Kodu&#x27;yu gördüğünde hızla ona doğru gider. &quot;yakın&quot; filtresi sayesinde yalnızca Kodu yakındayken füze atar ve Kodu&#x27;ya çarptığında onun canını 1 azaltır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya en az iki ufo rakibi yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Rakiplere Kodu&#x27;yu gördüklerinde ona doğru gitme kuralını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Rakiplere Kodu yakındayken ateş etme kuralını ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;ya, rakibi gördüğünde boşluk tuşuyla ateş etme kuralını yazar ve oyunu oynayarak rakiplerin davranışını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Rakibin canı azaldığında Kodu&#x27;dan kaçmasını sağlayan &quot;EĞER sağlık altında 5 puan YAP hareket et uzak dur&quot; kuralını dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Rakipler yok edildiğinde oyunun kazanılmasını sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Rakiplerinizin sizi takip etmesini hangi neden-sonuç kuralıyla sağladınız? &quot;yakın&quot; filtresi rakibin davranışını nasıl değiştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta BBC micro:bit kartıyla tanışılacağı ve LED ekranda animasyon yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Rakibi kendi etrafında dönüp duran öğrencilerin yanına gidilir. Kurallar tek tek kapatılıp açılarak hangi kuralın soruna yol açtığı birlikte bulunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Rakip sistemini hızlı tamamlayan öğrencilere, rakiplerin canı bittiğinde patlamasını ve oyuncuya puan kazandırmasını sağlayan kurallar ekleme görevi verilir."
+ ]
+}

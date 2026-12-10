@@ -1,0 +1,121 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Tanışma ve Laboratuvar Kuralları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Duygu ve düşüncelerini anlaşılır bir şekilde ifade eder."
+ },
+ "kazanim": [
+  "Robotik kodlama dersinin amacını ve dönem boyunca yapılacak çalışmaları genel hatlarıyla açıklar.",
+  "Bilgisayar laboratuvarında uyulması gereken güvenlik, düzen ve ortak kullanım kurallarını listeler.",
+  "Sınıf arkadaşlarıyla tanışırken duygu ve düşüncelerini anlaşılır ve nazik bir dille ifade eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Renkli yapışkan notlar ve kalemler",
+  "Laboratuvar Kuralları Afişi için boş fon kartonu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dönem boyunca kullanılacak Code.org, Kodu Game Lab, BBC micro:bit, Byte Kit, Minecraft Education, 3D kalem ve Tinkercad kısaca tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dersin amacının hazır programları kullanmak değil, kendi oyunlarını ve robotik projelerini tasarlamak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin yeni bir ortama girdiğinde kendini anlaşılır ve nazik bir dille ifade ettiği açıklanır. Dönem boyunca birlikte üretim yapacak bir sınıfın, birbirini dinleyerek ve düşüncelerini açıkça paylaşarak çalışması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Laboratuvar kurallarının neden önemli olduğu anlatılır: Bilgisayarlar, kablolar ve robot parçaları dikkatli kullanılmazsa bozulabilir. Kurallar hem öğrencileri hem de malzemeleri korur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Algoritmanın ne olduğu açıklanır: Algoritma, bir işi yapmak için sırayla izlenen adımlardır. Adımların sırası değişirse sonuç da değişir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yemek tarifleri, bir oyunun kuralları ve okula gelirken izlediğimiz yol birer algoritmadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfta &quot;Algoritmik Tanışma&quot; oyunu oynanır. Akıllı tahtada yön okları ve kısa komutlardan oluşan bir şema gösterilir, örneğin &quot;2 adım ileri git&quot;, &quot;sağındaki arkadaşına adını ve en sevdiğin teknolojik aracı söyle&quot;, &quot;el salla&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler komutları sırayla uygulayarak farklı arkadaşlarıyla eşleşir ve kendilerini kısa cümlelerle tanıtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etkinlik sonunda komutların sırası değişseydi ne olacağı sorulur. Günlük hayattaki adım adım yönergelerin de birer algoritma olduğu belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "&quot;Bizim Güvenli Laboratuvarımız&quot; kural belirleme çalışmasına geçilir. Akıllı tahtada hatalı bilgisayar kullanımı, kablolara dokunma veya laboratuvara yiyecekle girme gibi durumları gösteren görseller yansıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler yapışkan notlara bilgisayarları korumak, elektrik güvenliğini sağlamak ve ortak alanı temiz tutmak için birer kural yazar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kurallar sırayla sesli okunur. Benzer olanlar birleştirilerek notlar fon kartonuna yapıştırılır ve sınıfın ortak &quot;Laboratuvar Kuralları&quot; afişi oluşturulur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arkadaşlarınızla tanışırken ve kuralları belirlerken düşüncelerinizi anlaşılır biçimde ifade etmek neden önemliydi? Laboratuvar kurallarına her derste uymak çalışmalarımıza nasıl katkı sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Code.org&#x27;da su altı temalı kodlama görevlerinin çözüleceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tanışma oyununda çekingen kalan veya yapışkan nota ne yazacağına karar veremeyen öğrencilerin yanına gidilir. Kural önce sözlü olarak söyletilir, ardından birlikte yazılıp afişe yapıştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kurallarını hızlı yazan öğrencilere, afişteki her kuralın yanına onu anlatan küçük bir uyarı simgesi çizme görevi verilir."
+ ]
+}

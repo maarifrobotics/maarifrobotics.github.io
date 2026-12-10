@@ -1,0 +1,156 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "BBC micro:bit: Gelişmiş Sayısal Oyun Tasarımı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "İlkeli",
+  "Davranış Göstergesi": "Hedefleri doğrultusunda davranışlarını düzenler."
+ },
+ "kazanim": [
+  "Rastgele sayı üretmenin oyunlardaki işlevini açıklar.",
+  "Rastgele seçilen sayıyı koşul bloklarıyla oyun simgelerine dönüştürür.",
+  "Kurallı çalışan bir Taş-Kâğıt-Makas oyunu tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları, USB kabloları ve pil kutuları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img017.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfla kısa bir Taş-Kâğıt-Makas turu oynanır. Bir bilgisayarın bu oyunda seçimini nasıl yapabileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bilgisayarların belirli sınırlar içinde rastgele sayı seçebildiği belirtilir. Bugün kart sallandığında rastgele taş, kâğıt veya makas gösteren bir oyun yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İlkeli bireylerin davranışlarını belirlediği hedefler ve kurallar doğrultusunda düzenlediği açıklanır. Şansa dayalı bir oyunda bile her sayının hangi simgeyi göstereceğinin net kurallarla belirleneceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Rastgele seçimin oyunlarda kullanılması anlatılır: Rastgele sayı, oyunun her seferinde farklı sonuç vermesini sağlar. Taş-kâğıt-makas oyununda 1, 2 ve 3 sayıları birer seçeneği temsil eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birden fazla koşulun kontrol edilmesi açıklanır: &quot;Eğer-yoksa eğer-değilse&quot; yapısı koşulları sırayla kontrol eder. Doğru olan ilk koşulun altındaki bloklar çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Kura çekimleri ve kutu oyunlarındaki zarlar da sonucu rastgele belirler; böylece kimse sonucu önceden bilemez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Matematik kategorisindeki &quot;rastgele değer seçimi 0 ila 10&quot; bloğu tanıtılır ve sınırlar 1 ile 3 yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç seçenek olduğu için 1&#x27;in taş, 2&#x27;nin kâğıt, 3&#x27;ün makas anlamına geleceği tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;nesne&quot; adında bir değişken oluşturulur. Mantık kategorisindeki &quot;eğer … ise / değilse&quot; bloğunun artı (+) düğmesiyle &quot;yoksa eğer&quot; satırı eklenerek üç koşullu bir yapı kurulduğu gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;salla ise&quot; bloğunda nesne değişkenine 1 ile 3 arasında rastgele bir sayı atar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;nesne&quot; değişkeni 1 ise taş, 2 ise kâğıt, diğer durumda makas simgesi gösteren koşul yapısını kurar (Şekil 12a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img022.jpg",
+     "cap": "<b>Şekil 12a: Taş-Kâğıt-Makas kodu. </b>Kart sallandığında nesne değişkenine 1 ile 3 arasında rastgele bir sayı atanır. 1 gelirse taşı temsil eden küçük kare, 2 gelirse kâğıdı temsil eden büyük kare, diğer durumda makas simgesi gösterilir."
+    },
+    {
+     "t": "li",
+     "h": "Kodu karta yükler ve sıra arkadaşıyla kartları sallayarak turnuva yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Simge gösterilmeden önce kısa bir ses çalan bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kaç kez taş geldiğini sayan bir değişken ekler ve A tuşuna basıldığında bu sayıyı gösterir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Rastgele gelen sayının doğru simgeye dönüşmesini hangi bloklarla sağladınız? Bu oyunda kartın hile yapamamasının nedeni nedir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit ile birden fazla LED&#x27;in ve butonun birlikte kontrol edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;yoksa eğer&quot; yapısını kurarken koşulları karıştıran öğrencilerin yanına gidilir. 1, 2 ve 3&#x27;ün karşılık geldiği simgeler tahtadaki tablodan birlikte eşleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Oyunu hızlı tamamlayan öğrencilere, radyo bloklarıyla seçimini arkadaşının kartına göndererek kimin kazandığını kartın kendisinin göstermesini sağlama görevi verilir."
+ ]
+}

@@ -21,18 +21,29 @@
    "hafta": 32,
    "ck": 6,
    "etiketler": [
+    "Kodsuz Etkinlik",
     "Code.org",
-    "Makey Makey",
     "Kodu Game Lab",
-    "Byte Kit",
-    "Scratch",
-    "micro:bit"
+    "Proje",
+    "micro:bit",
+    "Scratch"
    ],
    "alt": "Algoritma • Blok Tabanlı Kodlama • Robotik Uygulamalar"
   },
   {
    "sinif": 5,
-   "aktif": false
+   "aktif": true,
+   "hafta": 32,
+   "ck": 5,
+   "etiketler": [
+    "Kodsuz Etkinlik",
+    "Code.org",
+    "Kodu Game Lab",
+    "micro:bit",
+    "Byte Kit",
+    "Proje"
+   ],
+   "alt": "Algoritma • Blok Tabanlı Kodlama • Robotik ve 3D Tasarım"
   },
   {
    "sinif": 6,

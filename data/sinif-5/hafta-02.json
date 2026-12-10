@@ -1,0 +1,160 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Code.org: Voyage Aquatic",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "Kod bloklarının belirli bir sırayla çalıştığını açıklar.",
+  "Su altı temalı görevlerde engelleri aşmak için sıralı algoritmalar tasarlar.",
+  "&quot;hedefe kadar tekrarla&quot; döngü bloğunu kullanarak tekrarlanan adımları kısaltır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Code.org Minecraft: Su Altı Yolculuğu (Voyage Aquatic) etkinliği"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Minecraft: Su Altı Yolculuğu",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın su altı dünyasında blokları sıraya koyarak görevlerin çözüldüğü Code.org etkinliği.",
+    "<a href=\"https://studio.code.org/s/aquatic\" target=\"_blank\">https://studio.code.org/s/aquatic</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Voyage Aquatic etkinliği açılır. Karakterin su altında hazinelere ulaşması için önündeki engeller ve hedef sınıfa gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karakteri hedefe götürmek için komutların doğru sırayla dizilmesi gerektiği belirtilerek günün görevi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir problemle karşılaştığında rastgele denemeler yapmak yerine problem çözme basamaklarını izlediği açıklanır. Bugün önce hedefin belirleneceği, sonra engellerin incelenip adım adım bir plan, yani algoritma kurulacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Döngünün ne olduğu anlatılır: Döngü, aynı komutun art arda birçok kez çalışmasını sağlar. &quot;hedefe kadar tekrarla&quot; bloğu, karakter hedefe ulaşana kadar içindeki komutu tekrar eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Döngünün kodu kısalttığı açıklanır: Aynı bloğu on kez eklemek yerine tek bir döngü kullanılır. Kod kısalır, okunması ve düzeltilmesi kolaylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Denizaltılar ve sualtı robotları da belirli bir derinliğe ulaşana kadar aynı hareketi tekrar ederek ilerler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk seviye akıllı tahtada birlikte çözülür. Karakterle hedef arasındaki kareler sınıfça sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Problem çözme basamakları tahtaya yazılır: 1. Hedefi belirle. 2. Kaç adım gerektiğini say. 3. Engelleri incele. 4. Blokları sırayla diz ve dene.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yol uzadıkça aynı bloğu art arda eklemek yerine &quot;hedefe kadar tekrarla&quot; döngü bloğunun kullanılabileceği gösterilir. İlerleme bloğu döngünün içine yerleştirilerek karakterin hedefe tek bir döngüyle nasıl ulaştığı birlikte izlenir (Şekil 2a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 2a: Code.org Su Altı Yolculuğu&#x27;nda &quot;hedefe kadar tekrarla&quot; döngüsü. </b>Döngünün içine yerleştirilen tek bir &quot;ilerle&quot; bloğu, karakter hedefe ulaşana kadar tekrar tekrar çalışır. Böylece aynı bloğu art arda eklemeye gerek kalmaz."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Voyage Aquatic etkinliğini açar ve seviyeleri sırayla çözmeye başlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her seviyede önce ekranı inceler, adımları sayar, sonra blokları dizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tekrarlanan adımları &quot;hedefe kadar tekrarla&quot; döngüsüyle kısaltır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kod beklendiği gibi çalışmazsa karakterin nerede durduğuna bakarak hatalı bloğu bulur ve düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çözdüğü bir seviyeyi daha az blokla çözmeyi dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Kodu Görüntüle&quot; düğmesiyle blokların JavaScript dilindeki metin karşılığını inceler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Karakteriniz hedefe ulaşamadığında hangi basamakları izlediniz? Döngü bloğu kullanmak kodunuzu nasıl kısalttı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Code.org Dans Partisi&#x27;nde müziğe göre hareket eden karakterlerle bir dans gösterisi kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Yönleri karıştıran veya döngünün sınırını belirleyemeyen öğrencilerin yanına gidilir. Ekrandaki kareler parmakla sayılır ve döngü önce tek bir ilerleme bloğuyla denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Seviyeleri hızlı bitiren öğrencilere, &quot;Kodu Görüntüle&quot; ekranında gördüğü bir satırın hangi bloğa karşılık geldiğini arkadaşına açıklama görevi verilir."
+ ]
+}

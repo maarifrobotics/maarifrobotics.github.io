@@ -1,0 +1,160 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Minecraft ile Kodlamaya Giriş",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrenme motivasyonuna sahiptir."
+ },
+ "kazanim": [
+  "Minecraft Education&#x27;daki Code Builder adlı kod oluşturucu arayüzünü ve MakeCode bloklarını tanır.",
+  "Oyun içinde kodla yönetilen yardımcı robot Ajan&#x27;ın işlevini açıklar.",
+  "Sohbet komutlarıyla çalışan ilk kodlarını yazar ve oyunda test eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı ve okul hesapları"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Minecraft dünyasının bu kez yalnızca elle blok yerleştirerek değil, yazılan kodlarla yönetileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunda kodlarımızı uygulayan Ajan adlı küçük bir yardımcı robot olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin öğrenme isteği ve merakla yeni araçları keşfettiği açıklanır. Bugün sevilen bir oyunun arkasındaki kodlama mantığının merakla keşfedileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kodla oyunun içinde nasıl iş yaptırıldığı anlatılır: Minecraft&#x27;ta Ajan adlı bir yardımcı robot vardır. Ona kod yazılarak oyun içinde bizim yerimize iş yaptırılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sohbet komutunun nasıl çalıştığı açıklanır: Kodun başına yazılan sözcük, oyunda sohbet satırına yazıldığında kod çalışır. Bu sözcük, kodu başlatan bir anahtar gibidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Akıllı telefonlarda &quot;Alarm kur&quot; gibi bir sesli komut söylendiğinde telefon o işi yapar; Ajan&#x27;ın sohbet komutları da buna benzer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada düz bir dünya açılır ve &quot;C&quot; tuşuyla Code Builder açılır. MakeCode editörü seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;sohbet komutu kullanıldığında&quot; bloğu tanıtılır. Bloğa yazılan sözcüğün, oyunda T tuşuyla açılan sohbet satırına yazıldığında kodu başlattığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;İSTEMCİ&quot; kategorisinden &quot;istemci oyuncuya ışınlansın&quot; bloğu eklenir. Kod editörün sağ altındaki yeşil düğmeyle çalıştırılır. Oyuna dönülüp sohbete komut yazıldığında Ajan&#x27;ın oyuncunun yanına geldiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Düz bir dünya oluşturur ve &quot;C&quot; tuşuyla Code Builder&#x27;ı açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;toplan&quot; adlı bir sohbet komutuyla Ajan&#x27;ı yanına çağıran kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;selam&quot; adlı ikinci bir sohbet komutuyla sohbet ekranına bir mesaj yazdıran kodu ekler. Bunun için OYUNCU kategorisindeki &quot;deyin&quot; bloğu kullanılır (Şekil 19a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img039.jpg",
+     "cap": "<b>Şekil 19a: MakeCode&#x27;da ilk sohbet komutları. </b>&quot;toplan&quot; komutu Ajan&#x27;ı oyuncunun yanına getirir. &quot;selam&quot; komutu sohbet ekranına mesaj yazar. Türkçe arayüzde Ajan blokları &quot;istemci&quot; sözcüğüyle görünür."
+    },
+    {
+     "t": "li",
+     "h": "Kodu yeşil düğmeyle çalıştırır, oyuna döner ve T tuşuyla sohbet satırını açıp komutlarını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın kendi etrafında dönmesini sağlayan üçüncü bir sohbet komutu ekler. Bunun için &quot;istemci sağ yönüne dönsün&quot; bloğunu dört kez kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Komut adlarını değiştirerek kodunun yeni adlarla da çalıştığını dener.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ajan&#x27;ı yanınıza çağırmak için hangi tuşları ve blokları kullandınız? Bildiğiniz bir oyunu kodla yönetmek size ne hissettirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Ajan&#x27;ın adım adım yürütülüp yön değiştirerek bir parkuru tamamlayacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sohbet komutunu kodla aynı yazmadığı için Ajan&#x27;ı çalıştıramayan öğrencilerin yanına gidilir. Komut adları Türkçe karakter içermeyen kısa sözcüklere, örneğin &quot;gel&quot;, çevrilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Komutlarını hızlı tamamlayan öğrencilere, Ajan&#x27;ın oyuncunun önüne geçip ona dönmesini sağlayan bir komut tasarlama görevi verilir."
+ ]
+}

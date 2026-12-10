@@ -1,0 +1,169 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "Kodu Game Lab: Can ve Cephane Sistemleri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olası sorunları öngörür."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;de karakterlerin can göstergesi ayarını ve can kaybı ile can kazanma kurallarını açıklar.",
+  "Sınırlı atış hakkını bir puan sayacıyla takip eden kurallar yazar.",
+  "Kaynakların tükenmesi sorununu öngörerek haritaya can ve cephane paketleri ekler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodu&#x27;nun rakiplerin ortasında sınırsız ateş ettiği bir sahne gösterilir. Canı hiç azalmayan ve atışı hiç bitmeyen bir oyunda strateji kurmaya gerek olup olmadığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün karakterlere can puanı ve sınırlı atış hakkı ekleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin bir işe başlarken karşılaşabileceği sorunları öngördüğü açıklanır. Bugün canın ve atış hakkının bitebileceği öngörülerek haritaya yenileme paketleri yerleştirileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Alt kuralın ne olduğu anlatılır: Bir kuralın altına girintili yazılan kural, yalnızca üstteki kural doğruysa çalışır. Böylece &quot;atış hakkı varsa ve tuşa basıldıysa ateş et&quot; gibi iki koşul birlikte kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunda kaynak yönetimi açıklanır: Cephane sınırsız olursa oyun çok kolaylaşır. Sınırlı cephane, oyuncunun dikkatli düşünmesini ve planlı oynamasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonun şarjı da bir kaynaktır; bittiğinde telefon kullanılamaz. Bu yüzden şarjı dikkatli kullanırız.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu karakterine sağ tıklanıp &quot;Ayarları Değiştir&quot; seçilir. &quot;Kalan Canını Göster&quot; seçeneği açılarak can göstergesi ekranda görünür hâle getirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Rakip karakterin Kodu&#x27;yu gördüğünde füze atması ve füzenin Kodu&#x27;nun canını azaltması gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img012.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Beyaz puanın atış hakkı sayacı olarak kullanılacağı anlatılır. Kodu&#x27;nun yalnızca beyaz puanı varken ateş edebilmesi için ikinci kuralın birincinin altına girintili yazılması gerektiği gösterilir. Bu tür kurallara alt kural denir. Kodu&#x27;da iki koşul aynı satırda birleştirilemez. Alt kural, üstteki kural doğruyken denenir (Şekil 7a):",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img013.jpg",
+     "cap": "<b>Şekil 7a: Kodu&#x27;da sınırlı atış hakkı için girintili kurallar. </b>2 ve 3 numaralı kurallar sağa kaydırılarak 1 numaralı kuralın altına girintili yazılmıştır. Yalnızca Boşluk tuşuna basıldığında ve beyaz puan en az 1 iken füze atılır ve beyaz puan 1 azalır. Satır numarası sürüklenerek kural sağa kaydırılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun can puanı göstergesini açar ve haritaya Kodu&#x27;yu görünce füze atan bir rakip ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyun başında beyaz puanı bir kez 10 yapan &quot;YAP skoru ayarla beyaz 10 puan birkez&quot; kuralını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Boşluk tuşuna basıldığında, beyaz puan varsa ateş eden ve beyaz puanı 1 azaltan girintili kuralları yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Haritaya bir kalp yerleştirir. Kodu kalbe çarptığında kalbi yiyen ve canını artıran &quot;EĞER çarp kalp YAP ye o&quot; ve &quot;YAP iyileş&quot; kurallarını ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyunu oynayarak can ve atış hakkının doğru azalıp arttığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya cephane paketi olarak bir nesne ekler. Kodu bu nesneye çarptığında beyaz puanı 5 artırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun canı bittiğinde oyunun kaybedilmesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Atış hakkı bitince Kodu&#x27;nun ateş etmemesini hangi kuralla sağladınız? Can ve cephane paketleri oyunun dengesini nasıl değiştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta oyuncuyu takip eden ve yaklaşınca saldıran rakip karakterlerin kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Girintili kural yazmakta zorlanan öğrencilerin yanına gidilir. Önce atış sınırı olmadan &quot;EĞER klavye Boşluk YAP ateş et füze&quot; kuralı yazılır, beyaz puan koşulu sonra birlikte eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sistemi hızlı tamamlayan öğrencilere, beyaz puan 0 olduğunda Kodu&#x27;nun &quot;Cephanem bitti!&quot; demesini sağlayan bir kural ekleme görevi verilir."
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Tinkercad ile 3D Tasarım: Kaplumbağa Yapımı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "Şekil ekleme, boyutlandırma, hizalama, çoğaltma ve gruplama becerilerini birlikte kullanarak bir kaplumbağa figürü tasarlar.",
+  "Parçaların oranlarını ve yerleşimini estetik bir bütünlük gözeterek düzenler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir kaplumbağa görseli gösterilir. Kaplumbağanın hangi geometrik şekillerden oluşabileceği sorulur. Örneğin kabuk yarım küre, baş küre, bacaklar silindir olabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugüne kadar öğrenilen araçların bir araya getirilerek ilk özgün figürün tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. Bugün parçaların oranlarına ve yerleşimine dikkat edilerek göze hoş görünen bir figür üretileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Gerçek bir canlının basit şekillerle nasıl modellendiği anlatılır: Kaplumbağa; kabuk için yarım küre, baş için küre ve bacaklar için silindirler birleştirilerek yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çoğaltma ve hizalamanın faydası açıklanır: Aynı parçadan birden fazla gerektiğinde çoğaltma kullanılır. Hizalama ise parçaların düzgün ve ortalı durmasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Animasyon filmlerindeki karakterler de önce basit geometrik şekillerden oluşturulur, sonra ayrıntılar eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Büyük bir yarım küre eklenerek kaplumbağanın kabuğu oluşturulur (Şekil 28a).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Küçük bir küre kabuğun ön kenarına yerleştirilerek baş yapılır. &quot;Hizala&quot; aracıyla kabuğun ortasına denk getirilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img053.jpg",
+     "cap": "<b>Şekil 28a: Desenli kaplumbağanın adım adım yapılışı. </b>Her adımda önceki parçaların üzerine yeni bir şekil eklenir. Bacaklar eklenirken kabuk ve baş bacakların üstüne gelecek şekilde yukarı kaldırılır. Son adımda tüm parçalar seçilip &quot;Grupla&quot; düğmesiyle birleştirilir."
+    },
+    {
+     "t": "li",
+     "h": "Bir silindir bacak olarak kabuğun altına yerleştirilir ve &quot;Çoğalt&quot; aracıyla dört bacak yapılır. Daha küçük bir silindir de kuyruk olarak arkaya eklenir. Tüm parçalar gruplanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Büyük bir yarım küre ekleyerek kabuğu oluşturur ve rengini seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Küçük bir küre ekleyip &quot;Hizala&quot; aracıyla kabuğun ön kenarına baş olarak yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir silindiri &quot;Çoğalt&quot; aracıyla dört bacağa çevirir ve kabuğun altına yerleştirir. Küçük bir silindirle kuyruk ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tüm parçaları seçip &quot;Grupla&quot; düğmesiyle birleştirir ve oranları son kez gözden geçirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kabuğun üzerine küçük altıgenler veya silindirlerle desen ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Başa küçük kürelerle gözler ekler (Şekil 28b). Kaplumbağanın adım adım yapılışı Şekil 28a&#x27;da gösterilmiştir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img054.jpg",
+     "cap": "<b>Şekil 28b: Desen ve gözler eklenmiş kaplumbağa. </b>Kabuğun üzerine açık yeşil altıgenler yerleştirilmiş, başa beyaz ve siyah kürelerden gözler eklenmiştir. Ağız için yarım bir halka şekli kullanılmıştır."
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kaplumbağanızın parçalarını yerleştirirken oranlara nasıl dikkat ettiniz? Önceki haftalarda öğrendiğiniz hangi araçları bu projede kullandınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta metin aracıyla isimli bir anahtarlık tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Parçaların boyutlarını ayarlamakta zorlanan öğrencilerin yanına gidilir. Kabuk ve baş arasındaki oran örnek bir figür üzerinden birlikte gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kaplumbağasını hızlı tamamlayan öğrencilere, aynı araçlarla ikinci bir hayvan figürü, örneğin uğur böceği, tasarlama görevi verilir."
+ ]
+}

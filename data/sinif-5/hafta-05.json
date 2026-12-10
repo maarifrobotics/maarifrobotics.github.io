@@ -1,0 +1,173 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Kodu Game Lab: Gelişmiş Karakter Ağları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Bulunduğu ortamın gerekliliklerini dikkate alır."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;de Patika Aracı ile karakterler için belirli rotalar çizer.",
+  "Bir karakterin çizilen patika üzerinde devriye gezmesini sağlayan kuralları yazar.",
+  "Ana karakteri gördüğünde ona doğru hareket eden koruyucu karakterler kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve geçen hafta kaydedilen dünya"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta hazırlanan dünya açılır. Haritadaki tepelerin ve geçitlerin şu an tamamen korumasız olduğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birçok oyunda belirli yollarda dolaşan koruyucu karakterler bulunduğu belirtilir. Bugün haritaya belirli bir rotada devriye gezen ve alanı koruyan karakterler ekleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin bulunduğu ortamın kurallarını dikkate alarak davrandığı açıklanır. Bugün kodlanacak koruyucuların da kendilerine çizilen yolun dışına çıkmadan görev yapacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Patikanın ne işe yaradığı anlatılır: Patika, bir karakterin izleyeceği yolu gösteren çizgidir. Karaktere &quot;patikayı takip et&quot; kuralı yazılınca bu yol üzerinde devriye gezer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuralların sırasının önemi açıklanır: Kodu, kuralları yukarıdan aşağı sırayla dener. Karakter normalde patikada gezer, Kodu&#x27;yu görünce ikinci kural devreye girer ve onu kovalar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Güvenlik görevlileri binalarda belirli bir yolu izleyerek devriye gezer; bir şey fark edince o yöne yönelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Patika Aracı&quot; seçilir ve haritaya noktalar eklenerek kapalı bir devriye yolu çizilir. Patikanın rengi değiştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Nesne Aracı&quot; ile haritaya bir Gezgin karakteri eklenir (Şekil 5a). Karaktere sağ tıklanıp &quot;Programla&quot; seçilerek kural ekranı açılır. Patikayı izlemesi için şu kural yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img007.jpg"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img008.jpg",
+     "cap": "<b>Şekil 5a: Nesne Aracı menüsü. </b>Nesne Aracı seçilip zemine tıklandığında karakter ve nesne menüsü açılır. Kodu, Gezgin, elma, kaya, ağaç gibi nesneler buradan eklenir."
+    },
+    {
+     "t": "li",
+     "h": "Ardından karakter Kodu&#x27;yu gördüğünde ona doğru gitmesi için ikinci kural eklenir:",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img009.jpg"
+    },
+    {
+     "t": "li",
+     "h": "Kurallar alt alta yazıldığında üstteki kuralların önce denendiği, karakter Kodu&#x27;yu gördüğünde ikinci kuralın da devreye girdiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritasındaki bir geçidin veya tepenin etrafına Patika Aracı ile kapalı bir devriye yolu çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yolun üzerine bir koruyucu karakter yerleştirir ve &quot;hareket et – patikada&quot; kuralıyla devriye gezmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Koruyucuya Kodu&#x27;yu gördüğünde ona doğru hareket etmesini sağlayan kuralı ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyunu başlatıp Kodu&#x27;yu koruyucunun yanına götürerek kodunu test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Koruyucunun Kodu&#x27;yu gördüğünde rengini kırmızıya çevirmesini sağlayan &quot;YAP renk kırmızı&quot; kuralını ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Farklı renkte ikinci bir patika çizerek ikinci bir koruyucu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Koruyucunuzun yalnızca belirlediğiniz yolda dolaşmasını hangi kuralla sağladınız? Kuralların sırası koruyucunun davranışını nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta oyuna puan ve süre sayaçlarının ekleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Patikanın rengiyle koddaki rengi eşleştiremeyen öğrencilerin yanına gidilir. Patika rengi ile koddaki renk karosu birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Devriye sistemini hızlı kuran öğrencilere, koruyucu Kodu&#x27;yu gördüğünde bir ses çıkarmasını ve &quot;Dur!&quot; demesini sağlayan kurallar ekleme görevi verilir."
+ ]
+}

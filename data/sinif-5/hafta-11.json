@@ -1,0 +1,161 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "BBC micro:bit: Gelişmiş İvmeölçer ve Adım Sayar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "micro:bit kartının ivmeölçerinin sarsıntıyı algılama mantığını açıklar.",
+  "Sayma işlemi için bir değişken oluşturur ve değerini değiştirir.",
+  "Her sarsıntıda artan bir adım sayar kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları, USB kabloları ve pil kutuları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img017.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı telefonlardaki veya bilekliklerdeki adım sayarların adımları nasıl saydığı sorulur. Cihazların içinde hareketi algılayan bir ivmeölçer bulunduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün micro:bit&#x27;in ivmeölçeriyle bir adım sayar yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin çevresindeki teknolojilerin nasıl çalıştığını merak edip incelediği açıklanır. Bugün &quot;Kart sallandığında içinde ne oluyor?&quot; sorusunun peşine düşüleceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Adım sayarın nasıl çalıştığı anlatılır: Yürürken vücudumuz her adımda hafifçe sarsılır. İvmeölçer bu sarsıntıyı algılar ve program her sarsıntıda adım sayısını bir artırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkeni sıfırlamak ile artırmak arasındaki fark açıklanır: &quot;0 yap&quot; bloğu sayıyı baştan başlatır, &quot;1 değiştir&quot; bloğu ise var olan sayıya 1 ekler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Akıllı saatler ve telefonlar, içlerindeki ivmeölçerle gün boyunca attığımız adımları sayar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Giriş (Input) kategorisindeki &quot;salla ise&quot; bloğu tanıtılır. Simülatörde kart sallandığında bu bloğun çalıştığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkenler kategorisinden &quot;adim&quot; adında bir değişken oluşturulur. Değişkenin bir sayıyı aklında tutan kutu gibi çalıştığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;adim değişkenini 0 yap&quot; bloğunun değeri sıfırladığı, &quot;adim değişkenini 1 değiştir&quot; bloğunun ise değeri 1 artırdığı karşılaştırılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;adim&quot; adında bir değişken oluşturur ve &quot;program başladığında&quot; bloğunda değerini 0 yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;salla ise&quot; bloğuyla her sarsıntıda adim değişkenini 1 artırır ve &quot;sayıyı göster&quot; bloğuyla ekranda gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "A+B tuşlarına birlikte basıldığında sayacı sıfırlayan kodu ekler (Şekil 11a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img021.jpg",
+     "cap": "<b>Şekil 11a: Adım sayar kodu. </b>Program başında adim değişkeni 0 yapılır. Kart her sallandığında 1 artar ve ekranda gösterilir. A ve B tuşlarına birlikte basıldığında sayaç sıfırlanır."
+    },
+    {
+     "t": "li",
+     "h": "Kodu karta yükler, pil kutusunu takar ve kartı elinde tutarak yürüyüp adım sayarı test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Adım sayısı 10 olduğunda ekranda gülen yüz gösteren bir &quot;eğer&quot; bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Saydığı adım ile gerçekte attığı adımı karşılaştırır ve farkın nedenini tartışır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Adım sayısının her sarsıntıda artmasını hangi bloklarla sağladınız? Adım sayarınız gerçek adımlarınızı doğru saydı mı, neden?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kart sallandığında rastgele taş, kâğıt veya makas gösteren bir oyun yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;değiştir&quot; yerine &quot;yap&quot; bloğunu kullandığı için ekranda hep 1 gören öğrencilerin yanına gidilir. İki bloğun farkı simülatörde birlikte denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Adım sayarı hızlı tamamlayan öğrencilere, B tuşuna basıldığında yaklaşık yürünen mesafeyi gösteren bir kod ekleme görevi verilir. Mesafe, adım sayısı 50 cm ile çarpılarak bulunur."
+ ]
+}

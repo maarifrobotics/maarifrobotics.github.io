@@ -1,0 +1,163 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Byte Kit: Özgün Proje Geliştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Dönem boyunca öğrendiği modüllerden en az ikisini tek bir sistemde birleştirir.",
+  "Çevresinde gözlemlediği bir soruna yönelik özgün bir çözüm fikri geliştirir.",
+  "Fikrini kod bloklarına dönüştürerek çalışan bir robotik prototip üretir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablo, LED, buton, buzzer, RGB LED, potansiyometre, mesafe ve sıcaklık sensörü modülleri",
+  "Pinoo Studio",
+  "Prototip malzemeleri: atık kartonlar, plastik kaplar, bant, yapıştırıcı, makas",
+  "Çalışma Kâğıdı 1: Proje Bağlantı Planı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Son beş haftada öğrenilen buton-LED paneli, RGB renk mikseri, mesafe ölçer, park sensörü ve akıllı termostat gibi modüller ve kodlar kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün takımların bu modülleri birleştirerek kendi özgün projelerini üreteceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin fikirlerini yalnızca hayal etmekle kalmayıp çalışan bir ürüne dönüştürdüğü açıklanır. Bugün her takımın bir fikri çalışan bir prototipe dönüştüreceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Özgün proje geliştirmenin adımları anlatılır: Önce bir sorun seçilir, sonra hangi sensör ve uyarı modüllerinin kullanılacağına karar verilir. Bağlantılar çizilir, kod yazılır ve denenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörlerin birleştirilmesi açıklanır: Bir sensör ortamı algılar, LED veya buzzer gibi modüller de uyarı verir. Doğru sensör ile doğru uyarının eşleştirilmesi projeyi işe yarar hâle getirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Seralarda sıcaklık ve nem sensörleri, bitkiler için ortam uygun değilse çiftçiyi uyarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf 3–4 kişilik takımlara ayrılır. &quot;Hangi sensörü hangi uyarı modülüyle birleştirirsek günlük hayatta işe yarayan bir sistem kurabiliriz?&quot; sorusuyla kısa bir beyin fırtınası yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki örnek fikir tahtada paylaşılır: mesafe sensörü, LED ve buzzer&#x27;la kapıya yaklaşanı haber veren bir zil ile sıcaklık sensörü ve RGB LED&#x27;le sıcaklığa göre renk değiştiren bir sera göstergesi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Masalar gezilerek takımların fikirlerine ve bağlantı planlarına yön verilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımıyla bir sorun ve bu soruna çözüm olacak sistemi seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanılacak modülleri ve kapı numaralarını Çalışma Kâğıdı 1&#x27;deki bağlantı tablosuna yazar (Şekil 18a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img036.jpg",
+     "cap": "<b>Şekil 18a: Örnek proje bağlantısı: kapıya yaklaşanı haber veren zil. </b>Buzzer Kapı 1&#x27;e, LED modülü Kapı 4&#x27;e, mesafe sensörü Kapı 5&#x27;e takılır. Takımlar kendi projelerinin bağlantı tablosunu bu örnekteki gibi kapı numaralarıyla hazırlar."
+    },
+    {
+     "t": "li",
+     "h": "En az bir sensörü ve LED, buzzer veya RGB LED gibi bir uyarı modülünü birleştiren kodu yazar ve test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kartonla sistemin basit bir gövdesini yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sisteme ikinci bir sensör veya buton ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Alarm tetiklendiğinde ışığın ve sesin belirli bir ritimle 10 kez yanıp sönmesini &quot;10 kez tekrarla&quot; bloğuyla sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projenizde hangi modülleri birleştirdiniz ve neden? Bir fikri çalışan bir prototipe dönüştürmek size ne hissettirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Minecraft Education&#x27;da kodla yönetilen bir yardımcı robot olan Ajan ile tanışılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Birden fazla modülü bağlarken kapı numaralarını karıştıran takımların yanına gidilir. Proje yalnızca bir buton ve bir LED ya da bir sensör ve bir buzzer içerecek şekilde sadeleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan takımlara, kodlarını Yükleme Modu&#x27;nda karta yükleyip pil ile bilgisayardan bağımsız çalışan bir sürüm hazırlama görevi verilir."
+ ]
+}

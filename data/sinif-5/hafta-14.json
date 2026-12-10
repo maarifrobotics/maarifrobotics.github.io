@@ -1,0 +1,195 @@
+{
+ "no": 14,
+ "meta": {
+  "Konu": "Byte Kit: RGB LED ve Potansiyometre",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Elde ettiği bilgileri sorgular."
+ },
+ "kazanim": [
+  "RGB LED&#x27;in kırmızı, yeşil ve mavi ışıkları karıştırarak farklı renkler oluşturduğunu açıklar.",
+  "Potansiyometreden gelen 0–1023 arasındaki analog değeri okur.",
+  "Potansiyometrenin konumuna göre RGB LED&#x27;in rengini değiştiren koşullu bir kod tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablo, RGB LED modülü, potansiyometre modülü ve bağlantı kabloları",
+  "Pinoo Studio"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "RGB LED modülü",
+      "Kapı 3"
+     ],
+     [
+      "2",
+      "Potansiyometre modülü",
+      "Kapı 7, analog kapı"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img028.jpg",
+    "cap": "<b>Şekil 14a: RGB LED ve potansiyometre bağlantısı. </b>RGB LED modülü kartın ön yüzündeki Kapı 3&#x27;e, potansiyometre ise kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. Potansiyometrenin 0–1023 arasındaki değerlerinin okunabilmesi için analog kapıya bağlanması gerekir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa bir potansiyometre gösterilir. Radyonun ses düğmesinde veya lamba parlaklığını ayarlayan düğmelerde bu parçanın kullanıldığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butonun yalnızca 0 ve 1 olmak üzere iki durumu varken potansiyometrenin çevrildikçe 0 ile 1023 arasında birçok değer verdiği ve buna analog değer dendiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin elde ettiği bilgileri sorguladığı açıklanır. Bugün potansiyometrenin ürettiği sayılar ekranda izlenerek renklerin hangi aralıklara göre değişeceğine karar verileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "RGB LED&#x27;in nasıl renk oluşturduğu anlatılır: RGB, İngilizcede kırmızı (Red), yeşil (Green) ve mavi (Blue) renklerinin baş harfleridir. Bu üç ışık farklı oranlarda karıştırılarak başka renkler elde edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir değerin aralıklara nasıl bölündüğü açıklanır: Potansiyometre 0 ile 1023 arasında değer verir. Bu aralık üç parçaya bölünerek her parça için farklı bir renk seçilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Televizyon ve telefon ekranlarındaki her renk, kırmızı, yeşil ve mavi ışıkların karışımıyla oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "RGB LED modülünün içinde kırmızı, yeşil ve mavi ışık bulunduğu, bunların karışımıyla başka renkler elde edildiği anlatılır. Modülde Sol ve Sağ olmak üzere iki LED bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Led ve Buzzer&quot; kategorisindeki &quot;RGB LED Rengi Ayarla Kapı ( ) (Sol/Sağ) Renk ( )&quot; bloğunda renk kutusuna tıklanarak renk seçildiği, rengin yanması için ardından &quot;RGB LED (yak)&quot; bloğunun gerektiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Sensörler&quot; kategorisindeki &quot;Potansiyometre Sensörü Kapı (7) Oku&quot; bloğuna tıklanarak düğme çevrildikçe değişen değer gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "0–1023 aralığının üç parçaya bölüneceği tahtaya yazılır: 341&#x27;den küçükse kırmızı, 682&#x27;den küçükse yeşil, değilse mavi.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modülleri bağlantı tablosuna göre takar (Şekil 14a) ve &quot;pot_deger&quot; adında bir değişken oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Döngü içinde potansiyometre değerini pot_deger değişkenine aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İç içe &quot;eğer … ise / değilse&quot; bloklarıyla değere göre RGB LED&#x27;in rengini seçer ve &quot;RGB LED (yak)&quot; bloğunu ekler (Şekil 14b):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img029.jpg",
+     "cap": "<b>Şekil 14b: Potansiyometre ile RGB LED renk seçimi. </b>Potansiyometre değeri 341&#x27;den küçükse kırmızı, 682&#x27;den küçükse yeşil, değilse mavi renk seçilir. &quot;RGB LED yak&quot; bloğu seçilen rengi yakar."
+    },
+    {
+     "t": "li",
+     "h": "Düğmeyi yavaşça çevirerek rengin kırmızıdan yeşile, yeşilden maviye geçtiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sağ LED için de renk ayarlayarak iki LED&#x27;in farklı renklerde yanmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aralığı dört parçaya bölerek dördüncü bir renk, örneğin mor, ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Potansiyometreyi çevirdikçe rengin değişmesini hangi sınır değerleriyle sağladınız? Sınırları neden 341 ve 682 seçtik?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ses dalgalarıyla uzaklık ölçen mesafe sensörünün kullanılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İç içe koşul bloklarını karıştıran öğrencilerin yanına gidilir. Önce iki renkli bir sürüm yazılır: değer 500&#x27;den küçükse kırmızı, değilse mavi.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kodu hızlı tamamlayan öğrencilere, potansiyometre değerini &quot;de&quot; bloğuyla kuklaya söyletip renk sınırlarını kendi ölçümlerine göre yeniden belirleme görevi verilir."
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Byte Kit: Sıcaklık Sensörü ile Akıllı İklimlendirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Sıcaklık sensörünün ortam sıcaklığını ölçme işlevini ve kullanım alanlarını açıklar.",
+  "Sıcaklık sensöründen gelen değeri okuyup bir değişkene aktarır.",
+  "Belirlenen sıcaklık sınırı aşıldığında uyarı veren, sınırın altında uyarıyı kapatan bir kod tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablo, DHT sıcaklık ve nem sensörü modülü, LED modülü ve bağlantı kabloları",
+  "Pinoo Studio"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "DHT sıcaklık sensörü modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "LED modülü",
+      "Kapı 4"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img034.jpg",
+    "cap": "<b>Şekil 17a: Akıllı termostat bağlantısı. </b>DHT sıcaklık ve nem sensörü Kapı 1&#x27;e, soğutma fanını temsil eden LED modülü Kapı 4&#x27;e takılır."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "&quot;Kombiler ya da klimalar gün boyu en yüksek seviyede çalışırsa ne olur?&quot; sorusu sorulur. Enerji israfı ve faturaların artması gibi yanıtlar alınır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı termostatların ortam sıcaklığını ölçüp sistemi yalnızca gerektiğinde çalıştırdığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin kaynaklarını israf etmeden kullandığı açıklanır. Bugün kodlanacak sistemin yalnızca gerektiğinde çalışarak enerjiyi korumaya örnek olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sıcaklık sensörünün nasıl çalıştığı anlatılır: Sıcaklık sensörü ortamın kaç derece olduğunu ölçer. Değişimi hemen değil, birkaç saniye içinde gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınır değerin nasıl seçildiği açıklanır: Program, ölçülen sıcaklık belirlenen sınırın üstüne çıkınca vantilatörü çalıştırmak gibi bir iş yapar. Sınır, ortamın normal sıcaklığına göre belirlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Klimalar ve kombiler ortam sıcaklığını sürekli ölçer; istenen dereceye ulaşınca kendiliğinden durur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sıcaklık sensörü modülü tanıtılır. &quot;Sıcaklık ve Nem&quot; kategorisindeki &quot;DHT Sıcaklık Sensörü Kapı (1) Oku&quot; bloğuna tıklanarak sınıfın sıcaklığı okunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensör avuç içinde tutularak değerin yavaşça yükseldiği gösterilir. Sensörün değişimi birkaç saniyede gösterdiği, bu yüzden testte sabırlı olunması gerektiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfın ölçülen sıcaklığının 2–3 derece üstü sınır değer olarak seçilir, örneğin 28 °C.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modülleri bağlantı tablosuna göre takar (Şekil 17a) ve &quot;sicaklik&quot; adında bir değişken oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Döngü içinde sıcaklık değerini değişkene aktarır ve kuklaya söyletir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sıcaklık sınır değeri geçtiğinde LED&#x27;i yakan, geçmediğinde söndüren kodu yazar. Yanan LED, soğutma fanının çalıştığını temsil eder (Şekil 17b):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 17b: Akıllı termostat kodu. </b>DHT sensöründen okunan sıcaklık her saniye kuklaya söyletilir. 28 dereceyi geçince soğutma fanını temsil eden LED yanar, altına inince söner."
+    },
+    {
+     "t": "li",
+     "h": "Sensörü avucunda tutarak sıcaklığı artırır. LED&#x27;in yandığını, bıraktığında sensör soğudukça söndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sisteme buzzer ekleyerek sıcaklık sınırın 2 derece üstüne çıktığında kesik kesik alarm çalmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;DHT Nem Sensörü&quot; bloğuyla ortamın nem değerini de okuyup kuklaya söyletir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sıcaklık değerini koşul bloğuna nasıl aktardınız? Bu sistem bir evin veya seranın enerjiyi verimli kullanmasına nasıl katkı sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen modüller birleştirilerek takımlarla özgün bir proje geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Büyüktür ve küçüktür işaretlerini karıştırıp sistemi ters çalıştıran öğrencilerin yanına gidilir. Sınır değer sayı doğrusu üzerinde birlikte gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sistemi hızlı tamamlayan öğrencilere, sıcaklık sınırını potansiyometreyle ayarlanabilir hâle getirme görevi verilir."
+ ]
+}

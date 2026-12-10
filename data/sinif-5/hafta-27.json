@@ -1,0 +1,160 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Tinkercad ile 3D Tasarım: Delik ve Aynalama Teknikleri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Bir şekli &quot;Delik&quot; moduna çevirip başka bir şekille gruplayarak oyuk oluşturur.",
+  "&quot;Çoğalt&quot; ve &quot;Aynala&quot; araçlarıyla simetrik ve tekrar eden desenler tasarlar.",
+  "Aynı şekli yeniden çizmek yerine çoğaltma araçlarını kullanarak zamanı verimli kullanır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img048.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta yapılan bir tasarım açılır. Bir kutunun içinin nasıl boş, yani oyuk yapılabileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynı şekli beş kez yeniden çizmenin zaman kaybı olacağı, &quot;Çoğalt&quot; aracının bunu saniyeler içinde yapabileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin zamanını ve emeğini israf etmeden kullandığı açıklanır. Çoğaltma ve aynalama araçlarının tasarımda zaman kazandıracağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Delik şeklinin ne işe yaradığı anlatılır: Tinkercad&#x27;de bir şekil &quot;delik&quot; yapılıp başka bir şeklin içine konursa gruplandığında o şeklin içini oyar. Kapı, pencere ve iç boşluklar böyle yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynalamanın ne olduğu açıklanır: Aynalama, bir şeklin ayna görüntüsünü oluşturur. İki tarafı birbirinin aynısı olan nesneler bu yöntemle kolayca tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Kelebeklerin kanatları ve insan yüzü simetriktir; arabaların sağ ve sol tarafları da ayna görüntüsü gibi tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir kutu eklenir ve içine daha küçük bir silindir yerleştirilir. Silindir seçilip sağdaki panelden &quot;Delik&quot; moduna çevrilir. İki şekil gruplandığında kutunun içinde oyuk oluştuğu gösterilir (Şekil 27a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img051.jpg",
+     "cap": "<b>Şekil 27a: Delik aracıyla kalemlik yapımı. </b>Solda kutunun içine yerleştirilmiş çizgili &quot;Delik&quot; silindir görülür. Delik silindir tabandan 3 mm yukarıda durduğu için kalemliğin tabanı kapalı kalır. Sağda iki şekil gruplandıktan sonra ortası oyulmuş kalemlik görülür."
+    },
+    {
+     "t": "li",
+     "h": "Bir şekil seçilip &quot;Çoğalt ve tekrarla&quot; düğmesiyle kopyalanır ve kopyası taşınır. Bu düğmenin kısayolu Ctrl+D&#x27;dir. İşlem tekrarlandığında Tinkercad&#x27;in aynı taşıma adımını tekrarladığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Aynala&quot; (M) aracıyla bir şeklin ters simetriği oluşturulur (Şekil 27b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img052.jpg",
+     "cap": "<b>Şekil 27b: Çoğaltma ve aynalama. </b>Üstteki yıldız bir kez kopyalanıp yana taşındıktan sonra &quot;Çoğalt ve tekrarla&quot; (Ctrl+D) ile aynı aralıkla iki kez daha çoğaltılmıştır. Alttaki kelebeğin pembe kanadı kopyalanıp &quot;Aynala&quot; (M) aracıyla çevrilmiş, böylece kesikli çizginin iki yanında simetrik ikinci kanat elde edilmiştir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir kutu ekler, içine &quot;Delik&quot; moduna çevirdiği ikinci bir şekil yerleştirip gruplayarak kalemlik veya kutu gibi içi oyuk bir nesne yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir şekli &quot;Çoğalt&quot; aracıyla en az üç kez kopyalayarak düzenli bir sıra oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Asimetrik bir şekli &quot;Aynala&quot; aracıyla çevirerek simetrik bir bütün oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyuk nesnesinin kenarına çoğaltılmış küçük şekillerle süs ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çoğaltma sırasında döndürme de yaparak dairesel bir desen oluşturur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bir şeklin içini oymak için hangi adımları uyguladınız? Çoğaltma ve aynalama araçları size ne kadar zaman kazandırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen araçlarla bir kaplumbağa figürü tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;Delik&quot; moduna çevirmeyi veya gruplamayı unutan öğrencilerin yanına gidilir. Tek bir oyuk işlemi adım adım birlikte tekrarlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İşlemleri hızlı tamamlayan öğrencilere, çoğaltma ve aynalamayı birlikte kullanarak simetrik bir süs eşyası tasarlama görevi verilir."
+ ]
+}

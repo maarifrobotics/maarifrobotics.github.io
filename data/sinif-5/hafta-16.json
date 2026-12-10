@@ -1,0 +1,186 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Byte Kit: Mesafe Sensörü ve Buzzer ile Akıllı Geri Görüş Sistemi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Davranışlarının sonuçlarını bilir."
+ },
+ "kazanim": [
+  "Mesafe sensöründen gelen değere göre tehlike aralıklarını koşul bloklarıyla belirler.",
+  "Engel yaklaştıkça buzzer&#x27;ın daha sık ötmesini sağlayan bir uyarı kodu tasarlar.",
+  "Sensör ve buzzer&#x27;ı birlikte kullanarak günlük hayatta işe yarayan bir sistem modeller."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablo, mesafe sensörü modülü, buzzer modülü ve bağlantı kabloları",
+  "Pinoo Studio",
+  "Test için küçük oyuncak arabalar veya karton kutular"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Buzzer modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Mesafe sensörü modülü",
+      "Kapı 5"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img032.jpg",
+    "cap": "<b>Şekil 16a: Park sensörü bağlantısı. </b>Buzzer modülü Kapı 1&#x27;e, mesafe sensörü Kapı 5&#x27;e takılır."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Arabaların park ederken neden &quot;bip bip&quot; diye öttüğü ve duvara yaklaştıkça sesin neden hızlandığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün geçen hafta öğrenilen mesafe sensörüne buzzer eklenerek bir park sensörü yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin davranışlarının sonuçlarını bildiği ve önlem aldığı açıklanır. Park sensörünün sürücüyü bir çarpmanın sonuçlarından önceden koruduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geri görüş sisteminin ne işe yaradığı anlatılır: Arabalar geri giderken sürücü arkasını tam göremez. Sensör arkadaki engeli algılar ve buzzer ile sürücüyü uyarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İç içe koşulların kullanılması açıklanır: Engel çok yakınsa sürekli, biraz yakınsa kesik kesik ses çıkar, uzaksa ses çıkmaz. Üç durum iç içe &quot;eğer-değilse&quot; bloklarıyla kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok arabada park sensörü bulunur; engele yaklaştıkça bip sesleri sıklaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı tablosu tahtaya çizilir (Şekil 16a) ve &quot;Buzzer Kapı ( ) Değeri ( ) Ayarla&quot; bloğu tanıtılır. Bu blokta 1 değeri buzzer&#x27;ı öttürür, 0 değeri susturur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç aralık tahtaya yazılır: Engel 15 santimetreden yakınsa buzzer sürekli öter. 15–30 santimetre arasındaysa kesik kesik öter. 30 santimetreden uzaksa susar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu üç durumun iç içe &quot;eğer … ise / değilse&quot; bloklarıyla nasıl kurulacağı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modülleri bağlantı tablosuna göre takar ve mesafe değerini bir değişkene aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üç aralığa göre buzzer&#x27;ı çalıştıran kodu yazar (Şekil 16b):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img033.jpg",
+     "cap": "<b>Şekil 16b: Park sensörü kodu. </b>Engel 15 santimetreden yakınsa buzzer sürekli öter, 15–30 santimetre arasında 0,3 saniye arayla kesik kesik öter, daha uzaktaysa susar."
+    },
+    {
+     "t": "li",
+     "h": "Sensörün önüne bir kutuyu yavaşça yaklaştırarak sesin hızlanıp sürekli ötüşe geçtiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kesik ötüşteki bekleme sürelerini değiştirerek uyarının nasıl algılandığını karşılaştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sisteme LED ekleyerek uzakta yeşil, yakında kırmızı ışık yanmasını sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Engel yaklaştıkça sesin değişmesini hangi koşullarla sağladınız? Bu sistem bir sürücünün kaza riskini nasıl azaltır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sıcaklık sensörüyle akıllı bir iklimlendirme sistemi yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İç içe koşulları karıştıran öğrencilerin yanına gidilir. Önce iki aşamalı bir sürüm yazılır: 15 santimetreden yakınsa öt, değilse sus.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Park sensörünü hızlı tamamlayan öğrencilere, &quot;Buzzer Kapı ( ) Değeri ( ) Ayarla&quot; bloğu yerine &quot;Buzzer Ses Çıkar&quot; bloğuyla mesafe azaldıkça daha ince bir nota çalan bir sürüm yazma görevi verilir."
+ ]
+}

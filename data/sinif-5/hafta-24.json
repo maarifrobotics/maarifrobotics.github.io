@@ -1,0 +1,160 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Minecraft: Entegre Şehir Mimarisi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+ },
+ "kazanim": [
+  "Döngüleri, hareket ve envanter bloklarını tek bir projede birlikte kullanır.",
+  "Toplumun barınma, ulaşım ve yeşil alan ihtiyaçlarını dikkate alan bir yerleşim planı yapar.",
+  "Takım arkadaşlarıyla görev paylaşarak ortak bir dünyada birbirini tamamlayan kodlar yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Çok oyunculu ortak dünya için Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada düzenli ve yeşil alanları olan bir şehir planı gösterilir. İnsanların huzurla yaşaması için yolların, evlerin ve parkların planlı yapılması gerektiği konuşulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalarda öğrenilen yürüme, blok yerleştirme ve döngü becerilerinin bugün bir şehir kurmak için birleştirileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin toplumun maddi ve manevi ihtiyaçlarına yönelik ürünler ürettiği açıklanır. Barınma ve ulaşımın maddi, parklar ve ortak alanların manevi ihtiyaçlara karşılık geldiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Şehir planlamanın ne olduğu anlatılır: Bir şehir kurulurken yollar, evler ve parklar önceden planlanır. Her bölümün yeri ve büyüklüğü birbirine uygun olmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekip çalışmasının önemi açıklanır: Büyük bir yapıyı tek kişi yapmak zordur. Görevler gruplara bölünür ve her grubun işi birleşince şehir ortaya çıkar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Şehir plancıları yeni mahalleleri bilgisayarda tasarlar; yolların, okulların ve parkların nereye yapılacağını önceden belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf üç gruba ayrılır: Yol Grubu, Konut Grubu ve Park Grubu. Her grubun bölgesi ortak dünyada gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yol için Ajan&#x27;ın altındaki çimeni kaldırıp yerine taş koyduğu, bina için iç içe döngülerle dört duvar ördüğü örnek kodlar gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubunun bölgesine gider ve grubunun görevine uygun komutu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yol Grubu: Ajan&#x27;ın 20 adım boyunca altındaki bloğu kaldırıp taş koyarak yol döşediği &quot;yol_yap&quot; komutunu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Konut Grubu: İç içe döngülerle 3 katlı, dört duvarlı bir bina ören &quot;bina_yap&quot; komutunu yazar (Şekil 24a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.jpg",
+     "cap": "<b>Şekil 24a: Yol ve bina kodları. </b>&quot;yol_yap&quot; komutu Ajan&#x27;ın altındaki bloğu kaldırıp yerine taş koyarak 20 blokluk yol döşer. &quot;bina_yap&quot; komutu iç içe üç döngüyle dört duvarlı, 3 katlı bir bina örer."
+    },
+    {
+     "t": "li",
+     "h": "Park Grubu: Ajan&#x27;ın envanterine fidan koyup her iki adımda bir arkasına fidan diktiği &quot;park&quot; komutunu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gruplar komutlarını sırayla çalıştırır ve yapıların birbirine çarpmadığını birlikte kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Binaya bir kapı boşluğu ve çatı ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yol kenarlarına aralıklı ışık taşı yerleştiren bir aydınlatma komutu yazar. Işık taşının oyundaki İngilizce adı glowstone&#x27;dur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Grubunuzun yaptığı yapı şehrin hangi ihtiyacını karşılıyor? Farklı grupların kodları bir araya geldiğinde nasıl bir şehir ortaya çıktı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta 3D kalemle el becerisine dayalı üç boyutlu modelleme yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İç içe döngüleri karıştıran öğrencilerin yanına gidilir. Önce yalnızca iki iç içe döngüyle tek katlı bir kulübe birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Görevini hızlı tamamlayan öğrencilere, binanın kat sayısını sohbet komutuyla değiştirilebilir hâle getirme görevi verilir."
+ ]
+}

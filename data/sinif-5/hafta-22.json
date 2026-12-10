@@ -1,0 +1,150 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Minecraft: Döngülerle Otomatik İnşa",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Kod içinde tekrar eden adımları fark ederek döngüyle kısaltır.",
+  "&quot;kere tekrarla&quot; döngüsünü Ajan&#x27;ın hareket ve yerleştirme bloklarıyla birlikte kullanır.",
+  "Uzun yolları ve yüksek yapıları az sayıda blokla inşa eden kodlar tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img038.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta üç blokluk sütun için aynı blokların art arda yazıldığı hatırlatılır. 100 basamaklı bir merdiven için kaç blok gerekeceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün tekrar eden adımların döngüyle kısaltılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin zamanını ve emeğini israf etmeden kullandığı açıklanır. Döngülerin hem kodu kısalttığı hem de zaman kazandırdığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Döngüyle nasıl inşa edildiği anlatılır: Uzun bir yol veya duvar için aynı işi tekrar tekrar yazmak yerine döngü kullanılır. Ajan döngü sayesinde aynı hareketi istenen kadar tekrar eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Döngülü ve döngüsüz kod karşılaştırılır: Aynı yol döngüsüz 10 blokla, döngüyle 2 blokla yazılabilir. Döngü kodu kısaltır ve değiştirmeyi kolaylaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Fabrikalardaki robot kollar, aynı parçayı binlerce kez aynı hareketle takarak tekrarlayan işleri yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "DÖNGÜLER kategorisindeki &quot;(4) kere tekrarla&quot; bloğu tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın beş adım boyunca her adımda arkasına blok bıraktığı yol önce 10 blokla döngüsüz, sonra 2 blokla döngüyle yazılır ve iki kod karşılaştırılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;yol&quot; komutunda Ajan&#x27;ın envanterine taş koyar ve 5 kez tekrarlanan bir döngüyle her adımda arkasına taş bırakan yolu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;kule&quot; komutunda Ajan&#x27;ın her turda bir yukarı, bir ileri gidip altına blok koyduğu 10 basamaklı bir merdiven yazar (Şekil 22a):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img043.jpg",
+     "cap": "<b>Şekil 22a: Döngüyle yol ve merdiven yapma. </b>Döngüler sayesinde 5 blokluk yol 2, 10 basamaklı merdiven 3 hareket bloğuyla yapılır."
+    },
+    {
+     "t": "li",
+     "h": "Kodları çalıştırır. Döngü sayısını değiştirerek yolun ve merdivenin uzunluğunu değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;4 kere tekrarla&quot; içine &quot;5 kere tekrarla&quot; yerleştirerek iç içe iki döngüyle Ajan&#x27;a kare bir taban ördürür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Merdiveni yukarı çıktıktan sonra aşağı inen ikinci bir merdivenle birleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Döngü kullanmasaydınız 10 basamaklı merdiven için kaç blok gerekirdi? Döngü sayısını değiştirmek yapınızı nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Ajan&#x27;ın tarla sürüp tohum ekeceği bir tarım robotu kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Hareket bloklarını döngünün dışına koyduğu için Ajan&#x27;ı tek adım atan öğrencilerin yanına gidilir. Döngü önce 3 tekrar ve tek bir hareket bloğuyla denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Merdiveni hızlı tamamlayan öğrencilere, iç içe döngülerle dört duvarlı ve birkaç katlı, içi boş bir kule ördürme görevi verilir."
+ ]
+}

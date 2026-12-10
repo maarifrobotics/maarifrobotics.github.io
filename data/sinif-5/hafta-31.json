@@ -1,0 +1,122 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları ve Prototipleme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Sorumluluklarını zamanında yerine getirir."
+ },
+ "kazanim": [
+  "Geçen hafta planladığı projenin kodlarını ilgili platformda yazar ve hatalarını ayıklar.",
+  "Projenin amacına uygun gövdesini veya maketini üretir.",
+  "Sensörlerin sınır değerlerini ortama göre ayarlayarak prototipini zamanında tamamlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Projelere göre Byte Kit, BBC micro:bit kartları ve modüller",
+  "Maket malzemeleri: atık karton kutular, yapıştırıcı, renkli kâğıt, makas, bant"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Masalara maket malzemeleri ve setler dağıtılır. Geçen hafta çizilen şemaların bugün çalışan prototiplere dönüşeceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin görevlerini ertelemeden zamanında yerine getirdiği açıklanır. Her takım üyesinin kendi görevini fuar tarihine yetiştirmek için sorumlulukla çalışacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototipin ne olduğu anlatılır: Prototip, bir fikrin ilk denemesidir. Kusursuz olması gerekmez; amacı fikrin işe yarayıp yaramadığını görmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata bulmanın yolu açıklanır: Proje çalışmazsa her şeyi birden değiştirmek yerine parçalar tek tek denenir: önce kablolar, sonra kod, sonra sensörler. Kodlardaki hatalara &quot;bug&quot; denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı satışa çıkarmadan önce deneme araçları üretir ve onları farklı yollarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodlardaki hataların nasıl bulunacağı gösterilir: Kod parça parça çalıştırılır, sensör değerleri kuklaya söyletilir veya ekranda gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensör sınır değerlerinin sınıfın ışığına, sıcaklığına veya mesafeye göre yeniden ayarlanması gerektiği anlatılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Takımlar sırayla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kod sorumluları şemaya göre kodu yazar, kartlara yükler ve hataları ayıklar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarım sorumluları kartondan veya Tinkercad tasarımından yararlanarak projenin gövdesini üretir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kart ve modüller gövdeye yerleştirilir. Sensörlerin sınır değerleri sınıf ortamında denenerek ayarlanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Takım prototipi baştan sona çalıştırarak son testini yapar ve eksiklerini listeler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Görevlerinizi zamanında bitirmek için iş bölümünü nasıl yaptınız? Kodunuzdaki hataları bulurken hangi yöntemleri kullandınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta projelerin okul topluluğuna sunulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Geride kalan takımların yanına gidilir. Proje sadeleştirilir (örneğin radyo mesajı çıkarılıp yalnızca buzzer uyarısı bırakılır) ve takımın projeyi zamanında bitirmesine yardım edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Prototipini erken bitiren takımlara, fuar standı için projeyi anlatan bir afiş ve kısa bir kullanım kılavuzu hazırlama görevi verilir."
+ ]
+}

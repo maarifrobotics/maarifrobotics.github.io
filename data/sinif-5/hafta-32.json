@@ -1,0 +1,128 @@
+{
+ "no": 32,
+ "meta": {
+  "Konu": "Proje Fuarı / Yıl Sonu Sergisi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerini zarifçe paylaşır."
+ },
+ "kazanim": [
+  "Geliştirdiği projeyi ve kodlarını okul topluluğuna anlaşılır biçimde sunar.",
+  "Sunum yaparken nazik, özgüvenli ve kurallara uygun bir iletişim dili kullanır.",
+  "Arkadaşlarının projelerini inceleyerek yapıcı geri bildirim verir."
+ ],
+ "materyal": [
+  "Sergi alanı ve fuar masaları",
+  "Takımların çalışan prototipleri ve maketleri",
+  "Kodları göstermek için bilgisayarlar",
+  "Proje afişleri",
+  "Çalışma Kâğıdı 5: Ziyaretçi Geri Bildirim Formu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Takımlar fuar alanındaki masalarına yerleşir ve prototiplerinin çalıştığını son kez kontrol eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mucitlerin ürettikleri teknolojiyi başkalarına anlaşılır biçimde anlatmasının da başarının bir parçası olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerini zarif ve anlaşılır biçimde paylaştığı açıklanır. Ziyaretçilere projenin hangi soruna çözüm olduğunun nazik ve özgüvenli bir dille anlatılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Projeyi sunmanın önemi anlatılır: İyi bir proje kadar onu anlaşılır biçimde anlatmak da önemlidir. Dinleyen kişi önce hangi sorunu çözdüğünüzü, sonra projenin nasıl çalıştığını merak eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumda dikkat edilecekler açıklanır: Sunumdan önce proje mutlaka denenmeli, kablolar ve bağlantılar kontrol edilmelidir. Bir şey ters giderse sakin kalıp nedenini anlatmak da başarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST gibi festivallerde öğrenciler projelerini stantlarda ziyaretçilere anlatır ve sorularını cevaplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fuar başlamadan önce stantlar gezilir ve kısa bir sunum provası yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumun üç bölümden oluşması önerilir: Sorun nedir? Kodlar ve modüllerle çözümümüz nasıl çalışır? Projeyi nasıl geliştirebiliriz?",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuar kapıları açılır ve takımlar sırayla şu adımları uygular:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunum sorumlusu ziyaretçiyi karşılar ve projenin hangi soruna çözüm olduğunu anlatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kod sorumlusu bilgisayarda kodları gösterir ve prototipi çalıştırarak sistemin nasıl çalıştığını açıklar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ziyaretçiler önerilerini Çalışma Kâğıdı 5&#x27;teki geri bildirim formuna yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler sırayla diğer stantları gezer ve en az bir projeye yazılı yapıcı geri bildirim verir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Yıl boyunca öğrendikleriniz bir proje üretmenize nasıl yardımcı oldu? Projenizi başkalarına anlatmak size ne kazandırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm öğrenciler çalışmaları için tebrik edilerek 5. sınıf robotik kodlama yılı tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Topluluk önünde konuşmaktan çekinen öğrencilerin yanına gidilir. Öğretmen ziyaretçi gibi yaklaşarak basit sorular sorar ve öğrencinin sunumu adım adım yapmasına destek olur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sunumunu akıcı yapan öğrencilere, ziyaretçilerden gelen önerileri derleyip projelerinin bir sonraki sürümü için bir geliştirme listesi hazırlama görevi verilir."
+ ]
+}

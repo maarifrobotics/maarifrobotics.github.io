@@ -1,0 +1,166 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "BBC micro:bit: Gelişmiş Donanım ve LED Matris",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "BBC micro:bit kartının üzerindeki LED ekran, A ve B tuşları ve sensörler gibi temel bileşenleri tanır.",
+  "5x5 LED ekranda pikselleri seçerek kendi simgelerini tasarlar.",
+  "Döngü ve bekleme bloklarıyla LED ekranda tekrar eden bir animasyon kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları ve USB kabloları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img017.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa bir micro:bit kartı gösterilir. Bugüne kadar kodların ekrandaki karakterleri yönettiği, artık avuç içine sığan gerçek bir karta yükleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartın önündeki 25 LED&#x27;den oluşan ekran ile A ve B tuşları, arkasındaki ivmeölçer, pusula ve sıcaklık sensörü kısaca tanıtılır (Şekil 9a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img018.jpg",
+     "cap": "<b>Şekil 9a: BBC micro:bit kartının ön ve arka yüzü. </b>Ön yüzde 25 LED&#x27;den oluşan 5x5 ekran, A ve B tuşları, dokunmatik logo ve alt kenarda kablo bağlanan 0, 1, 2, 3V ve GND pinleri bulunur. Arka yüzde kartı bilgisayara bağlayan USB girişi, pil girişi, sıfırlama tuşu, işlemci, ivmeölçer ve pusula, hoparlör, mikrofon ile kartların kablosuz haberleşmesini sağlayan radyo ve Bluetooth anteni yer alır. Sıcaklık sensörü işlemcinin içindedir."
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çağının teknolojilerini tanıdığı ve onları yalnızca kullanmakla kalmayıp üretmeye çalıştığı açıklanır. Akıllı saatler gibi giyilebilir cihazlarda da benzer kartların kullanıldığı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "micro:bit&#x27;in ne olduğu anlatılır: micro:bit, çocukların kodlamayı öğrenmesi için yapılmış küçük bir bilgisayardır. Üzerinde 25 küçük LED, iki tuş ve hareketi algılayan sensörler bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Simülatörün ne işe yaradığı açıklanır: Simülatör, kartın ekrandaki bir kopyasıdır. Kod karta yüklenmeden önce burada denenir ve hatalar erkenden bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: İngiltere&#x27;de bir milyon öğrenciye micro:bit dağıtılmış ve öğrenciler bu kartlarla hava durumu istasyonları, oyunlar ve alarm sistemleri yapmıştır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada MakeCode editörü açılır. Soldaki simülatör, blok kategorileri ve kod alanı tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğunun kart açıldığında bir kez, &quot;her zaman&quot; bloğunun ise kart açık kaldıkça sürekli çalıştığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Temel kategorisindeki &quot;led&#x27;leri göster&quot; bloğunda karelere tıklanarak bir şekil çizilir ve simülatörde anında göründüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğuna &quot;dizgi göster&quot; bloğunu ekleyerek ekranda kayan bir selamlama yazısı gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;her zaman&quot; bloğunun içine iki &quot;led&#x27;leri göster&quot; bloğu ekler. Birinde büyük, diğerinde küçük bir kalp çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki kalp arasına &quot;duraklat (ms) 500&quot; bloklarını ekleyerek kalbin ritmik atmasını sağlar (Şekil 9b):",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img019.jpg",
+     "cap": "<b>Şekil 9b: MakeCode&#x27;da kalp atışı animasyonu. </b>Kart açıldığında selamlama yazısı bir kez kayar. Ardından &quot;her zaman&quot; bloğu büyük ve küçük kalbi 500 milisaniye arayla sürekli gösterir."
+    },
+    {
+     "t": "li",
+     "h": "Kodu simülatörde dener, ardından &quot;İndir&quot; düğmesiyle indirir ve dosyayı USB ile bağladığı micro:bit sürücüsüne kopyalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Animasyona üçüncü bir kare, örneğin gülen yüz, ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Duraklatma sürelerini değiştirerek kalbin hızlı ve yavaş atışını karşılaştırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sabit bir resim yerine animasyon elde etmek için hangi blokları kullandınız? Duraklatma bloğunu kaldırsaydınız ne olurdu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta iki micro:bit kartının kablosuz olarak mesajlaşacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kodu karta aktarmakta zorlanan öğrencilerin yanına gidilir. İndirilen dosyanın &quot;MICROBIT&quot; sürücüsüne nasıl kopyalandığı birlikte gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Animasyonu hızlı tamamlayan öğrencilere, A tuşuna basıldığında farklı bir animasyon oynatan bir &quot;A tuşuna basıldığında&quot; bloğu ekleme görevi verilir."
+ ]
+}
