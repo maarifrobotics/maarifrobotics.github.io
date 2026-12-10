@@ -20,6 +20,7 @@ const METIN = {
     ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
     dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
     bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
+    calistir: "Çalıştır", indir_kod: "İndir", kopyala: "Kopyala", kopyalandi: "Kopyalandı!", py_yukleniyor: "Python hazırlanıyor… İlk seferde birkaç saniye sürebilir.", calisiyor: "Çalışıyor…", cikti: "Çıktı", cikti_yok: "(Program ekrana bir şey yazdırmadı.)", hata_isim: "İpucu: Bu kod, yukarıdaki bir kod penceresinde tanımlanan değişkenleri kullanıyor. Önce o pencereyi çalıştırın.", py_hata: "Python yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.",
     ders: "Robotik Kodlama Dersi", baglanti: "Modül Bağlantıları", kod_not: "Blokların üzerine gelin veya dokunun: ne işe yaradığını görün.", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
     incele: "Haftayı İncele", uygulanis: "Etkinliğin Uygulanışı", farklilastirma: "Farklılaştırma",
     onceki: "Önceki hafta", sonraki: "Sonraki hafta", bolumler: "Bu sayfada", kullanilan: "Kullanılan Platform",
@@ -46,6 +47,7 @@ const METIN = {
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
     dk: "min", dil_uyari: "Note: The downloadable PDF files are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
+    calistir: "Run", indir_kod: "Download", kopyala: "Copy", kopyalandi: "Copied!", py_yukleniyor: "Preparing Python… The first time may take a few seconds.", calisiyor: "Running…", cikti: "Output", cikti_yok: "(The program did not print anything.)", hata_isim: "Tip: This code uses variables defined in a code window above. Run that window first.", py_hata: "Python could not be loaded. Check your internet connection and try again.",
     ders: "Robotics & Coding", baglanti: "Module Connections", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
     incele: "View Week", uygulanis: "Lesson Flow", farklilastirma: "Differentiation",
     onceki: "Previous week", sonraki: "Next week", bolumler: "On this page", kullanilan: "Platform Used",
@@ -285,23 +287,41 @@ async function haftaSayfasi() {
   const detayli = d.haftalar.filter((x) => x.detay).map((x) => x.no);
   document.title = `${n}. Sınıf · Hafta ${h} | Maarif Robotics`;
 
+  const cozHtml = (s) => { const t = document.createElement("textarea"); t.innerHTML = s; return t.value; };
   const kodSatir = (h) => {
     const bosluk = h.match(/^\s*/)[0];
     let s = bosluk + c(h.trim());
+    const ham = cozHtml(s);
     const m = s.match(/(^|\s)(#\s.*)$/);
     if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
-    return s;
+    return [s, ham];
+  };
+  let kodNo = 0;
+  const kodPencere = (satirlar, hamlar) => {
+    const kod = hamlar.join("\n");
+    const python = !hamlar.some((l) => /^\s*(when|set|initialize)\s/.test(l));
+    kodNo++;
+    const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${python ? "py" : "txt"}`;
+    return `<div class="kodpencere" data-python="${python ? 1 : 0}" data-dosya="${dosya}" data-kod="${esc(kod)}">
+      <div class="kodbar"><span class="kodetiket">${python ? "🐍 Python" : "🧩 Kodular"}</span>
+        <span class="kodbtn">${python ? `<button class="kb-calistir">▶ ${t("calistir")}</button>` : ""}
+        ${python ? `<button class="kb-indir">⬇ ${t("indir_kod")}</button>` : ""}
+        <button class="kb-kopyala">⧉ ${t("kopyala")}</button></span></div>
+      <pre class="kodblok"><code>${satirlar.join("\n")}</code></pre>
+      <div class="kodcikti" hidden></div></div>`;
   };
   const blok = (bl) => {
-    let o = "", ul = false, kod = false;
+    let o = "", ul = false, ks = null, kh = null;
+    const kapat = () => { if (ks) { o += kodPencere(ks, kh); ks = kh = null; } };
     for (const b of bl) {
       if (b.t === "kodsatir") {
         if (ul) { o += "</ul>"; ul = false; }
-        if (!kod) { o += '<pre class="kodblok"><code>'; kod = true; }
-        o += kodSatir(b.h) + "\n";
+        if (!ks) { ks = []; kh = []; }
+        const [s, ham] = kodSatir(b.h);
+        ks.push(s); kh.push(ham);
         continue;
       }
-      if (kod) { o += "</code></pre>"; kod = false; }
+      kapat();
       if (b.t === "li" && b.h.startsWith("<b>Erdemli İnsan Nitelikleri Bağlantısı")) {
         if (ul) { o += "</ul>"; ul = false; }
         o += `<div class="bag"><span>💡</span><div>${c(b.h)}</div></div>`;
@@ -315,7 +335,8 @@ async function haftaSayfasi() {
         else o += `<p>${c(b.h)}</p>`;
       }
     }
-    return o + (ul ? "</ul>" : "") + (kod ? "</code></pre>" : "");
+    kapat();
+    return o + (ul ? "</ul>" : "");
   };
 
   ciz = () => {
@@ -326,6 +347,7 @@ async function haftaSayfasi() {
       return;
     }
     const m = det.meta;
+    kodNo = 0;
     const et = w.etiketler.map((e) => etiketHTML(e, renk[e])).join("");
     document.getElementById("hhero").innerHTML = `
       <a class="geri" href="${link("sinif.html", "&s=" + n + "#hafta-" + h)}">← ${sinifAd(n)} · ${t("haftalik")}</a>
@@ -385,6 +407,7 @@ async function haftaSayfasi() {
         ${gez}
       </div>`;
     if (typeof KodBloklari !== "undefined") KodBloklari.bagla(document.getElementById("hicerik"));
+    if (typeof PythonCalistir !== "undefined") PythonCalistir.bagla(document.getElementById("hicerik"), t);
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);

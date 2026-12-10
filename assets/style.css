@@ -344,3 +344,23 @@ footer b { color: #fff; }
   font: 500 14px/1.6 Consolas, "SFMono-Regular", Menlo, monospace; }
 .kodblok code { font: inherit; white-space: pre; }
 .kodblok .ym { color: #8fd3d8; }
+
+/* ---------- ÇALIŞTIRILABİLİR KOD PENCERELERİ ---------- */
+.kodpencere { margin: 12px 0 16px; border-radius: 12px; overflow: hidden; background: #1d2b3a; box-shadow: 0 6px 18px rgba(22, 70, 120, .15); }
+.kodpencere .kodblok { margin: 0; border-radius: 0; }
+.kodbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px 8px 16px;
+  background: #15212d; border-bottom: 1px solid #2c3e50; flex-wrap: wrap; }
+.kodetiket { color: #8fd3d8; font-weight: 800; font-size: 13px; letter-spacing: .5px; }
+.kodbtn { display: flex; gap: 6px; flex-wrap: wrap; }
+.kodbar button { border: none; border-radius: 999px; padding: 6px 13px; font: 800 13px 'Nunito', sans-serif; cursor: pointer; transition: .2s;
+  background: #2c3e50; color: #e8f1f5; }
+.kodbar button:hover { background: #3a5068; }
+.kodbar .kb-calistir { background: var(--turuncu); color: #fff; }
+.kodbar .kb-calistir:hover { background: #d9481a; }
+.kodbar button:disabled { opacity: .7; cursor: wait; }
+.kodcikti { background: #0f1720; color: #d8f3dc; font: 500 14px/1.55 Consolas, "SFMono-Regular", Menlo, monospace; padding: 12px 16px 14px;
+  white-space: pre-wrap; border-top: 2px solid var(--turkuaz); max-height: 320px; overflow: auto; }
+.kodcikti .cikti-baslik { font: 900 11px 'Nunito', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; color: var(--turkuaz); margin-bottom: 6px; }
+.kodcikti .hata { color: #ff8a80; }
+.kodcikti .ipucu { color: #ffd27a; font-family: 'Nunito', sans-serif; font-weight: 700; }
+.kodcikti .bilgi { color: #9fb3c3; font-family: 'Nunito', sans-serif; font-style: italic; }
