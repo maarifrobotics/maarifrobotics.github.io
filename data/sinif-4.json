@@ -1,0 +1,1722 @@
+{
+ "sinif": 4,
+ "baslik": "Robotik Kodlama Dersi",
+ "alt": "Algoritma • Blok Tabanlı Kodlama • Robotik Uygulamalar",
+ "etiketler": [
+  {
+   "ad": "Code.org",
+   "renk": "#164678"
+  },
+  {
+   "ad": "Makey Makey",
+   "renk": "#E23B3B"
+  },
+  {
+   "ad": "Kodu Game Lab",
+   "renk": "#2E9E5B"
+  },
+  {
+   "ad": "Byte Kit",
+   "renk": "#F05A24"
+  },
+  {
+   "ad": "Scratch",
+   "renk": "#F2A100"
+  },
+  {
+   "ad": "micro:bit",
+   "renk": "#00A39A"
+  },
+  {
+   "ad": "Proje",
+   "renk": "#B5478A"
+  }
+ ],
+ "dosyalar": {
+  "plan": {
+   "dosya": "4_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
+   "mb": 6.5,
+   "sayfa": 104,
+   "gorsel": "onizleme/kapak.jpg"
+  },
+  "ck": {
+   "dosya": "4_Sinif_Calisma_Kagitlari.pdf",
+   "mb": 1.7,
+   "adet": 6,
+   "gorsel": "onizleme/ck01.jpg"
+  },
+  "yillik": {
+   "dosya": "4_Sinif_Yillik_Plan.pdf",
+   "mb": 0.1,
+   "gorsel": "onizleme/yillik.jpg"
+  },
+  "zip": {
+   "dosya": "4_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
+   "mb": 7.0
+  }
+ },
+ "haftalar": [
+  {
+   "no": 1,
+   "konu": "Tanışma ve Laboratuvar Kuralları",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Muhatabına uygun iletişim dili kullanır.",
+   "etiketler": [
+    "Code.org",
+    "Makey Makey",
+    "Kodu Game Lab",
+    "Byte Kit",
+    "Scratch",
+    "micro:bit"
+   ],
+   "kazanimlar": [
+    "Robotik kodlama dersinin amacını ve dönem boyunca yapılacak çalışmaları genel hatlarıyla açıklar.",
+    "Bilgisayar laboratuvarında uyulması gereken güvenlik, düzen ve ortak kullanım kurallarını listeler.",
+    "Sınıf arkadaşlarıyla tanışırken kendini anlaşılır, nazik ve muhatabına uygun bir dille ifade eder."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Renkli yapışkan notlar ve kalemler",
+    "Laboratuvar Kuralları afişi için boş fon kartonu"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_01.pdf",
+   "mb": 0.1,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 2,
+   "konu": "Code.org: Minecraft Maceracısı",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Problem çözme basamaklarını bilir.",
+   "etiketler": [
+    "Code.org"
+   ],
+   "kazanimlar": [
+    "Kod bloklarının yukarıdan aşağıya doğru, belirli bir sırayla çalıştığını açıklar.",
+    "Minecraft temalı görevlerde engelleri aşmak için sıralı algoritmalar tasarlar.",
+    "Karşılaştığı problemleri küçük adımlara bölerek çözüme ulaştırır."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları veya tabletleri",
+    "Code.org Minecraft Maceracısı etkinliği"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Code.org – Minecraft Maceracısı",
+     "link": "https://studio.code.org/s/mc"
+    }
+   ],
+   "dosya": "haftalar/Hafta_02.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 3,
+   "konu": "Code.org: Flappy Bird",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Zorluklar karşısında pes etmez.",
+   "etiketler": [
+    "Code.org"
+   ],
+   "kazanimlar": [
+    "Oyun karakterinin hareketlerini ve oyunun akışını olay bloklarına bağlar.",
+    "Bir bilgisayar oyununun hız, puanlama ve yer çekimi gibi temel kurallarını kodlar.",
+    "Beklendiği gibi çalışmayan kodları sabırla deneyip düzelterek çalışır hâle getirir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları veya tabletleri",
+    "Code.org Flappy etkinliği"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Code.org – Flappy",
+     "link": "https://studio.code.org/flappy/1"
+    }
+   ],
+   "dosya": "haftalar/Hafta_03.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 4,
+   "konu": "Kodu Game Lab: Gelişmiş Dünyalar",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Yenilikçi fikirler üretir.",
+   "etiketler": [
+    "Kodu Game Lab"
+   ],
+   "kazanimlar": [
+    "Kodu Game Lab'in üç boyutlu dünya tasarım arayüzünü ve temel arazi araçlarını kullanır.",
+    "Oyun haritası için dağlar, vadiler, nehirler ve patikalar tasarlar.",
+    "Özgün fikirleri doğrultusunda estetik ve oynanabilir bir üç boyutlu dünya üretir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Windows için Kodu Game Lab yazılımı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_04.pdf",
+   "mb": 0.2,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 5,
+   "konu": "Kodu Game Lab: Karakterler ve Temel Hareket",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Bulunduğu ortamın gerekliliklerini dikkate alır.",
+   "etiketler": [
+    "Kodu Game Lab"
+   ],
+   "kazanimlar": [
+    "Kodu Game Lab'deki farklı karakterleri ve özelliklerini ayırt eder.",
+    "Karakterleri ve nesneleri haritaya arazinin yapısına uygun biçimde yerleştirir.",
+    "Klavye ok tuşlarıyla karakteri hareket ettiren kuralı EĞER ve YAP yapısıyla kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodu Game Lab yazılımı ve önceki hafta hazırlanan dünyalar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_05.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 6,
+   "konu": "Kodu Game Lab: Sayıcılar ve Puan",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Zamanı etkili ve verimli kullanır.",
+   "etiketler": [
+    "Kodu Game Lab"
+   ],
+   "kazanimlar": [
+    "Kodu Game Lab'de puan kazandıracak nesneleri haritaya yerleştirir.",
+    "Karakter bir nesneye çarptığında puanı artıran ve nesneyi ortadan kaldıran kuralları kodlar.",
+    "Puanın değeri değişen bir sayaç, yani bir değişken gibi çalıştığını açıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodu Game Lab yazılımı ve önceki hafta hareket kodu yazılan dünyalar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_06.pdf",
+   "mb": 0.1,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 7,
+   "konu": "Kodu Game Lab: Sağlık ve Can Sistemleri",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Olası sorunları öngörür.",
+   "etiketler": [
+    "Kodu Game Lab"
+   ],
+   "kazanimlar": [
+    "Kodu Game Lab'de karakterlerin can göstergesini ayarlarından açar.",
+    "Karakter bir tehlikeye çarptığında canını azaltan kuralları kodlar.",
+    "Can bittiğinde oyunun sona ermesi gibi olası durumları öngörerek kurallara dönüştürür."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodu Game Lab yazılımı ve önceki hafta puan sistemi eklenen dünyalar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_07.pdf",
+   "mb": 0.3,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 8,
+   "konu": "Kodu Game Lab: Çok Seviyeli Oyunlar",
+   "sure": "40 Dakika",
+   "erdem": "İlkeli",
+   "gosterge": "Hedefleri doğrultusunda davranışlarını düzenler.",
+   "etiketler": [
+    "Kodu Game Lab"
+   ],
+   "kazanimlar": [
+    "Kodu Game Lab'de birden fazla dünyayı seviye olarak birbirine bağlar.",
+    "Belirli bir puana ulaşma veya bir hedefe varma gibi bir koşul gerçekleştiğinde sonraki seviyeye geçişi sağlayan kuralı kodlar.",
+    "Oyununu birbirini izleyen aşamalardan oluşan bir bütün olarak yapılandırır."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodu Game Lab yazılımı ve önceki hafta can sistemi eklenen dünyalar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_08.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 9,
+   "konu": "Kodu Game Lab: Rakipler",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "etiketler": [
+    "Kodu Game Lab"
+   ],
+   "kazanimlar": [
+    "Kodu Game Lab'de kendi kendine hareket eden, yani otonom rakip karakterler tasarlar.",
+    "\"gör\" karosunu kullanarak rakip karakterin oyuncuyu takip etmesini sağlayan kuralları kodlar.",
+    "Rakiplerin tepkileri ile oyuncunun hamleleri arasında neden-sonuç ilişkisi kurar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodu Game Lab yazılımı ve önceki hafta seviyeleri hazırlanan dünyalar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_09.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 10,
+   "konu": "Kodu Game Lab: Büyük Proje Sunumu",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Olumsuz durum ve eleştirilere karşı yapıcı bir dille yaklaşır.",
+   "etiketler": [
+    "Kodu Game Lab",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Tasarladığı üç boyutlu oyun projesini arkadaşlarına anlaşılır biçimde sunar.",
+    "Arkadaşlarının projelerini oyun tasarımı ve kodlama açısından değerlendirerek geri bildirim verir.",
+    "Projesine gelen eleştirileri yapıcı bir dille karşılayarak çözüm odaklı düzenlemeler yapar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Kodu Game Lab yazılımı ve öğrencilerin oyun projeleri",
+    "Çalışma Kâğıdı 1: Oyun Geri Bildirim Kartı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Kodu Game Lab",
+     "link": "https://www.kodugamelab.com/"
+    }
+   ],
+   "dosya": "haftalar/Hafta_10.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [
+    1
+   ],
+   "detay": true
+  },
+  {
+   "no": 11,
+   "konu": "BBC micro:bit ile Tanışma",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
+   "etiketler": [
+    "micro:bit"
+   ],
+   "kazanimlar": [
+    "BBC micro:bit kartının üzerindeki LED ekran, A ve B tuşları ve pinler gibi temel bileşenleri ayırt eder.",
+    "Bilgisayarda yazdığı kodu micro:bit kartına yükleme adımlarını uygular.",
+    "Kartın LED ekranında yazı, sayı ve basit şekiller gösterir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "BBC micro:bit kartları ve USB kabloları",
+    "Microsoft MakeCode editörü"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Microsoft MakeCode – micro:bit",
+     "link": "https://makecode.microbit.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_11.pdf",
+   "mb": 0.5,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 12,
+   "konu": "BBC micro:bit: Gülen Yüz Butonları",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "etiketler": [
+    "micro:bit"
+   ],
+   "kazanimlar": [
+    "micro:bit kartındaki A ve B tuşlarını girdi olarak programlar.",
+    "Tuşa basılmasına göre ekranda simge veya yazı gibi farklı çıktıların oluşmasını sağlar.",
+    "Bir tuşa basılması ile ekranda bir şekil belirmesi arasındaki ilişkiyi açıklar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "BBC micro:bit kartları ve USB kabloları",
+    "Microsoft MakeCode editörü"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Microsoft MakeCode – micro:bit",
+     "link": "https://makecode.microbit.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_12.pdf",
+   "mb": 0.2,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 13,
+   "konu": "BBC micro:bit: Pet Hamster",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "Kendisine ve başkalarına şefkatli davranır.",
+   "etiketler": [
+    "micro:bit"
+   ],
+   "kazanimlar": [
+    "micro:bit kartındaki ivmeölçerin sallama ve eğme hareketlerini algıladığını açıklar.",
+    "Kartın sallanmasına göre farklı yüz ifadeleri gösteren bir sanal evcil hayvan kodlar.",
+    "Sanal bir canlıya özen göstermek ile gerçek bir hayvana şefkatli davranmak arasındaki benzerliği fark eder."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "BBC micro:bit kartları, USB kabloları ve pil kutuları",
+    "Microsoft MakeCode editörü"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Microsoft MakeCode – micro:bit",
+     "link": "https://makecode.microbit.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_13.pdf",
+   "mb": 0.2,
+   "sayfa": 2,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 14,
+   "konu": "BBC micro:bit: Sevgi Ölçer",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "etiketler": [
+    "micro:bit"
+   ],
+   "kazanimlar": [
+    "micro:bit kartındaki 0, 1, 2, 3V ve GND pinlerini ve iletkenlik ilkesini açıklar.",
+    "Pinlere dokunulduğunda devrenin vücut üzerinden tamamlanarak bir girdiye dönüştüğünü fark eder.",
+    "Rastgele sayı üreten bloğu kullanarak etkileşimli bir ölçüm oyunu kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "BBC micro:bit kartları ve USB kabloları",
+    "Microsoft MakeCode editörü"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Microsoft MakeCode – micro:bit",
+     "link": "https://makecode.microbit.org"
+    }
+   ],
+   "dosya": "haftalar/Hafta_14.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 15,
+   "konu": "Scratch ile Blok Tabanlı Kodlamaya Giriş",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Öğrenme motivasyonuna sahiptir.",
+   "etiketler": [
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "Scratch arayüzünün sahne, kukla listesi, blok kategorileri ve kod alanı gibi bölümlerini tanır.",
+    "Kod bloklarının üst üste eklenme mantığını ve yukarıdan aşağıya çalışma sırasını keşfeder.",
+    "Kuklayı sahnede hareket ettiren ve konuşturan ilk basit uygulamasını tamamlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_15.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 16,
+   "konu": "Scratch: Hareket ve Görünüm Blokları",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "Kuklanın sahnedeki konumunu ve yönünü adım atma, dönme ve süzülme gibi hareket bloklarıyla kontrol eder.",
+    "Kuklanın canlı görünmesi için kostüm değiştirme ve konuşma bloklarını kullanır.",
+    "Bir hikâyedeki olayları hareket ve görünüm bloklarıyla doğru sırada kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_16.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 17,
+   "konu": "Scratch: Sahne, Dekor ve Yön Tuşlarıyla Hareket",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "Scratch kütüphanesinden projesine uygun dekorlar ve kuklalar ekler.",
+    "Klavyenin yön tuşlarını kullanarak kuklanın x ve y konumunu değiştiren kodlar yazar.",
+    "Hikâyesine uygun dekor, kukla ve kontrol düzenini kendisi kurar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_17.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 18,
+   "konu": "Scratch: Algılama Blokları ve Koşul Yapıları",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "İki kuklanın birbirine değmesini Algılama kategorisindeki bloklarla fark eder.",
+    "Kontrol kategorisindeki \"eğer … ise\" koşul yapısını uygular.",
+    "Kukla hedefe ulaştığında çalışacak ses çıkarma, gizlenme ve konuşma gibi tepkileri doğru sırada kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması ve önceki hafta hazırlanan elma toplama projesi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_18.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 19,
+   "konu": "Scratch: Değişkenler ve Skor Sistemi",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "Değişkenin değeri değişebilen bir bilgiyi saklayan kutu olduğunu açıklar.",
+    "Değişkenler kategorisini kullanarak projesine bir puan sayacı ekler.",
+    "İki kukla etkileşime girdiğinde değişkenin değerini artıran blokları kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması ve önceki hafta hazırlanan proje"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_19.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 20,
+   "konu": "Scratch & Makey Makey Entegrasyonu",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Bilgi kaynaklarının güvenilirliğini sorgular.",
+   "etiketler": [
+    "Makey Makey",
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "Makey Makey kartının bilgisayara bir klavye gibi bağlandığını ve devrenin nasıl tamamlandığını açıklar.",
+    "Çevresindeki nesnelerin elektriği iletip iletmediğini Scratch'te kurduğu bir test düzeneğiyle dener.",
+    "Günlük nesneleri Scratch'te bir girdiye dönüştüren kodlar yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması",
+    "Makey Makey kartları, USB kabloları ve timsah ağızlı bağlantı kabloları",
+    "Test malzemeleri: kurşun kalemle çizilmiş şekiller, oyun hamuru, meyveler, metal kaşık, kâğıt, plastik cetvel",
+    "Çalışma Kâğıdı 2: İletken mi, Yalıtkan mı?"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_20.pdf",
+   "mb": 0.5,
+   "sayfa": 4,
+   "ck": [
+    2
+   ],
+   "detay": true
+  },
+  {
+   "no": 21,
+   "konu": "Scratch & Makey Makey: Dijital Davul",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Fikirlerini üretime dönüştürür.",
+   "etiketler": [
+    "Makey Makey",
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "Fiziksel nesnelere dokunulduğunda Scratch'te ses ve görüntü tepkileri veren kodlar yazar.",
+    "Makey Makey ile fiziksel dünyadaki dokunuşları Scratch'teki olaylara bağlar.",
+    "Fikirlerini dokunulabilen, çalışan bir müzik aletine dönüştürür."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması",
+    "Makey Makey kartları ve timsah ağızlı bağlantı kabloları",
+    "İletken malzemeler: farklı renklerde oyun hamurları, alüminyum folyo, meyveler"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_21.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 22,
+   "konu": "Scratch & Makey Makey: Oyun Kumandası",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
+   "etiketler": [
+    "Makey Makey",
+    "Scratch"
+   ],
+   "kazanimlar": [
+    "İletken malzemeleri kullanarak kendi özgün oyun kumandasını veya müzik aletini tasarlar.",
+    "Scratch'te yazdığı oyunu ürettiği fiziksel kumandayla uyumlu çalışacak şekilde düzenler.",
+    "Atık ve kolay ulaşılabilir malzemeleri bir ihtiyacı karşılayan teknolojik bir ürüne dönüştürür."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Scratch çevrimiçi editörü veya masaüstü uygulaması ve öğrencilerin elma toplama oyunu",
+    "Makey Makey kartları ve timsah ağızlı bağlantı kabloları",
+    "Üretim malzemeleri: geri dönüşüm kartonları, alüminyum folyo, bakır bant, makas, yapıştırıcı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Scratch",
+     "link": "https://scratch.mit.edu"
+    }
+   ],
+   "dosya": "haftalar/Hafta_22.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 23,
+   "konu": "Byte Kit: Akıllı Işık Sistemleri",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Byte Kit kontrol kartının yapısını ve modüllerin bağlandığı numaralı kapı (port) sistemini tanır.",
+    "LED modülünü karta bağlar ve yazılımdaki LED bloğuyla eşleştirir.",
+    "LED'i belirli aralıklarla yakıp söndüren ilk robotik algoritmasını kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: Pinoo Shield kontrol kartı, USB kablosu, LED modülü ve bağlantı kablosu",
+    "Pinoo Studio: Pinoo Shield ve Dikey Bloklar seçilir"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_23.pdf",
+   "mb": 0.5,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 24,
+   "konu": "Byte Kit: Gelişmiş LED ve Buzzer",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Buzzer modülünü kontrol kartına doğru kapıdan bağlar.",
+    "LED ve buzzer modüllerini belirli bir zaman planına göre birlikte çalıştırır.",
+    "Döngü ve bekleme bloklarını kullanarak planlı bir uyarı/alarm algoritması tasarlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartı, USB kablosu, LED modülü, buzzer modülü ve bağlantı kabloları",
+    "Pinoo Studio"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_24.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 25,
+   "konu": "Byte Kit: Buton ve Koşul Yapıları",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Buton modülünü kontrol kartına doğru kapıdan bağlar.",
+    "Butondan gelen 0 ve 1 değerlerini okuma bloğuyla koduna dahil eder.",
+    "Butona basılıp basılmamasına göre farklı tepkiler veren iki yönlü koşul algoritması yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartı, USB kablosu, LED modülü, buton modülü ve bağlantı kabloları",
+    "Pinoo Studio"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_25.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 26,
+   "konu": "Byte Kit: Işık Algılayıcı ve Değişken Kullanımı",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Kaynaklarını israf etmeden verimli kullanır.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Işık algılayıcı (LDR) modülünü kontrol kartına doğru kapıdan bağlar.",
+    "Işık algılayıcıdan gelen değeri okuyarak bir değişkene kaydeder.",
+    "Ortam karardığında LED'i yakan, enerji tasarrufu sağlayan bir aydınlatma algoritması yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartı, USB kablosu, LED modülü, ışık algılayıcı modülü ve bağlantı kabloları",
+    "Pinoo Studio",
+    "Çalışma Kâğıdı 3: Işık Ölçüm Kâğıdı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_26.pdf",
+   "mb": 0.5,
+   "sayfa": 4,
+   "ck": [
+    3
+   ],
+   "detay": true
+  },
+  {
+   "no": 27,
+   "konu": "Byte Kit: Potansiyometre Modülü",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Potansiyometre modülünü kontrol kartına doğru kapıdan bağlar.",
+    "Potansiyometre çevrildikçe değişen değerleri okuyarak inceler.",
+    "Potansiyometreden gelen değere göre LED'in parlaklığını kademeli olarak değiştiren bir algoritma yazar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartı, USB kablosu, LED modülü, potansiyometre modülü ve bağlantı kabloları",
+    "Pinoo Studio"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_27.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 28,
+   "konu": "Byte Kit: Servo Motor Kontrolü",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde yenilikçi yöntemlerden istifade eder.",
+   "etiketler": [
+    "Byte Kit"
+   ],
+   "kazanimlar": [
+    "Servo motor modülünü kontrol kartına doğru kapıdan bağlar.",
+    "Servo motorun 0° ile 180° arasında belirli açılara döndüğünü ve bunun koddaki karşılığını açıklar.",
+    "Servo motoru zamanlama bloklarıyla belirli açılarda hareket ettiren yenilikçi bir prototip kodlar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartı, USB kablosu, servo motor modülü, servo kolları ve bağlantı kablosu",
+    "Pinoo Studio",
+    "Prototip malzemeleri: karton şeritler, dondurma çubukları, bant"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_28.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 29,
+   "konu": "Byte Kit: Entegre Proje Tasarımı",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "Yaşadığı çevreye karşı duyarlı hareket eder.",
+   "etiketler": [
+    "Byte Kit",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Dönem boyunca öğrendiği buton, ışık algılayıcı ve potansiyometre gibi girdi modüllerini LED, buzzer ve servo motor gibi çıkış modülleriyle tek bir sistemde birleştirir.",
+    "Yaşadığı çevredeki canlıların veya doğanın bir problemine odaklanarak duyarlı bir çözüm fikri geliştirir.",
+    "Tasarladığı algoritmayı kod bloklarıyla yapılandırarak çalışan bir robotik prototipe dönüştürür."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartı, USB kablosu ve LED, buzzer, servo motor, ışık algılayıcı, buton ve potansiyometre modüllerinin tümü",
+    "Pinoo Studio",
+    "Prototip malzemeleri: atık kartonlar, plastik kaplar, dondurma çubukları, yapıştırıcı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [
+    {
+     "ad": "Pinoo Studio",
+     "link": "https://pinoocode.com"
+    }
+   ],
+   "dosya": "haftalar/Hafta_29.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "detay": true
+  },
+  {
+   "no": 30,
+   "konu": "Proje Fuarı Hazırlıkları ve Fikir Geliştirme",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Kendisi ve insanlığın faydası için hayaller kurar.",
+   "etiketler": [
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Toplumsal veya çevresel bir problemi inceleyerek bu probleme çözüm sunacak fuar projesinin temel algoritmasını planlar.",
+    "Takım arkadaşlarıyla beyin fırtınası yaparak fikirlerini somut bir proje planına dönüştürür.",
+    "Projede kullanılacak modülleri ve kod akışını fon kartonu üzerinde planlayarak görev dağılımını yapar."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Çalışma Kâğıdı 4: Proje Planlama Şablonu",
+    "Büyük fon kartonları ve renkli keçeli kalemler"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_30.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [
+    4
+   ],
+   "detay": true
+  },
+  {
+   "no": 31,
+   "konu": "Proje Fuarı Hazırlıkları ve Prototipleme",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Sorumluluklarını zamanında yerine getirir.",
+   "etiketler": [
+    "Byte Kit",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Geçen hafta planladığı fuar projesinin kodlarını Pinoo Studio'da yazar ve test eder.",
+    "Projesinin amacına uygun maketini atık malzemelerle özenle hazırlar.",
+    "Takım içinde üstlendiği görevi zamanında tamamlayarak projeyi sergiye hazır hâle getirir."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Öğrenci bilgisayarları",
+    "Byte Kit: kontrol kartları, modüller ve USB kabloları",
+    "Maket malzemeleri: atık karton kutular, el işi kâğıtları, yapıştırıcı, makas, bant ve öğretmen gözetiminde sıcak silikon",
+    "Sergi hazırlık malzemeleri: afiş başlıkları",
+    "Çalışma Kâğıdı 5: Proje Tanıtım Kartı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_31.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [
+    5
+   ],
+   "detay": true
+  },
+  {
+   "no": 32,
+   "konu": "Proje Fuarı / Yıl Sonu Sergisi",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerini zarifçe paylaşır.",
+   "etiketler": [
+    "Byte Kit",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Geliştirdiği robotik kodlama projesini okul topluluğuna, öğretmenlere ve velilere sunar.",
+    "Projesini anlatırken anlaşılır, nazik ve özgüvenli bir iletişim dili kullanır.",
+    "Arkadaşlarının projelerini ilgiyle inceler ve takdir eden, yapıcı geri bildirimlerde bulunur."
+   ],
+   "materyaller": [
+    "Okul genelinde hazırlanan sergi alanı / fuar masaları",
+    "Takımların tamamladığı Byte Kit projeleri ve maketleri",
+    "Öğrenci bilgisayarları",
+    "Proje tanıtım afişleri ve takımların hazırladığı süslemeler",
+    "Çalışma Kâğıdı 6: Anı ve Geri Bildirim Formu"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_32.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [
+    6
+   ],
+   "detay": true
+  }
+ ],
+ "calisma_kagitlari": [
+  {
+   "no": 1,
+   "baslik": "Oyun Geri Bildirim Kartı",
+   "hafta": 10,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_01.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck01.jpg",
+   "gorsel_buyuk": "onizleme/ck01_b.jpg"
+  },
+  {
+   "no": 2,
+   "baslik": "İletken mi, Yalıtkan mı?",
+   "hafta": 20,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_02.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck02.jpg",
+   "gorsel_buyuk": "onizleme/ck02_b.jpg"
+  },
+  {
+   "no": 3,
+   "baslik": "Işık Ölçüm Kâğıdı",
+   "hafta": 26,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_03.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck03.jpg",
+   "gorsel_buyuk": "onizleme/ck03_b.jpg"
+  },
+  {
+   "no": 4,
+   "baslik": "Proje Planlama Şablonu",
+   "hafta": 30,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_04.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck04.jpg",
+   "gorsel_buyuk": "onizleme/ck04_b.jpg"
+  },
+  {
+   "no": 5,
+   "baslik": "Proje Tanıtım Kartı",
+   "hafta": 31,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_05.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck05.jpg",
+   "gorsel_buyuk": "onizleme/ck05_b.jpg"
+  },
+  {
+   "no": 6,
+   "baslik": "Anı ve Geri Bildirim Formu",
+   "hafta": 32,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_06.pdf",
+   "mb": 0.3,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck06.jpg",
+   "gorsel_buyuk": "onizleme/ck06_b.jpg"
+  }
+ ]
+}

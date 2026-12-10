@@ -1,0 +1,160 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "Kodu Game Lab: Sağlık ve Can Sistemleri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olası sorunları öngörür."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;de karakterlerin can göstergesini ayarlarından açar.",
+  "Karakter bir tehlikeye çarptığında canını azaltan kuralları kodlar.",
+  "Can bittiğinde oyunun sona ermesi gibi olası durumları öngörerek kurallara dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve önceki hafta puan sistemi eklenen dünyalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen haftaki puan toplama oyunu açılır. Karakterin nesneleri toplayıp puan kazandığı ama hiçbir tehlikeyle karşılaşmadığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Heyecanlı bir oyunda karakterlerin de bir dayanıklılık sınırı olduğu, tehlikelere çarptıklarında canlarının azalabileceği belirtilerek günün hedefi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin bir işe başlarken karşılaşabileceği sorunları öngördüğü açıklanır. Bugün karakterin karşılaşabileceği tehlikeler ve canın bitmesi durumu önceden düşünülerek kurallara dönüştürüleceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Can sisteminin ne işe yaradığı anlatılır: Can, karakterin oyunda ne kadar dayanabileceğini gösterir. Karakter bir engele veya rakibe çarptıkça canı azalır, can bitince oyun sona erer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunun bitiş kuralının önemi açıklanır: İyi bir oyunda ne zaman kazanılacağı ve ne zaman kaybedileceği önceden belirlenmelidir. Bu kurallar oyunu heyecanlı yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok oyunda ekranın köşesindeki kalpler veya yeşil çubuk, karakterin kalan canını gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu karakterine sağ tıklanıp &quot;Ayarları Değiştir&quot; seçilir. &quot;Kalan Canını Göster&quot; seçeneği açılarak karakterin üzerinde can göstergesinin belirdiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya çarpıldığında zarar verecek kayalar yerleştirilir ve kayaya çarpınca Kodu&#x27;nun canını azaltan kural yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Can bittiğinde ne olacağı öngörülerek oyunu sonlandıran kural eklenir. Kodu kayaya çarptıkça can göstergesinin azaldığı gösterilir (Şekil 7a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img010.jpg",
+     "cap": "<b>Şekil 7a: Can sistemi kuralları. </b>1. kural: Kodu kayaya çarparsa kendine 10 puan hasar verir. 2. kural: Sağlığı 10 puanın altına düşünce oyun biter. Can göstergesini görmek için Kodu&#x27;ya sağ tıklanıp Ayarları Değiştir menüsünden &quot;Kalan Canını Göster&quot; açılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dünyasını açar ve Kodu&#x27;nun ayarlarından &quot;Kalan Canını Göster&quot; seçeneğini açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Haritasına oyuncunun dikkat etmesi gereken kayalar yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun kayaya çarpınca canını azaltan kuralını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Canı bittiğinde oyunu bitiren kuralı ekler ve oyunu oynayarak can göstergesinin azaldığını ve oyunun bittiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritanın gizli bir yerine kalp yerleştirir. Kodu kalbe çarptığında kalbi yiyen ve canını artıran iki kural yazar: &quot;EĞER çarp kalp YAP ye o&quot; ve &quot;EĞER çarp kalp YAP iyileş ben 10 puan&quot;.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hasar ve iyileşme puanlarını değiştirerek oyunun zorluğunu dengeler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Karakterinizin canı azaldığında oyunun bitmesini hangi kuralla sağladınız? Bir tasarım yaparken olası sorunları öngörmek neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta belirli bir puana ulaşıldığında yeni bir dünyaya geçilen çok seviyeli oyunların kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Hasar kuralını yazdığı halde &quot;Kalan Canını Göster&quot; ayarını açmadığı için canın azaldığını göremeyen öğrencilerin yanına gidilir. Ayar birlikte açılır ve oyun yeniden denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Can sistemini sorunsuz kuran öğrencilere, haritaya can paketi olarak kalpler ve tehlikeli bölgeler yerleştirerek oyunun zorluğunu dengeli hâle getirme görevi verilir."
+ ]
+}

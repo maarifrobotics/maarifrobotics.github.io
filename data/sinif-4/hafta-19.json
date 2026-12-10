@@ -1,0 +1,160 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Scratch: Değişkenler ve Skor Sistemi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Değişkenin değeri değişebilen bir bilgiyi saklayan kutu olduğunu açıklar.",
+  "Değişkenler kategorisini kullanarak projesine bir puan sayacı ekler.",
+  "İki kukla etkileşime girdiğinde değişkenin değerini artıran blokları kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması ve önceki hafta hazırlanan proje"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta tamamlanan &quot;Elmayı Yiyen Kedi&quot; projesi açılır. Kedi elmaya ulaştırılır, ses çıkar ve elma gizlenir. Sınıfa sorulur: &quot;Elmayı yedik ama kaç elma topladığımızı nereden bileceğiz?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyunları heyecanlı kılan unsurlardan birinin skor tabelaları olduğu, bilgisayarın bu bilgiyi aklında tutmak için değişken adı verilen kutuları kullandığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir sistemin arkasındaki görünmeyen işleyişi merak ettiği açıklanır. Bugün Değişkenler kategorisi merakla incelenerek sayıların bir oyunda nasıl saklanıp değiştiğinin araştırılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Değişkenin ne olduğu anlatılır: Değişken, programın bir bilgiyi aklında tuttuğu kutu gibidir. &quot;Puan&quot; değişkeni oyunda kaç elma toplandığını saklar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkeni sıfırlamanın önemi açıklanır: Oyun her başladığında puan 0 yapılmazsa önceki oyunun puanı kalır. Bu yüzden oyunun başına &quot;Puanı 0 yap&quot; bloğu konur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Futbol maçlarında her maç 0-0 başlar ve atılan her golde skor tabelası bir artar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkenler kategorisine girilir ve &quot;Bir Değişken Oluştur&quot; düğmesine tıklanır. Açılan pencereye &quot;Puan&quot; yazılır. Sahnenin sol üst köşesinde beliren sayaç gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkenler kategorisindeki iki temel blok tanıtılır: &quot;Puan değişkenini 0 yap&quot; ve &quot;Puan i 1 kadar değiştir&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her oyun başladığında puanın sıfırlanması, elma her yendiğinde ise artması gerektiği ve bu blokların kodun neresine konacağı sınıfla birlikte tartışılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Puan&quot; adında yeni bir değişken oluşturur ve sahnede göründüğünü kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kedinin yeşil bayrak bloğunun hemen altına &quot;Puan değişkenini 0 yap&quot; bloğunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;eğer Apple e değiyor mu? ise&quot; bloğunun içine, ses bloğunun altına &quot;Puan i 1 kadar değiştir&quot; ve &quot;1 saniye bekle&quot; bloklarını ekler (Şekil 19a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img026.jpg",
+     "cap": "<b>Şekil 19a: Puan değişkeni. </b>Oyun başında Puan 0 yapılır. Kedi elmaya her değdiğinde Puan 1 artar. &quot;1 saniye bekle&quot; bloğu, kedi elmanın üzerinde dururken puanın art arda artmasını engeller."
+    },
+    {
+     "t": "li",
+     "h": "Oyunu oynayarak kedi elmaya değdiğinde puanın 1 arttığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Elmanın yenince başka bir yerde yeniden belirmesini sağlayarak birden fazla elma toplanabilen bir oyun kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Puan 5 olduğunda kedinin &quot;Tebrikler, kazandın!&quot; demesini ve &quot;durdur (tümü)&quot; bloğuyla oyunu bitirmesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Puan değişkenini günlük hayattaki hangi değişen sayılara benzetebiliriz? Oyunun başında puanı neden &quot;0 yap&quot; bloğuyla sıfırlıyoruz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Makey Makey kartıyla günlük nesnelerin klavye tuşuna dönüştürüleceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Puan artırma bloğunu &quot;eğer&quot; bloğunun dışına koyduğu için puanı sürekli artan öğrencilerin yanına gidilir. Bloğun yalnızca koşul doğru olduğunda çalışması için &quot;eğer&quot; bloğunun içine taşınması birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Skor sistemini tamamlayan öğrencilere, &quot;Süre&quot; adında ikinci bir değişken oluşturup her saniye 1 azaltarak 30 saniyelik süre sınırlı bir oyun kurma görevi verilir."
+ ]
+}

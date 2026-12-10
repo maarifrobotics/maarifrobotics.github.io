@@ -1,0 +1,156 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "BBC micro:bit: Gülen Yüz Butonları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "micro:bit kartındaki A ve B tuşlarını girdi olarak programlar.",
+  "Tuşa basılmasına göre ekranda simge veya yazı gibi farklı çıktıların oluşmasını sağlar.",
+  "Bir tuşa basılması ile ekranda bir şekil belirmesi arasındaki ilişkiyi açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları ve USB kabloları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img014.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada MakeCode açılır. Kartın ön yüzündeki A ve B tuşları öğrencilere gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Asansör düğmelerinin, oyun kumandalarının veya mutfak aletlerinin basılan tuşu nasıl anladığı sorularak girdi ve çıktı kavramları tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin olayları incelerken neden-sonuç ilişkisi kurduğu açıklanır. Bugün karta dışarıdan yapılan bir etkinin ekranda nasıl bir tepkiye dönüşeceğinin araştırılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tuşların bir girdi olduğu anlatılır: micro:bit&#x27;in A ve B tuşları karta bilgi verir. Her tuşa basıldığında farklı bir kod çalıştırılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Neden-sonuç ilişkisi açıklanır: A tuşuna basmak bir neden, ekranda gülen yüzün görünmesi bunun sonucudur. Programlar bu tür neden-sonuç eşleşmeleriyle kurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Televizyon kumandasında her tuş farklı bir iş yapar: biri sesi açar, biri kanalı değiştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Giriş (Input) kategorisinden &quot;A tuşuna basıldığında&quot; bloğu kod alanına sürüklenir ve içine Temel kategorisinden gülen yüz simgesini gösteren &quot;simgeyi göster&quot; bloğu yerleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Simülatörde A tuşuna tıklanarak ekranda gülen yüzün belirdiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir &quot;A tuşuna basıldığında&quot; bloğu eklenip açılır listeden &quot;B&quot; seçilir. İçine üzgün yüz simgesi konularak neden-sonuç eşleşmesi tamamlanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "A tuşuna basıldığında gülen yüz, B tuşuna basıldığında üzgün yüz gösteren iki ayrı olay bloğu kurar (Şekil 12a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img017.png",
+     "cap": "<b>Şekil 12a: Gülen yüz butonları. </b>A tuşuna basıldığında gülen yüz, B tuşuna basıldığında üzgün yüz gösterilir. Solda simülatörde A tuşuna basılmış ve gülen yüz belirmiştir. Simge, bloktaki küçük resmin yanındaki oka tıklanarak seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Kodu simülatörde dener, ardından micro:bit kartına yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kart üzerindeki A ve B tuşlarına sırayla basarak doğru yüzün göründüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Açılır listeden &quot;A+B&quot; seçerek iki tuşa birlikte basıldığında şaşkın bir yüz gösteren üçüncü bir olay bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Simgelerden sonra &quot;dizgi göster&quot; bloğuyla &quot;Mutlu&quot; ve &quot;Uzgun&quot; kelimelerini kaydırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: A veya B tuşuna basmanız ekranda nasıl bir değişikliğe yol açtı? Günlük hayatta tuşlarla çalışan başka hangi cihazlar neden-sonuç ilişkisine örnek verilebilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kartın içindeki hareket sensörüyle sallandığında tepki veren sanal bir evcil hayvan kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İki tuşun kodunu aynı bloğun içine koyan öğrencilerin yanına gidilir. Her tuşun ayrı bir olay bloğu olduğu gösterilir ve açılır listeden &quot;B&quot; birlikte seçilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İki tuşu kodlayan öğrencilere, A tuşuna her basıldığında artan bir sayaç değişkeni oluşturup &quot;sayıyı göster&quot; bloğuyla ekranda gösterme görevi verilir."
+ ]
+}

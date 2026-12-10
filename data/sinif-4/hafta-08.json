@@ -1,0 +1,160 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "Kodu Game Lab: Çok Seviyeli Oyunlar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "İlkeli",
+  "Davranış Göstergesi": "Hedefleri doğrultusunda davranışlarını düzenler."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;de birden fazla dünyayı seviye olarak birbirine bağlar.",
+  "Belirli bir puana ulaşma veya bir hedefe varma gibi bir koşul gerçekleştiğinde sonraki seviyeye geçişi sağlayan kuralı kodlar.",
+  "Oyununu birbirini izleyen aşamalardan oluşan bir bütün olarak yapılandırır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve önceki hafta can sistemi eklenen dünyalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada tek seviyeli bir oyun açılır. Karakterin tüm nesneleri toplayıp puana ulaştığı ama oyunun orada takılı kaldığı, ilerleyecek yeni bir alan olmadığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pek çok oyunun oyuncunun başarısına göre açılan yeni seviyelerden oluştuğu belirtilerek günün hedefi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İlkeli bireylerin hedeflerine ulaşmak için davranışlarını bu hedefler doğrultusunda düzenlediği açıklanır. Bugün kurulacak seviye sisteminde oyuncunun da belirlenen kurallara uyarak bir sonraki aşamaya geçmeye hak kazanacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Seviyelerin ne işe yaradığı anlatılır: Oyunlar genellikle kolaydan zora doğru ilerleyen bölümlerden oluşur. Oyuncu bir bölümü bitirince bir sonraki, daha zor bölüme geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Seviye geçiş kuralı açıklanır: Belirli bir puana ulaşınca yeni dünyaya geçilmesi bir kural ile sağlanır. Hangi dünyanın sonraki seviye olacağı oyunun ayarlarından seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Okulda da sınıflar kolaydan zora ilerler. Bir sınıfı bitiren öğrenci bir üst sınıfa geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir dünya açılır, farklı renk ve yapıda kısa bir harita tasarlanır ve &quot;Seviye 2&quot; adıyla kaydedilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk dünyaya dönülür. Kodu&#x27;nun programlama ekranında puan 20&#x27;ye ulaştığında sonraki seviyeye geçen kural yazılır (Şekil 8a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img011.jpg",
+     "cap": "<b>Şekil 8a: Seviye geçiş kuralı. </b>1. ve 2. kurallar geçen haftanın can sistemidir. 3. kural: Kırmızı puan 20 veya üstüne çıkınca (&gt;= karşılaştırma karosu) sonraki seviye yüklenir. Sonraki seviyenin hangi dünya olacağı, karo yerleştirildiğinde açılan pencereden seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Hangi dünyanın sonraki seviye olacağı, araç çubuğundaki &quot;Dünya Ayarları&quot; menüsünde &quot;Sonraki Seviye&quot; seçeneğinden &quot;Seviye 2&quot; seçilerek belirlenir ve dünya kaydedilir. Oyun çalıştırılarak puan 20 olduğunda yeni haritanın yüklendiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir dünya açarak farklı engellerle kısa bir &quot;Seviye 2&quot; haritası oluşturur ve kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İlk dünyasına döner ve Kodu&#x27;ya, belirlediği puana ulaşıldığında sonraki seviyeye geçen kuralı yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Dünya Ayarları&quot; menüsünde &quot;Sonraki Seviye&quot; olarak &quot;Seviye 2&quot; dünyasını seçer ve ilk dünyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyunu oynayarak hedef puana ulaşınca ikinci seviyenin açıldığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Seviye geçişini puan yerine bir hedefe bağlar. Haritanın sonuna bir kale yerleştirir ve kaleye çarpınca sonraki seviyeye geçen &quot;EĞER çarp kale YAP sonraki seviye&quot; kuralını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci seviyedeki Kodu&#x27;ya da hareket ve puan kurallarını ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Birinci seviyeden ikinci seviyeye geçişi hangi hedefe bağladınız ve bunu nasıl kodladınız? Seviyeler oyuncunun hedefe odaklanmasını nasıl etkiler?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta oyuncuyu takip eden rakip karakterlerin kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İkinci dünyayı kaydetmediği için &quot;Sonraki Seviye&quot; listesinde bulamayan öğrencilerin yanına gidilir. Kaydetme ve seviye seçme adımları birlikte tekrarlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İki seviyeli oyunu tamamlayan öğrencilere, ikinci seviyeye de bir &quot;sonraki seviye&quot; kuralı ekleyerek üç seviyeli bir oyun kurma görevi verilir."
+ ]
+}

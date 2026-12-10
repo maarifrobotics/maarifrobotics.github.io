@@ -1,0 +1,156 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Byte Kit: Potansiyometre Modülü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Elde ettiği bilgileri sorgular."
+ },
+ "kazanim": [
+  "Potansiyometre modülünü kontrol kartına doğru kapıdan bağlar.",
+  "Potansiyometre çevrildikçe değişen değerleri okuyarak inceler.",
+  "Potansiyometreden gelen değere göre LED&#x27;in parlaklığını kademeli olarak değiştiren bir algoritma yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablosu, LED modülü, potansiyometre modülü ve bağlantı kabloları",
+  "Pinoo Studio"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Radyoların ses düğmeleri ve bazı lambaların parlaklığını ayarlayan çevirmeli düğmeler hatırlatılır. Butonun yalnızca açık ve kapalı anlamına gelen 1 ve 0 değerlerini verdiği, oysa bazen değerlerin kademeli olarak değiştirilmesine ihtiyaç duyulduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu kademeli ayarı yapan çevirmeli düğmeye potansiyometre dendiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin elde ettiği bilgileri sorguladığı açıklanır. Bugün potansiyometre çevrildikçe değişen sayıların bizzat okunup incelenerek bu değerlerin LED üzerindeki etkisinin sorgulanacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Potansiyometrenin ne olduğu anlatılır: Potansiyometre, çevrilerek değeri değiştirilen bir düğmedir. Çevrildikçe karta 0 ile 1023 arasında farklı bir sayı gönderir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kademeli kontrol açıklanır: Buton yalnızca açık ve kapalı olmak üzere iki değer verir. Potansiyometre ise aradaki bütün değerleri verdiği için LED&#x27;in parlaklığı yavaş yavaş ayarlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Radyoların ses düğmesi, ocakların ateş ayarı ve bazı lambaların parlaklık düğmesi birer potansiyometredir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörler kategorisindeki &quot;Potansiyometre Sensörü Kapı (7) Oku&quot; bloğu tanıtılır. Potansiyometre çevrildikçe 0 ile 1023 arasında değer verdiği Canlı Mod&#x27;da bloğa tıklanarak gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Led ve Buzzer&quot; kategorisindeki &quot;Sinyal Değeri Ayarla Kapı 2&quot; bloğunun 2 numaralı kapıya bağlı LED&#x27;in parlaklığını kademeli olarak ayarladığı açıklanır. LED&#x27;in parlaklık değerinin en fazla 255 olabileceği, bu yüzden potansiyometre değerinin 4&#x27;e bölünerek gönderileceği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometreyi 7, LED modülünü 2 numaralı kapıya bağlar (Şekil 27a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.jpg",
+     "cap": "<b>Şekil 27a: Potansiyometre ve LED bağlantısı. </b>LED Kapı 2&#x27;ye, potansiyometre arka yüzdeki analog Kapı 7&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 3&#x27;e takılabilir. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometre çevrildikçe LED&#x27;in parlaklığını değiştiren &quot;Işık Ayarı (Dimmer)&quot; kodunu yazar (Şekil 27b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img046.jpg",
+     "cap": "<b>Şekil 27b: Dimmer kodu. </b>Potansiyometre 0–1023 arası değer verir. Değer 4&#x27;e bölünerek LED&#x27;in kabul ettiği 0–255 aralığına getirilir."
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometrenin düğmesini yavaşça iki yöne çevirerek LED&#x27;in kademeli olarak kısılıp parladığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometre değerini bir değişkene kaydeder ve kuklanın bu değeri sahnede söylemesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometre değeri belirli bir sınırı geçtiğinde buzzer&#x27;ın uyarı vermesini sağlayan bir koşul ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Potansiyometrenin değerini okumak için hangi bloğu kullandınız? Bir butonla ışığı açıp kapatmak ile potansiyometreyle parlaklığı ayarlamak arasında ne fark var?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta belirli açılara dönebilen servo motorla bir otopark bariyeri tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;Sinyal Değeri Ayarla&quot; yerine &quot;LED Kapı … Değeri … Ayarla&quot; bloğunu kullandığı için LED&#x27;i yalnızca açıp kapatabilen öğrencilerin yanına gidilir. İki bloğun farkı birlikte denenerek gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Işık ayarını tamamlayan öğrencilere, potansiyometre değerine göre üç LED&#x27;in sırayla yandığı bir &quot;seviye göstergesi&quot; tasarlama görevi verilir."
+ ]
+}

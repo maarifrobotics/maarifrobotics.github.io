@@ -1,0 +1,172 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Byte Kit: Işık Algılayıcı ve Değişken Kullanımı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Işık algılayıcı (LDR) modülünü kontrol kartına doğru kapıdan bağlar.",
+  "Işık algılayıcıdan gelen değeri okuyarak bir değişkene kaydeder.",
+  "Ortam karardığında LED&#x27;i yakan, enerji tasarrufu sağlayan bir aydınlatma algoritması yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablosu, LED modülü, ışık algılayıcı modülü ve bağlantı kabloları",
+  "Pinoo Studio",
+  "Çalışma Kâğıdı 3: Işık Ölçüm Kâğıdı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sokak lambalarının ve gece lambalarının gündüz sönük kalırken hava karardığında kimse düğmeye basmadan nasıl yandığı öğrencilere sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu sistemlerde ortamdaki ışık miktarını ölçen ışık algılayıcıların bulunduğu, algılayıcıdan gelen değer sürekli değiştiği için bu değerin bir değişkende saklandığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin kaynaklarını, özellikle elektrik enerjisini, israf etmeden verimli kullandığı açıklanır. Bugün tasarlanacak akıllı lambanın gündüz gereksiz yere yanmayarak enerji tasarrufu sağlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Işık sensörünün nasıl çalıştığı anlatılır: Işık sensörü, ortamdaki ışığa göre farklı bir sayı verir. Ortam karardıkça sayı değişir ve program buna bakarak karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınır değerin ne olduğu açıklanır: Sınır değer (eşik değeri), programın &quot;karanlık&quot; ile &quot;aydınlık&quot; arasındaki sınırı belirlemek için kullandığı sayıdır. Sınıfın ışığına göre bu sayı değiştirilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Sokak lambaları ve bazı arabaların farları, hava kararınca ışık sensörü sayesinde kendiliğinden yanar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkenler kategorisinde &quot;Işık&quot; adında bir değişken oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörler kategorisindeki &quot;Işık Algılayıcı Kapı (7) Oku&quot; bloğu tanıtılır. Bu bloğun 0 ile 1023 arasında bir değer verdiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Işık değişkenini (Işık Algılayıcı Kapı (7) Oku) yap&quot; bloğu &quot;sürekli tekrarla&quot; bloğunun içine yerleştirilir. Canlı Mod&#x27;da değişkenin değeri sahnede görünür. Algılayıcının üzeri elle kapatılıp açılarak değerin karanlıkta ve aydınlıkta nasıl değiştiği gözlemlenir ve iki durum arasında bir sınır değer seçilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Işık algılayıcıyı 7, LED modülünü 1 numaralı kapıya bağlar (Şekil 26a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img042.jpg",
+     "cap": "<b>Şekil 26a: Işık algılayıcı ve LED bağlantısı. </b>LED Kapı 1&#x27;e, ışık algılayıcı kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "&quot;Işık&quot; değişkenini oluşturur ve algılayıcının değerini bu değişkene kaydeden bloğu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Algılayıcının üzerini kapatıp açarak karanlık ve aydınlık değerlerini Çalışma Kâğıdı 3&#x27;e not eder ve bir sınır değer seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hava karardığında LED&#x27;i yakan, aydınlıkta söndüren kodu yazar. Aşağıdaki kod, karanlıkta değeri düşen bir algılayıcı içindir (Şekil 26b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img043.jpg",
+     "cap": "<b>Şekil 26b: Akıllı lamba kodu. </b>Algılayıcının değeri Işık değişkenine kaydedilir. Değer 400&#x27;den küçükse ortam karanlık sayılır ve LED yanar. Sınır değer kendi ölçümlerinize göre değiştirilebilir."
+    },
+    {
+     "t": "li",
+     "h": "Algılayıcının üzerini elleriyle kapatarak LED&#x27;in yandığını, ellerini çektiğinde söndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınır değeri değiştirerek lambanın daha erken veya daha geç yanmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Buzzer modülünü ekleyerek hava tamamen karardığında kısa bir uyarı sesi çıkaran bir güvenlik özelliği ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ortamın ışık miktarını ölçmek için hangi bloğu kullandınız? Algılayıcı değerini bir değişkene kaydetmek kodunuzu incelemeyi nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta çevrilerek değeri değiştirilen potansiyometre modülünün kullanılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;&lt;&quot; işaretini ters kurduğu için lambası aydınlıkta yanıp karanlıkta sönen öğrencilerin yanına gidilir. Not ettikleri karanlık ve aydınlık değerleri birlikte incelenerek koşul düzeltilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Akıllı lambayı tamamlayan öğrencilere, ortam az karanlıkken bir LED&#x27;i, çok karanlıkken iki LED&#x27;i yakan iki kademeli bir aydınlatma sistemi kurma görevi verilir."
+ ]
+}

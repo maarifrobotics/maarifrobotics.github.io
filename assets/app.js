@@ -93,7 +93,10 @@ let dil = new URLSearchParams(location.search).get("lang") || "tr";
 if (!METIN[dil] || dil === "fr") dil = "tr";
 // İçerik çevirisi (Türkçe metin → İngilizce). Bulunamazsa Türkçe gösterilir.
 let CEVIRI = {};
-const c = (s) => (dil === "en" && s && CEVIRI[s]) || s;
+const c = (s) => {
+  if (dil === "en" && s && !CEVIRI[s] && /[a-zçğıöşüâ]/i.test(s)) (window.__ceviriEksik = window.__ceviriEksik || new Set()).add(s); // eksik çeviri takibi
+  return (dil === "en" && s && CEVIRI[s]) || s;
+};
 async function ceviriYukle() {
   if (dil === "en" && !Object.keys(CEVIRI).length) {
     try { CEVIRI = await (await fetch("data/ceviri-en.json")).json(); } catch (e) {}

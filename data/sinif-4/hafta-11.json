@@ -1,0 +1,166 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "BBC micro:bit ile Tanışma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "BBC micro:bit kartının üzerindeki LED ekran, A ve B tuşları ve pinler gibi temel bileşenleri ayırt eder.",
+  "Bilgisayarda yazdığı kodu micro:bit kartına yükleme adımlarını uygular.",
+  "Kartın LED ekranında yazı, sayı ve basit şekiller gösterir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları ve USB kabloları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img014.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa bir micro:bit kartı gösterilir. Bugüne kadar kodların hep ekrandaki karakterleri yönettiği, artık avuç içine sığan gerçek bir karta yükleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartın önündeki 25 LED&#x27;den oluşan ekran, A ve B tuşları ve alt kenardaki pinler ile arkasındaki işlemci ve sensörler kısaca tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu ve bu teknolojilerin yalnızca kullanıcısı değil, üreticisi olmaya çalıştığı açıklanır. Akıllı saatler ve robotlar gibi cihazlarda da benzer kartların kullanıldığı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "micro:bit&#x27;in ne olduğu anlatılır: micro:bit, çocukların kodlamayı öğrenmesi için yapılmış küçük bir bilgisayardır. Üzerinde 25 küçük LED, iki tuş ve hareketi algılayan sensörler bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Simülatörün ne işe yaradığı açıklanır: Simülatör, kartın ekrandaki bir kopyasıdır. Kod karta yüklenmeden önce burada denenir ve hatalar erkenden bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: İngiltere&#x27;de bir milyon öğrenciye micro:bit dağıtılmış ve öğrenciler bu kartlarla hava durumu istasyonları, oyunlar ve alarm sistemleri yapmıştır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada MakeCode editörü açılır. Soldaki simülatör, ortadaki blok kategorileri ve sağdaki kod alanı tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğunun kart açıldığında bir kez, &quot;her zaman&quot; bloğunun ise kart açık kaldıkça sürekli çalıştığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Temel kategorisinden &quot;dizgi göster&quot; bloğu eklenip içine dersin adı yazılır. Ardından &quot;led&#x27;leri göster&quot; bloğunda karelere tıklanarak bir kare ve bir üçgen çizilir. Kodun simülatörde anında çalıştığı gösterilir (Şekil 11a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg",
+     "cap": "<b>Şekil 11a: BBC micro:bit kartının ön ve arka yüzü. </b>Ön yüzde 25 LED&#x27;den oluşan 5x5 ekran, A ve B tuşları, dokunmatik logo ve alt kenarda 0, 1, 2, 3V ve GND pinleri bulunur. Arka yüzde USB girişi, pil girişi, sıfırlama tuşu, işlemci, ivmeölçer ve pusula, hoparlör, mikrofon ile radyo ve Bluetooth anteni yer alır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğuna &quot;dizgi göster&quot; bloğunu ekleyerek ekranda kendi adını kaydırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Altına üç &quot;led&#x27;leri göster&quot; bloğu ekler ve sırayla bir çizgi, bir artı ve bir kare çizer (Şekil 11b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img016.png",
+     "cap": "<b>Şekil 11b: MakeCode&#x27;da ilk program. </b>Solda simülatör, ortada blok kategorileri, sağda kod alanı bulunur. Kart açılınca ad bir kez kayar, ardından çizgi, artı ve kare sırayla gösterilir. Simülatörde son şekil olan kare görünmektedir."
+    },
+    {
+     "t": "li",
+     "h": "Kodu simülatörde dener, ardından &quot;İndir&quot; düğmesine basar ve indirilen dosyayı USB ile bağladığı &quot;MICROBIT&quot; sürücüsüne kopyalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kartın arkasındaki sarı ışığın yanıp sönmesini bekler ve kodun gerçek LED&#x27;lerde çalıştığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;simgeyi göster&quot; bloğuyla kalp, ok veya gülen yüz gibi hazır simgeler ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekiller arasına &quot;duraklat (ms)&quot; bloğu ekleyip süreleri değiştirerek kısa bir ışık animasyonu oluşturur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Yazdığınız kodu gerçek bir karta yüklediğinizde ne hissettiniz? Günlük hayatta hangi cihazların içinde benzer programlanabilir kartlar bulunabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kart üzerindeki A ve B tuşlarının kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İndirilen dosyayı &quot;MICROBIT&quot; sürücüsüne kopyalamakta zorlanan veya kabloyu takamayan öğrencilerin yanına gidilir. Dosya taşıma adımları birlikte, yavaşça tekrarlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İlk yüklemeyi tamamlayan öğrencilere, &quot;her zaman&quot; bloğu içinde iki farklı simgeyi art arda göstererek sürekli tekrar eden bir animasyon tasarlama görevi verilir."
+ ]
+}

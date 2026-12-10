@@ -1,0 +1,161 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Byte Kit: Gelişmiş LED ve Buzzer",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Buzzer modülünü kontrol kartına doğru kapıdan bağlar.",
+  "LED ve buzzer modüllerini belirli bir zaman planına göre birlikte çalıştırır.",
+  "Döngü ve bekleme bloklarını kullanarak planlı bir uyarı/alarm algoritması tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablosu, LED modülü, buzzer modülü ve bağlantı kabloları",
+  "Pinoo Studio"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta yapılan LED yakıp söndürme projesi hatırlatılır. Yalnızca ışıkla yapılan uyarıların bazı durumlarda, örneğin görme engelli bireyler için veya çok aydınlık ve gürültülü ortamlarda, yetersiz kalabileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ambulanslarda, itfaiye araçlarında ve fabrikalarda uyarının hem ışıklı hem de sesli olarak planlandığı açıklanır ve ses modülü olan buzzer tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin çalışmalarını önceden planlayarak gerçekleştirdiği açıklanır. Bugün tasarlanacak alarmda ışık ve sesin rastgele değil, planlanmış bir zaman düzenine göre çalışacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Buzzer&#x27;ın ne olduğu anlatılır: Buzzer, elektrik verildiğinde ses çıkaran küçük bir hoparlördür. Farklı değerler verilerek farklı notalar çaldırılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Işık ve sesin birlikte kullanılması açıklanır: Bir uyarının hem görülmesi hem duyulması daha güvenlidir. Bu yüzden birçok cihaz ışık ile sesi aynı anda kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mikrodalga fırınlar yemek ısınınca öter, yaya geçitlerindeki trafik ışıkları da görme engelliler için ses çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Led ve Buzzer&quot; kategorisindeki buzzer blokları tanıtılır: &quot;Buzzer Kapı (2) Değeri (1) Ayarla&quot; bloğunda 1 değerinin sesi açtığı, 0 değerinin kapattığı, &quot;Buzzer Ses Çıkar Kapı (2) Nota (…)&quot; bloğunun ise belirli bir notayı çaldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buzzer modülü kartın 2 numaralı kapısına, LED modülü 1 numaralı kapısına bağlanır (Şekil 24a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img038.jpg",
+     "cap": "<b>Şekil 24a: LED ve buzzer bağlantısı. </b>LED modülü Kapı 1&#x27;e, buzzer modülü Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "LED ve buzzer bloklarının aynı anda açılıp kapanması için alt alta nasıl yerleştirilmesi gerektiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED modülünü 1, buzzer modülünü 2 numaralı kapıya bağlar ve kartını bilgisayara bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Işık ve sesin birlikte açılıp kapandığı &quot;Ambulans Alarmı&quot; kodunu yazar (Şekil 24b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img039.jpg",
+     "cap": "<b>Şekil 24b: Ambulans Alarmı kodu. </b>LED ve buzzer aynı anda açılıp 0,5 saniye sonra birlikte kapanır."
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalıştırarak LED yandığında buzzer&#x27;ın öttüğünü, LED söndüğünde sesin kesildiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bekleme sürelerini değiştirerek farklı alarm ritimleri dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Buzzer Ses Çıkar&quot; bloğuyla iki farklı notayı art arda çalarak bir siren sesi tasarlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: LED ve buzzer&#x27;ın aynı anda açılıp kapanmasını nasıl planladınız? Günlük hayatta hem sesli hem ışıklı çalışan uyarı sistemlerine hangi örnekleri verebilirsiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sistemin bir butonla kontrol edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> LED ve buzzer bloklarında aynı kapı numarasını seçen öğrencilerin yanına gidilir. Her modülün takıldığı kapı ile bloktaki numara birlikte eşleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Alarmı tamamlayan öğrencilere, &quot;Buzzer Ses Çıkar&quot; bloğundaki notaları kullanarak kısa bir melodi çalan ve melodinin her notasında LED&#x27;i yakan bir kapı zili tasarlama görevi verilir."
+ ]
+}

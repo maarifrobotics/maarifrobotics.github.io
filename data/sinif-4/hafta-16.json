@@ -1,0 +1,160 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Scratch: Hareket ve Görünüm Blokları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Kuklanın sahnedeki konumunu ve yönünü adım atma, dönme ve süzülme gibi hareket bloklarıyla kontrol eder.",
+  "Kuklanın canlı görünmesi için kostüm değiştirme ve konuşma bloklarını kullanır.",
+  "Bir hikâyedeki olayları hareket ve görünüm bloklarıyla doğru sırada kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada yeni bir Scratch projesi açılır ve kısa bir hikâye anlatılır: &quot;Kedimiz ormanda acıkmış. Önce etrafına bakınacak, sonra yiyeceğine doğru koşacak ve onu bulunca bize haber verecek!&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu hikâyeyi canlandırmak için kedinin yalnızca düz gitmesinin yetmeyeceği, dönme, süzülme ve yürüyormuş gibi görünmek için kostüm değiştirme bloklarının gerektiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir amaca ulaşmak için elindeki araçları merakla incelediği açıklanır. Bugün kediyi yiyeceğine ulaştırmak için Hareket ve Görünüm kategorilerindeki blokların tek tek denenerek araştırılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kostümün ne olduğu anlatılır: Bir kuklanın birden fazla görünüşü olabilir; bunlara kostüm denir. Kostümler hızla değiştirildiğinde kukla yürüyor veya koşuyor gibi görünür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Animasyonun nasıl oluştuğu açıklanır: Birbirine çok benzeyen resimler art arda hızlıca gösterilince göz bunları hareket olarak algılar. &quot;Bekle&quot; bloğu hareketin hızını belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Defterin köşesine her sayfada biraz farklı bir çöp adam çizip sayfaları hızla çevirince çöp adam hareket ediyormuş gibi görünür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hikâyenin adımları bloklarla birlikte canlandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kedinin etrafına bakınması için Hareket kategorisinden &quot;15 derece dön&quot; bloğu ile Kontrol kategorisinden &quot;0.5 saniye bekle&quot; bloğu art arda kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kedinin yerinde kaymak yerine yürüyormuş gibi görünmesi için Görünüm kategorisindeki &quot;sonraki kostüm&quot; bloğunun iki kostüm arasında geçiş yaparak nasıl bir yürüme etkisi oluşturduğu gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrak bloğunun altına &quot;15 derece dön&quot; ve &quot;2 saniye boyunca Merhaba! Yiyeceğim nerede? de&quot; bloklarını ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kontrol kategorisinden &quot;10 defa tekrarla&quot; bloğunu ekler ve içine &quot;10 adım git&quot; ile &quot;sonraki kostüm&quot; bloklarını koyarak kedinin yürüyerek ilerlemesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En alta &quot;1 saniyede rastgele konuma süzül&quot; ve &quot;2 saniye boyunca Yaşasın, yiyeceğimi buldum! de&quot; bloklarını ekler (Şekil 16a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img023.jpg",
+     "cap": "<b>Şekil 16a: Yiyeceğini arayan kedi. </b>&quot;10 defa tekrarla&quot; bloğunun içindeki &quot;10 adım git&quot; ve &quot;sonraki kostüm&quot; blokları kedinin yürüyormuş gibi ilerlemesini sağlar."
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basarak kedinin etrafına bakındığını, yürüdüğünü, süzüldüğünü ve sevindiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodun en başına &quot;x: 0 y: 0 konumuna git&quot; ve &quot;90 yönüne dön&quot; bloklarını ekleyerek kedinin her seferinde aynı yerden başlamasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kedi yiyeceğini bulduğunda &quot;boyutu 10 birim değiştir&quot; bloğuyla büyümesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kedinin gerçekten yürüdüğünü hissettirmek için hangi bloğu kullandınız? Blokları hikâyenin sırasına göre dizmek uygulamanızı nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sahneye dekor ve yeni kuklalar eklenerek kedinin klavyenin yön tuşlarıyla yönetileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kediyi sahneden dışarı çıkaran veya adımların sırasını karıştıran öğrencilerin yanına gidilir. Kodun başına &quot;x: 0 y: 0 konumuna git&quot; bloğu eklenerek kedinin her seferinde ortadan başlaması sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hikâyeyi tamamlayan öğrencilere, sahneye bir yiyecek kuklası ekleyip kedinin &quot;rastgele konum&quot; yerine bu kuklaya süzülmesini sağlama görevi verilir."
+ ]
+}

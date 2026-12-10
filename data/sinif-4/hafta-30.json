@@ -1,0 +1,122 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları ve Fikir Geliştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Toplumsal veya çevresel bir problemi inceleyerek bu probleme çözüm sunacak fuar projesinin temel algoritmasını planlar.",
+  "Takım arkadaşlarıyla beyin fırtınası yaparak fikirlerini somut bir proje planına dönüştürür.",
+  "Projede kullanılacak modülleri ve kod akışını fon kartonu üzerinde planlayarak görev dağılımını yapar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Çalışma Kâğıdı 4: Proje Planlama Şablonu",
+  "Büyük fon kartonları ve renkli keçeli kalemler"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrencilerin yıl boyunca kodlama ve robotik alanında önemli beceriler kazandığı belirtilir. Bu birikimin okula, öğretmenlere ve velilere sergileneceği bir &quot;Yıl Sonu Proje Fuarı&quot; düzenleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin hem kendisinin hem de insanlığın yararı için hayaller kurduğu ve bu hayalleri gerçekleştirmek için ilk adımı atmaktan çekinmediği açıklanır. Bugün takımların insanlığa yarar sağlayacak fikirler üzerine hayal kurarak fuar projelerinin temelini atacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevremizdeki bir sorundan çıkar. &quot;Okulda, evde veya mahallede insanlar neyle zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıda çizilir; hangi malzemelerin kullanılacağı ve takımda kimin ne yapacağı yazılır. Plan, zamanın boşa gitmesini önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mucitler de önce bir sorun fark eder. Örneğin bisiklet kaskı, düşüşlerde başı korumak için icat edilmiştir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir projenin yalnızca kod yazmaktan ibaret olmadığı, problemin belirlenmesi, kullanılacak modüllerin seçilmesi ve kod akışının önceden kâğıt üzerinde planlanması gerektiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tahtaya örnek bir planlama tablosu çizilir: Problem nedir? → Hangi girdi ve çıkış modülleri kullanılacak? → Kod akışı nasıl olacak?",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler 3-4 kişilik takımlara ayrılır ve fon kartonu üzerinde proje planlarını hazırlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1, Problem Seçimi:</b> Takımlar bir sorun belirler. Görme engellilerin günlük hayatı, tarlada su israfı veya orman yangınlarının erken fark edilmesi örnek olarak verilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2, Modül Seçimi:</b> Sistem için hangi modüllere ihtiyaç duyulduğunu kartona yazar. Örneğin yangını fark etmek için alev algılayıcı, uyarı için buzzer ve LED, müdahale için servo motor seçilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3, Akış Şeması:</b> Projenin kod akışını kartona çizer. Önce girdi olarak algılayıcı okunur, sonra sınır değerin aşılıp aşılmadığı kontrol edilir, en son çıkış olarak LED yakılır, buzzer öttürülür veya motor çalıştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4, Görev Paylaşımı:</b> Takımda kodlama, maket tasarımı ve sunum sorumluları belirlenip kartona yazılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Takımınızla hangi probleme çözüm üretmek için proje fikri geliştirdiniz? Kodu yazmaya başlamadan önce akışı kâğıt üzerinde planlamak işinizi nasıl kolaylaştıracak?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta planlanan projelerin kodlarının yazılacağı ve maketlerinin hazırlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir üretmekte zorlanan veya fikrini modüllerle ilişkilendiremeyen takımların yanına gidilir. Buton, LED ve servo motor gibi temel modüller hatırlatılarak akıllı ev veya akıllı bariyer gibi uygulanabilir projelere yönlendirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Planını hızla tamamlayan takımlara, projelerine ikinci bir senaryo ekleme görevi verilir. Örneğin akıllı sulama projesinde toprak nemine ek olarak su deposu azaldığında da uyarı veren bir koşul planlarlar."
+ ]
+}

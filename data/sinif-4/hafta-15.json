@@ -1,0 +1,165 @@
+{
+ "no": 15,
+ "meta": {
+  "Konu": "Scratch ile Blok Tabanlı Kodlamaya Giriş",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrenme motivasyonuna sahiptir."
+ },
+ "kazanim": [
+  "Scratch arayüzünün sahne, kukla listesi, blok kategorileri ve kod alanı gibi bölümlerini tanır.",
+  "Kod bloklarının üst üste eklenme mantığını ve yukarıdan aşağıya çalışma sırasını keşfeder.",
+  "Kuklayı sahnede hareket ettiren ve konuşturan ilk basit uygulamasını tamamlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Scratch&#x27;te yeni bir proje açılır. Sahnedeki kedi kuklası ve beyaz sahne öğrencilere gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "micro:bit ile fiziksel bir karttan yeniden ekrandaki dünyaya dönüldüğü, Scratch&#x27;te kendi hikâye ve oyunlarının sıfırdan tasarlanacağı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin yeni bir araç gördüğünde onu öğrenmek için istekli olduğu açıklanır. Bugün Scratch&#x27;in menülerinin ve renkli bloklarının bir kâşif gibi merakla inceleneceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Blok tabanlı kodlamanın mantığı anlatılır: Bloklar, bilgisayara verilen komutların renkli yapboz parçalarına dönüştürülmüş hâlidir. Yapboz gibi birbirine eklenir ve yukarıdan aşağı sırayla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kategorilerin renklerle ayrıldığı açıklanır: Hareket blokları mavi, görünüm blokları mor, olay blokları sarı renktedir. Renkler, aranan bloğun hangi bölümde olduğunu bulmayı kolaylaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Scratch&#x27;i dünyanın her yerinde milyonlarca çocuk kullanır ve kendi yaptıkları oyunları birbirleriyle paylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Scratch arayüzü tanıtılır: soldaki renkli blok kategorileri, ortadaki kod alanı ve sağdaki sahne ile kukla listesi (Şekil 15a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img021.jpg",
+     "cap": "<b>Şekil 15a: Scratch arayüzü. </b>1: Blok kategorileri. 2: Seçili kategorinin blokları. 3: Kod alanı. 4: Yeşil bayrak ve durdurma düğmesi. 5: Sahne. 6: Kukla bilgileri ve kukla listesi. 7: Kukla Seç. 8: Dekor Seç. 9: Eklenti Ekle (21. haftada Müzik eklentisi buradan eklenir)."
+    },
+    {
+     "t": "li",
+     "h": "Blokların soldan farenin sol tuşuyla tutulup kod alanına nasıl sürüklendiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Blokların üstündeki ve altındaki çıkıntılar gösterilir. Blokların yapboz gibi üst üste eklendiği ve yukarıdan aşağıya sırayla çalıştığı birlikte keşfedilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Olaylar kategorisinden yeşil bayrak simgeli &quot;… e tıklandığında&quot; bloğunu kod alanına sürükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Altına Görünüm kategorisinden &quot;2 saniye boyunca Merhaba! de&quot; bloğunu ekler ve yazıyı &quot;Benim adım Kedi, kodlama dünyasına hoş geldiniz!&quot; olarak değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En alta Hareket kategorisinden &quot;10 adım git&quot; bloğunu ekler (Şekil 15b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img022.jpg",
+     "cap": "<b>Şekil 15b: İlk Scratch kodu. </b>Yeşil bayrağa tıklandığında kedi önce 2 saniye konuşur, sonra 10 adım yürür. Bloklar yukarıdan aşağıya sırayla çalışır."
+    },
+    {
+     "t": "li",
+     "h": "Sahnenin üstündeki yeşil bayrağa tıklayarak kedinin önce konuştuğunu, sonra yürüdüğünü gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ses kategorisinden &quot;Miyav sesini başlat&quot; bloğunu ekleyerek kediyi hem konuşturan hem yürüten hem de ses çıkartan bir dizi oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Blokların sırasını değiştirerek kodun çalışma sırasının nasıl değiştiğini gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Yeşil bayrağa tıkladığınızda bloklar hangi sırayla çalıştı? Yeni bir programı merakla incelemek öğrenmenizi nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kuklanın döndürüleceği, süzüleceği ve kostüm değiştirerek yürütüleceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Blokları sürüklerken fare tuşunu erken bırakan veya blokları birbirine eklemeyi kaçıran öğrencilerin yanına gidilir. Bloğun bir öncekinin altına yaklaştırıldığında beliren gri gölgeye dikkat çekilerek sürükle-bırak birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> İlk uygulamayı hızla tamamlayan öğrencilere, Görünüm kategorisindeki &quot;renk etkisini 25 değiştir&quot; bloğunu araştırıp kedinin konuşurken renk değiştirmesini sağlama görevi verilir."
+ ]
+}

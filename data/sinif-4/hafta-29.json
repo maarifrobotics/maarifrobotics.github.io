@@ -1,0 +1,147 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Byte Kit: Entegre Proje Tasarımı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "Yaşadığı çevreye karşı duyarlı hareket eder."
+ },
+ "kazanim": [
+  "Dönem boyunca öğrendiği buton, ışık algılayıcı ve potansiyometre gibi girdi modüllerini LED, buzzer ve servo motor gibi çıkış modülleriyle tek bir sistemde birleştirir.",
+  "Yaşadığı çevredeki canlıların veya doğanın bir problemine odaklanarak duyarlı bir çözüm fikri geliştirir.",
+  "Tasarladığı algoritmayı kod bloklarıyla yapılandırarak çalışan bir robotik prototipe dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablosu ve LED, buzzer, servo motor, ışık algılayıcı, buton ve potansiyometre modüllerinin tümü",
+  "Pinoo Studio",
+  "Prototip malzemeleri: atık kartonlar, plastik kaplar, dondurma çubukları, yapıştırıcı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa tüm Byte Kit modülleri gösterilir. Her hafta bir modülün çalışma mantığının ayrı ayrı öğrenildiği hatırlatılır. Bugün bu modüllerin birleştirilerek özgün projeler tasarlanacağı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tahtaya şu soru yazılır: &quot;Çevremizdeki sokak hayvanları, engelli bireyler veya doğamız için teknolojiyi kullanarak bir çözüm üretebilir miyiz?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Merhametli bireylerin yaşadığı çevreye, doğaya ve diğer canlılara karşı duyarlı davrandığı açıklanır. Bugün bu duyarlılığın teknolojiyle birleştirilerek çevresel bir soruna çözüm üretileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Girdi ve çıktı modüllerinin nasıl birleştirildiği anlatılır: Akıllı bir sistemde bir girdi modülü (buton, ışık sensörü, potansiyometre) bilgi verir, bir çıktı modülü (LED, buzzer, servo) de buna göre çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Teknolojinin insanlara nasıl yardım edebileceği açıklanır: İyi bir proje, birinin işini kolaylaştırır. Hayvanlar, yaşlılar veya engelli bireyler için yapılan buluşlar topluma fayda sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı mama kapları belli saatte kendiliğinden açılarak evde kimse yokken kedi ve köpekleri besler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler takımlara ayrılır ve modülleri masalarına dizer. &quot;Hangi girdi modülüyle hangi çıkış modülünü birleştirirsek çevreye duyarlı bir sistem kurabiliriz?&quot; sorusu takımlarda tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Masalar gezilerek fikirlere yön verilir: &quot;Sokak hayvanları için akıllı bir mama kabı yapmak istiyorsanız, butona basıldığında kapağı açan servo motoru nasıl kodlarsınız?&quot; veya &quot;Bir engelli birey için hava kararınca kendiliğinden yanan bir lamba nasıl kurulur?&quot;",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Takımlar aşağıdaki örneklerden birini seçer veya kendi fikirlerini geliştirir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Örnek Proje A, Akıllı Mama Kabı:</b> Buton ve servo motor birleştirilir. Butona basıldığında servo motor 90 derece dönerek mama haznesinin kapağını açar, 3 saniye sonra yeniden kapatır (Şekil 29a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 29a: Örnek Proje A bağlantısı: Akıllı Mama Kabı. </b>Servo motor Kapı 1&#x27;e, buton Kapı 4&#x27;e takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img050.jpg",
+     "cap": "<b>Şekil 29b: Akıllı Mama Kabı kodu. </b>Başlangıçta kapak kapalıdır (0°). Butona basıldığında servo 90° dönerek kapağı açar, 3 saniye sonra kapatır."
+    },
+    {
+     "t": "li",
+     "h": "<b>Örnek Proje B, Akıllı Çevre Aydınlatması:</b> Işık algılayıcı, LED ve buzzer birleştirilir. Hava karardığında LED yanar. Tamamen karardığında buzzer kısa bir uyarı verir (Şekil 29c).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img051.jpg",
+     "cap": "<b>Şekil 29c: Örnek Proje B bağlantısı: Akıllı Çevre Aydınlatması. </b>LED Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, ışık algılayıcı arka yüzdeki Kapı 7&#x27;ye takılır. Kod, 26. haftadaki akıllı lambaya buzzer koşulu eklenerek yazılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "Takımlar kodlarını yazar, karta yükler ve karton ile plastik kaplardan projelerinin maketini hazırlayarak sistemi çalışır hâle getirir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projenizi tasarlarken önceki haftalarda öğrendiğiniz hangi blokları kullandınız? Teknolojiyi çevrenize duyarlılıkla birleştirmek size ne hissettirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yıl sonu proje fuarı için hazırlıklara başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Birden fazla modülü bağlarken kapı numaralarını karıştıran takımların yanına gidilir. Proje tek bir girdi ve tek bir çıkış modülüyle, örneğin buton ve LED, sadeleştirilerek tamamlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızla bitiren takımlara, sistemlerine ikinci bir koşul ekleme görevi verilir. Örneğin mama kabının yalnızca hava aydınlıkken açılmasını sağlarlar."
+ ]
+}

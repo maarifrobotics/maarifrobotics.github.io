@@ -1,0 +1,186 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Byte Kit: Akıllı Işık Sistemleri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "Byte Kit kontrol kartının yapısını ve modüllerin bağlandığı numaralı kapı (port) sistemini tanır.",
+  "LED modülünü karta bağlar ve yazılımdaki LED bloğuyla eşleştirir.",
+  "LED&#x27;i belirli aralıklarla yakıp söndüren ilk robotik algoritmasını kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: Pinoo Shield kontrol kartı, USB kablosu, LED modülü ve bağlantı kablosu",
+  "Pinoo Studio: Pinoo Shield ve Dikey Bloklar seçilir"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Byte Kit kontrol kartı ve modüller öğrencilere gösterilir. Scratch ile ekrandaki karakterlerin, Makey Makey ile iletken nesnelerin yönetildiği, artık robotların ve akıllı ev sistemlerinin arkasındaki kart ve modüllerle çalışılacağı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kart üzerindeki numaralı kapılar tanıtılır ve modüllerin tek bir kabloyla, karmaşık devre kurmadan nasıl bağlandığı gösterilir (Şekil 23a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img034.jpg",
+     "cap": "<b>Şekil 23a: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu ve çevresindeki otomatik sistemlerin nasıl çalıştığını merak ettiği açıklanır. Bugün sokak lambaları ve akıllı evlerdeki ışık sistemlerinin arkasındaki mantığın Byte Kit ile deneyimleneceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı bir sistemin parçaları anlatılır: Kontrol kartı robotun beyni gibidir. Kartın üzerindeki numaralı yuvalara (portlara) LED, buzzer ve sensör gibi modüller takılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;in ne olduğu açıklanır: LED, elektrik verildiğinde ışık saçan küçük bir lambadır. Çok az elektrik harcar ve uzun süre bozulmadan çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Televizyon kumandasının ışığı, bilgisayarın açık lambası ve sokaklardaki yeni lambalar LED&#x27;dir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır ve &quot;Led ve Buzzer&quot; kategorisi tanıtılır (Şekil 23b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 23b: Pinoo Studio editörü. </b>1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak."
+    },
+    {
+     "t": "li",
+     "h": "Olaylar kategorisinden yeşil bayrak bloğu, Kontrol kategorisinden &quot;sürekli tekrarla&quot; bloğu kod alanına eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED modülü kartın 1 numaralı kapısına bağlanır. &quot;LED Kapı (1) Değeri (1) Ayarla&quot; bloğu &quot;sürekli tekrarla&quot; bloğunun içine eklenir. Değerin 1 olduğunda LED&#x27;in yandığı, 0 olduğunda söndüğü açıklanır (Şekil 23c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img036.jpg",
+     "cap": "<b>Şekil 23c: LED modülünün bağlantısı. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlikteki ikinci LED Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "Kart bağlanıp kod çalıştırıldığında LED modülünün yandığı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED modülünü kabloyla kartın 1 numaralı kapısına bağlar ve kartı USB kablosuyla bilgisayara bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Pinoo Studio&#x27;da &quot;Karta Bağlan&quot; düğmesiyle kartını seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;i birer saniye arayla yakıp söndüren kodu yazar (Şekil 23d).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img037.jpg",
+     "cap": "<b>Şekil 23d: LED&#x27;i yakıp söndüren kod. </b>LED 1 saniye yanar, 1 saniye söner. &quot;sürekli tekrarla&quot; bloğu bu işlemi durdurulana kadar tekrarlar."
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa tıklayarak LED&#x27;in yanıp söndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bekleme sürelerini değiştirerek hızlı ve yavaş yanıp sönen ışık efektleri oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir LED modülünü 2 numaralı kapıya bağlar ve biri yanarken diğeri sönen bir trafik sinyali tasarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yükleme Modu&quot;na geçerek kodu karta yükler ve LED&#x27;in bilgisayardan bağımsız çalıştığını gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: LED bloğundaki &quot;1&quot; ve &quot;0&quot; değerleri ne anlama geliyor? Günlük hayatta kendi kendine yanıp sönen ışık sistemlerine nerelerde rastlarız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ışıklı uyarılara sesli uyarıların da ekleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> LED modülünü bir kapıya bağlayıp kodda başka bir kapı numarası seçen veya &quot;bekle&quot; bloklarını eklemediği için LED&#x27;in yanıp söndüğünü göremeyen öğrencilerin yanına gidilir. Kablonun takıldığı kapı ile bloktaki numara birlikte karşılaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Trafik sinyalini tamamlayan öğrencilere, üçüncü bir LED ekleyerek kırmızı, sarı ve yeşil ışıkların sırayla yandığı gerçek bir trafik lambası düzeni kurma görevi verilir."
+ ]
+}

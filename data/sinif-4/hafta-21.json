@@ -1,0 +1,167 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Scratch & Makey Makey: Dijital Davul",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Fiziksel nesnelere dokunulduğunda Scratch&#x27;te ses ve görüntü tepkileri veren kodlar yazar.",
+  "Makey Makey ile fiziksel dünyadaki dokunuşları Scratch&#x27;teki olaylara bağlar.",
+  "Fikirlerini dokunulabilen, çalışan bir müzik aletine dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması",
+  "Makey Makey kartları ve timsah ağızlı bağlantı kabloları",
+  "İletken malzemeler: farklı renklerde oyun hamurları, alüminyum folyo, meyveler"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta Makey Makey ile hangi maddelerin iletken olduğunun test edildiği hatırlatılır. Bugün bu iletken nesnelerin birer müzik tuşuna dönüştürüleceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dijital fikirlerin yalnızca ekranda kalmadığı, dokunulabilen nesnelerle birleştiğinde bir ürüne dönüştüğü belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin hayal kurmakla kalmayıp fikirlerini somut ürünlere dönüştürdüğü açıklanır. Bugün oyun hamurları ve kod bloklarıyla çalışan bir dijital davul üretileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sesin nasıl oluştuğu anlatılır: Davul gibi çalgılara vurulduğunda titreşim oluşur ve bu titreşim kulağımıza ses olarak ulaşır. Bilgisayar da hoparlörü titreştirerek ses çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyun hamurunun neden iletken olduğu açıklanır: Oyun hamurunun içinde su ve tuz bulunur. Tuzlu su elektriği ilettiği için hamura dokununca devre tamamlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Elektronik davullar ve klavyeler, gerçek çalgıların seslerini bilgisayarda saklar ve tuşa basıldığında çalar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Scratch&#x27;te sol alttaki &quot;Eklenti Ekle&quot; düğmesinden &quot;Müzik&quot; eklentisi eklenir ve &quot;(1) Trampet davulunu 0.25 vuruş çal&quot; bloğu tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Olaylar kategorisinden üç &quot;… tuşuna basılınca&quot; bloğu eklenir. Her birine farklı bir davul veya nota bloğu yerleştirilir (Şekil 21a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img030.jpg",
+     "cap": "<b>Şekil 21a: Dijital davul kodu. </b>Müzik eklentisindeki davul ve nota blokları üç ayrı tuş olayına bağlanmıştır."
+    },
+    {
+     "t": "li",
+     "h": "Masaya üç renk oyun hamuru konur ve kablolar hamurlara takılır. &quot;EARTH&quot; kablosu elde tutularak her hamura dokunulduğunda farklı bir sesin çıktığı gösterilir (Şekil 21b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img031.jpg",
+     "cap": "<b>Şekil 21b: Dijital davul bağlantısı. </b>Sol ok, SPACE ve sağ ok kabloları üç oyun hamuruna takılır. EARTH kablosunu tutan öğrenci hamurlara dokundukça farklı sesler çalar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Müzik eklentisini ekler ve sol ok, boşluk ve sağ ok tuşları için üç ayrı olay bloğu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her olay bloğuna farklı bir davul veya nota bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üç oyun hamuru parçasını masaya yerleştirir. Makey Makey&#x27;in sol ok, &quot;SPACE&quot; ve sağ ok bölümlerine bağlı kabloları hamurlara takar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;EARTH&quot; kablosunu elinde tutarak hamurlara sırayla dokunur ve dijital davulunu çalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her olay bloğuna Görünüm kategorisinden &quot;boyutu 20 birim değiştir&quot; ve ardından &quot;boyutu -20 birim değiştir&quot; bloklarını ekleyerek kuklanın vuruşla birlikte büyüyüp küçülmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yukarı ve aşağı ok tuşlarını da kullanarak beş tuşlu bir davul seti oluşturur ve kısa bir ritim besteler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oyun hamuru tuşlarınıza dokunduğunuzda Scratch&#x27;te nasıl bir tepki ürettiniz? Fikrinizi dokunulabilen bir ürüne dönüştürmek size ne hissettirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta karton ve alüminyum folyoyla özgün bir oyun kumandası tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Hamurları birbirine değdirdiği için seslerin karıştığı öğrencilerin yanına gidilir. Hamurlar birbirinden uzaklaştırılır ve her kablonun yalnızca bir hamura değdiği kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Davulu tamamlayan öğrencilere, olay bloklarına &quot;sonraki dekor&quot; bloğunu ekleyerek her vuruşta sahnenin değiştiği görsel-işitsel bir gösteri tasarlama görevi verilir."
+ ]
+}

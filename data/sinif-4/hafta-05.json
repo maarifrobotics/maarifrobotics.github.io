@@ -1,0 +1,160 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Kodu Game Lab: Karakterler ve Temel Hareket",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Bulunduğu ortamın gerekliliklerini dikkate alır."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;deki farklı karakterleri ve özelliklerini ayırt eder.",
+  "Karakterleri ve nesneleri haritaya arazinin yapısına uygun biçimde yerleştirir.",
+  "Klavye ok tuşlarıyla karakteri hareket ettiren kuralı EĞER ve YAP yapısıyla kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve önceki hafta hazırlanan dünyalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta tasarlanan dünyalardan biri açılır. Dağların, nehirlerin ve patikaların arasında hiçbir karakter bulunmadığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir oyun dünyasını anlamlı kılan şeyin karakterler ve onların yönlendirilebilmesi olduğu belirtilerek günün hedefi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin bir ortama yeni bir şey eklerken o ortamın gerekliliklerini dikkate aldığı açıklanır. Karakterlerin rastgele değil, arazinin yapısına ve nehirlerin konumuna göre planlı yerleştirileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "EĞER-YAP kuralının mantığı anlatılır: Kodu&#x27;daki her kural iki parçadan oluşur. EĞER kısmı &quot;ne olursa?&quot; sorusunu, YAP kısmı &quot;o zaman ne yapılsın?&quot; sorusunu cevaplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karakterlere neden kural yazıldığı açıklanır: Oyundaki karakterler kendiliğinden hareket etmez. Ne zaman ne yapacaklarını onlara kurallarla biz söyleriz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Trafik ışıkları da bir kurala göre çalışır. Işık kırmızı olursa arabalar durur, yeşil olursa geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Nesne Aracı seçilip zemine tıklanır ve açılan menüden Kodu, Gezgin, Robosiklet gibi karakterler tanıtılır (Şekil 5a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img007.jpg",
+     "cap": "<b>Şekil 5a: Nesne Aracı menüsü. </b>Nesne Aracı seçilip zemine tıklandığında karakter ve nesne menüsü açılır. Kodu, Gezgin, elma, kaya, ağaç gibi nesneler buradan eklenir."
+    },
+    {
+     "t": "li",
+     "h": "Karakterin üzerine sağ tıklanıp &quot;Programla&quot; seçilir. Kodu&#x27;da her kuralın &quot;Ne olduğunda?&quot; sorusunu yanıtlayan bir EĞER bölümünden ve ne yapılacağını söyleyen bir YAP bölümünden oluştuğu, kuralların yatay satırlar hâlinde yazıldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Klavyeyle hareket kuralı birlikte yazılır ve karakterin ok tuşlarıyla dört yöne nasıl hareket ettiği gösterilir (Şekil 5b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img008.jpg",
+     "cap": "<b>Şekil 5b: Kodu programlama ekranı. </b>Her satır bir kuraldır: solda EĞER koşulu, sağda YAP eylemi bulunur. 1. satır: &quot;klavye – Oklar&quot; basılırsa &quot;hareket et&quot;. Karolar, &quot;+&quot; simgesine tıklanınca açılan menüden seçilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta kaydettiği dünyasını açar ve Nesne Aracıyla bir Kodu karakteri ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun programlama ekranına girerek EĞER bölümüne &quot;klavye&quot; ve &quot;Oklar&quot; karolarını, YAP bölümüne &quot;hareket et&quot; karosunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Esc tuşuyla oyunu çalıştırır. Karakterini dağların, nehirlerin ve vadilerin arasında ok tuşlarıyla hareket ettirerek dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya uçan bir karakteri dağların üzerine, tekerlekli bir karakteri düz patikalara yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;hareket et&quot; karosunun yanındaki &quot;+&quot; düğmesiyle &quot;çabuk&quot; veya &quot;yavaşça&quot; karosunu ekleyerek karakterinin hızını değiştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Karakterinizi ok tuşlarıyla hareket ettirirken arazinin dağlık veya nehirli olması hareketinizi nasıl etkiledi? Karakterleri rollerine göre yerleştirmek oyunu nasıl değiştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta karakterin topladığı nesnelerle puan kazanacağı bir sayaç kurulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Programlama ekranında karoları yanlış bölüme ekleyen veya klavye karosunu bulamayan öğrencilerin yanına gidilir. Önce EĞER bölümündeki &quot;+&quot; düğmesine, sonra YAP bölümündeki &quot;+&quot; düğmesine tıklanarak kural birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Karakterini sorunsuz hareket ettiren öğrencilere, ikinci bir karakter ekleyip onu &quot;EĞER klavye WASD YAP hareket et&quot; kuralıyla WASD tuşlarıyla hareket ettirme görevi verilir."
+ ]
+}

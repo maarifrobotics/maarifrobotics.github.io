@@ -1,0 +1,162 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Byte Kit: Servo Motor Kontrolü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "Servo motor modülünü kontrol kartına doğru kapıdan bağlar.",
+  "Servo motorun 0° ile 180° arasında belirli açılara döndüğünü ve bunun koddaki karşılığını açıklar.",
+  "Servo motoru zamanlama bloklarıyla belirli açılarda hareket ettiren yenilikçi bir prototip kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablosu, servo motor modülü, servo kolları ve bağlantı kablosu",
+  "Pinoo Studio",
+  "Prototip malzemeleri: karton şeritler, dondurma çubukları, bant"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Otopark bariyerleri, robot kollar ve uzaktan kumandalı araçların tekerlek yönlendirme düzenekleri hatırlatılır. Bu sistemlerin sürekli dönmek yerine belirli bir açıya gelip durması gerektiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Belirli açılara dönebilen motora servo motor dendiği açıklanır ve motorun ucuna takılan plastik kollar tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürün tasarlarken yenilikçi yöntemlerden yararlandığı açıklanır. Bugün servo motor kullanılarak günlük hayattaki bir ihtiyaca çözüm sunan bir prototip üretileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Servo motorun ne olduğu anlatılır: Servo motor sürekli dönmez; istenen açıya gider ve orada durur. 0 ile 180 derece arasında herhangi bir açıya ayarlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Açının ne demek olduğu açıklanır: 0 derece başlangıç konumu, 90 derece dik açı, 180 derece tam ters yön demektir. Bariyer kapalıyken 0, açıkken 90 derecede durur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otopark girişlerindeki bariyerler, oyuncak robotların kolları ve bazı otomatik kapılar servo motorla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Motor Blokları&quot; kategorisi açılır ve &quot;Servo Motor Kapı (1) Açısını (90) Yap&quot; bloğu tanıtılır. Servo motorun 0 ile 180 derece arasında istenen açıya dönebildiği anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bariyerin kapalıyken 0, açıkken 90 derecede durduğu bir kod birlikte kurulur ve servo motorun iki konum arasında gidip geldiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Servo motorun ucuna bir kol takar ve kola dondurma çubuğundan bir bariyer yapıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Servo motoru kartın 1 numaralı kapısına bağlar (Şekil 28a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img047.jpg",
+     "cap": "<b>Şekil 28a: Servo motor bağlantısı. </b>Servo motor Kapı 1&#x27;e takılır. Ek Etkinlikte buton Kapı 4&#x27;e, potansiyometre arka yüzdeki Kapı 7&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "Bariyeri iki saniyede bir açıp kapatan kodu yazar (Şekil 28b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img048.jpg",
+     "cap": "<b>Şekil 28b: Bariyer kodu. </b>Servo motor 0 dereceye (bariyer kapalı) ve 90 dereceye (bariyer açık) ikişer saniye arayla döner."
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalıştırarak bariyerin 90 derece kalkıp yeniden yatay konuma döndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buton modülünü ekleyerek bariyerin yalnızca butona basıldığında açılmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometre modülünü ekleyerek servo motorun açısını potansiyometreyle elle kontrol eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Servo motoru istenen açıya döndürmek için hangi bloğu kullandınız? Servo motor gibi yenilikçi yöntemler tasarımlarınıza nasıl bir değer kattı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm modüllerin bir araya getirilerek özgün bir proje tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Servo motoru takılı olduğu kapıdan farklı bir numarayla kodlayan veya açıya 180&#x27;den büyük bir değer yazan öğrencilerin yanına gidilir. Kapı numarası ve açı sınırları birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Bariyeri tamamlayan öğrencilere, servo motorla 0, 45, 90, 135 ve 180 derecelere sırayla dönen bir &quot;selam veren robot kol&quot; tasarlama görevi verilir."
+ ]
+}

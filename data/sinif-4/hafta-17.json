@@ -1,0 +1,160 @@
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Scratch: Sahne, Dekor ve Yön Tuşlarıyla Hareket",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Scratch kütüphanesinden projesine uygun dekorlar ve kuklalar ekler.",
+  "Klavyenin yön tuşlarını kullanarak kuklanın x ve y konumunu değiştiren kodlar yazar.",
+  "Hikâyesine uygun dekor, kukla ve kontrol düzenini kendisi kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki aç kedinin hikâyesi hatırlatılır. Kedinin beyaz bir boşlukta ve kendi kendine yürüdüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek bir oyunda karakterlerin renkli dünyalarda yaşadığı ve oyuncunun tuşlarına göre hareket ettiği açıklanır. Bugün sahnenin değiştirileceği, kediye bir elma hedefi ekleneceği ve kedinin yön tuşlarıyla yönetileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin elindeki kaynakları merakla incelediği açıklanır. Bugün dekor kütüphanesinin taranarak en uygun dünyanın seçileceği ve tuşların kuklayı nasıl yönlendirdiğinin araştırılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Koordinat düzleminin ne olduğu anlatılır: Scratch sahnesi bir harita gibidir. x değeri kuklanın sağ-sol konumunu, y değeri yukarı-aşağı konumunu gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yön tuşlarıyla hareket açıklanır: Sağ ok tuşuna basınca x değeri artar ve kukla sağa gider. Yukarı ok tuşuna basınca y değeri artar ve kukla yukarı çıkar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Satranç tahtasında taşların yeri harf ve sayıyla, haritalarda bir yerin konumu da enlem ve boylamla gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sağ alttaki &quot;Bir Dekor Seç&quot; düğmesinden &quot;Forest&quot; dekorunun, &quot;Bir Kukla Seç&quot; düğmesinden &quot;Apple&quot; kuklasının nasıl ekleneceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Olaylar kategorisindeki &quot;boşluk tuşuna basılınca&quot; bloğu tanıtılır. Açılır listeden sağ ok, sol ok, yukarı ok ve aşağı ok tuşlarının nasıl seçildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sahnenin bir koordinat düzlemi olduğu hatırlatılır: &quot;x konumunu 10 değiştir&quot; bloğunun kuklayı sağa, &quot;y konumunu 10 değiştir&quot; bloğunun yukarı götürdüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesine &quot;Forest&quot; dekorunu ve &quot;Apple&quot; kuklasını ekler. Elmayı sahnenin sağ üst köşesine yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kedinin yeşil bayrak bloğunun altına &quot;x: -180 y: -100 konumuna git&quot; bloğunu ekleyerek başlangıç noktasını sabitler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sağ, sol, yukarı ve aşağı ok tuşları için dört ayrı olay bloğu kurar ve her birine uygun x veya y değiştirme bloğunu ekler (Şekil 17a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img024.jpg",
+     "cap": "<b>Şekil 17a: Yön tuşlarıyla hareket. </b>Yeşil bayrak kediyi başlangıç noktasına götürür. Her yön tuşu için ayrı bir olay bloğu vardır: x konumu sağa-sola, y konumu yukarı-aşağı hareket ettirir."
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basarak oyunu başlatır ve kediyi yön tuşlarıyla elmaya ulaştırmayı dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrak bloğuna &quot;dönüş stilini sol-sağ yap&quot; bloğunu ekler. Sağ ok bloğuna &quot;90 yönüne dön&quot;, sol ok bloğuna &quot;-90 yönüne dön&quot; bloğunu ekleyerek kedinin gittiği yöne bakmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sahneye ikinci bir yiyecek kuklası ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kediyi sağa-sola götürürken neden x konumunu, yukarı-aşağı götürürken neden y konumunu değiştirdiniz? Kuklayı tuşlarla kontrol etmek oyunun eğlencesini nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kedi elmaya değdiğinde bunun algılanacağı ve bir koşul yapısıyla tepki verileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> x ve y bloklarını karıştırıp sağ ok tuşuyla kediyi yukarı götüren öğrencilerin yanına gidilir. Yatay x ekseni ve dikey y ekseni sahne üzerinde oklarla gösterilir ve kod birlikte düzeltilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Yön tuşlarıyla hareketi tamamlayan öğrencilere, boşluk tuşuna basıldığında kedinin zıplamasını sağlama görevi verilir. Bunun için y konumu önce 50, kısa bir beklemeden sonra -50 değiştirilir."
+ ]
+}

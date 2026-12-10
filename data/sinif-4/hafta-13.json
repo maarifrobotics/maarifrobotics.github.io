@@ -1,0 +1,156 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "BBC micro:bit: Pet Hamster",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "Kendisine ve başkalarına şefkatli davranır."
+ },
+ "kazanim": [
+  "micro:bit kartındaki ivmeölçerin sallama ve eğme hareketlerini algıladığını açıklar.",
+  "Kartın sallanmasına göre farklı yüz ifadeleri gösteren bir sanal evcil hayvan kodlar.",
+  "Sanal bir canlıya özen göstermek ile gerçek bir hayvana şefkatli davranmak arasındaki benzerliği fark eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları, USB kabloları ve pil kutuları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img014.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kart elde hafifçe sallanarak öğrencilere gösterilir ve kartın içinde hareketi algılayan ivmeölçer adlı bir sensör olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kedi, köpek veya hamster gibi gerçek bir evcil hayvanın okşandığında mutlu, aniden sarsıldığında ise korkmuş olabileceği örneklenir ve sınıfa sorulur: Bir karta da böyle tepkiler kazandırabilir miyiz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Merhametli bireylerin kendisine ve diğer canlılara şefkatli davrandığı açıklanır. Bugün kodlanacak sanal evcil hayvanın nazikçe tutulduğunda mutlu, sert sallandığında şaşkın olacağı, bunun gerçek hayvanlara nasıl davranmamız gerektiğini hatırlattığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İvmeölçerin ne olduğu anlatılır: İvmeölçer, kartın sallanıp sallanmadığını ve hangi yöne eğildiğini algılayan küçük bir sensördür. micro:bit&#x27;in içinde de bir ivmeölçer bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörün programda nasıl kullanıldığı açıklanır: &quot;salla ise&quot; bloğu kart sallandığında çalışır. Böylece kart hareket edince ekranda farklı bir yüz gösterilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon yan çevrilince ekranın dönmesi ve adımsayar uygulamalarının adım sayması ivmeölçer sayesinde olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Giriş (Input) kategorisinden &quot;salla ise&quot; bloğu kod alanına sürüklenir ve içine şaşkın yüz simgesini gösteren &quot;simgeyi göster&quot; bloğu yerleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Simülatörde &quot;SHAKE&quot; düğmesine tıklanarak kart sallandığında şaşkın yüzün belirdiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğuna mutlu yüz simgesi eklenerek kart sallanmadığında ekranda mutlu bir ifadenin durduğu gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;program başladığında&quot; bloğuna mutlu yüz, &quot;salla ise&quot; bloğuna şaşkın yüz ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şaşkın yüzden sonra &quot;duraklat (ms) 1000&quot; ve yeniden mutlu yüz ekleyerek hamsterin kısa sürede sakinleşmesini sağlar (Şekil 13a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img018.png",
+     "cap": "<b>Şekil 13a: Pet Hamster kodu. </b>Kart açıldığında mutlu yüz görünür. Kart sallandığında şaşkın yüz belirir, 1000 milisaniye (1 saniye) sonra yeniden mutlu yüze döner. Simülatörde SHAKE düğmesi sallamayı canlandırır."
+    },
+    {
+     "t": "li",
+     "h": "Kodu karta yükler, pil kutusunu takar ve kartı nazikçe sallayarak sanal evcil hayvanının tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;salla ise&quot; bloğunun açılır listesinden &quot;sola eğin&quot; ve &quot;sağa eğin&quot; hareketlerini seçerek kart eğildiğinde farklı yüz ifadeleri gösteren iki blok ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;logo aşağı&quot; hareketinde ekranda uyuyan bir yüz göstererek hamsterin uyuduğunu canlandırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sanal evcil hayvanınız sallandığında nasıl bir tepki verdi? Gerçek bir canlıya özen göstermek ile bu sanal hayvana özen göstermek arasında nasıl bir benzerlik var?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kartın pinlerine dokunarak çalışan bir &quot;Sevgi Ölçer&quot; kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;salla ise&quot; bloğunu bulmakta zorlanan öğrencilerin yanına gidilir. Giriş (Input) kategorisi birlikte açılır ve önce yalnızca şaşkın yüz kodlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi tamamlayan öğrencilere, hamsterin kaç kez sallandığını sayan bir değişken ekleyip A tuşuna basıldığında bu sayıyı gösterme görevi verilir."
+ ]
+}

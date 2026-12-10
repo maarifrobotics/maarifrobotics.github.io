@@ -17,7 +17,18 @@
   },
   {
    "sinif": 4,
-   "aktif": false
+   "aktif": true,
+   "hafta": 32,
+   "ck": 6,
+   "etiketler": [
+    "Code.org",
+    "Makey Makey",
+    "Kodu Game Lab",
+    "Byte Kit",
+    "Scratch",
+    "micro:bit"
+   ],
+   "alt": "Algoritma • Blok Tabanlı Kodlama • Robotik Uygulamalar"
   },
   {
    "sinif": 5,

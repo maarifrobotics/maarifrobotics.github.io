@@ -1,0 +1,161 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "Byte Kit: Buton ve Koşul Yapıları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Buton modülünü kontrol kartına doğru kapıdan bağlar.",
+  "Butondan gelen 0 ve 1 değerlerini okuma bloğuyla koduna dahil eder.",
+  "Butona basılıp basılmamasına göre farklı tepkiler veren iki yönlü koşul algoritması yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartı, USB kablosu, LED modülü, buton modülü ve bağlantı kabloları",
+  "Pinoo Studio"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img033.jpg",
+   "aciklama": [
+    "Byte Kit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki kendi kendine çalışan alarm projesi hatırlatılır. Sürekli çalışan sistemlerin enerji israfına yol açabileceği, kapı zili, asansör düğmesi ve el feneri gibi cihazların yalnızca bir butona basıldığında çalıştığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butona basmanın karta bir girdi sinyali gönderdiği belirtilerek günün hedefi duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin olaylar arasında neden-sonuç ilişkisi kurduğu açıklanır. Bugün butona basılması ile LED&#x27;in yanması arasındaki ilişkinin iki yönlü koşul bloğuyla araştırılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Girdi ve çıktı kavramları anlatılır: Buton bir girdi elemanıdır; karta bilgi verir. LED ve buzzer ise çıktı elemanıdır; karttan gelen komuta göre bir iş yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butonun nasıl çalıştığı açıklanır: Butona basıldığında kart 1 değerini, bırakıldığında 0 değerini okur. Program bu değere bakarak ne yapacağına karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Asansör, düğmeye basılmışsa kapıyı açar; basılmamışsa kapalı bekler. Bu, eğer-değilse mantığıyla çalışan bir karardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butonun dijital bir değer ürettiği hatırlatılır. Butona basıldığında 1, bırakıldığında 0 değerini verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kontrol kategorisinden &quot;eğer … ise … değilse&quot; bloğu kod alanına getirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Operatörler kategorisinden &quot;=&quot; bloğu alınır. Sol tarafına Sensörler kategorisindeki &quot;Buton Kapı (1) Değeri Oku&quot; bloğu, sağ tarafına 1 yazılarak &quot;eğer&quot; bloğunun koşuluna yerleştirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buton modülünü 1, LED modülünü 2 numaralı kapıya bağlar (Şekil 25a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img040.jpg",
+     "cap": "<b>Şekil 25a: Buton ve LED bağlantısı. </b>Buton Kapı 1&#x27;e, LED Kapı 2&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 3&#x27;e takılabilir. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+    },
+    {
+     "t": "li",
+     "h": "Butona basıldığında LED&#x27;i yakan, bırakıldığında söndüren &quot;El Feneri&quot; kodunu yazar (Şekil 25b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img041.jpg",
+     "cap": "<b>Şekil 25b: El Feneri kodu. </b>Butonun değeri 1 ise, yani butona basılıyorsa LED yanar; değilse söner."
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalıştırarak butona bastığında LED&#x27;in yandığını, parmağını çektiğinde söndüğünü test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buzzer modülünü de bağlayarak butona basıldığında hem LED&#x27;in yandığı hem de buzzer&#x27;ın öttüğü bir kapı zili tasarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Butona basıldığında kuklanın sahnede &quot;Kapıda biri var!&quot; demesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Butona basıldığını karta fark ettirmek için hangi bloğu kullandınız? &quot;eğer … ise … değilse&quot; bloğu butonun basılma ve bırakılma durumlarında ne yapılacağını belirlemeyi nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ortamın ışık miktarını ölçen ışık algılayıcının kullanılacağı ve ölçülen değerin bir değişkene kaydedileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Buton okuma bloğunu &quot;=&quot; bloğunun içine yerleştiremeyen veya buton ile LED&#x27;in kapı numaralarını karıştıran öğrencilerin yanına gidilir. Blokların iç içe yerleşimi adım adım birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> El fenerini tamamlayan öğrencilere, butona her basıldığında LED&#x27;in durumunu değiştiren bir anahtar tasarlama görevi verilir. Bu anahtarda LED bir basışta yanar, bir sonraki basışta söner."
+ ]
+}

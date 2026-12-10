@@ -1,0 +1,161 @@
+{
+ "no": 14,
+ "meta": {
+  "Konu": "BBC micro:bit: Sevgi Ölçer",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "micro:bit kartındaki 0, 1, 2, 3V ve GND pinlerini ve iletkenlik ilkesini açıklar.",
+  "Pinlere dokunulduğunda devrenin vücut üzerinden tamamlanarak bir girdiye dönüştüğünü fark eder.",
+  "Rastgele sayı üreten bloğu kullanarak etkileşimli bir ölçüm oyunu kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "BBC micro:bit kartları ve USB kabloları",
+  "Microsoft MakeCode editörü"
+ ],
+ "araclar": [
+  {
+   "ad": "Microsoft MakeCode – micro:bit",
+   "logo": "gorseller/img014.jpg",
+   "aciklama": [
+    "micro:bit kartını bloklarla kodlamaya yarayan tarayıcı tabanlı editör. Kart yokken simülatörle de denenebilir.",
+    "<a href=\"https://makecode.microbit.org\" target=\"_blank\">https://makecode.microbit.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kartın alt kenarındaki 0, 1, 2, 3V ve GND adlı altın renkli pinler öğrencilere gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İnsan vücudunun elektriği çok az da olsa iletebildiği, GND pinine ve 0 pinine aynı anda dokunulduğunda vücut üzerinden çok küçük ve zararsız bir akımın geçerek devreyi tamamladığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin olaylar arasında neden-sonuç ilişkisi kurduğu açıklanır. Bugün iki pine aynı anda dokunmanın ekranda rastgele bir puan üretmesine nasıl yol açtığının keşfedileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Rastgele sayının ne olduğu anlatılır: Rastgele sayı, bilgisayarın önceden bilinmeyen bir şekilde seçtiği sayıdır. Her seferinde farklı bir sayı çıkar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pinlere dokunmanın girdi olduğu açıklanır: micro:bit&#x27;in altındaki P0 gibi pinlere dokunulduğunda kart bunu algılar. Bu dokunuş bir tuşa basmak gibi kodu başlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Zar atmak, kura çekmek ve oyunlardaki sürpriz ödüller rastgele seçime örnektir. Bu oyundaki sayı da gerçek bir ölçüm değil, eğlence için seçilen rastgele bir sayıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Giriş (Input) kategorisinden &quot;pin P0 basıldığında&quot; bloğu kod alanına getirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Matematik kategorisinden &quot;rastgele değer seçimi 0 ila 10&quot; bloğu tanıtılır ve sayılar 0 ile 100 olarak değiştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;sayıyı göster&quot; bloğunun içine rastgele sayı bloğu yerleştirilir. Simülatörde P0 pinine tıklanarak ekranda her seferinde farklı bir sayının belirdiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;pin P0 basıldığında&quot; bloğunun içine önce bir kalp simgesi, ardından 0 ile 100 arasında rastgele bir &quot;sevgi puanı&quot; gösteren blokları ekler (Şekil 14a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img019.png",
+     "cap": "<b>Şekil 14a: Sevgi Ölçer kodu. </b>0 numaralı pine dokunulduğunda önce kalp, ardından 0 ile 100 arasında rastgele bir sayı gösterilir. Devre, bir el GND&#x27;ye diğer el 0 pinine dokunduğunda vücut üzerinden tamamlanır."
+    },
+    {
+     "t": "li",
+     "h": "Kodu karta yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir elinin parmağıyla GND pinine, diğer elinin parmağıyla 0 pinine dokunarak devreyi tamamlar ve ekranda beliren puanı okur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir arkadaşıyla el ele tutuşarak, biri GND&#x27;ye diğeri 0 pinine dokunduğunda da devrenin tamamlandığını dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Rastgele sayıyı bir değişkene kaydeder ve Mantık kategorisindeki &quot;eğer … ise … değilse&quot; bloğuyla sayı 50&#x27;den küçükse üzgün yüz, değilse büyük kalp gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçümden önce ekranda kısa bir &quot;ölçülüyor&quot; animasyonu oynatır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Pinlere dokunduğunuzda ekranda bir sayının belirmesini sağlayan şey neydi? Bu oyundaki puanlar gerçek bir ölçüm mü, yoksa rastgele mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Scratch ile kendi karakter ve hikâyelerinin tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> GND ve 0 pinine aynı anda dokunmayı unutan veya parmakları çok kuru olduğu için devreyi tamamlayamayan öğrencilerin yanına gidilir. Devrenin bir halka gibi tamamlanması gerektiği parmakla çizilerek gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sevgi Ölçer&#x27;i tamamlayan öğrencilere, P1 pinine dokunulduğunda &quot;Arkadaslik&quot; puanı ölçen ikinci bir olay bloğu ekleme görevi verilir."
+ ]
+}

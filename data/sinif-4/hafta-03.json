@@ -1,0 +1,170 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Code.org: Flappy Bird",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Zorluklar karşısında pes etmez."
+ },
+ "kazanim": [
+  "Oyun karakterinin hareketlerini ve oyunun akışını olay bloklarına bağlar.",
+  "Bir bilgisayar oyununun hız, puanlama ve yer çekimi gibi temel kurallarını kodlar.",
+  "Beklendiği gibi çalışmayan kodları sabırla deneyip düzelterek çalışır hâle getirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Code.org Flappy etkinliği"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Flappy",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Olay bloklarıyla kendi Flappy oyununu kodlamaya yarayan 10 seviyelik Code.org etkinliği.",
+    "<a href=\"https://studio.code.org/flappy/1\" target=\"_blank\">https://studio.code.org/flappy/1</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Flappy etkinliği açılır. Ekranda uçmaya çalışan kuş ve geçmesi gereken engeller öğrencilere gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her oyunun arkasında tasarımcının belirlediği kurallar olduğu belirtilerek günün görevi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin karşılaştığı zorluklar karşısında pes etmediği açıklanır. Kodlama yaparken kuşun sık sık düşebileceği veya engellere çarpabileceği, önemli olanın kodları sabırla yeniden düzenlemek olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Olay tabanlı kodlamanın ne olduğu anlatılır: Olay bloğu, belirli bir şey olduğunda altındaki kodu çalıştırır. Ekrana tıklamak, yere çarpmak veya engeli geçmek birer olaydır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her olaya ayrı bir tepki verildiği açıklanır: Tıklanınca kuş kanat çırpar, engele çarpınca oyun biter, engeli geçince puan kazanılır. Oyunun kuralları bu olaylarla kurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Kapı zili de olay tabanlı çalışır. Düğmeye basılması olaydır, zilin çalması da bu olaya verilen tepkidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada ilk seviyeler birlikte çözülür. &quot;tıkladığı zaman&quot;, &quot;yere çarptığında&quot;, &quot;Bir engele çarptığı zaman&quot; ve &quot;Engel geçildiği zaman&quot; olay blokları tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;tıkladığı zaman&quot; bloğunun altına &quot;kanat çırp&quot; ve &quot;kanat sesi çıkart&quot; blokları eklenir. Ekrana her tıklandığında kuşun yukarı doğru kanat çırptığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuş yere veya bir engele çarptığında &quot;oyunu bitir&quot;, engeli geçtiğinde &quot;puan kazan&quot; blokları eklenerek olay tabanlı kodlama birlikte keşfedilir (Şekil 3a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img004.jpg",
+     "cap": "<b>Şekil 3a: Code.org Flappy Bird ekranı. </b>1: Oyun alanı. 2: Çalıştır. 3: Bloklar. 4: &quot;Engel geçildiği zaman&quot; olayının altına &quot;puan kazan&quot; bloğu eklenmiştir. 5: &quot;tıkladığı zaman&quot; olayı kuşun kanat çırpmasını sağlar. Her olay bloğu yalnızca o olay gerçekleştiğinde çalışır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Flappy seviyelerini sırayla çözer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kuşun tıklanınca kanat çırpmasını, engeli geçince puan kazanmasını ve yere ya da engele çarpınca oyunun bitmesini sağlayan kodları yazar:",
+     "lv": 1
+    },
+    {
+     "t": "p",
+     "h": "tıkladığı zaman       →  kanat çırp (normal sayıda)",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "Engel geçildiği zaman  →  puan kazan",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "yere çarptığında       →  oyunu bitir",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyun beklendiği gibi çalışmadığında hangi olayın altına hangi bloğu eklediğini kontrol eder ve pes etmeden düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;hızı … yap&quot; ve &quot;yerçekimini … yap&quot; bloklarıyla oyunun zorluğunu değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Son seviyede &quot;sahneyi … olarak ayarla&quot; ve &quot;oyuncu … olsun&quot; bloklarıyla sahneyi ve karakteri değiştirerek kendi kurallarıyla çalışan özgün bir oyun tasarlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oyununuzu kodlarken en çok hangi aşamada zorlandınız ve bu zorluğu aşmak için ne yaptınız? Bir kod çalışmadığında pes etmeden denemeye devam etmek size ne kazandırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Kodu Game Lab ile dağlar, nehirler ve patikalardan oluşan üç boyutlu oyun dünyaları tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Olay blokları ile eylem bloklarını eşleştirmekte zorlanan öğrencilerin yanına gidilir. Olay için &quot;Ne olduğunda?&quot;, eylem için &quot;Ne yapsın?&quot; soruları sorularak her olayın altına tek bir blok eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Tüm seviyeleri tamamlayan öğrencilere, serbest seviyede her engel geçildiğinde hem puan kazanan hem de &quot;hızı … yap&quot; bloğuyla oyunu hızlandıran daha zorlu bir oyun modu tasarlama görevi verilir."
+ ]
+}

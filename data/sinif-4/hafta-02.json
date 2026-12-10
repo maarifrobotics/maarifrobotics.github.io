@@ -1,0 +1,165 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Code.org: Minecraft Maceracısı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "Kod bloklarının yukarıdan aşağıya doğru, belirli bir sırayla çalıştığını açıklar.",
+  "Minecraft temalı görevlerde engelleri aşmak için sıralı algoritmalar tasarlar.",
+  "Karşılaştığı problemleri küçük adımlara bölerek çözüme ulaştırır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları veya tabletleri",
+  "Code.org Minecraft Maceracısı etkinliği"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – Minecraft Maceracısı",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Minecraft dünyasında blokları sıraya koyarak görevlerin çözüldüğü Code.org etkinliği.",
+    "<a href=\"https://studio.code.org/s/mc\" target=\"_blank\">https://studio.code.org/s/mc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Minecraft Maceracısı etkinliği açılır. Karakterin bir kaynağa ulaşması için önündeki engeller ve hedef sınıfa gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karakteri hedefe götürmek için komutların doğru sırayla dizilmesi gerektiği belirtilerek günün görevi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir problemle karşılaştığında rastgele denemeler yapmak yerine problem çözme basamaklarını izlediği açıklanır. Bugün önce hedefin belirleneceği, sonra engellerin incelenip adım adım bir plan, yani algoritma kurulacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Problem çözme basamakları anlatılır: Önce hedef belirlenir, sonra kaç adım gerektiği sayılır, engeller incelenir ve bloklar sırayla dizilip denenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yön komutlarının önemi açıklanır: &quot;Sola dön&quot; bloğu karakteri yerinde döndürür ama ilerletmez. Karakterin ilerlemesi için ardından &quot;ilerle&quot; bloğu gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Robot süpürgeler de odada ilerler, bir engele gelince döner ve yeniden ilerler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk iki seviye akıllı tahtada birlikte çözülür. Karakterle hedef arasındaki kareler sınıfça sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Problem çözme basamakları tahtaya yazılır: 1. Hedefi belirle. 2. Kaç adım gerektiğini say. 3. Engelleri incele. 4. Blokları sırayla diz ve dene.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;ilerle&quot;, &quot;sola dön&quot; ve &quot;sağa dön&quot; blokları &quot;Çalıştığı zaman&quot; bloğunun altına sırayla eklenir. Ağaç kesme seviyesinde &quot;bloğu yok et&quot; bloğunun karakterin önündeki bloğu kırdığı gösterilir (Şekil 2a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 2a: Code.org Minecraft Maceracısı ekranı. </b>1: Oyun alanı. 2: Çalıştır düğmesi. 3: Seviyenin görevi. 4: Blok araç kutusu. 5: Çalışma alanı; bloklar &quot;Çalıştığı zaman&quot; bloğunun altına kenetlenir. 6: Kodu Görüntüle düğmesi, blokların JavaScript karşılığını gösterir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Minecraft Maceracısı etkinliğini açar ve seviyeleri sırayla çözmeye başlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her seviyede önce ekranı inceler, adımları sayar, sonra blokları dizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ağaçları kesmek için &quot;bloğu yok et&quot; bloğunu doğru yerde kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kod beklendiği gibi çalışmazsa karakterin nerede durduğuna bakarak hatalı bloğu bulur ve düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Lav ve su bulunan seviyelerde karakterin yanmadan ve düşmeden ilerlemesi için hangi blokların gerektiğini planlayarak çözer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tekrar bloğunun bulunduğu seviyelerde art arda gelen aynı blokları tekrar bloğuyla kısaltır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Kodu Görüntüle&quot; düğmesiyle blokların JavaScript dilindeki metin karşılığını inceler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Karakteriniz hedefe ulaşamadığında problemi çözmek için hangi basamakları izlediniz? Bir problemi küçük parçalara bölerek çözmek işimizi nasıl kolaylaştırır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Code.org&#x27;da kurallarını ve yer çekimini öğrencilerin kendilerinin belirleyeceği bir Flappy oyununun kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sağ ve sol dönüşleri karıştıran veya adım sayısını yanlış sayan öğrencilerin yanına gidilir. Ekrandaki kareler parmakla sayılır ve öğrenci karakterin baktığı yönü kendi vücuduyla canlandırarak dönüş yönünü bulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Seviyeleri hızla bitiren öğrencilere, çözdükleri bir seviyeyi daha az blokla çözme görevi verilir."
+ ]
+}

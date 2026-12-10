@@ -1,0 +1,160 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "Kodu Game Lab: Sayıcılar ve Puan",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Zamanı etkili ve verimli kullanır."
+ },
+ "kazanim": [
+  "Kodu Game Lab&#x27;de puan kazandıracak nesneleri haritaya yerleştirir.",
+  "Karakter bir nesneye çarptığında puanı artıran ve nesneyi ortadan kaldıran kuralları kodlar.",
+  "Puanın değeri değişen bir sayaç, yani bir değişken gibi çalıştığını açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve önceki hafta hareket kodu yazılan dünyalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen haftaki dünya açılır. Karakter ok tuşlarıyla hareket ettirilir ancak oyunda bir amaç, toplanacak bir nesne veya sayaç olmadığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir oyunun hedef odaklı olması için oyuncunun ne kadar başarılı olduğunu gösteren sayaçlara ihtiyaç duyulduğu belirtilerek günün hedefi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin hedeflerine ulaşmak için zamanı etkili ve verimli kullandığı açıklanır. Bugün kurulacak puan sayacının, oyuncunun zamanını iyi kullanarak en çok nesneyi toplamasını teşvik edeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sayacın ne olduğu anlatılır: Sayaç, oyunda bir şeyin kaç kez olduğunu aklında tutan bir sayıdır. Her elma toplandığında sayı bir artar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişken kavramı açıklanır: Oyun boyunca değeri değişen bu sayıya değişken denir. Puan, süre ve can sayısı birer değişkendir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Basketbol maçlarındaki skor tabelası da her basketten sonra artan bir sayaçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Nesne Aracıyla haritanın farklı yerlerine elmalar yerleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun programlama ekranında, elmaya çarpınca elmayı yiyen ve kırmızı puanı 1 artıran iki kural yazılır (Şekil 6a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img009.jpg",
+     "cap": "<b>Şekil 6a: Elma toplama ve puan kuralları. </b>1. kural: Kodu elmaya çarparsa onu yer. 2. kural: Elmaya çarptığında kırmızı puan 1 artar. Puan, oyun sırasında ekranın sağ üst köşesinde görünür."
+    },
+    {
+     "t": "li",
+     "h": "Oyun çalıştırılır. Elma toplandıkça ekranın sağ üst köşesindeki kırmızı sayının nasıl arttığı gösterilir. Puanın oyun boyunca değeri değişen bir sayaç olduğu ve buna değişken dendiği açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dünyasını açar ve haritanın farklı yerlerine en az beş elma yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu&#x27;nun programlama ekranında elmaya çarpınca elmayı yiyen kuralı yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Alt satıra, elmaya çarpınca kırmızı puanı 1 artıran kuralı ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyunu çalıştırarak elmaları toplar ve puanın arttığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Haritaya daha değerli bir nesne, örneğin yıldız, ekler ve bu nesne toplandığında kırmızı puanı 5 artıran kuralı yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kırmızı puan 10&#x27;a ulaştığında oyunu kazanma kuralını ekler: &quot;EĞER skor yaptı kırmızı 10 puan YAP kazan&quot;.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Karakteriniz bir nesneye çarptığında puanın artmasını ve nesnenin ortadan kalkmasını hangi karolarla sağladınız? Puan sayacı oyuncunun zamanını verimli kullanmasını nasıl etkiler?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta karakterlere can puanı eklenerek tehlikelere karşı korunmanın kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;ye&quot; kuralını yazmayı unuttuğu için aynı elmadan sürekli puan alan öğrencilerin yanına gidilir. Elmanın neden kaybolmadığı birlikte incelenir ve &quot;ye o&quot; kuralı eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Puan sistemini sorunsuz kuran öğrencilere, haritaya kaya ekleyip kayaya çarpıldığında kırmızı puanı 2 azaltan bir kural yazma görevi verilir. Bu kuralın YAP bölümü &quot;çıkar kırmızı 2 puan&quot; olur."
+ ]
+}

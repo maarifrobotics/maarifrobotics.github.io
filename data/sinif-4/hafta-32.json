@@ -1,0 +1,123 @@
+{
+ "no": 32,
+ "meta": {
+  "Konu": "Proje Fuarı / Yıl Sonu Sergisi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerini zarifçe paylaşır."
+ },
+ "kazanim": [
+  "Geliştirdiği robotik kodlama projesini okul topluluğuna, öğretmenlere ve velilere sunar.",
+  "Projesini anlatırken anlaşılır, nazik ve özgüvenli bir iletişim dili kullanır.",
+  "Arkadaşlarının projelerini ilgiyle inceler ve takdir eden, yapıcı geri bildirimlerde bulunur."
+ ],
+ "materyal": [
+  "Okul genelinde hazırlanan sergi alanı / fuar masaları",
+  "Takımların tamamladığı Byte Kit projeleri ve maketleri",
+  "Öğrenci bilgisayarları",
+  "Proje tanıtım afişleri ve takımların hazırladığı süslemeler",
+  "Çalışma Kâğıdı 6: Anı ve Geri Bildirim Formu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Takımlar fuar alanındaki masalarına yerleşir. Artık birer &quot;tüketici&quot; değil, ürettikleriyle fark yaratan birer &quot;üretici&quot; oldukları belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mucitler ve yazılımcılar için yalnızca üretmenin değil, ürettiklerini başkalarına anlaşılır biçimde anlatmanın da önemli bir başarı olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerini çevresiyle nazik, anlaşılır ve zarif bir şekilde paylaştığı açıklanır. Bugün stantlara gelen misafirlere projelerin amacının ve çalışma mantığının saygılı ve özgüvenli bir dille anlatılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Projeyi sunmanın önemi anlatılır: İyi bir proje kadar onu anlaşılır biçimde anlatmak da önemlidir. Dinleyen kişi önce hangi sorunu çözdüğünüzü, sonra projenin nasıl çalıştığını merak eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumda dikkat edilecekler açıklanır: Sunumdan önce proje mutlaka denenmeli, kablolar ve bağlantılar kontrol edilmelidir. Bir şey ters giderse sakin kalıp nedenini anlatmak da başarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST gibi festivallerde öğrenciler projelerini stantlarda ziyaretçilere anlatır ve sorularını cevaplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fuar başlamadan önce stantlar gezilir ve misafirlerin nasıl karşılanacağı kısaca canlandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrencilere, projelerinin kod akışını ve &quot;eğer … ise … değilse&quot; bloklarının maketteki modülleri nasıl çalıştırdığını kısa ve açık cümlelerle anlatmaları önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumda teknik ayrıntıların yanında projenin hangi amaçla tasarlandığının anlatılmasının önemi vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Adım 1:</b> Takımların sunum sorumluları misafirleri güler yüzle karşılar. Projenin amacını ve hangi probleme çözüm ürettiğini anlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2:</b> Kodlama sorumluları kod bloklarını ziyaretçilere gösterir. Algılayıcıların değerleri nasıl okuduğunu ve modüllerin bu değerlere göre nasıl çalıştığını canlı olarak gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3:</b> Öğrenciler stantlarda nöbetleşe bekler. Görev değişiminde diğer takımların masalarını ziyaret ederek projeleri inceler ve Çalışma Kâğıdı 6&#x27;daki Anı ve Geri Bildirim Formu&#x27;na takdir eden notlar yazar.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuar kapanışında tüm sınıf toplanır ve süreç şu sorularla değerlendirilir: 32 hafta boyunca algoritmalardan robotik projelere uzanan bu yolculukta bir üretici olarak neler kazandınız? Projenizi anlatırken en çok neye dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm öğrenciler sergiledikleri ürünler, sorumluluk bilinçleri ve takım çalışmaları için tebrik edilir.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Topluluk önünde konuşmaktan çekinen öğrencilerin yanına gidilir. Standa bir ziyaretçi gibi yaklaşılarak birkaç kez prova yapılır ve projeyi anlatan üç kısa cümle birlikte hazırlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sunumlarını akıcı biçimde yöneten öğrencilere, misafirlerden projenin nasıl geliştirilebileceğine dair öneriler toplayıp bir &quot;Geliştirme Tavsiyeleri&quot; listesi hazırlama görevi verilir."
+ ]
+}

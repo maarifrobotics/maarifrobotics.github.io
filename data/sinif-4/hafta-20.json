@@ -1,0 +1,173 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Scratch & Makey Makey Entegrasyonu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Bilgi kaynaklarının güvenilirliğini sorgular."
+ },
+ "kazanim": [
+  "Makey Makey kartının bilgisayara bir klavye gibi bağlandığını ve devrenin nasıl tamamlandığını açıklar.",
+  "Çevresindeki nesnelerin elektriği iletip iletmediğini Scratch&#x27;te kurduğu bir test düzeneğiyle dener.",
+  "Günlük nesneleri Scratch&#x27;te bir girdiye dönüştüren kodlar yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması",
+  "Makey Makey kartları, USB kabloları ve timsah ağızlı bağlantı kabloları",
+  "Test malzemeleri: kurşun kalemle çizilmiş şekiller, oyun hamuru, meyveler, metal kaşık, kâğıt, plastik cetvel",
+  "Çalışma Kâğıdı 2: İletken mi, Yalıtkan mı?"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa bir elma, bir parça oyun hamuru ve bir Makey Makey kartı gösterilir. Scratch projelerinin şimdiye kadar hep klavyeyle yönetildiği, bugün ise çevredeki nesnelerin birer tuşa dönüştürüleceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kart bilgisayara takılır. Bir kablonun bir ucu kartın &quot;EARTH&quot; bölümüne bağlanıp diğer ucu elde tutulur. &quot;SPACE&quot; bölümüne bağlı kablonun ucuna dokunulduğunda bilgisayarın bunu boşluk tuşuna basılmış gibi algıladığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin duyduğu bilgilere hemen inanmadığı, bilgi kaynaklarının güvenilirliğini sorguladığı ve bilgileri deneyerek doğruladığı açıklanır. Bugün hangi nesnelerin elektriği ilettiğinin tahmin edilmekle kalınmayıp bizzat denenerek sınanacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Makey Makey&#x27;in nasıl çalıştığı anlatılır: Makey Makey bilgisayara klavye gibi bağlanır. Bir kişi toprak kablosunu tutup başka bir kabloya bağlı nesneye dokununca, bilgisayara bir tuşa basılmış gibi sinyal gider.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İletken ve yalıtkan maddeler açıklanır: Elektriği geçiren maddelere iletken, geçirmeyenlere yalıtkan denir. Metal, meyve, su ve insan vücudu iletkendir; plastik, tahta ve kâğıt yalıtkandır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Elektrik kablolarının içi elektriği iletmesi için metalden, dışı bizi korumak için plastikten yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Scratch açılır. Makey Makey&#x27;in bilgisayara bir klavye gibi tanıtıldığı, bu yüzden Olaylar kategorisindeki &quot;… tuşuna basılınca&quot; bloğunun kullanılacağı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir test kodu kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "boşluk tuşuna basılınca",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "2 saniye boyunca &quot;İLETKEN!&quot; de",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;SPACE&quot; kablosunun ucu sırayla plastik cetvele ve metal kaşığa değdirilir. Plastik cetvele dokunulduğunda kuklanın tepki vermediği, metale dokunulduğunda devrenin tamamlanıp kuklanın &quot;İLETKEN!&quot; dediği gösterilir (Şekil 20a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img027.jpg",
+     "cap": "<b>Şekil 20a: Makey Makey ile iletkenlik testi. </b>Makey Makey USB kablosuyla bilgisayara bağlanır ve klavye gibi çalışır. Bir el EARTH kablosunu tutar, diğer el SPACE kablosuna bağlı nesneye dokunur. Nesne iletkense devre vücut üzerinden tamamlanır ve Scratch&#x27;te &quot;boşluk tuşuna basılınca&quot; bloğu çalışır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Scratch&#x27;te &quot;boşluk tuşuna basılınca&quot; ve &quot;sağ ok tuşuna basılınca&quot; olmak üzere iki ayrı olay bloğu kurar ve her birine kuklanın konuşacağı bir blok ekler (Şekil 20b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img028.jpg",
+     "cap": "<b>Şekil 20b: İletkenlik testi kodu. </b>Boşluk tuşu, SPACE kablosundaki nesne iletkense çalışır. Sağ ok tuşu bloğu ikinci bir kabloyla denemek içindir."
+    },
+    {
+     "t": "li",
+     "h": "Bir kabloyu &quot;EARTH&quot; bölümüne bağlayıp metal ucunu bir eliyle tutar. Diğer kabloyu &quot;SPACE&quot; bölümüne bağlayıp ucunu oyun hamuruna takar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Masadaki her nesneyi sırayla test eder ve Çalışma Kâğıdı 2&#x27;deki tabloya &quot;iletken&quot; veya &quot;yalıtkan&quot; olarak not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir kâğıda kurşun kalemle koyu bir şekil çizer ve grafitin de elektriği ilettiğini dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Olay bloklarına Görünüm kategorisinden &quot;renk etkisini 25 değiştir&quot; ve &quot;sonraki kostüm&quot; bloklarını ekleyerek kuklanın her dokunuşta renk ve şekil değiştirmesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Masanızdaki nesnelerden hangilerinin iletken olduğunu nasıl sınayıp kanıtladınız? Tahminleriniz ile deney sonuçlarınız arasında farklar oldu mu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta iletken nesnelerle bir dijital davul tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;EARTH&quot; kablosunu elinde tutmayı unutan veya nesneye yalıtkan bir yerinden dokunan öğrencilerin yanına gidilir. Devrenin el, kablo ve nesne üzerinden bir halka gibi tamamlanması gerektiği birlikte gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Testleri tamamlayan öğrencilere, iki arkadaşın el ele tutuşarak da devreyi tamamlayabildiğini deneme ve bunun neden çalıştığını açıklama görevi verilir."
+ ]
+}

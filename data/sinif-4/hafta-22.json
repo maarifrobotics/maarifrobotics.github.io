@@ -1,0 +1,147 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Scratch & Makey Makey: Oyun Kumandası",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+ },
+ "kazanim": [
+  "İletken malzemeleri kullanarak kendi özgün oyun kumandasını veya müzik aletini tasarlar.",
+  "Scratch&#x27;te yazdığı oyunu ürettiği fiziksel kumandayla uyumlu çalışacak şekilde düzenler.",
+  "Atık ve kolay ulaşılabilir malzemeleri bir ihtiyacı karşılayan teknolojik bir ürüne dönüştürür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması ve öğrencilerin elma toplama oyunu",
+  "Makey Makey kartları ve timsah ağızlı bağlantı kabloları",
+  "Üretim malzemeleri: geri dönüşüm kartonları, alüminyum folyo, bakır bant, makas, yapıştırıcı"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada öğrencilerin daha önce hazırladığı yön tuşlu elma toplama oyunu açılır. Klavyenin bazı oyuncular için küçük veya kullanışsız olabildiği, insanların ihtiyaçlarına göre tasarlanmış kumandalara ihtiyaç duyabildiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfa alüminyum folyoyla kaplanmış büyük ok tuşlarından oluşan karton bir kumanda gösterilerek günün hedefi duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin kendisinin ve başkalarının maddi ve manevi ihtiyaçlarına yönelik ürünler ürettiği açıklanır. Bugün örneğin klavye kullanmakta zorlanan bir çocuğun da rahatça oynayabileceği bir kumandanın atık malzemelerden üretileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kumandanın nasıl tasarlandığı anlatılır: Folyo parçaları Makey Makey&#x27;in yön tuşlarına bağlanınca her parça bir tuş gibi çalışır. Böylece klavye yerine kendi yaptığımız kumandayla oyun oynanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kısa devreden kaçınmanın önemi açıklanır: Folyo parçaları birbirine değerse bilgisayar tuşa sürekli basılıyor sanır. Bu yüzden parçalar arasında boşluk bırakılmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Dans oyunlarında yere konan basma pedleri, ayakla basılan büyük birer kumandadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Scratch&#x27;teki yön tuşu kodları ile Makey Makey kartındaki yukarı, aşağı, sağ, sol, &quot;SPACE&quot; ve &quot;CLICK&quot; bölümlerinin birebir eşleştiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karton üzerine folyo yapıştırılırken folyo parçalarının birbirine değmemesi gerektiği, değerse bilgisayara sürekli tuşa basılıyormuş gibi sinyal gideceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Büyük bir kartona &quot;Sağ&quot; ve &quot;Sol&quot; ayak basma pedleri çizilip folyoyla kaplanır. Kablolar bağlanır ve pedlere basıldığında kuklanın yön tuşuna basılmış gibi hareket ettiği gösterilir (Şekil 22a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img032.jpg",
+     "cap": "<b>Şekil 22a: Karton oyun kumandası. </b>Dört yön kablosu karton üzerindeki folyo tuşlara, EARTH kablosu kumandanın tutulduğu folyo şeride bağlanır. Folyo tuşların birbirine değmemesi gerekir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler 3-4 kişilik takımlara ayrılır ve kendi kumandalarını üretir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlar Scratch&#x27;te daha önce yazdıkları yön tuşlu oyunu açar ve dört ok tuşunun kodlarının çalıştığını klavyeyle kontrol eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartonu keserek bir oyun kumandası, piyano klavyesi veya ayak pedi biçiminde gövde hazırlar. Tuş olacak alanları alüminyum folyo veya bakır bantla kaplar ve tuşlar arasında boşluk bırakır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Makey Makey&#x27;den gelen kabloları folyo tuşlara bağlar. &quot;EARTH&quot; kablosunu kumandanın tutulduğu yere yapıştırılmış bir folyo şeride veya bileğine bağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi ürettikleri kumandayla oyunu klavyeye dokunmadan oynar, çalışmayan tuşları kontrol edip düzeltir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kumandanızı üretirken hangi malzemelerden yararlandınız? Atık malzemeleri bir ihtiyacı karşılayan ürüne dönüştürmek size nasıl bir sorumluluk duygusu verdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit ile tanışılacağı ve kontrol kartına bağlanan bir LED modülünün kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Folyo parçaları birbirine değdiği için kumandası sürekli tuşa basıyormuş gibi davranan takımların yanına gidilir. Tuşlar arasında folyosuz boşluklar bırakılarak kumanda birlikte düzeltilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kumandasını tamamlayan takımlara, &quot;SPACE&quot; bölümüne bağlı bir &quot;aksiyon&quot; tuşu ekleyip boşluk tuşuna basıldığında kuklanın ses çıkarıp zıplamasını sağlayan bir olay bloğu yazma görevi verilir."
+ ]
+}

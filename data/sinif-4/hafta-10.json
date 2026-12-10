@@ -1,0 +1,126 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "Kodu Game Lab: Büyük Proje Sunumu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olumsuz durum ve eleştirilere karşı yapıcı bir dille yaklaşır."
+ },
+ "kazanim": [
+  "Tasarladığı üç boyutlu oyun projesini arkadaşlarına anlaşılır biçimde sunar.",
+  "Arkadaşlarının projelerini oyun tasarımı ve kodlama açısından değerlendirerek geri bildirim verir.",
+  "Projesine gelen eleştirileri yapıcı bir dille karşılayarak çözüm odaklı düzenlemeler yapar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodu Game Lab yazılımı ve öğrencilerin oyun projeleri",
+  "Çalışma Kâğıdı 1: Oyun Geri Bildirim Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodu Game Lab",
+   "logo": "gorseller/img005.jpg",
+   "aciklama": [
+    "Ücretsiz 3B oyun tasarım programı. Windows bilgisayarlara kurulur.",
+    "<a href=\"https://www.kodugamelab.com/\" target=\"_blank\">https://www.kodugamelab.com/</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada günün sunum sırası gösterilir. Arazisi, hareket kodları, puan ve can sistemleri, seviyeleri ve rakipleri olan oyunların bugün sergileneceği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir oyun tasarımcısının oyununu bitirdikten sonra onu deneyen kişilerin görüşlerine değer verdiği belirtilerek günün hedefi tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin olumsuz durumlara ve eleştirilere karşı yapıcı bir dille yaklaştığı açıklanır. Arkadaşların oyunlarındaki eksiklerin kırıcı olmadan söyleneceği, kendi oyunlarına gelen eleştirilerin ise oyunu geliştirmek için bir fırsat olarak görüleceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapıcı geri bildirimin ne olduğu anlatılır: Yapıcı geri bildirim, önce bir işin güzel yanını söyleyip sonra nasıl daha iyi olabileceğine dair nazik bir öneri vermektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geri bildirimi dinlemenin önemi açıklanır: Arkadaşlarımızın önerileri, kendi göremediğimiz eksikleri fark etmemize yardım eder. Öneriye teşekkür etmek iyi bir takım arkadaşı olmanın parçasıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyun şirketleri yeni bir oyunu satmadan önce oyunculara oynatır ve onların önerilerine göre oyunu düzeltir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir öğrenci projesi örnek olarak açılır ve yapıcı geri bildirimin nasıl verileceği gösterilir: &quot;Karakter çok güzel hareket ediyor ama rakip çok hızlı, can çabuk bitiyor. Rakibi yavaşlatabilir veya haritaya bir kalp ekleyebilirsin.&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geri bildirimin &quot;güçlü yön + öneri&quot; biçiminde verilmesi ve gelen eleştiriye &quot;Teşekkür ederim, bunu deneyeceğim.&quot; gibi yapıcı bir cevapla karşılık verilmesi sınıfla birlikte canlandırılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "&quot;Akran Testi ve Sunum&quot; süreci başlatılır. Öğrenciler oyunlarını açar ve yan masadaki arkadaşlarıyla yer değiştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler birbirlerinin oyunlarını oynar, kurallarını inceler ve geri bildirim kartına oyunun güçlü bir yönünü ve varsa karşılaştıkları bir hatayı yazar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi bilgisayarlarına dönen öğrenciler geri bildirimleri okur. Can dengesini, rakibin hızını veya haritadaki eksik yolları geri bildirimler doğrultusunda düzeltir ve oyunlarını kaydeder.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arkadaşlarınızdan gelen geri bildirimlerden sonra oyununuzda neleri değiştirdiniz? Eleştirilere yapıcı bir dille yaklaşmak projenizi nasıl daha iyi hâle getirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ekran dışındaki fiziksel bir karta, BBC micro:bit&#x27;e kod yüklenmeye başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Projesindeki hatalar söylendiğinde üzülen veya eleştiriyi kişisel algılayan öğrencilerin yanına gidilir. Geri bildirim kod ve oyun düzeyine indirgenir, hatanın çözümü için basit bir ipucu verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Oyununu eksiksiz tamamlayan öğrencilere, oyunun başında ekranda bir tanıtım yazısı gösteren &quot;EĞER YAP söyle … birkez&quot; kuralını ekleme ve oyunu deneyen arkadaşlarına bu yazıda teşekkür etme görevi verilir."
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları ve Prototipleme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Sorumluluklarını zamanında yerine getirir."
+ },
+ "kazanim": [
+  "Geçen hafta planladığı fuar projesinin kodlarını Pinoo Studio&#x27;da yazar ve test eder.",
+  "Projesinin amacına uygun maketini atık malzemelerle özenle hazırlar.",
+  "Takım içinde üstlendiği görevi zamanında tamamlayarak projeyi sergiye hazır hâle getirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Byte Kit: kontrol kartları, modüller ve USB kabloları",
+  "Maket malzemeleri: atık karton kutular, el işi kâğıtları, yapıştırıcı, makas, bant ve öğretmen gözetiminde sıcak silikon",
+  "Sergi hazırlık malzemeleri: afiş başlıkları",
+  "Çalışma Kâğıdı 5: Proje Tanıtım Kartı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Masalara maket malzemeleri ve Byte Kit setleri yerleştirilir. Geçen hafta fuar planlarının fon kartonlarına çizildiği hatırlatılır. Bugün kodların yazılıp maketlerin hazırlanacağı &quot;Prototipleme&quot; günü olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sergi günü her şeyin eksiksiz ve çalışır durumda olması için zamanın iyi yönetilmesi gerektiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin üstlendiği görevleri ertelemeden, zamanında ve özenle yerine getirdiği açıklanır. Bugün her takım üyesinin kendi görevini fuar takvimine uygun olarak zamanında tamamlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototipin ne olduğu anlatılır: Prototip, bir fikrin ilk denemesidir. Kusursuz olması gerekmez; amacı fikrin işe yarayıp yaramadığını görmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata bulmanın yolu açıklanır: Proje çalışmazsa her şeyi birden değiştirmek yerine parçalar tek tek denenir: önce kablolar, sonra kod, sonra sensörler. Kodlardaki hatalara &quot;bug&quot; denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı satışa çıkarmadan önce deneme araçları üretir ve onları farklı yollarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır. Birden fazla modül birlikte kullanılırken yapılabilecek yanlış kapı numarası, eksik &quot;bekle&quot; bloğu veya ters kurulmuş koşul gibi hataların nasıl bulunup düzeltileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modüller maketin içine yerleştirilirken kabloların gerilmemesi ve servo motor gibi hareketli parçaların önünün kapatılmaması gerektiği bir örnek üzerinden gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Adım 1:</b> Takımın kodlama sorumluları projenin kodunu yazar. Girdi modüllerini okuyan ve &quot;eğer … ise … değilse&quot; bloklarıyla çıkış modüllerini çalıştıran algoritmayı kurup karta yükler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2:</b> Takımın tasarım sorumluları karton kutuları ve plastik kapları keserek projenin gövdesini, örneğin akıllı evin çatısını, seranın duvarlarını veya mama kabının haznesini, hazırlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3:</b> Kart ve modüller maketin içine özenle yerleştirilir. Servo motorun kolu bariyere veya kapağa sabitlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4:</b> Takım prototipi birlikte çalıştırır, hataları ayıklar ve sistemin eksiksiz çalıştığını son kez test eder.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Takımınızda görevlerinizi zamanında bitirmek için nasıl bir iş bölümü yaptınız? Kodun maketteki modülleri istediğiniz gibi çalıştırması için hangi sorunları çözdünüz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta projelerin okul topluluğuna, öğretmenlere ve velilere sunulacağı Proje Fuarı&#x27;nın yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Maket veya kod yazımında geride kalan takımların yanına gidilir. Projenin adımları sadeleştirilir (örneğin ek ses uyarısı çıkarılıp yalnızca motor hareketine odaklanılır) ve takımın projeyi zamanında bitirmesine yardım edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini erkenden bitiren takımlara, sergi standı için projelerini anlatan bir afiş başlığı hazırlama veya maketlerine LED&#x27;li bir dekorasyon ekleme görevi verilir."
+ ]
+}

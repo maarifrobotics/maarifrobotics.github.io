@@ -1,0 +1,165 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Scratch: Algılama Blokları ve Koşul Yapıları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "İki kuklanın birbirine değmesini Algılama kategorisindeki bloklarla fark eder.",
+  "Kontrol kategorisindeki &quot;eğer … ise&quot; koşul yapısını uygular.",
+  "Kukla hedefe ulaştığında çalışacak ses çıkarma, gizlenme ve konuşma gibi tepkileri doğru sırada kodlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Scratch çevrimiçi editörü veya masaüstü uygulaması ve önceki hafta hazırlanan elma toplama projesi"
+ ],
+ "araclar": [
+  {
+   "ad": "Scratch",
+   "logo": "gorseller/img020.jpg",
+   "aciklama": [
+    "Blok tabanlı çevrimiçi kodlama editörü. Masaüstü uygulaması da kullanılabilir.",
+    "<a href=\"https://scratch.mit.edu\" target=\"_blank\">https://scratch.mit.edu</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen haftaki &quot;Ormanda Elma Toplama Oyunu&quot; açılır. Kedi yön tuşlarıyla elmanın üzerine götürülür. Ancak kedi elmanın tam üstüne gelse bile hiçbir şey olmadığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir oyunun iki nesnenin birbirine değdiğini anlaması gerektiği söylenir. Bugün bilgisayara &quot;Kedi elmaya değerse ne olacak?&quot; sorusunun cevabının öğretileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin kuralların arkasındaki mantığı merak ettiği açıklanır. Bugün Algılama ve Kontrol kategorilerindeki blokların merakla incelenip denenerek bilgisayara bir &quot;dokunma algısı&quot; kazandırılacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Algılama bloklarının ne yaptığı anlatılır: Algılama blokları bir şeyin doğru mu yanlış mı olduğunu kontrol eder. &quot;Fare imlecine değiyor mu?&quot; bloğu, kukla imlece değiyorsa doğru cevabını verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Koşulun sürekli kontrol edilmesi açıklanır: Koşul yalnızca bir kez kontrol edilirse oyun boyunca olanları fark edemez. Bu yüzden &quot;eğer&quot; bloğu &quot;sürekli tekrarla&quot; bloğunun içine konur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomatik kapılar önlerinde biri olup olmadığını sürekli kontrol eder ve biri gelince açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kontrol kategorisinden &quot;eğer … ise&quot; bloğu kod alanına getirilir ve ortasındaki altıgen boşluk gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Algılama kategorisinden altıgen biçimli &quot;fare-imleci e değiyor mu?&quot; bloğu alınır, &quot;eğer&quot; bloğunun boşluğuna yerleştirilir ve açılır listeden &quot;Apple&quot; seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu kontrolün oyun boyunca sürekli yapılması için yapının &quot;sürekli tekrarla&quot; bloğunun içine konması gerektiği, aksi hâlde koşulun yalnızca oyunun başında bir kez kontrol edileceği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kedinin kod alanında yeşil bayrak bloğunun altına &quot;sürekli tekrarla&quot; bloğunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İçine &quot;eğer Apple e değiyor mu? ise&quot; yapısını yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;eğer&quot; bloğunun içine &quot;2 saniye boyunca Nefis bir elma! de&quot; ve &quot;Chomp sesini başlat&quot; bloklarını ekler (Şekil 18a).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img025.jpg",
+     "cap": "<b>Şekil 18a: Kedinin elmayı algılaması. </b>&quot;eğer … ise&quot; bloğu &quot;sürekli tekrarla&quot;nın içinde olduğu için koşul oyun boyunca sürekli kontrol edilir. Kedi elmaya değdiğinde ses çıkarır ve konuşur."
+    },
+    {
+     "t": "li",
+     "h": "Elmanın kod alanına geçer. Yeşil bayrak altına &quot;göster&quot; bloğunu, &quot;sürekli tekrarla&quot; içindeki &quot;eğer Kedi e değiyor mu? ise&quot; yapısına &quot;gizle&quot; bloğunu ekleyerek elmanın yenince kaybolmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyunu oynayarak kedi elmaya değdiğinde ses çıktığını ve elmanın gizlendiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kedinin &quot;eğer&quot; bloğunun sonuna Kontrol kategorisinden &quot;durdur (tümü)&quot; bloğunu ekleyerek elma yenince oyunun bitmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Elmanın gizlendikten sonra &quot;rastgele konuma git&quot; ve &quot;göster&quot; bloklarıyla başka bir yerde yeniden belirmesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kedinin elmaya değdiğini bilgisayara fark ettirmek için hangi algılama ve koşul bloklarını birleştirdiniz? &quot;sürekli tekrarla&quot; bloğunu kullanmasaydık &quot;eğer&quot; kuralı neden çalışmazdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta elma her yendiğinde puan kazanılmasını sağlayan bir değişken oluşturulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Altıgen algılama bloğunu &quot;eğer&quot; bloğunun boşluğuna yerleştiremeyen veya &quot;sürekli tekrarla&quot; bloğunu yanlış yere koyan öğrencilerin yanına gidilir. Blokların iç içe yerleşimi ekranda adım adım birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Algoritmayı tamamlayan öğrencilere, sahneye bir engel kuklası, örneğin bir kaya, ekleyip kedi bu engele değdiğinde &quot;Ah!&quot; diyerek başlangıç noktasına dönmesini sağlama görevi verilir."
+ ]
+}
