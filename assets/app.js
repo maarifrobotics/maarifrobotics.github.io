@@ -296,7 +296,7 @@ async function haftaSayfasi() {
     if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
     return [s, ham];
   };
-  let kodNo = 0, sbSpecler = [];
+  let kodNo = 0, sbSpecler = [], simSpecler = [];
   const kodPencere = (satirlar, hamlar) => {
     const kod = hamlar.join("\n");
     const python = !hamlar.some((l) => /^\s*(when|set|initialize)\s/.test(l));
@@ -348,7 +348,7 @@ async function haftaSayfasi() {
       return;
     }
     const m = det.meta;
-    kodNo = 0; sbSpecler = [];
+    kodNo = 0; sbSpecler = []; simSpecler = [];
     const et = w.etiketler.map((e) => etiketHTML(e, renk[e])).join("");
     document.getElementById("hhero").innerHTML = `
       <a class="geri" href="${link("sinif.html", "&s=" + n + "#hafta-" + h)}">← ${sinifAd(n)} · ${t("haftalik")}</a>
@@ -367,6 +367,7 @@ async function haftaSayfasi() {
 
     const baglanti = det.baglanti ? `<section id="baglanti" class="dkart bagkart"><h3>🔌 ${t("baglanti")}</h3>${det.baglanti.bloklar.map((b) => {
       if (b.t === "tablo") return `<table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      if (b.t === "devresim") return `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
       if (b.t === "img") return `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
       return `<p>${c(b.h)}</p>`;
     }).join("")}</section>` : "";
@@ -409,6 +410,9 @@ async function haftaSayfasi() {
       </div>`;
     if (typeof PinooBloklari !== "undefined") document.querySelectorAll(".sbkod").forEach((k) => {
       try { PinooBloklari.ciz(k, sbSpecler[+k.dataset.i], dil); } catch (e) { console.error(e); }
+    });
+    if (typeof DevreSim !== "undefined") document.querySelectorAll(".devresim").forEach((k) => {
+      try { DevreSim.kur(k, simSpecler[+k.dataset.i], dil); } catch (e) { console.error(e); }
     });
     if (typeof KodBloklari !== "undefined") KodBloklari.bagla(document.getElementById("hicerik"));
     if (typeof PythonCalistir !== "undefined") PythonCalistir.bagla(document.getElementById("hicerik"), t);

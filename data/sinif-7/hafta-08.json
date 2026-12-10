@@ -61,8 +61,45 @@
     ]
    },
    {
-    "t": "img",
-    "src": "gorseller/img011.jpg",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2
+      }
+     ],
+     "program": [
+      {
+       "kapi": 1,
+       "deger": 1
+      },
+      {
+       "kapi": 2,
+       "deger": 1,
+       "buzzer": true
+      },
+      {
+       "bekle": 1
+      },
+      {
+       "kapi": 1,
+       "deger": 0
+      },
+      {
+       "kapi": 2,
+       "deger": 0,
+       "buzzer": true
+      },
+      {
+       "bekle": 1
+      }
+     ]
+    },
     "cap": "<b>Şekil 8a: LED ve buzzer bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
    }
   ]
