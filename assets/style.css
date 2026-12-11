@@ -447,7 +447,9 @@ footer b { color: #fff; }
 /* ---------- micro:bit kartı tanı ---------- */
 .mbk-sekme { display: flex; gap: 6px; margin-bottom: 10px; }
 .mbk-sekme .secik { background: var(--turkuaz); color: #fff; }
-.mbk-svg { width: 100%; max-width: 520px; display: block; }
+.mbk-svg { width: 100%; max-width: 340px; display: block; margin: 0 auto; }
+.mbk-sekme { justify-content: center; }
+.widget[data-tip="mbkesif"] .mb-ipucu { text-align: center; }
 .mbk-svg .kb { cursor: pointer; outline: none; }
 .mbk-svg .kb:hover, .mbk-svg .kb.secili, .mbk-svg .kb:focus-visible { filter: drop-shadow(0 0 6px #f2c230) brightness(1.15); }
 .mbk-led { cursor: pointer; }

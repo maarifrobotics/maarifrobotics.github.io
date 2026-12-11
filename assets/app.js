@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261211a";
+const SURUM = "?v=20261211b";
 // ================= DİL DESTEĞİ =================
 const METIN = {
   tr: {
