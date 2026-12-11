@@ -143,7 +143,8 @@
        }
       ]
      },
-     "cap": "<b>Şekil 27a: Potansiyometre ve LED bağlantısı. </b>LED Kapı 2&#x27;ye, potansiyometre arka yüzdeki analog Kapı 7&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 3&#x27;e takılabilir. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+     "cap": "<b>Şekil 27a: Potansiyometre ve LED bağlantısı. </b>LED Kapı 2&#x27;ye, potansiyometre arka yüzdeki analog Kapı 7&#x27;ye takılır. Ek Etkinlikteki buzzer Kapı 3&#x27;e takılabilir. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
+     "src": "gorseller/img045.jpg"
     },
     {
      "t": "li",

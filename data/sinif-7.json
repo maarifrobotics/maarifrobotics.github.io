@@ -33,13 +33,25 @@
    "dosya": "7_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
    "mb": 7.1,
    "sayfa": 118,
-   "gorsel": "onizleme/kapak.jpg"
+   "gorsel": "onizleme/kapak.jpg",
+   "en": {
+    "dosya": "Grade_7_Weekly_Lesson_Plans.pdf",
+    "mb": 14.6,
+    "sayfa": 108,
+    "gorsel": "onizleme/en/kapak.jpg"
+   }
   },
   "ck": {
    "dosya": "7_Sinif_Calisma_Kagitlari.pdf",
    "mb": 1.7,
    "adet": 6,
-   "gorsel": "onizleme/ck01.jpg"
+   "gorsel": "onizleme/ck01.jpg",
+   "en": {
+    "dosya": "Grade_7_Worksheets.pdf",
+    "mb": 1.7,
+    "adet": 6,
+    "gorsel": "onizleme/en/ck01.jpg"
+   }
   },
   "yillik": {
    "dosya": "7_Sinif_Yillik_Plan.pdf",
@@ -48,7 +60,7 @@
   },
   "zip": {
    "dosya": "7_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 7.1
+   "mb": 23.4
   }
  },
  "haftalar": [
@@ -99,6 +111,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_01.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_01.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -150,6 +174,18 @@
    "mb": 0.3,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_02.pdf",
+     "mb": 0.5,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_02.pdf",
+     "mb": 0.5,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -201,6 +237,18 @@
    "mb": 0.4,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_03.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_03.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -249,6 +297,18 @@
    "mb": 0.1,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_04.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_04.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -297,6 +357,18 @@
    "mb": 0.2,
    "sayfa": 2,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_05.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_05.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -346,6 +418,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_06.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_06.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -397,6 +481,18 @@
    "ck": [
     1
    ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_07.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_07.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -448,6 +544,18 @@
    "mb": 0.3,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_08.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_08.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -499,6 +607,18 @@
    "mb": 0.3,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_09.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_09.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -551,6 +671,18 @@
    "mb": 0.3,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_10.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_10.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -602,6 +734,18 @@
    "mb": 0.3,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_11.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_11.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -657,6 +801,18 @@
    "ck": [
     2
    ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_12.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_12.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -707,6 +863,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_13.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_13.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -759,6 +927,18 @@
    "mb": 0.3,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_14.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_14.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    }
+   },
    "detay": true
   },
   {
@@ -809,6 +989,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_15.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_15.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -861,6 +1053,18 @@
    "mb": 0.1,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_16.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_16.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -912,6 +1116,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_17.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_17.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -963,6 +1179,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_18.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_18.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1018,6 +1246,18 @@
    "ck": [
     3
    ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_19.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_19.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1067,6 +1307,18 @@
    "mb": 0.1,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_20.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_20.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1115,6 +1367,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_21.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_21.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1163,6 +1427,18 @@
    "mb": 0.1,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_22.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_22.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1211,6 +1487,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_23.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_23.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1258,6 +1546,18 @@
    "mb": 0.2,
    "sayfa": 3,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_24.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_24.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1311,6 +1611,18 @@
    "ck": [
     4
    ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_25.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_25.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1360,6 +1672,18 @@
    "mb": 0.6,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_26.pdf",
+     "mb": 0.7,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_26.pdf",
+     "mb": 0.7,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -1410,6 +1734,18 @@
    "mb": 0.6,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_27.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_27.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    }
+   },
    "detay": true
   },
   {
@@ -1461,6 +1797,18 @@
    "mb": 0.8,
    "sayfa": 5,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_28.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_28.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    }
+   },
    "detay": true
   },
   {
@@ -1512,6 +1860,18 @@
    "mb": 0.6,
    "sayfa": 4,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_29.pdf",
+     "mb": 0.7,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_29.pdf",
+     "mb": 0.7,
+     "sayfa": 4
+    }
+   },
    "detay": true
   },
   {
@@ -1581,6 +1941,18 @@
    "ck": [
     5
    ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_30.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_30.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1650,6 +2022,18 @@
    "ck": [
     6
    ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_31.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_31.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
    "detay": true
   },
   {
@@ -1693,11 +2077,29 @@
    "mb": 0.1,
    "sayfa": 2,
    "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_32.pdf",
+     "mb": 0.2,
+     "sayfa": 2
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_32.pdf",
+     "mb": 0.2,
+     "sayfa": 2
+    }
+   },
    "detay": true
   }
  ],
  "calisma_kagitlari": [
   {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_01.pdf",
+    "mb": 0.5,
+    "gorsel": "onizleme/en/ck01.jpg",
+    "gorsel_buyuk": "onizleme/en/ck01_b.jpg"
+   },
    "no": 1,
    "baslik": "Yapay Zekâ Proje Fikir Kartı",
    "hafta": 7,
@@ -1708,6 +2110,12 @@
    "gorsel_buyuk": "onizleme/ck01_b.jpg"
   },
   {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_02.pdf",
+    "mb": 0.3,
+    "gorsel": "onizleme/en/ck02.jpg",
+    "gorsel_buyuk": "onizleme/en/ck02_b.jpg"
+   },
    "no": 2,
    "baslik": "Byte Kit Proje Fikir Kartı",
    "hafta": 12,
@@ -1718,6 +2126,12 @@
    "gorsel_buyuk": "onizleme/ck02_b.jpg"
   },
   {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_03.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck03.jpg",
+    "gorsel_buyuk": "onizleme/en/ck03_b.jpg"
+   },
    "no": 3,
    "baslik": "Mobil Uygulama Proje Fikir Kartı",
    "hafta": 19,
@@ -1728,6 +2142,12 @@
    "gorsel_buyuk": "onizleme/ck03_b.jpg"
   },
   {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_04.pdf",
+    "mb": 0.3,
+    "gorsel": "onizleme/en/ck04.jpg",
+    "gorsel_buyuk": "onizleme/en/ck04_b.jpg"
+   },
    "no": 4,
    "baslik": "Python Proje Fikir Kartı",
    "hafta": 25,
@@ -1738,6 +2158,12 @@
    "gorsel_buyuk": "onizleme/ck04_b.jpg"
   },
   {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_05.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck05.jpg",
+    "gorsel_buyuk": "onizleme/en/ck05_b.jpg"
+   },
    "no": 5,
    "baslik": "Proje Planlama Formu",
    "hafta": 30,
@@ -1748,6 +2174,12 @@
    "gorsel_buyuk": "onizleme/ck05_b.jpg"
   },
   {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_06.pdf",
+    "mb": 0.3,
+    "gorsel": "onizleme/en/ck06.jpg",
+    "gorsel_buyuk": "onizleme/en/ck06_b.jpg"
+   },
    "no": 6,
    "baslik": "Proje Tanıtım Kartı",
    "hafta": 31,

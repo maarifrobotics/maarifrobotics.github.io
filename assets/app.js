@@ -1,5 +1,8 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261211b";
+const SURUM = "?v=20261211d";
+// ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
+const YAZDIR = new URLSearchParams(location.search).has("yazdir");
+if (YAZDIR) document.documentElement.classList.add("yazdir");
 // ================= DİL DESTEĞİ =================
 const METIN = {
   tr: {
@@ -107,6 +110,8 @@ async function ceviriYukle() {
 const t = (k) => METIN[dil][k] ?? METIN.tr[k] ?? k;
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sinifAd = (n) => (dil === "tr" ? `${n}. Sınıf` : dil === "fr" ? `Niveau ${n}` : `Grade ${n}`);
+const dl = (o) => (dil !== "tr" && o && o.en ? Object.assign({}, o, o.en) : o);
+const hpdf = (w) => (w.web && (w.web[dil] || w.web.en || w.web.tr)) || w;
 const link = (sayfa, ek = "") => `${sayfa}?lang=${dil}${ek}`;
 let ciz = () => {};
 
@@ -204,19 +209,19 @@ async function sinifSayfasi() {
     const arac = w.araclar.filter((a) => a.link).map((a) => `<a href="${esc(a.link)}" target="_blank" rel="noopener">🔗 ${esc(a.ad.split(/[–:(]/)[0].trim())}</a>`).join("");
     const ckBtn = w.ck.map((no) => {
       const k = d.calisma_kagitlari.find((x) => x.no === no);
-      return `<a class="btn ikinci kucuk" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${no}: ${esc(c(k.baslik))}</a>`;
+      return `<a class="btn ikinci kucuk" href="${kok + dl(k).dosya}" download>📄 ${t("calisma_kagidi")} ${no}: ${esc(c(k.baslik))}</a>`;
     }).join("");
     return `<article class="hafta ${acik.has(w.no) ? "acik" : ""}" id="hafta-${w.no}" data-no="${w.no}">
       <div class="hbas"><div class="hno"><small>${dil === "tr" ? "HAFTA" : dil === "fr" ? "SEM." : "WEEK"}</small><b>${w.no}</b></div>
         <div class="hbaslik"><div class="k">${esc(c(w.konu))}</div><div class="e">${et}${ck}</div></div>
-        <div class="hdugme">${w.detay ? `<a class="btn ikinci kucuk" href="${link("hafta.html", `&s=${n}&h=${w.no}`)}" onclick="event.stopPropagation()">📖 ${t("incele")}</a>` : ""}<a class="btn kucuk" href="${kok + w.dosya}" download onclick="event.stopPropagation()">⬇ PDF</a><span class="ac-kapa">▾</span></div></div>
+        <div class="hdugme">${w.detay ? `<a class="btn ikinci kucuk" href="${link("hafta.html", `&s=${n}&h=${w.no}`)}" onclick="event.stopPropagation()">📖 ${t("incele")}</a>` : ""}<a class="btn kucuk" href="${kok + hpdf(w).dosya}" download onclick="event.stopPropagation()">⬇ PDF</a><span class="ac-kapa">▾</span></div></div>
       <div class="hdetay">
         ${w.erdem ? `<div class="erdem"><b>${t("erdem")}</b><strong>${esc(c(w.erdem))}</strong> — ${esc(c(w.gosterge))}</div>` : ""}
         <div class="iki"><div class="kutu kz"><h4>${t("kazanimlar")}</h4><ul>${w.kazanimlar.map((k) => `<li>${esc(c(k))}</li>`).join("")}</ul></div>
         <div class="kutu mt"><h4>${t("materyaller")}</h4><ul>${w.materyaller.map((k) => `<li>${esc(c(k))}</li>`).join("")}</ul></div></div>
         <div class="akis">${bar}</div>
         ${arac ? `<div class="araclar">${arac}</div>` : ""}
-        <div class="hindir">${w.detay ? `<a class="btn ikinci" href="${link("hafta.html", `&s=${n}&h=${w.no}`)}">📖 ${t("incele")}</a>` : ""}<a class="btn" href="${kok + w.dosya}" download>⬇ ${t("hafta_pdf")} (${w.sayfa} ${t("sayfa")}, ${w.mb} MB)</a>${ckBtn}</div>
+        <div class="hindir">${w.detay ? `<a class="btn ikinci" href="${link("hafta.html", `&s=${n}&h=${w.no}`)}">📖 ${t("incele")}</a>` : ""}<a class="btn" href="${kok + hpdf(w).dosya}" download>⬇ ${t("hafta_pdf")} (${hpdf(w).sayfa} ${t("sayfa")}, ${hpdf(w).mb} MB)</a>${ckBtn}</div>
       </div></article>`;
   }
 
@@ -244,7 +249,7 @@ async function sinifSayfasi() {
   }
 
   ciz = () => {
-    const f = d.dosyalar;
+    const f = Object.assign({}, d.dosyalar, { plan: dl(d.dosyalar.plan), ck: dl(d.dosyalar.ck) });
     document.getElementById("shero").innerHTML = `
       <a class="geri" href="${link("index.html")}">${t("tum_siniflar")}</a>
       <div class="ust"><div class="buyuk-no">${n}.</div><div><h1>${sinifAd(n)} · ${t("ders")}</h1>
@@ -269,9 +274,9 @@ async function sinifSayfasi() {
       })
     );
     document.getElementById("ckgrid").innerHTML = d.calisma_kagitlari.map((k) => `
-      <a class="ckkart" href="${kok + k.dosya}" download><img src="${kok + k.gorsel}" alt="${esc(c(k.baslik))}" loading="lazy">
+      <a class="ckkart" href="${kok + dl(k).dosya}" download><img src="${kok + dl(k).gorsel}" alt="${esc(c(k.baslik))}" loading="lazy">
       <div class="ic"><div class="ust">${t("calisma_kagidi")} ${k.no}</div><div class="ad">${esc(c(k.baslik))}</div>
-      <div class="alt"><span>${dil === "tr" ? "Hafta" : dil === "fr" ? "Semaine" : "Week"} ${k.hafta}</span><b>⬇ PDF · ${k.mb} MB</b></div></div></a>`).join("");
+      <div class="alt"><span>${dil === "tr" ? "Hafta" : dil === "fr" ? "Semaine" : "Week"} ${k.hafta}</span><b>⬇ PDF · ${dl(k).mb} MB</b></div></div></a>`).join("");
     listeyiCiz();
   };
   document.getElementById("ara").addEventListener("input", (e) => { arama = e.target.value; listeyiCiz(); });
@@ -336,10 +341,11 @@ async function haftaSayfasi() {
       } else {
         if (ul) { o += "</ul>"; ul = false; }
         if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil, c)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
+        else if (YAZDIR && (b.t === "devresim" || b.t === "widget") && b.src) o += `<figure><img src="${kok + b.src}">${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "devresim") o += `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "widget") o += `<figure class="simalan"><div class="widget" data-tip="${b.tip}" data-i="${simSpecler.push(b.spec || {}) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
-        else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div><div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.spec.appsim ? `<div class="appsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
-        else if (b.t === "img") o += `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div>${YAZDIR ? "" : `<div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.spec.appsim ? `<div class="appsim" data-i="${sbSpecler.length - 1}"></div>` : ""}`}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "img") o += `<figure><img src="${kok + b.src}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else o += `<p>${c(b.h)}</p>`;
       }
     }
@@ -361,8 +367,8 @@ async function haftaSayfasi() {
       <a class="geri" href="${link("sinif.html", "&s=" + n + "#hafta-" + h)}">← ${sinifAd(n)} · ${t("haftalik")}</a>
       <div class="ust"><div class="hrozet"><small>${haftaYazi}</small><b>${h}</b></div>
       <div><h1>${esc(c(m.Konu))}</h1><div class="hchips"><span class="hc">⏱ ${esc(c(m["Süre"] || ""))}</span>${et}</div></div></div>
-      <div class="haksiyon"><a class="btn" href="${kok + w.dosya}" download>⬇ ${t("hafta_pdf")} · PDF</a>
-      ${w.ck.map((no) => { const k = d.calisma_kagitlari.find((x) => x.no === no); return `<a class="btn beyaz" href="${kok + k.dosya}" download>📄 ${t("calisma_kagidi")} ${no}</a>`; }).join("")}</div>`;
+      <div class="haksiyon"><a class="btn" href="${kok + hpdf(w).dosya}" download>⬇ ${t("hafta_pdf")} · PDF</a>
+      ${w.ck.map((no) => { const k = d.calisma_kagitlari.find((x) => x.no === no); return `<a class="btn beyaz" href="${kok + dl(k).dosya}" download>📄 ${t("calisma_kagidi")} ${no}</a>`; }).join("")}</div>`;
 
     const renkler = RENKLER;
     const toplam = det.akis.reduce((a, p) => a + (p.dk || 0), 0);
@@ -374,8 +380,9 @@ async function haftaSayfasi() {
 
     const baglanti = det.baglanti ? `<section id="baglanti" class="dkart bagkart"><h3>🔌 ${t("baglanti")}</h3>${det.baglanti.bloklar.map((b) => {
       if (b.t === "tablo") return `<table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      if (YAZDIR && b.t === "devresim" && b.src) return `<figure><img src="${kok + b.src}">${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
       if (b.t === "devresim") return `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
-      if (b.t === "img") return `<figure><img src="${kok + b.src}" loading="lazy" data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+      if (b.t === "img") return `<figure><img src="${kok + b.src}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
       return `<p>${c(b.h)}</p>`;
     }).join("")}</section>` : "";
     const fark = det.farklilastirma.map(c).map((f, i) => {
@@ -385,9 +392,9 @@ async function haftaSayfasi() {
     }).join("");
 
     const ckler = w.ck.map((no) => { const k = d.calisma_kagitlari.find((x) => x.no === no);
-      return `<div class="ckdetay"><img src="${kok + k.gorsel}" alt="" data-buyut data-tam="${kok + (k.gorsel_buyuk || k.gorsel)}">
+      return `<div class="ckdetay"><img src="${kok + dl(k).gorsel}" alt="" data-buyut data-tam="${kok + (dl(k).gorsel_buyuk || dl(k).gorsel)}">
         <div><div class="ust">${t("calisma_kagidi")} ${no}</div><h3>${esc(c(k.baslik))}</h3><p>${t("ck_ac")}</p>
-        <a class="btn" href="${kok + k.dosya}" download>⬇ PDF · ${k.mb} MB</a></div></div>`; }).join("");
+        <a class="btn" href="${kok + dl(k).dosya}" download>⬇ PDF · ${dl(k).mb} MB</a></div></div>`; }).join("");
 
     const once = detayli.filter((x) => x < h).pop(), sonra = detayli.find((x) => x > h);
     const gez = `<nav class="gezinti">${once ? `<a href="${link("hafta.html", `&s=${n}&h=${once}`)}"><small>← ${t("onceki")}</small>${haftaYazi} ${once}</a>` : "<span></span>"}

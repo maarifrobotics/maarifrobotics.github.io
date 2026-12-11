@@ -240,7 +240,8 @@
        "en": "when @greenFlag clicked\ngo to x: (-180) y: (-100)\n\nwhen [up arrow v] key pressed\nchange y by (10)\n\nwhen [right arrow v] key pressed\nchange x by (10)\nnext costume\n\nwhen [down arrow v] key pressed\nchange y by (-10)\n\nwhen [left arrow v] key pressed\nchange x by (-10)\nnext costume"
       }
      },
-     "cap": "<b>Şekil 22a: Karton oyun kumandası. </b>Dört yön kablosu karton üzerindeki folyo tuşlara, EARTH kablosu kumandanın tutulduğu folyo şeride bağlanır. Folyo tuşların birbirine değmemesi gerekir."
+     "cap": "<b>Şekil 22a: Karton oyun kumandası. </b>Dört yön kablosu karton üzerindeki folyo tuşlara, EARTH kablosu kumandanın tutulduğu folyo şeride bağlanır. Folyo tuşların birbirine değmemesi gerekir.",
+     "src": "gorseller/img032.jpg"
     }
    ]
   },

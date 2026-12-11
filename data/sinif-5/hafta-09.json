@@ -47,7 +47,8 @@
      "t": "widget",
      "tip": "mbkesif",
      "spec": null,
-     "cap": "<b>Şekil 9a: BBC micro:bit kartının ön ve arka yüzü. </b>Ön yüzde 25 LED&#x27;den oluşan 5x5 ekran, A ve B tuşları, dokunmatik logo ve alt kenarda kablo bağlanan 0, 1, 2, 3V ve GND pinleri bulunur. Arka yüzde kartı bilgisayara bağlayan USB girişi, pil girişi, sıfırlama tuşu, işlemci, ivmeölçer ve pusula, hoparlör, mikrofon ile kartların kablosuz haberleşmesini sağlayan radyo ve Bluetooth anteni yer alır. Sıcaklık sensörü işlemcinin içindedir."
+     "cap": "<b>Şekil 9a: BBC micro:bit kartının ön ve arka yüzü. </b>Ön yüzde 25 LED&#x27;den oluşan 5x5 ekran, A ve B tuşları, dokunmatik logo ve alt kenarda kablo bağlanan 0, 1, 2, 3V ve GND pinleri bulunur. Arka yüzde kartı bilgisayara bağlayan USB girişi, pil girişi, sıfırlama tuşu, işlemci, ivmeölçer ve pusula, hoparlör, mikrofon ile kartların kablosuz haberleşmesini sağlayan radyo ve Bluetooth anteni yer alır. Sıcaklık sensörü işlemcinin içindedir.",
+     "src": "gorseller/img018.jpg"
     },
     {
      "t": "li",

@@ -150,7 +150,8 @@
        }
       ]
      },
-     "cap": "<b>Şekil 23c: LED modülünün bağlantısı. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlikteki ikinci LED Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+     "cap": "<b>Şekil 23c: LED modülünün bağlantısı. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlikteki ikinci LED Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
+     "src": "gorseller/img036.jpg"
     },
     {
      "t": "li",

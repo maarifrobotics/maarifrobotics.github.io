@@ -205,7 +205,8 @@
        "en": "when [right arrow v] key pressed\nplay drum [(1) Snare Drum v] for (0.25) beats\n\nwhen [left arrow v] key pressed\nplay drum [(2) Bass Drum v] for (0.25) beats\n\nwhen [space v] key pressed\nplay note (60) for (0.25) beats"
       }
      },
-     "cap": "<b>Şekil 21b: Dijital davul bağlantısı. </b>Sol ok, SPACE ve sağ ok kabloları üç oyun hamuruna takılır. EARTH kablosunu tutan öğrenci hamurlara dokundukça farklı sesler çalar."
+     "cap": "<b>Şekil 21b: Dijital davul bağlantısı. </b>Sol ok, SPACE ve sağ ok kabloları üç oyun hamuruna takılır. EARTH kablosunu tutan öğrenci hamurlara dokundukça farklı sesler çalar.",
+     "src": "gorseller/img031.jpg"
     }
    ]
   },

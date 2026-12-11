@@ -164,7 +164,8 @@
       }
      ]
     },
-    "cap": "<b>Şekil 13a: Modüllerin karta bağlanışı. </b>Birinci buton Kapı 1&#x27;e, ikinci buton Kapı 2&#x27;ye, kırmızı LED Kapı 3&#x27;e, yeşil LED Kapı 4&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta bağlanır. Kart, mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+    "cap": "<b>Şekil 13a: Modüllerin karta bağlanışı. </b>Birinci buton Kapı 1&#x27;e, ikinci buton Kapı 2&#x27;ye, kırmızı LED Kapı 3&#x27;e, yeşil LED Kapı 4&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta bağlanır. Kart, mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img024.jpg"
    }
   ]
  },

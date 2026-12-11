@@ -170,7 +170,8 @@
       }
      ]
     },
-    "cap": "<b>Şekil 11a: Sarsıntı uyarı sistemi bağlantıları. </b>Buzzer Kapı 2&#x27;ye, eğim ve darbe sensörü Kapı 3&#x27;e, LCD ekran arka yüzdeki Kapı 10&#x27;a takılır. Kodda &quot;LCD Kapı (10) Hazırla&quot; bloğundaki kapı numarası, LCD&#x27;nin takıldığı kapıyla aynı olmalıdır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+    "cap": "<b>Şekil 11a: Sarsıntı uyarı sistemi bağlantıları. </b>Buzzer Kapı 2&#x27;ye, eğim ve darbe sensörü Kapı 3&#x27;e, LCD ekran arka yüzdeki Kapı 10&#x27;a takılır. Kodda &quot;LCD Kapı (10) Hazırla&quot; bloğundaki kapı numarası, LCD&#x27;nin takıldığı kapıyla aynı olmalıdır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img018.jpg"
    }
   ]
  },

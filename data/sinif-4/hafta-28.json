@@ -160,7 +160,8 @@
        }
       ]
      },
-     "cap": "<b>Şekil 28a: Servo motor bağlantısı. </b>Servo motor Kapı 1&#x27;e takılır. Ek Etkinlikte buton Kapı 4&#x27;e, potansiyometre arka yüzdeki Kapı 7&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+     "cap": "<b>Şekil 28a: Servo motor bağlantısı. </b>Servo motor Kapı 1&#x27;e takılır. Ek Etkinlikte buton Kapı 4&#x27;e, potansiyometre arka yüzdeki Kapı 7&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
+     "src": "gorseller/img047.jpg"
     },
     {
      "t": "li",

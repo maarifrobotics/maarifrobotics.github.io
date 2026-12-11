@@ -172,7 +172,8 @@
       }
      ]
     },
-    "cap": "<b>Şekil 10a: Bitki sulama hatırlatıcısı bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, toprak nemi algılayıcı kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. İleri seviye görevi için LCD ekran Kapı 10&#x27;a takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+    "cap": "<b>Şekil 10a: Bitki sulama hatırlatıcısı bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, toprak nemi algılayıcı kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. İleri seviye görevi için LCD ekran Kapı 10&#x27;a takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img016.jpg"
    }
   ]
  },

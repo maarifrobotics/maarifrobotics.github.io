@@ -161,7 +161,8 @@
       }
      ]
     },
-    "cap": "<b>Şekil 9a: Hareket sensörlü alarm bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, hareket sensörü Kapı 3&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+    "cap": "<b>Şekil 9a: Hareket sensörlü alarm bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, hareket sensörü Kapı 3&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img014.jpg"
    }
   ]
  },

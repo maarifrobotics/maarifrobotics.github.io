@@ -146,7 +146,8 @@
       }
      ]
     },
-    "cap": "<b>Şekil 14a: RGB LED ve potansiyometre bağlantısı. </b>RGB LED modülü kartın ön yüzündeki Kapı 3&#x27;e, potansiyometre ise kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. Potansiyometrenin 0–1023 arasındaki değerlerinin okunabilmesi için analog kapıya bağlanması gerekir."
+    "cap": "<b>Şekil 14a: RGB LED ve potansiyometre bağlantısı. </b>RGB LED modülü kartın ön yüzündeki Kapı 3&#x27;e, potansiyometre ise kartın arka yüzündeki analog Kapı 7&#x27;ye takılır. Potansiyometrenin 0–1023 arasındaki değerlerinin okunabilmesi için analog kapıya bağlanması gerekir.",
+    "src": "gorseller/img028.jpg"
    }
   ]
  },

@@ -484,3 +484,17 @@ footer b { color: #fff; }
 .as-buton:active { background: #c8c8c8; }
 .as-etiket { font: 600 16px Roboto, Nunito, sans-serif; color: #111; }
 .as-kutu { border: 0; border-bottom: 2px solid #3f51b5; padding: 6px 2px; font: 15px Roboto, Nunito, sans-serif; width: 100%; outline: none; }
+/* ---------- PDF görünümü (?yazdir=1) ---------- */
+html.yazdir, html.yazdir body { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #fff; }
+html.yazdir body > header, html.yazdir body > footer, html.yazdir .yan, html.yazdir .gezinti, html.yazdir .haksiyon, html.yazdir .geri,
+html.yazdir .kod-not, html.yazdir .kodbtn, html.yazdir .uyari, html.yazdir .kodcikti { display: none !important; }
+html.yazdir .hicerik { display: block; margin-top: 18px; }
+html.yazdir .kap { max-width: none; padding-left: 0; padding-right: 0; }
+html.yazdir .hhero { padding: 26px 0 30px; border-radius: 14px; overflow: hidden; }
+html.yazdir .hhero .kap { padding: 0 28px; }
+html.yazdir figure, html.yazdir .iki2 > .dkart, html.yazdir tr, html.yazdir .kodpencere, html.yazdir .bag, html.yazdir .erdemkart,
+html.yazdir li, html.yazdir .ckart, html.yazdir .fkart, html.yazdir .platform { break-inside: avoid; }
+html.yazdir .asama > header, html.yazdir .asama h3 { break-after: avoid; }
+html.yazdir h2, html.yazdir h3, html.yazdir .asama > header { break-after: avoid; }
+html.yazdir figure img { max-height: 520px; width: auto; max-width: 100%; margin: 0 auto; display: block; }
+html.yazdir .sbalan, html.yazdir .kodalan { background: #fbfcfe; }

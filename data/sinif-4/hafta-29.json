@@ -167,7 +167,8 @@
        }
       ]
      },
-     "cap": "<b>Şekil 29a: Örnek Proje A bağlantısı: Akıllı Mama Kabı. </b>Servo motor Kapı 1&#x27;e, buton Kapı 4&#x27;e takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+     "cap": "<b>Şekil 29a: Örnek Proje A bağlantısı: Akıllı Mama Kabı. </b>Servo motor Kapı 1&#x27;e, buton Kapı 4&#x27;e takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
+     "src": "gorseller/img049.jpg"
     },
     {
      "t": "sbkod",

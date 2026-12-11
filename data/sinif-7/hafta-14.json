@@ -170,7 +170,8 @@
       }
      ]
     },
-    "cap": "<b>Şekil 14a: Engelde duran aracın sensör bağlantıları. </b>Mesafe sensörü Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Devam görevlerinde LED Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, DHT sıcaklık sensörü Kapı 3&#x27;e, ışık algılayıcı analog Kapı 8&#x27;e, LCD ekran Kapı 10&#x27;a takılır. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir."
+    "cap": "<b>Şekil 14a: Engelde duran aracın sensör bağlantıları. </b>Mesafe sensörü Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Devam görevlerinde LED Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, DHT sıcaklık sensörü Kapı 3&#x27;e, ışık algılayıcı analog Kapı 8&#x27;e, LCD ekran Kapı 10&#x27;a takılır. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir.",
+    "src": "gorseller/img022.jpg"
    }
   ]
  },
