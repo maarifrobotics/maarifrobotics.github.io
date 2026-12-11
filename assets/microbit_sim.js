@@ -128,5 +128,111 @@ const MicrobitSim = (() => {
     kartlar.forEach(baslat);
     aktifler.push(() => { bitti = true; });
   }
-  return { kur, hepsiniDurdur };
+
+  // ---------- Kartı tanı: ön ve arka yüzdeki parçaların üzerine gelince açıklama çıkar ----------
+  const PARCA = {
+    tr: {
+      on: "Ön yüz", arka: "Arka yüz", ipucu: "👆 Parçaların üzerine gelin veya dokunun. LED'lere tıklayarak ekranda kendi deseninizi çizebilirsiniz.",
+      led: ["LED ekran", "5x5 düzende 25 kırmızı LED'den oluşan ekran. Yazı, sayı, simge ve çizimler bu ekranda gösterilir. LED'lere tıklayarak deneyin."],
+      a: ["A tuşu", "Programda giriş olarak kullanılan tuş. \"A tuşuna basıldığında\" bloğu bu tuşa basılınca çalışır."],
+      b: ["B tuşu", "Programda giriş olarak kullanılan ikinci tuş. A ve B'ye birlikte basmak (A+B) ayrı bir olaydır."],
+      logo: ["Dokunmatik logo", "Parmakla dokunulduğunu algılayan logo. Kart ters çevrildiğinde \"logo aşağı\" hareketi de algılanır."],
+      p0: ["Pin 0", "Kablo veya timsah kıskacı bağlanan halka. GND ile birlikte dokunulduğunda devre vücut üzerinden tamamlanır."],
+      p1: ["Pin 1", "Giriş ya da çıkış olarak kullanılabilen ikinci halka pin."],
+      p2: ["Pin 2", "Giriş ya da çıkış olarak kullanılabilen üçüncü halka pin."],
+      v3: ["3V", "Karta bağlanan parçalara 3 voltluk elektrik veren pin."],
+      gnd: ["GND (toprak)", "Devrenin eksi ucu. Pinlere dokunarak devre tamamlanırken bir el GND'ye dokunur."],
+      usb: ["USB girişi", "Kartı bilgisayara bağlar. Kod bu kabloyla karta yüklenir; kart buradan elektrik de alır."],
+      pil: ["Pil yuvası", "Pil kutusu takılır. Böylece kart bilgisayara bağlı olmadan da çalışır."],
+      reset: ["Sıfırlama düğmesi", "Kartı yeniden başlatır; program \"program başladığında\" bloğundan yeniden çalışır."],
+      islemci: ["İşlemci", "Kartın beyni. Yüklenen kodu çalıştırır; sıcaklık sensörü de bunun içindedir."],
+      ivme: ["İvmeölçer ve pusula", "Kartın sallandığını, eğildiğini ve hangi yöne baktığını algılar."],
+      hoparlor: ["Hoparlör", "Kartın ses, melodi ve uyarı sesleri çıkarmasını sağlar."],
+      mikrofon: ["Mikrofon", "Ortamdaki ses düzeyini algılar."],
+      anten: ["Radyo ve Bluetooth anteni", "Kartların kablosuz olarak birbirine mesaj göndermesini sağlar."],
+      kenar: ["Kenar bağlantı pinleri", "Genişletme kartlarına takılan ince pinler."],
+    },
+    en: {
+      on: "Front", arka: "Back", ipucu: "👆 Move over or tap the parts. Click the LEDs to draw your own pattern on the screen.",
+      led: ["LED screen", "A screen made of 25 red LEDs in a 5x5 grid. Text, numbers, icons and drawings are shown on it. Click the LEDs to try it."],
+      a: ["Button A", "A button used as an input in programs. The \"on button A pressed\" block runs when it is pressed."],
+      b: ["Button B", "The second button used as an input. Pressing A and B together (A+B) is a separate event."],
+      logo: ["Touch logo", "A logo that senses a finger touch. When the board is turned over, the \"logo down\" movement is also detected."],
+      p0: ["Pin 0", "A ring for cables or alligator clips. When it is touched together with GND, the circuit is completed through the body."],
+      p1: ["Pin 1", "A second ring pin that can be used as an input or an output."],
+      p2: ["Pin 2", "A third ring pin that can be used as an input or an output."],
+      v3: ["3V", "A pin that gives 3 volts of power to parts connected to the board."],
+      gnd: ["GND (ground)", "The negative end of the circuit. When the circuit is completed by touching the pins, one hand touches GND."],
+      usb: ["USB port", "Connects the board to the computer. Code is uploaded through this cable, and the board also gets power from it."],
+      pil: ["Battery socket", "The battery pack plugs in here so the board can work without the computer."],
+      reset: ["Reset button", "Restarts the board; the program runs again from the \"on start\" block."],
+      islemci: ["Processor", "The board's brain. It runs the uploaded code; the temperature sensor is also inside it."],
+      ivme: ["Accelerometer and compass", "Senses when the board is shaken or tilted and which direction it faces."],
+      hoparlor: ["Speaker", "Lets the board play sounds, melodies and warning beeps."],
+      mikrofon: ["Microphone", "Senses how loud the sound around it is."],
+      anten: ["Radio and Bluetooth antenna", "Lets boards send messages to each other wirelessly."],
+      kenar: ["Edge connector pins", "Thin pins that plug into expansion boards."],
+    },
+  };
+  function kesif(kap, dil) {
+    const T = PARCA[dil === "en" ? "en" : "tr"], NS = "http://www.w3.org/2000/svg";
+    kap.innerHTML = `<div class="mb-ipucu">${T.ipucu}</div>
+      <div class="mbk-sekme"><button type="button" class="mb-btn secik" data-y="on">${T.on}</button><button type="button" class="mb-btn" data-y="arka">${T.arka}</button></div>
+      <div class="mbk-kart"></div>`;
+    const kart = kap.querySelector(".mbk-kart");
+    const kac = (t) => t.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    const p = (k, ic) => `<g class="kb" tabindex="0" data-b="${kac(T[k][0])}" data-a="${kac(T[k][1])}">${ic}</g>`;
+    const pinler = (onyuz) => {
+      const ad = [["p0", "0", 58], ["p1", "1", 150], ["p2", "2", 242], ["v3", "3V", 334], ["gnd", "GND", 426]];
+      let o = `<rect x="20" y="300" width="460" height="46" fill="#d9a520"/>`;
+      for (let i = 0; i < 40; i++) o += `<rect x="${24 + i * 11.4}" y="330" width="6" height="16" fill="#b8860b"/>`;
+      o = p("kenar", o);
+      ad.forEach(([k, t, x]) => {
+        o += p(k, `<circle cx="${x}" cy="300" r="24" fill="#d9a520" stroke="#a8791a" stroke-width="3"/><circle cx="${x}" cy="300" r="11" fill="${onyuz ? "#1d1f24" : "#2a2d33"}"/><text x="${x}" y="276" text-anchor="middle" font-size="15" font-weight="900" fill="#fff">${t}</text>`);
+      });
+      return o;
+    };
+    function onCiz() {
+      let led = "";
+      for (let i = 0; i < 25; i++) led += `<rect class="mbk-led" data-i="${i}" x="${178 + (i % 5) * 30}" y="${72 + Math.floor(i / 5) * 30}" width="12" height="18" rx="2" fill="#4a2a2a"/>`;
+      return `<svg viewBox="0 0 500 360" class="mbk-svg" xmlns="${NS}">
+        <path d="M30 20 H470 Q490 20 490 40 V300 H10 V40 Q10 20 30 20 Z" fill="#1d1f24"/>
+        ${p("logo", `<g transform="translate(250 42)"><rect x="-22" y="-12" width="44" height="24" rx="12" fill="none" stroke="#d9a520" stroke-width="4"/><circle cx="-9" r="4" fill="#d9a520"/><circle cx="9" r="4" fill="#d9a520"/></g>`)}
+        ${p("led", `<rect x="166" y="62" width="168" height="160" rx="8" fill="transparent"/>${led}`)}
+        ${p("a", `<rect x="52" y="120" width="56" height="56" rx="6" fill="#c9ccd2"/><circle cx="80" cy="148" r="18" fill="#2b2e35"/><text x="80" y="104" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">A</text>`)}
+        ${p("b", `<rect x="392" y="120" width="56" height="56" rx="6" fill="#c9ccd2"/><circle cx="420" cy="148" r="18" fill="#2b2e35"/><text x="420" y="104" text-anchor="middle" font-size="22" font-weight="900" fill="#fff">B</text>`)}
+        ${pinler(true)}</svg>`;
+    }
+    function arkaCiz() {
+      const kutu = (x, y, w, h, renk, yaz) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${renk}"/>${yaz ? `<text x="${x + w / 2}" y="${y + h / 2 + 5}" text-anchor="middle" font-size="12" font-weight="800" fill="#e5e7eb">${yaz}</text>` : ""}`;
+      return `<svg viewBox="0 0 500 360" class="mbk-svg" xmlns="${NS}">
+        <path d="M30 20 H470 Q490 20 490 40 V300 H10 V40 Q10 20 30 20 Z" fill="#26292f"/>
+        ${p("usb", kutu(205, 8, 90, 34, "#c9ccd2") + `<rect x="222" y="16" width="56" height="12" rx="2" fill="#555"/>`)}
+        ${p("reset", `<rect x="110" y="34" width="34" height="26" rx="4" fill="#c9ccd2"/><circle cx="127" cy="47" r="8" fill="#2b2e35"/>`)}
+        ${p("pil", kutu(340, 30, 76, 40, "#f4f4f4") + `<rect x="352" y="40" width="52" height="20" rx="3" fill="#d1d5db"/>`)}
+        ${p("anten", `<path d="M40 70 h70 v12 h-58 v12 h58" fill="none" stroke="#d9a520" stroke-width="5"/>`)}
+        ${p("islemci", kutu(205, 110, 90, 90, "#111", "CPU"))}
+        ${p("ivme", kutu(330, 120, 54, 54, "#111", ""))}
+        ${p("hoparlor", `<circle cx="125" cy="170" r="32" fill="#111" stroke="#555" stroke-width="3"/><circle cx="125" cy="170" r="10" fill="#333"/>`)}
+        ${p("mikrofon", kutu(400, 200, 30, 20, "#555", ""))}
+        ${pinler(false)}</svg>`;
+    }
+    let desen = new Array(25).fill(0);
+    function goster(yuz) {
+      kart.innerHTML = yuz === "on" ? onCiz() : arkaCiz();
+      kart.querySelectorAll(".mbk-led").forEach((r) => {
+        const i = +r.dataset.i;
+        const boya = () => { r.setAttribute("fill", desen[i] ? "#ff3b30" : "#4a2a2a"); r.style.filter = desen[i] ? "drop-shadow(0 0 5px #ff3b30)" : ""; };
+        boya();
+        r.addEventListener("click", () => { desen[i] = 1 - desen[i]; boya(); });
+      });
+      if (typeof KodBloklari !== "undefined") KodBloklari.bagla(kart);
+    }
+    kap.querySelectorAll(".mbk-sekme button").forEach((b) => b.addEventListener("click", () => {
+      kap.querySelectorAll(".mbk-sekme button").forEach((x) => x.classList.toggle("secik", x === b));
+      goster(b.dataset.y);
+    }));
+    goster("on");
+  }
+  return { kur, hepsiniDurdur, kesif };
 })();

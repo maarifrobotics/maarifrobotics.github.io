@@ -110,8 +110,73 @@
      "h": "set Label1.Text to &quot;Yanına hırka al.&quot;  # öneriyi yazar"
     },
     {
-     "t": "img",
-     "src": "gorseller/img028.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "initialize global [sicaklik] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global sicaklik v] to ([TextBox1 v] . [Text v] :: #7ac043) :: #e65722\nif <(get [global sicaklik v] :: #e65722) [≥ v] (25) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Tişört giyebilirsin. ” :: #b32d5e) :: #439843\nelse\nset [Label1 v] . [Text v] to (“ Yanına hırka al. ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [sicaklik] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global sicaklik v] to ([TextBox1 v] . [Text v] :: #7ac043) :: #e65722\nif <(get [global sicaklik v] :: #e65722) [≥ v] (25) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Tişört giyebilirsin. ” :: #b32d5e) :: #439843\nelse\nset [Label1 v] . [Text v] to (“ Yanına hırka al. ” :: #b32d5e) :: #439843\nend",
+      "appsim": {
+       "degiskenler": {
+        "sicaklik": 0
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Hint for TextBox1",
+         "sayi": true
+        },
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Text for Button1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "var",
+          "sicaklik",
+          [
+           "text",
+           "TextBox1"
+          ]
+         ],
+         [
+          "if",
+          [
+           ">=",
+           [
+            "get",
+            "sicaklik"
+           ],
+           25
+          ],
+          [
+           [
+            "set",
+            "Label1",
+            "Tişört giyebilirsin."
+           ]
+          ],
+          [
+           [
+            "set",
+            "Label1",
+            "Yanına hırka al."
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 18a: Eğer-değilse ile kıyafet önerisi. &quot;sicaklik&quot; değişkeni</b> metin kutusundaki değeri alır. Değer 25 veya üzerindeyse &quot;Tişört giyebilirsin.&quot;, değilse &quot;Yanına hırka al.&quot; yazdırılır."
     },
     {

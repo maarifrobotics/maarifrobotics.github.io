@@ -86,8 +86,160 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img032.jpg",
+     "t": "widget",
+     "tip": "makey",
+     "spec": {
+      "kablolar": [
+       {
+        "tus": "yukari",
+        "renk": "#e5483b",
+        "x": 450,
+        "y": 300
+       },
+       {
+        "tus": "sol",
+        "renk": "#22a35a",
+        "x": 500,
+        "y": 300
+       },
+       {
+        "tus": "sag",
+        "renk": "#f2c230",
+        "x": 550,
+        "y": 300
+       },
+       {
+        "tus": "asagi",
+        "renk": "#2d6fd6",
+        "x": 600,
+        "y": 300
+       },
+       {
+        "tus": "earth",
+        "renk": "#222",
+        "x": 405,
+        "y": 300
+       }
+      ],
+      "karton": [
+       590,
+       60,
+       290,
+       400
+      ],
+      "earthNesne": "serit",
+      "nesneler": [
+       {
+        "id": "yukari",
+        "ad": "Yukarı tuşu",
+        "ad_en": "Up key",
+        "simge": "↑",
+        "iletken": true,
+        "x": 700,
+        "y": 130,
+        "cizim": "folyo"
+       },
+       {
+        "id": "sol",
+        "ad": "Sol tuşu",
+        "ad_en": "Left key",
+        "simge": "←",
+        "iletken": true,
+        "x": 640,
+        "y": 240,
+        "cizim": "folyo"
+       },
+       {
+        "id": "sag",
+        "ad": "Sağ tuşu",
+        "ad_en": "Right key",
+        "simge": "→",
+        "iletken": true,
+        "x": 760,
+        "y": 240,
+        "cizim": "folyo"
+       },
+       {
+        "id": "asagi",
+        "ad": "Aşağı tuşu",
+        "ad_en": "Down key",
+        "simge": "↓",
+        "iletken": true,
+        "x": 700,
+        "y": 350,
+        "cizim": "folyo"
+       },
+       {
+        "id": "serit",
+        "ad": "EARTH şeridi",
+        "ad_en": "EARTH strip",
+        "simge": "",
+        "iletken": true,
+        "x": 845,
+        "y": 250,
+        "cizim": "serit"
+       }
+      ],
+      "program": {
+       "yukari": [
+        [
+         "y",
+         8
+        ]
+       ],
+       "asagi": [
+        [
+         "y",
+         -8
+        ]
+       ],
+       "sag": [
+        [
+         "x",
+         6
+        ],
+        [
+         "kostum"
+        ]
+       ],
+       "sol": [
+        [
+         "x",
+         -6
+        ],
+        [
+         "kostum"
+        ]
+       ]
+      },
+      "vurgu": {
+       "yukari": [
+        2,
+        3
+       ],
+       "sag": [
+        4,
+        5,
+        6
+       ],
+       "asagi": [
+        7,
+        8
+       ],
+       "sol": [
+        9,
+        10,
+        11
+       ]
+      },
+      "sahne": "oyun",
+      "kod": {
+       "tip": "scratch",
+       "dil": "scratch",
+       "tr": "@greenFlag e tıklandığında\nx: (-180) y: (-100) konumuna git\n\n[yukarı ok v] tuşuna basılınca\ny konumunu (10) değiştir\n\n[sağ ok v] tuşuna basılınca\nx konumunu (10) değiştir\nsonraki kostüm\n\n[aşağı ok v] tuşuna basılınca\ny konumunu (-10) değiştir\n\n[sol ok v] tuşuna basılınca\nx konumunu (-10) değiştir\nsonraki kostüm",
+       "en": "when @greenFlag clicked\ngo to x: (-180) y: (-100)\n\nwhen [up arrow v] key pressed\nchange y by (10)\n\nwhen [right arrow v] key pressed\nchange x by (10)\nnext costume\n\nwhen [down arrow v] key pressed\nchange y by (-10)\n\nwhen [left arrow v] key pressed\nchange x by (-10)\nnext costume"
+      }
+     },
      "cap": "<b>Şekil 22a: Karton oyun kumandası. </b>Dört yön kablosu karton üzerindeki folyo tuşlara, EARTH kablosu kumandanın tutulduğu folyo şeride bağlanır. Folyo tuşların birbirine değmemesi gerekir."
     }
    ]

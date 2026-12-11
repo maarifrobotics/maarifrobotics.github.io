@@ -96,7 +96,7 @@ const PinooBloklari = (() => {
   }
   function dilSec(spec, en) {
     if (en) return ["en"];
-    return { scratch: ["tr", "en"], microbit: ["mbtr"], minecraft: ["mctr"] }[spec.dil] || ["pinootr"];
+    return { scratch: ["tr", "en"], microbit: ["mbtr"], minecraft: ["mctr"], kodular: ["en"] }[spec.dil] || ["pinootr"];
   }
   // LED ekran desenleri: betikteki "§x" girdileri 5x5 ızgaraya dönüştürülür
   const SIMGE = {
@@ -138,7 +138,7 @@ const PinooBloklari = (() => {
   }
 
   // Otomatik açıklama: bloğun kendi yazıları BLOK_ACIKLAMA desenleriyle eşleştirilir
-  const ONEK = { scratch: "s_", microbit: "mb_", minecraft: "mc_" };
+  const ONEK = { scratch: "s_", microbit: "mb_", minecraft: "mc_", kodular: "kd_" };
   function otomatikAnahtar(g, lehce, en) {
     if (typeof BLOK_ACIKLAMA === "undefined") return null;
     const ilk = g.firstElementChild;
@@ -147,7 +147,7 @@ const PinooBloklari = (() => {
     const uyan = BLOK_ACIKLAMA.filter((a) => (en ? a[2] : a[1]).test(yazi));
     if (!uyan.length) return ilk.tagName === "rect" && [...g.children].filter((x) => x.tagName === "text").length === 1 ? "degisken" : null;
     const onek = ONEK[lehce] || "p_";
-    const tum = ["s_", "mb_", "mc_", "p_"];
+    const tum = ["s_", "mb_", "mc_", "p_", "kd_"];
     const sec = uyan.find((a) => a[0].startsWith(onek)) || uyan.find((a) => !tum.some((o) => a[0].startsWith(o))) || uyan[0];
     return sec[0];
   }

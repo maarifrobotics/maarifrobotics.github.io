@@ -96,8 +96,115 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img031.jpg",
+     "t": "widget",
+     "tip": "makey",
+     "spec": {
+      "kablolar": [
+       {
+        "tus": "sol",
+        "renk": "#e5483b",
+        "x": 470,
+        "y": 300
+       },
+       {
+        "tus": "bosluk",
+        "renk": "#2d6fd6",
+        "x": 530,
+        "y": 300
+       },
+       {
+        "tus": "sag",
+        "renk": "#f2c230",
+        "x": 590,
+        "y": 300
+       },
+       {
+        "tus": "earth",
+        "renk": "#222",
+        "x": 405,
+        "y": 300
+       }
+      ],
+      "el": [
+       330,
+       445
+      ],
+      "nesneler": [
+       {
+        "id": "h1",
+        "ad": "Hamur 1",
+        "ad_en": "Dough 1",
+        "simge": "",
+        "iletken": true,
+        "x": 750,
+        "y": 100,
+        "cizim": "hamur",
+        "renk": "#ef4444"
+       },
+       {
+        "id": "h2",
+        "ad": "Hamur 2",
+        "ad_en": "Dough 2",
+        "simge": "",
+        "iletken": true,
+        "x": 750,
+        "y": 240,
+        "cizim": "hamur",
+        "renk": "#3b82f6"
+       },
+       {
+        "id": "h3",
+        "ad": "Hamur 3",
+        "ad_en": "Dough 3",
+        "simge": "",
+        "iletken": true,
+        "x": 750,
+        "y": 380,
+        "cizim": "hamur",
+        "renk": "#facc15"
+       }
+      ],
+      "program": {
+       "sag": [
+        [
+         "davul",
+         "trampet"
+        ]
+       ],
+       "sol": [
+        [
+         "davul",
+         "bas"
+        ]
+       ],
+       "bosluk": [
+        [
+         "nota",
+         60
+        ]
+       ]
+      },
+      "vurgu": {
+       "sag": [
+        0,
+        1
+       ],
+       "sol": [
+        2,
+        3
+       ],
+       "bosluk": [
+        4,
+        5
+       ]
+      },
+      "kod": {
+       "tip": "scratch",
+       "dil": "scratch",
+       "tr": "[sağ ok v] tuşuna basılınca\n[(1) Trampet v] davulunu (0.25) vuruş çal\n\n[sol ok v] tuşuna basılınca\n[(2) Bas Davul v] davulunu (0.25) vuruş çal\n\n[boşluk v] tuşuna basılınca\n(60) notasını (0.25) vuruşunda çal",
+       "en": "when [right arrow v] key pressed\nplay drum [(1) Snare Drum v] for (0.25) beats\n\nwhen [left arrow v] key pressed\nplay drum [(2) Bass Drum v] for (0.25) beats\n\nwhen [space v] key pressed\nplay note (60) for (0.25) beats"
+      }
+     },
      "cap": "<b>Şekil 21b: Dijital davul bağlantısı. </b>Sol ok, SPACE ve sağ ok kabloları üç oyun hamuruna takılır. EARTH kablosunu tutan öğrenci hamurlara dokundukça farklı sesler çalar."
     }
    ]

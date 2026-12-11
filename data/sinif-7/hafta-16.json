@@ -95,8 +95,36 @@
      "h": "set Label1.Text to &quot;Merhaba, hoş geldin!&quot;  # etikete yazı yazar"
     },
     {
-     "t": "img",
-     "src": "gorseller/img026.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "when [Button1 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (“ Merhaba, hoş geldin! ” :: #b32d5e) :: #439843",
+      "en": "when [Button1 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (“ Merhaba, hoş geldin! ” :: #b32d5e) :: #439843",
+      "appsim": {
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Text for Button1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "set",
+          "Label1",
+          "Merhaba, hoş geldin!"
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 16a: Olay bloğu. </b>Button1&#x27;e tıklandığında Label1&#x27;in yazısı &quot;Merhaba, hoş geldin!&quot; olarak değişir."
     },
     {

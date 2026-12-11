@@ -110,4 +110,17 @@ const BLOK_ACIKLAMA = [
   ["lcd_yaz", /^lcd'yi temizle ve yaz satır sütun$/, /^clear lcd and write row column$/, ["", ""], ["", ""]],
   ["bot", /^p[iı]noo bot hız$/, /^pinoo bot speed$/, ["", ""], ["", ""]],
   ["bot_dur", /^p[iı]noo bot dur$/, /^pinoo bot stop$/, ["", ""], ["", ""]],
+  // ---------- Kodular (bloklar her iki dilde de İngilizce görünür) ----------
+  ["kd_tik", /^when \.click$/, /^when \.click$/, ["when Button1.Click", "Olay bloğu. Kullanıcı Button1'e dokunduğunda altındaki bloklar çalışır."], ["When Button1.Click", "Event block. When the user taps Button1, the blocks below it run."]],
+  ["kd_set", /^set \. to$/, /^set \. to$/, ["set Label1.Text to", "Bileşen bloğu. Seçilen bileşenin seçilen özelliğini (burada etiketin yazısını) sağdaki değerle değiştirir."], ["Set Label1.Text to", "Component block. Changes the chosen property of the chosen component (here the label's text) to the value on the right."]],
+  ["kd_init", /^[iı]n[iı]t[iı]al[iı]ze global to$/, /^initialize global to$/, ["initialize global … to", "Değişken bloğu. Uygulama açılırken bir genel değişken oluşturur ve ona ilk değerini verir."], ["Initialize global … to", "Variables block. Creates a global variable when the app starts and gives it its first value."]],
+  ["kd_degyap", /^set to$/, /^set to$/, ["set global … to", "Değişken bloğu. Değişkene sağdaki değeri kaydeder."], ["Set global … to", "Variables block. Saves the value on the right in the variable."]],
+  ["kd_get", /^get$/, /^get$/, ["get global …", "Değişken bloğu. Değişkenin o anki değerini verir."], ["Get global …", "Variables block. Gives the current value of the variable."]],
+  ["kd_arti", /^\+$/, /^\+$/, ["… + …", "Matematik bloğu. İki sayıyı toplar."], ["… + …", "Math block. Adds two numbers."]],
+  ["kd_karsilastir", /^$/, /^$/, ["Karşılaştırma (≥)", "Matematik bloğu. Soldaki sayı sağdakinden büyük veya ona eşitse doğru (true) sonucunu verir."], ["Comparison (≥)", "Math block. Gives true if the left number is greater than or equal to the right one."]],
+  ["kd_egerdegilse", /^[iı]f then else$/, /^if then else$/, ["if … then … else", "Kontrol bloğu. Koşul doğruysa then, yanlışsa else bölümündeki bloklar çalışır."], ["If … then … else", "Control block. If the condition is true the blocks in then run; otherwise the blocks in else run."]],
+  ["kd_eger", /^[iı]f then$/, /^if then$/, ["if … then", "Kontrol bloğu. Koşul doğruysa içindeki bloklar çalışır."], ["If … then", "Control block. If the condition is true, the blocks inside it run."]],
+  ["kd_ozellik", /^\.$/, /^\.$/, ["TextBox1.Text", "Bileşen bloğu. Metin kutusuna yazılan değeri verir."], ["TextBox1.Text", "Component block. Gives the value typed in the text box."]],
+  ["kd_metin", /^“.*”$/, /^“.*”$/, ["Metin", "Metin bloğu. Tırnak içindeki yazıyı olduğu gibi verir."], ["Text", "Text block. Gives the text inside the quotes exactly as it is."]],
+  ["kd_join", /^jo[iı]n$/, /^join$/, ["join", "Metin bloğu. İki metni uç uca ekleyerek tek bir metin yapar."], ["Join", "Text block. Joins two pieces of text into one."]],
 ];

@@ -197,6 +197,8 @@ const KodBloklari = (() => {
   const yeniDokunma = () => Date.now() - dokunma < 1000;
   function bagla(kok) {
     kok.querySelectorAll(".kb").forEach((el) => {
+      if (el.dataset.bagli) return; // aynı bloğa iki kez bağlanmasın
+      el.dataset.bagli = "1";
       // iç içe bloklarda en içteki bloğun açıklaması gösterilir
       el.addEventListener("mouseover", (e) => { e.stopPropagation(); if (!el.classList.contains("secili")) goster(el); });
       el.addEventListener("mouseout", (e) => {

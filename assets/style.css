@@ -443,3 +443,42 @@ footer b { color: #fff; }
 .mb-sallaniyor .mb-govde { animation: mbSalla .1s 6 alternate; }
 @keyframes mbSalla { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
 .ds-kukla { margin-top: 10px; background: #f3e8ff; border-radius: 10px; padding: 8px 12px; font-weight: 700; color: #5b21b6; }
+
+/* ---------- micro:bit kartı tanı ---------- */
+.mbk-sekme { display: flex; gap: 6px; margin-bottom: 10px; }
+.mbk-sekme .secik { background: var(--turkuaz); color: #fff; }
+.mbk-svg { width: 100%; max-width: 520px; display: block; }
+.mbk-svg .kb { cursor: pointer; outline: none; }
+.mbk-svg .kb:hover, .mbk-svg .kb.secili, .mbk-svg .kb:focus-visible { filter: drop-shadow(0 0 6px #f2c230) brightness(1.15); }
+.mbk-led { cursor: pointer; }
+/* ---------- Makey Makey ---------- */
+.mk-duzen { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.mk-sag { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: start; }
+.mk-sag > .mk-sahne-ad { grid-column: 1 / -1; margin-bottom: -6px; }
+@media (max-width: 640px) { .mk-sag { grid-template-columns: 1fr; } }
+.mk-nesne { cursor: pointer; outline: none; }
+.mk-nesne:hover > :first-child, .mk-nesne:focus-visible > :first-child { stroke: var(--turuncu); stroke-width: 3; }
+.mk-nesne.mk-dokun { animation: mkDokun .25s; transform-box: fill-box; transform-origin: center; }
+@keyframes mkDokun { 50% { transform: scale(.93); } }
+.mk-sahne-ad { font-weight: 900; color: var(--lacivert); margin-bottom: 4px; font-size: 14px; }
+.mk-sahne { position: relative; height: 180px; border: 2px solid #c7d2fe; border-radius: 10px; background: linear-gradient(#eef6ff, #fff 70%, #e7f5e4); overflow: hidden; }
+.mk-kedi, .mk-elma { position: absolute; transition: left .15s, top .15s; }
+.mk-govde { font-size: 40px; display: inline-block; }
+.mk-elma { font-size: 26px; }
+.mk-kedi.mk-zipla .mk-govde { animation: mkZipla .3s; }
+@keyframes mkZipla { 50% { transform: translateY(-8px); } }
+.mk-balon { position: absolute; bottom: 52px; left: 10px; background: #fff; border: 2px solid #94a3b8; border-radius: 12px; padding: 4px 8px; font: 700 12px Nunito, sans-serif; color: #1f2937; width: max-content; max-width: 160px; }
+.mk-tablo { margin-top: 10px; background: #fff; border: 1px solid var(--cizgi); border-radius: 10px; padding: 8px 10px; font-size: 13px; }
+.mk-tablo ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.mk-tablo li { padding: 2px 0; color: #5b6b7f; }
+.mk-tablo li.ok b { color: #1f8a4c; }
+.mk-tablo li.yok b { color: #b45309; }
+/* ---------- Kodular uygulama simülatörü ---------- */
+.appsim { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--cizgi); }
+.as-telefon { width: 240px; border: 10px solid #1d1f24; border-radius: 28px; background: #fff; overflow: hidden; box-shadow: 0 8px 18px rgba(0,0,0,.18); margin-bottom: 8px; }
+.as-ust { background: #3f51b5; color: #fff; font: 800 14px Nunito, sans-serif; padding: 10px 12px; }
+.as-ekran { min-height: 300px; padding: 14px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.as-buton { border: 0; border-radius: 4px; background: #e0e0e0; padding: 9px 16px; font: 700 14px Roboto, Nunito, sans-serif; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.as-buton:active { background: #c8c8c8; }
+.as-etiket { font: 600 16px Roboto, Nunito, sans-serif; color: #111; }
+.as-kutu { border: 0; border-bottom: 2px solid #3f51b5; padding: 6px 2px; font: 15px Roboto, Nunito, sans-serif; width: 100%; outline: none; }

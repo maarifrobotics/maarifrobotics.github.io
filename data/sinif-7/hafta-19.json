@@ -87,8 +87,76 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img029.jpg",
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "initialize global [bardak] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global bardak v] to ((get [global bardak v] :: #e65722) + (1) :: #3f51b5) :: #e65722\nset [Label1 v] . [Text v] to (join (“ İçilen bardak:  ” :: #b32d5e) (get [global bardak v] :: #e65722) :: #b32d5e) :: #439843\nif <(get [global bardak v] :: #e65722) [≥ v] (8) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Günlük hedefe ulaştın! ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [bardak] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global bardak v] to ((get [global bardak v] :: #e65722) + (1) :: #3f51b5) :: #e65722\nset [Label1 v] . [Text v] to (join (“ İçilen bardak:  ” :: #b32d5e) (get [global bardak v] :: #e65722) :: #b32d5e) :: #439843\nif <(get [global bardak v] :: #e65722) [≥ v] (8) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Günlük hedefe ulaştın! ” :: #b32d5e) :: #439843\nend",
+      "appsim": {
+       "degiskenler": {
+        "bardak": 0
+       },
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Text for Button1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "var",
+          "bardak",
+          [
+           "+",
+           [
+            "get",
+            "bardak"
+           ],
+           1
+          ]
+         ],
+         [
+          "set",
+          "Label1",
+          [
+           "join",
+           "İçilen bardak: ",
+           [
+            "get",
+            "bardak"
+           ]
+          ]
+         ],
+         [
+          "if",
+          [
+           ">=",
+           [
+            "get",
+            "bardak"
+           ],
+           8
+          ],
+          [
+           [
+            "set",
+            "Label1",
+            "Günlük hedefe ulaştın!"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
      "cap": "<b>Şekil 19a: Su İçme Takip Uygulaması için örnek bloklar. &quot;bardak&quot; değişkeni</b> her tıklamada 1 artar ve etikette gösterilir. 8 bardağa ulaşıldığında &quot;Günlük hedefe ulaştın!&quot; mesajı yazdırılır."
     },
     {

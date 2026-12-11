@@ -97,8 +97,124 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img027.jpg",
+     "t": "widget",
+     "tip": "makey",
+     "spec": {
+      "kablolar": [
+       {
+        "tus": "bosluk",
+        "renk": "#f2c230",
+        "x": 470,
+        "y": 300
+       },
+       {
+        "tus": "sag",
+        "renk": "#e5483b",
+        "x": 545,
+        "y": 300
+       },
+       {
+        "tus": "earth",
+        "renk": "#222",
+        "x": 405,
+        "y": 300
+       }
+      ],
+      "el": [
+       330,
+       445
+      ],
+      "nesneler": [
+       {
+        "id": "kasik",
+        "ad": "Metal kaşık",
+        "ad_en": "Metal spoon",
+        "simge": "🥄",
+        "iletken": true,
+        "x": 650,
+        "y": 90
+       },
+       {
+        "id": "cetvel",
+        "ad": "Plastik cetvel",
+        "ad_en": "Plastic ruler",
+        "simge": "📏",
+        "iletken": false,
+        "x": 780,
+        "y": 90
+       },
+       {
+        "id": "elma",
+        "ad": "Elma",
+        "ad_en": "Apple",
+        "simge": "🍎",
+        "iletken": true,
+        "x": 650,
+        "y": 230
+       },
+       {
+        "id": "hamur",
+        "ad": "Oyun hamuru",
+        "ad_en": "Play dough",
+        "simge": "",
+        "iletken": true,
+        "x": 780,
+        "y": 230,
+        "cizim": "hamur",
+        "renk": "#22c55e"
+       },
+       {
+        "id": "kagit",
+        "ad": "Kâğıt",
+        "ad_en": "Paper",
+        "simge": "📄",
+        "iletken": false,
+        "x": 650,
+        "y": 375
+       },
+       {
+        "id": "grafit",
+        "ad": "Kurşun kalem çizimi",
+        "ad_en": "Pencil drawing",
+        "simge": "✏️",
+        "iletken": true,
+        "x": 780,
+        "y": 375
+       }
+      ],
+      "program": {
+       "bosluk": [
+        [
+         "de",
+         "Harika! Bu nesne elektriği iletiyor.",
+         2
+        ]
+       ],
+       "sag": [
+        [
+         "ses",
+         "miyav"
+        ]
+       ]
+      },
+      "vurgu": {
+       "bosluk": [
+        0,
+        1
+       ],
+       "sag": [
+        2,
+        3
+       ]
+      },
+      "tablo": true,
+      "kod": {
+       "tip": "scratch",
+       "dil": "scratch",
+       "tr": "[boşluk v] tuşuna basılınca\n(2) saniye boyunca [Harika! Bu nesne elektriği iletiyor.] de\n\n[sağ ok v] tuşuna basılınca\n[Miyav v] sesini başlat",
+       "en": "when [space v] key pressed\nsay [Harika! Bu nesne elektriği iletiyor.] for (2) seconds\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]"
+      }
+     },
      "cap": "<b>Şekil 20a: Makey Makey ile iletkenlik testi. </b>Makey Makey USB kablosuyla bilgisayara bağlanır ve klavye gibi çalışır. Bir el EARTH kablosunu tutar, diğer el SPACE kablosuna bağlı nesneye dokunur. Nesne iletkense devre vücut üzerinden tamamlanır ve Scratch&#x27;te &quot;boşluk tuşuna basılınca&quot; bloğu çalışır."
     }
    ]

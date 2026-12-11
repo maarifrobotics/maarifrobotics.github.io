@@ -85,8 +85,9 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img015.jpg",
+     "t": "widget",
+     "tip": "mbkesif",
+     "spec": null,
      "cap": "<b>Şekil 11a: BBC micro:bit kartının ön ve arka yüzü. </b>Ön yüzde 25 LED&#x27;den oluşan 5x5 ekran, A ve B tuşları, dokunmatik logo ve alt kenarda 0, 1, 2, 3V ve GND pinleri bulunur. Arka yüzde USB girişi, pil girişi, sıfırlama tuşu, işlemci, ivmeölçer ve pusula, hoparlör, mikrofon ile radyo ve Bluetooth anteni yer alır."
     }
    ]
