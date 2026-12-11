@@ -64,11 +64,16 @@
   "yillik": {
    "dosya": "4_Sinif_Yillik_Plan.pdf",
    "mb": 0.1,
-   "gorsel": "onizleme/yillik.jpg"
+   "gorsel": "onizleme/yillik.jpg",
+   "en": {
+    "dosya": "Grade_4_Annual_Plan.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/yillik.jpg"
+   }
   },
   "zip": {
    "dosya": "4_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 21.8
+   "mb": 21.9
   }
  },
  "haftalar": [

@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261211d";
+const SURUM = "?v=20261211e";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -50,7 +50,7 @@ const METIN = {
     erdem: "Virtuous Person Qualities", kazanimlar: "Learning Outcomes", materyaller: "Materials",
     hafta_pdf: "Weekly Lesson Plan", ck_kisa: "WS", calisma_kagidi: "Worksheet",
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
-    dk: "min", dil_uyari: "Note: The downloadable PDF files are in Turkish.", alt_bilgi: "All materials are shared for educational purposes.",
+    dk: "min", dil_uyari: "", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
     calistir: "Run", indir_kod: "Download", kopyala: "Copy", kopyalandi: "Copied!", py_yukleniyor: "Preparing Python… The first time may take a few seconds.", calisiyor: "Running…", cikti: "Output", cikti_yok: "(The program did not print anything.)", hata_isim: "Tip: This code uses variables defined in a code window above. Run that window first.", py_hata: "Python could not be loaded. Check your internet connection and try again.",
     ders: "Robotics & Coding", baglanti: "Module Connections", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
@@ -249,7 +249,7 @@ async function sinifSayfasi() {
   }
 
   ciz = () => {
-    const f = Object.assign({}, d.dosyalar, { plan: dl(d.dosyalar.plan), ck: dl(d.dosyalar.ck) });
+    const f = Object.assign({}, d.dosyalar, { plan: dl(d.dosyalar.plan), ck: dl(d.dosyalar.ck), yillik: dl(d.dosyalar.yillik) });
     document.getElementById("shero").innerHTML = `
       <a class="geri" href="${link("index.html")}">${t("tum_siniflar")}</a>
       <div class="ust"><div class="buyuk-no">${n}.</div><div><h1>${sinifAd(n)} · ${t("ders")}</h1>

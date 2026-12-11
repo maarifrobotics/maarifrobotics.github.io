@@ -56,11 +56,16 @@
   "yillik": {
    "dosya": "7_Sinif_Yillik_Plan.pdf",
    "mb": 0.1,
-   "gorsel": "onizleme/yillik.jpg"
+   "gorsel": "onizleme/yillik.jpg",
+   "en": {
+    "dosya": "Grade_7_Annual_Plan.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/yillik.jpg"
+   }
   },
   "zip": {
    "dosya": "7_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 23.4
+   "mb": 23.5
   }
  },
  "haftalar": [

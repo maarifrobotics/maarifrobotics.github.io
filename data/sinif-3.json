@@ -60,7 +60,12 @@
   "yillik": {
    "dosya": "3_Sinif_Yillik_Plan.pdf",
    "mb": 0.1,
-   "gorsel": "onizleme/yillik.jpg"
+   "gorsel": "onizleme/yillik.jpg",
+   "en": {
+    "dosya": "Grade_3_Annual_Plan.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/yillik.jpg"
+   }
   },
   "zip": {
    "dosya": "3_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",

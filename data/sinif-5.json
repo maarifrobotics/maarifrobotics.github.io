@@ -68,11 +68,16 @@
   "yillik": {
    "dosya": "5_Sinif_Yillik_Plan.pdf",
    "mb": 0.1,
-   "gorsel": "onizleme/yillik.jpg"
+   "gorsel": "onizleme/yillik.jpg",
+   "en": {
+    "dosya": "Grade_5_Annual_Plan.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/yillik.jpg"
+   }
   },
   "zip": {
    "dosya": "5_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 22.1
+   "mb": 22.2
   }
  },
  "haftalar": [
