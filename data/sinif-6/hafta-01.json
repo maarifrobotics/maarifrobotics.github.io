@@ -1,0 +1,116 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Tanışma ve Robot Takım Protokolü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Duygu ve düşüncelerini anlaşılır bir şekilde ifade eder."
+ },
+ "kazanim": [
+  "Robotik Kodlama dersinin dönem boyunca yapılacak çalışmalarını ve temel amaçlarını kavrar.",
+  "Sınıf içi kuralların ortaklaşa belirlenmesinin önemini fark eder.",
+  "Grup içinde görev alır ve kendini anlaşılır bir şekilde tanıtır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Çalışma Kâğıdı 1: Kendimi Tanıtıyorum görev kartı",
+  "Renkli kalemler"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dönem boyunca kullanılacak mBlock, Code.org, Teachable Machine, Byte Kit, Tinkercad ve Minecraft Education kısaca tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin yeni bir takıma katıldığında duygu ve düşüncelerini anlaşılır bir şekilde ifade ettiği, bunun takımın güvenini kazanmanın ilk adımı olduğu açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Robotiğin ne olduğu anlatılır: Robot, çevresini algılayabilen, karar verebilen ve hareket edebilen bir makinedir. Robotik ise bu makinelerin tasarlanması ve programlanmasıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takım çalışmasının robotikteki önemi açıklanır: Robot projelerinde biri tasarımı, biri kodu, biri de testleri yapar. Takımda herkesin bir görevi olması ve birbirini dinlemesi projeyi başarıya götürür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Fabrikalarda araba montajı yapan robot kollar, robot süpürgeler ve Mars&#x27;ı keşfeden gezgin robotlar günümüzde kullanılan robotlara örnektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfça &quot;Robot Takım Protokolü&quot; belirleme çalışmasına geçilir. Laboratuvar ve grup çalışması sırasında uyulması gereken malzemelerin paylaşımı, sırayla konuşma ve cihazların dikkatli kullanımı gibi temel kurallar örnek durumlar üzerinden sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler kısa bir beyin fırtınası yaparak bu kuralların bir &quot;takım protokolü&quot; hâline nasıl getirilebileceğini tartışır. Ortak kararlar tahtaya yazılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "&quot;Görev Kartı: Kendimi Tanıtıyorum&quot; etkinliği başlatılır. Her öğrenci kendine bir kod adı belirler, güçlü yönlerini ve takıma katabileceği katkıyı karta yazar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenciler kartlarını hazırlarken düşüncelerini kısa, net ve anlaşılır cümlelerle ifade etmeye teşvik edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kartlar tamamlandığında her öğrenci sırayla kod adını ve takıma katkısını sınıfa anlatır, ardından kartını panoya asar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tüm kartlar panoya asıldığında sınıfın &quot;ekip yapısı&quot; oluşturulmuş olur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kendinizi tanıtırken düşüncelerinizi ne kadar net ifade edebildiniz? Oluşturduğumuz takım protokolüne dönem boyunca uymak, projelerimizi üretirken bize nasıl katkı sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta mBlock platformunda &quot;Kozmik Atık Toplayıcı&quot; adlı bir uzay oyunu tasarlanmaya başlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kendini tanıtırken çekingen davranan veya karta ne yazacağına karar vermekte zorlanan öğrencilerin yanına gidilir. &quot;En sevdiğin şey nedir?&quot; ve &quot;Takıma nasıl yardımcı olabilirsin?&quot; gibi basit sorularla düşüncelerini önce sözlü olarak ifade etmelerine destek olunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kartını hızlı tamamlayan öğrencilere, kod adını simgeleyen küçük bir logo veya rozet tasarlayıp kartına ekleme görevi verilir."
+ ]
+}

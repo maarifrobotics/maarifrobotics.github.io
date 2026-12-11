@@ -84,19 +84,34 @@ const PinooBloklari = (() => {
         EVENT_WHENFLAGCLICKED: "@greenFlag tıklandığında", CONTROL_FOREVER: "sürekli tekrarla", CONTROL_IF: "eğer %1 ise",
         CONTROL_ELSE: "değilse", LOOKS_SAY: "%1 de", CONTROL_WAIT: "%1 saniye bekle", DATA_SETVARIABLETO: "%1 i %2 yap",
         CONTROL_REPEAT: "%1 kez tekrarla", DATA_CHANGEVARIABLEBY: "%1 i %2 kadar değiştir",
+        OPERATORS_JOIN: "%1 ve %2 'i birleştir", OPERATORS_OR: "%1 veya %2", OPERATORS_AND: "%1 ve %2",
       }, "Pinoo TR"),
+      // mBlock 5 (Türkçe arayüz)
+      mbltr: klon(en, {
+        EVENT_WHENFLAGCLICKED: "@greenFlag tıklandığında", CONTROL_FOREVER: "sürekli tekrarla", CONTROL_IF: "eğer %1 ise",
+        CONTROL_ELSE: "değilse", LOOKS_SAY: "%1 de", CONTROL_WAIT: "%1 saniye bekle", DATA_SETVARIABLETO: "%1 i %2 yap",
+        DATA_CHANGEVARIABLEBY: "%1 i %2 ile değiştir", MOTION_CHANGEXBY: "x'i %1 değiştir", MOTION_CHANGEYBY: "y'yi %1 değiştir",
+        MOTION_GOTOXY: "x: %1 y: %2 konumuna git", MOTION_YPOSITION: "y konumu", MOTION_MOVESTEPS: "%1 adım git",
+        OPERATORS_RANDOM: "%1 ile %2 arasında bir sayı tut", SENSING_KEYPRESSED: "%1 tuşu basılı?", SENSING_TOUCHINGOBJECT: "%1 'a değdi?",
+        LOOKS_SWITCHBACKDROPTO: "%1 dekoruna geç", CONTROL_REPEATUNTIL: "%1 olana kadar tekrarla", CONTROL_WAITUNTIL: "%1 olana kadar bekle",
+        CONTROL_STOP: "dur %1", OPERATORS_AND: "%1 ve %2", OPERATORS_OR: "%1 veya %2", OPERATORS_NOT: "%1 değil",
+        OPERATORS_CONTAINS: "%1 %2 içeriyor?", OPERATORS_JOIN: "%1 ile %2 birleştir", LOOKS_SHOW: "görün", LOOKS_HIDE: "gizlen",
+        SOUND_PLAY: "%1 sesini başlat",
+      }, "mBlock TR"),
+      // MakeCode (İngilizce): "while" döngüsü
+      mcen: klon(en, { CONTROL_REPEATUNTIL: "while %1" }, "MakeCode EN"),
       // Microsoft MakeCode micro:bit (Türkçe)
       mbtr: klon(en, { CONTROL_FOREVER: "her zaman", CONTROL_IF: "eğer %1 ise", CONTROL_ELSE: "değilse", CONTROL_REPEAT: "%1 kere tekrarla" }, "MakeCode TR"),
       // Minecraft Education MakeCode (Türkçe)
-      mctr: klon(en, { CONTROL_IF: "eğer %1 ise", CONTROL_ELSE: "değilse", CONTROL_REPEAT: "%1 kere tekrarla" }, "Minecraft TR"),
+      mctr: klon(en, { CONTROL_IF: "eğer %1 ise", CONTROL_ELSE: "değilse", CONTROL_REPEAT: "%1 kere tekrarla", CONTROL_REPEATUNTIL: "%1 olduğunda" }, "Minecraft TR"),
     };
     if (window.SB_TR) diller.tr = window.SB_TR; // Scratch 3 Türkçe
     scratchblocks.loadLanguages(diller);
     dilHazir = true;
   }
   function dilSec(spec, en) {
-    if (en) return ["en"];
-    return { scratch: ["tr", "en"], microbit: ["mbtr"], minecraft: ["mctr"], kodular: ["en"] }[spec.dil] || ["pinootr"];
+    if (en) return spec.dil === "minecraft" ? ["mcen"] : ["en"];
+    return { scratch: ["tr", "en"], microbit: ["mbtr"], minecraft: ["mctr"], kodular: ["en"], mblock: ["mbltr"] }[spec.dil] || ["pinootr"];
   }
   // LED ekran desenleri: betikteki "§x" girdileri 5x5 ızgaraya dönüştürülür
   const SIMGE = {
@@ -138,7 +153,7 @@ const PinooBloklari = (() => {
   }
 
   // Otomatik açıklama: bloğun kendi yazıları BLOK_ACIKLAMA desenleriyle eşleştirilir
-  const ONEK = { scratch: "s_", microbit: "mb_", minecraft: "mc_", kodular: "kd_" };
+  const ONEK = { scratch: "s_", microbit: "mb_", minecraft: "mc_", kodular: "kd_", mblock: "s_" };
   function otomatikAnahtar(g, lehce, en) {
     if (typeof BLOK_ACIKLAMA === "undefined") return null;
     const ilk = g.firstElementChild;

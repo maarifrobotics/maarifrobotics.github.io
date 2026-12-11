@@ -1,0 +1,357 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Byte Kit: Sınıf Konfor Panosu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Olaylar / durumlar arasında kıyaslama yapar."
+ },
+ "kazanim": [
+  "DHT sıcaklık sensörü ve ışık algılayıcıdan aldığı iki farklı ölçümü aynı anda LCD ekranda gösterir.",
+  "&quot;veya&quot; bloğuyla iki koşuldan biri sağlandığında uyarı veren bir karar yapısı kurar.",
+  "Ölçüm sonuçlarını yorumlayarak sınıf ortamının ders için uygun olup olmadığını değerlendirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Byte Kit kontrol kartı ve USB kablosu",
+  "DHT sıcaklık sensörü modülü, ışık algılayıcı (LDR) modülü, LCD ekran modülü, LED modülü",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar",
+  "Çalışma Kâğıdı 3: Problem Çözme Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "DHT sıcaklık sensörü",
+      "Kapı 3"
+     ],
+     [
+      "3",
+      "Işık algılayıcı (LDR) modülü",
+      "Kapı 8, analog kapı"
+     ],
+     [
+      "4",
+      "LCD ekran modülü",
+      "Kapı 10"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "dht",
+       "kapi": 3
+      },
+      {
+       "tip": "isik",
+       "kapi": 8
+      },
+      {
+       "tip": "lcd",
+       "kapi": 10
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "lcd_hazir",
+         "kapi": 10,
+         "b": 1
+        },
+        {
+         "t": "surekli",
+         "b": 2,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "sicaklik",
+           "sensor": "dht",
+           "kapi": 3,
+           "b": 3,
+           "rb": 4
+          },
+          {
+           "t": "oku",
+           "var": "isik",
+           "sensor": "isik",
+           "kapi": 8,
+           "b": 5,
+           "rb": 6
+          },
+          {
+           "t": "lcd",
+           "satir": 1,
+           "yazi": [
+            "Sicaklik: ",
+            {
+             "v": "sicaklik"
+            }
+           ],
+           "b": 7,
+           "ek": [
+            8,
+            9
+           ]
+          },
+          {
+           "t": "lcd",
+           "satir": 2,
+           "temizle": false,
+           "yazi": [
+            "Isik: ",
+            {
+             "v": "isik"
+            }
+           ],
+           "b": 10,
+           "ek": [
+            11,
+            12
+           ]
+          },
+          {
+           "t": "eger",
+           "b": 13,
+           "kosul": {
+            "veya": [
+             {
+              "var": "sicaklik",
+              "op": ">",
+              "deger": 26
+             },
+             {
+              "var": "isik",
+              "op": "<",
+              "deger": 300
+             }
+            ],
+            "b": [
+             14,
+             15,
+             16,
+             17,
+             18
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 1,
+             "b": 19
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 0,
+             "b": 20
+            }
+           ]
+          },
+          {
+           "t": "bekle",
+           "s": 2,
+           "b": 21
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nsürekli tekrarla\n[sicaklik v] i (DHT Sıcaklık Sensörü Kapı [3 v] Oku :: #9d4dcc) yap\n[isik v] i (Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) yap\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Sicaklik:] ve (sicaklik) 'i birleştir :: operators) :: #d4b21c\nLCD'ye Yaz Satır [2 v] Sütun [1 v] ([Isik:] ve (isik) 'i birleştir :: operators) :: #d4b21c\neğer <<(sicaklik) > (26)> veya <(isik) < (300)> :: operators> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(2) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nforever\nset [sicaklik v] to (read DHT temperature sensor port [3 v] :: #9d4dcc)\nset [isik v] to (read light sensor port [8 v] :: #ff7f1a)\nclear LCD and write row [1 v] column [1 v] (join [Sicaklik:] (sicaklik)) :: #d4b21c\nwrite on LCD row [2 v] column [1 v] (join [Isik:] (isik)) :: #d4b21c\nif <<(sicaklik) > (26)> or <(isik) < (300)>> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nwait (2) seconds\nend"
+       }
+      }
+     ]
+    },
+    "cap": "<b>Şekil 13a: </b>Sınıf konfor panosu bağlantıları. LED Kapı 1&#x27;e, DHT sıcaklık sensörü Kapı 3&#x27;e, ışık algılayıcı Kapı 8&#x27;e, LCD ekran Kapı 10&#x27;a takılır.",
+    "src": "gorseller/img033.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıf çok sıcak ya da çok karanlık olduğunda derse odaklanmanın neden zorlaştığı sorulur. Öğrencilerin ders için uygun bulduğu sıcaklık ve ışık koşulları tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Problem Çözme Kartı birlikte doldurulur: Girdi sıcaklık ve ışık, çıkış değerleri gösteren bir pano ve koşullar uygun değilse yanan bir uyarı ışığıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Bilinçli bireylerin farklı durumları kıyaslayarak karar verdiği açıklanır. Bugün iki ölçümün birlikte değerlendirilerek sınıfın ders için uygun olup olmadığına karar verileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birden fazla sensörün birlikte nasıl kullanıldığı anlatılır: Bir ortamın konforlu olup olmadığını anlamak için sıcaklık, ışık ve ses birlikte ölçülür. Program bütün ölçümlere bakarak karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bilgiyi anlaşılır göstermenin önemi açıklanır: Ölçümler sayı olarak değil de renk veya simgeyle gösterilirse herkes durumu bir bakışta anlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı okullarda ve ofislerde sınıfın havasının ne kadar temiz olduğunu renkli ışıklarla gösteren ölçüm cihazları kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;DHT Sıcaklık Sensörü Kapı (3) Oku&quot; bloğu tanıtılır. LCD&#x27;nin iki satırı olduğu, birinci satıra sıcaklığın, ikinci satıra ışık değerinin yazılacağı gösterilir. İkinci satırda &quot;LCD&#x27;ye Yaz&quot; bloğu kullanıldığı için ekranın temizlenmediği, birinci satırdaki yazının silinmediği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Operatörler&quot; kategorisindeki &quot;veya&quot; bloğu tanıtılır: Sıcaklık 26 dereceden fazlaysa veya ışık 300&#x27;ün altındaysa uyarı LED&#x27;i yanar. &quot;ve&quot; ile &quot;veya&quot; arasındaki fark bir örnekle tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek kod kurulur (Şekil 13b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nsürekli tekrarla\n[sicaklik v] i (DHT Sıcaklık Sensörü Kapı [3 v] Oku :: #9d4dcc) yap\n[isik v] i (Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) yap\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Sicaklik:] ve (sicaklik) 'i birleştir :: operators) :: #d4b21c\nLCD'ye Yaz Satır [2 v] Sütun [1 v] ([Isik:] ve (isik) 'i birleştir :: operators) :: #d4b21c\neğer <<(sicaklik) > (26)> veya <(isik) < (300)> :: operators> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nforever\nset [sicaklik v] to (read DHT temperature sensor port [3 v] :: #9d4dcc)\nset [isik v] to (read light sensor port [8 v] :: #ff7f1a)\nclear LCD and write row [1 v] column [1 v] (join [Sicaklik:] (sicaklik)) :: #d4b21c\nwrite on LCD row [2 v] column [1 v] (join [Isik:] (isik)) :: #d4b21c\nif <<(sicaklik) > (26)> or <(isik) < (300)>> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nwait (2) seconds\nend"
+     },
+     "cap": "<b>Şekil 13b: </b>Sınıf konfor panosu kodu. Sıcaklık ve ışık değerleri iki değişkene aktarılır, LCD&#x27;nin birinci satırına sıcaklık, ikinci satırına ışık yazılır. Sıcaklık 26 dereceden fazlaysa veya ışık 300&#x27;ün altındaysa Kapı 1&#x27;deki LED yanar. Ölçüm 2 saniyede bir yenilenir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 3&#x27;teki Problem Çözme Kartı&#x27;nı doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte modülleri tablodaki kapılara takar (Şekil 13a).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;sicaklik&quot; ve &quot;isik&quot; değişkenlerini oluşturup pano kodunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sensörü avucuyla ısıtarak ve ışık algılayıcının üzerini kapatarak uyarı LED&#x27;inin yandığını test eder. Projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uyarı LED&#x27;i yandığında LCD&#x27;nin ikinci satırına &quot;Pencereyi ac&quot; veya &quot;Isigi yak&quot; gibi sorunun türüne göre öneri yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nsürekli tekrarla\n[sicaklik v] i (DHT Sıcaklık Sensörü Kapı [3 v] Oku :: #9d4dcc) yap\n[isik v] i (Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) yap\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Sicaklik:] ve (sicaklik) 'i birleştir :: operators) :: #d4b21c\nLCD'ye Yaz Satır [2 v] Sütun [1 v] ([Isik:] ve (isik) 'i birleştir :: operators) :: #d4b21c\neğer <<(sicaklik) > (26)> veya <(isik) < (300)> :: operators> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\neğer <(sicaklik) > (26)> ise\nLCD'ye Yaz Satır [2 v] Sütun [1 v] [Pencereyi ac] :: #d4b21c\ndeğilse\nLCD'ye Yaz Satır [2 v] Sütun [1 v] [Isigi yak] :: #d4b21c\nend\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nforever\nset [sicaklik v] to (read DHT temperature sensor port [3 v] :: #9d4dcc)\nset [isik v] to (read light sensor port [8 v] :: #ff7f1a)\nclear LCD and write row [1 v] column [1 v] (join [Sicaklik:] (sicaklik)) :: #d4b21c\nwrite on LCD row [2 v] column [1 v] (join [Isik:] (isik)) :: #d4b21c\nif <<(sicaklik) > (26)> or <(isik) < (300)>> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nif <(sicaklik) > (26)> then\nwrite on LCD row [2 v] column [1 v] [Pencereyi ac] :: #d4b21c\nelse\nwrite on LCD row [2 v] column [1 v] [Isigi yak] :: #d4b21c\nend\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nwait (2) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Uyarı LED'i yandığında LCD'nin ikinci satırına sorunun türüne göre öneri yazılır: sıcaklık yüksekse \"Pencereyi ac\", ışık azsa \"Isigi yak\".",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Nem değerini de okuyup panoya ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: &quot;veya&quot; yerine &quot;ve&quot; kullansaydık sistem ne zaman uyarı verirdi? Sınıfınızın ölçüm sonuçları ders için uygun muydu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta dört haftada kazanılan problem çözme deneyimiyle her takımın kendi problemini seçip özgün bir robotik proje geliştireceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>İki sensörü aynı anda kullanmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca sıcaklığı LCD&#x27;ye yazan sürüm kurulur, ardından ışık ve uyarı bölümü eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel sistemi hızlı tamamlayan öğrencilere, koşullar 10 saniye boyunca uygun olmadığında buzzer ile kısa bir uyarı veren ve uygun hâle gelince &quot;Ortam uygun&quot; yazan bir sürüm geliştirme görevi verilir."
+ ]
+}

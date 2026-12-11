@@ -1,0 +1,190 @@
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Byte Kit Araba: Engelden Kaçan Otonom Araç",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Arabanın önüne takılan mesafe sensörünün engelleri nasıl algıladığını açıklar.",
+  "Mesafe sensöründen gelen değere göre arabayı yönlendiren koşullu bir algoritma kurar.",
+  "Engel algılandığında arabayı durdurup başka bir yöne yönlendiren kod bloklarını kullanır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Mesafe sensörü takılı, monte edilmiş Byte Kit Araba, USB kablosu, dolu piller",
+  "Engel olarak kullanılacak kutular",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Mesafe sensörü",
+      "Kapı 5"
+     ],
+     [
+      "2",
+      "DC motorlar",
+      "M1 ve M2 motor kapıları"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img040.jpg",
+    "cap": "<b>Şekil 17a: Engelden kaçan aracın sensör bağlantısı. </b>Mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada arabanın önüne takılan mesafe sensörü gösterilir ve bu sensörün önündeki engele olan uzaklığı ölçtüğü hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, arabanın önünde bir engel algıladığında kendiliğinden durup yön değiştirmesi olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arabanın engelle karşılaşınca durmadan devam etmesinin hem enerjiyi hem de donanımı boşa kullanmak anlamına geldiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin enerji, zaman ve donanım gibi sahip oldukları kaynakları israf etmeden verimli kullandığı açıklanır. Bugün arabanın yalnızca gerektiğinde durup yön değiştirdiği, engel yokken ise yoluna devam ettiği bir kodun kurulması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ultrasonik sensörün nasıl çalıştığı anlatılır: Sensör, insan kulağının duyamayacağı bir ses gönderir ve sesin bir engele çarpıp geri dönmesini bekler. Ses ne kadar geç dönerse engel o kadar uzaktadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Otonom aracın nasıl karar verdiği açıklanır: Araç önündeki mesafeyi sürekli ölçer. Engel yakınsa durur, döner ve yoluna devam eder. Bunu kimse kumanda etmez; araç kendi kararını verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yarasalar ve yunuslar da yönlerini aynı yöntemle bulur. Arabaların park sensörleri de ultrasonik sensörle çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Mesafe Sensörü Kapı (5) Oku&quot; bloğu gösterilir ve kutucuğu işaretlenerek değer izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesafe değerine göre arabanın ilerlemesini ya da durup geri gittikten sonra dönmesini sağlayan örnek kod kurulur (Şekil 17b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) > (20)> ise\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\ndeğilse\nPINOO Bot Dur :: #e5483b\n(0.5) saniye bekle\nPINOO Bot [Geri v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) > (20)> then\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nelse\nPINOO Bot stop :: #e5483b\nwait (0.5) seconds\nPINOO Bot [Backward v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nwait (1) seconds\nend\nend"
+     },
+     "cap": "<b>Şekil 17b: Engelden kaçan araç. </b>Mesafe 20 santimetreden büyükse araba ilerler. Değilse durur, bir saniye geri gider ve bir saniye sağa döner."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir &quot;mesafe&quot; değişkeni oluşturur ve sensörden gelen değeri bu değişkene aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Engel yokken ilerleyen, engel varken durup geri giden ve dönen koşullu kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Araba kutunun üzerindeyken sensörün önüne el yaklaştırarak tekerleklerin tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu Yükleme Modu&#x27;nda karta yükler ve arabayı engellerin olduğu alanda dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesafe eşiğini ve bekleme sürelerini değiştirerek arabanın en kısa sürede, en az hareketle yön değiştirdiği değerleri bulur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arabanız engeli algıladığında motorları nasıl kullandı, gereksiz bir hareket yaptı mı? Sisteminizi daha verimli hâle getirmek için hangi değerleri değiştirdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Tinkercad platformunda 3 boyutlu tasarıma giriş yapılarak basit bir keşif roketi modelleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Mesafe değişkenini oluşturmakta veya koşullu bloğu kurmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca &quot;engel varsa dur&quot; kısmı kurulur. Çalıştığından emin olunduktan sonra geri gidip dönme adımı eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, engel algılandığında önce sola dönüp mesafeyi ölçen, sonra sağa dönüp yeniden ölçen ve daha fazla boşluk olan yöne giden bir karar algoritması kurma görevi verilir."
+ ]
+}

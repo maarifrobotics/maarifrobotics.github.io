@@ -1,0 +1,160 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "Minecraft Education: Güneş Enerjili Aydınlatma Ağı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "&quot;eğer/ise&quot; koşul bloklarını kullanarak gece ve gündüz gibi günün saatine göre karar veren bir kod yazar.",
+  "Yenilenebilir enerjinin günlük hayatta nasıl kullanılabileceğini kavrar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada güneş panelli sokak lambalarının fotoğrafı gösterilir. Bu lambaların gündüz güneşten enerji topladığı, gece ise kendiliğinden yandığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin gece olduğunda yanan ve gündüz sönen bir sokak lambası ağı kodlamak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin kaynaklarını israf etmeden verimli kullandığı açıklanır. Bugün ışıkların yalnızca ihtiyaç duyulduğunda, yani gece yanmasının enerjinin verimli kullanılması anlamına geldiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Güneş enerjisinin nasıl elektriğe dönüştüğü anlatılır: Güneş panelleri, güneş ışığını doğrudan elektriğe çevirir. Bu enerji gündüz depolanıp gece aydınlatma için kullanılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre mantığı açıklanır: Bir lambanın yanması için enerji kaynağı, kablo ve lambanın kapalı bir devre oluşturması gerekir. Minecraft&#x27;taki kızıltaş (Redstone) da bu mantıkla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok park ve yolda, gündüz güneş enerjisi toplayıp gece kendiliğinden yanan sokak lambaları kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada İngilizce arayüzde Gameplay adıyla görünen &quot;OYNANIŞ ŞEKLİ&quot; kategorisindeki &quot;gündüz zaman sorgusu&quot; bloğuyla günün saatinin bir sayı olarak okunabildiği gösterilir. Minecraft&#x27;ta günün 0-24000 arasında ölçüldüğü ve yaklaşık 13000&#x27;den sonrasının gece olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;eğer gece ise lambanın yerine ışık veren bir blok koy, değilse kaldır&quot; mantığının bloklarla nasıl kurulduğu canlı olarak gösterilir. Zaman komutuyla (örneğin gece yapma komutuyla) gece ve gündüz hızlıca değiştirilerek kod test edilir (Şekil 25a).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[lamba] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Işık Taşı v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(4) kere tekrarla :: #569138\neğer <([gündüz v] zaman sorgusu :: #458faa) [> v] (13000) :: #458faa> ise :: #458faa\nistemci şu yönde [yukarı v] yerleştirsin :: #d83b01\ndeğilse\nistemci şu yönde yok etsin; [yukarı v] :: #d83b01\nend\nistemci [ileri v] yönünde (4) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [lamba] :: hat #0078d7\nagent set block or item [Glowstone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (4) :: #569138\nif <(time query [daytime v] :: #458faa) [> v] (13000) :: #458faa> then :: #458faa\nagent place [up v] :: #d83b01\nelse\nagent destroy [up v] :: #d83b01\nend\nagent move [forward v] by (4) :: #d83b01\nend"
+     },
+     "cap": "<b>Şekil 25a: Gece-gündüz aydınlatma kodu. </b>Günün saati 13000&#x27;den büyükse, yani geceyse Ajan üstüne ışık taşı yerleştirir, değilse kaldırır. Ardından dört blok ilerleyip bir sonraki direğe geçer."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;a yol kenarına aralıklı lamba direkleri yerleştiren bir kod yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Zaman sorgulama bloğu ve &quot;eğer&quot; bloğuyla gece olduğunda direklerin tepesine ışık bloğu yerleştiren kodu tamamlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gündüz olduğunda ışıkları kaldıran &quot;değilse&quot; bölümünü ekler ve zamanı değiştirerek sistemi test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Lamba direği sayısını artırmak için bir döngü kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[direk] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Çit v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(6) kere tekrarla :: #569138\n(3) kere tekrarla :: #569138\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nend\nistemci [düşük v] yönünde (3) kadar ilerlesin :: #d83b01\nistemci [ileri v] yönünde (4) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [direk] :: hat #0078d7\nagent set block or item [Fence v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (6) :: #569138\nrepeat (3) :: #569138\nagent place [down v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nend\nagent move [down v] by (3) :: #d83b01\nagent move [forward v] by (4) :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"direk\" komutu Ajan'ın döngüyle 6 lamba direği kurmasını sağlar. Her direk 3 blok yüksekliğindedir ve direkler arasında 4 blok mesafe bırakılır.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Işıklarınız gece ve gündüz doğru şekilde çalıştı mı? Bu sistem gerçek hayatta enerji tasarrufuna nasıl katkı sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta fonksiyonlar kullanılarak farklı atık türleri için ayrı toplama kutularının inşa edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Koşul bloğunu kurmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca &quot;gece&quot; durumu için tek bir koşul kurulur, &quot;gündüz&quot; durumu daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, oyunda daylight detector adıyla geçen gün ışığı sensörü ve Redstone lambası kullanarak aynı sistemi kodsuz bir devreyle kurma ve iki yöntemi karşılaştırma görevi verilir."
+ ]
+}

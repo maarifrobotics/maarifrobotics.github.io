@@ -1,0 +1,192 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "mBlock: Yapay Zekâ Entegrasyonu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "mBlock platformundaki &quot;Makine Öğrenimi&quot; eklentisinin işlevini tanır.",
+  "Geçen hafta öğrendiği model eğitme adımlarını mBlock&#x27;ta uygulayarak bir görüntü sınıflandırma modeli oluşturur.",
+  "Yapay zekâ modelinin sonucuna bağlı kod blokları oluşturur.",
+  "Güncel yapay zekâ teknolojilerinin yazılım projelerine nasıl entegre edildiğini fark eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı öğrenci bilgisayarları",
+  "mBlock platformu"
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada mBlock platformu açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta Teachable Machine&#x27;de yapılan model eğitiminin bugün mBlock&#x27;un içinde yapılacağı ve eğitilen modelin bir kodla kullanılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Çağının teknolojik gelişmelerini takip eden bireylerin yapay zekâ gibi araçları güncel projelere entegre edebildiği açıklanır. Bugün kurulacak sistemin, dünyada birçok yazılımın da kullandığı kamera + yapay zekâ + kod mantığıyla çalıştığı örneklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kuklalar sekmesinin altındaki &quot;uzantı&quot; düğmesinden &quot;Makine Öğrenimi&quot; eklentisinin nasıl ekleneceği gösterilir. Eklenti eklendiğinde blok kategorilerinin altında &quot;TM&quot; kategorisinin belirdiği açıklanır (Şekil 6a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img013.jpg",
+     "cap": "<b>Şekil 6a: mBlock uzantı merkezi. </b>Bu derste &quot;Makine Öğrenimi&quot; eklentisi, 7. ve 8. haftalarda ise Bilişsel Hizmetler anlamına gelen &quot;Cognitive Services&quot; eklentisi kullanılır. Eklentiler kartın altındaki &quot;Ekle&quot; düğmesiyle eklenir."
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekânın bir programa nasıl eklendiği anlatılır: Eğitilen model, mBlock&#x27;ta bir uzantı olarak eklenir. Program, modelin tanıdığı şeye göre karakteri hareket ettirebilir veya ses çalabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güven değerinin anlamı açıklanır: Model her tanımada ne kadar emin olduğunu gösteren bir sayı verir. Bu sayı düşükse modelin kararına güvenmemek daha doğrudur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı akıllı kameralar yalnızca bir insan gördüğünde kayda başlar; rüzgârda sallanan bir dal gördüğünde başlamaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;TM&quot; kategorisindeki &quot;Eğitim modeli&quot; düğmesine basılır. Açılan &quot;Model Eğitimi&quot; penceresinde varsayılan olarak üç kategori bulunur ve kategori sayısı 3&#x27;ten az olamaz. Kategoriler örneğin &quot;Kalem&quot;, &quot;Silgi&quot; ve &quot;Boş&quot; olarak adlandırılır. &quot;Boş&quot; kategorisi, kameranın önünde hiçbir şey yokken alınan görüntüler içindir. Her kategori için nesne kameraya gösterilir ve &quot;Öğren&quot; düğmesine basılarak örnek görüntüler alınır. &quot;Modeli kullan&quot; düğmesi, üç kategorinin hepsine örnek eklendikten sonra etkin hâle gelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Model eğitildikten sonra &quot;Modeli kullan&quot; düğmesine basılır. TM kategorisinde sınıf adlarıyla tanıma bloklarının belirdiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tanınan sınıfa göre kuklanın hareket etmesini veya konuşmasını sağlayan örnek kod kurulur (Şekil 6b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <[Kalem v] tanıma sonucu mu? :: #19a88a> ise\n(10) adım git\nend\neğer <[Silgi v] tanıma sonucu mu? :: #19a88a> ise\n[Merhaba!] de\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <recognition result is [Kalem v]? :: #19a88a> then\nmove (10) steps\nend\nif <recognition result is [Silgi v]? :: #19a88a> then\nsay [Hello!]\nend\nend"
+     },
+     "cap": "<b>Şekil 6b: Tanınan sınıfa göre tepki veren kod. </b>Sürekli tekrarla döngüsü içinde iki koşul sürekli kontrol edilir. Model kamerada &quot;Kalem&quot; sınıfını tanırsa kukla 10 adım gider, &quot;Silgi&quot; sınıfını tanırsa &quot;Merhaba!&quot; der. Yeşil &quot;tanıma sonucu mu?&quot; bloğu, Makine Öğrenimi eklentisi eklenip model eğitildikten sonra TM kategorisinde belirir."
+    },
+    {
+     "t": "li",
+     "h": "Bloklardaki sınıf adlarının, model eğitilirken verilen adlarla aynı olduğu gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "mBlock&#x27;ta yeni bir proje açar ve &quot;Makine Öğrenimi&quot; eklentisini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftaki sınıflarına benzer üç kategori oluşturur. Bunlardan biri &quot;Boş&quot; olabilir. Her birine örnek görüntüler toplar ve modeli eğitir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her sınıf için kuklanın farklı bir davranış (örneğin hareket etme, konuşma, renk değiştirme) gösterdiği koşullu kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelin kamera karşısında doğru çalışıp çalışmadığını test eder ve projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yeni bir model oluştur&quot; düğmesiyle kategori sayısını 4 yapar, dördüncü kategoriyi eğitir ve bu kategori için yeni bir davranış tanımlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her sınıf algılandığında farklı bir ses çalınmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <[Kalem v] tanıma sonucu mu? :: #19a88a> ise\n(10) adım git\n[Pop v] sesini başlat\nend\neğer <[Silgi v] tanıma sonucu mu? :: #19a88a> ise\n[Merhaba!] de\n[Meow v] sesini başlat\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <recognition result is [Kalem v]? :: #19a88a> then\nmove (10) steps\nstart sound [Pop v]\nend\nif <recognition result is [Silgi v]? :: #19a88a> then\nsay [Hello!]\nstart sound [Meow v]\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Her sınıf tanındığında kukla farklı bir ses çalar.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kendi eğittiğiniz yapay zekâ modelini bir kod projesine bağlamak size neler hissettirdi? Bu sistem günlük hayatta hangi teknolojilere benziyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta mBlock&#x27;un &quot;Bilişsel Hizmetler&quot; eklentisiyle duygu analizi yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Model eğitme adımında veya koşullu blokları kurarken zorlanan öğrencilerin yanına gidilir. Önce eklentiyi ekleme, sonra modeli eğitme, en son kod yazma adımları tek tek uygulatılarak süreç basamaklandırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, üç veya daha fazla sınıfın her biri için farklı ses ve görsel efektler tanımlayan gelişmiş bir kod kurma görevi verilir."
+ ]
+}

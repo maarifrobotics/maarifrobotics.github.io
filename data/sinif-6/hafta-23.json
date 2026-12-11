@@ -1,0 +1,177 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Minecraft Education: Afet Sonrası Hızlı Barınak İnşası",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "İhtiyaç duyanlara yardımcı olur."
+ },
+ "kazanim": [
+  "Minecraft Education Code Builder arayüzünü ve Ajan kavramını tanır.",
+  "Döngü ve yön komutlarını kullanarak hızlı kurulabilen bir yapı inşa eden kod yazar.",
+  "Tekrar eden kodu bir fonksiyonda toplayarak aynı yapıyı birden fazla kez inşa eder.",
+  "Bir afet senaryosunda hızlı ve tekrarlanabilir üretimin önemini kavrar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı ve okul hesapları"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada deprem veya sel sonrası kurulan geçici barınak kamplarının fotoğrafları gösterilir. Böyle bir durumda çok sayıda insana aynı anda barınak yetiştirmenin ne kadar zor olduğu sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bundan sonraki yedi hafta boyunca Minecraft dünyasında toplumsal fayda sağlayan sistemler kodlanacağı, bu haftanın hedefinin Ajan&#x27;a standart bir acil durum barınağını saniyeler içinde inşa ettirmek olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Merhametli bireylerin ihtiyaç duyanlara yardımcı olduğu açıklanır. Bugün kodlanacak sistemin, gerçek bir afet durumunda çok sayıda insana hızlıca barınak sağlamaya nasıl yardımcı olabileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Afetlerden sonra barınmanın önemi anlatılır: Deprem veya sel gibi afetlerden sonra insanların ilk ihtiyaçlarından biri güvenli bir barınaktır. Barınağın hızlı kurulması ve sağlam olması gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Minecraft Education&#x27;da yapı planlamanın faydası açıklanır: Bir yapı önce oyunda tasarlanırsa malzeme ve yer ihtiyacı önceden görülür. Code Builder ile tekrarlanan duvar ve çatı işleri otomatik yapılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: AFAD, afet bölgelerinde çadır ve konteyner kentleri kısa sürede kurar. Bu kentler önceden planlanmış yerleşim düzenine göre kurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada C tuşuyla Code Builder açılır. Ajan&#x27;ın oyuncunun yanında duran küçük bir robot olduğu anlatılır. Türkçe arayüzde &quot;İSTEMCİ&quot; adıyla görünen Ajan kategorisindeki hareket, dönme ve blok yerleştirme komutları tanıtılır. Bu komutlar sırasıyla &quot;istemci ileri yönünde 1 kadar ilerlesin&quot;, &quot;istemci sağ yönüne dönsün&quot; ve &quot;istemci şu yönde geri yerleştirsin&quot; bloklarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın envanterine yapı malzemesi koyma ve önündeki boşluğa blok yerleştirme komutları gösterilir. Malzeme koymak için &quot;agent blok ayarla veya eşya ... sayı 64 yuva 1&quot; ve &quot;istemci 1 yuvasını etkin olarak belirlesin&quot; blokları kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Gelişmiş&quot; bölümündeki &quot;Fonksiyonlar&quot; kategorisinden &quot;BarınakYap&quot; adında bir fonksiyon oluşturulur. İçine yazılan döngüyle Ajan&#x27;ın dört duvardan oluşan basit bir barınağı kendi başına nasıl ördüğü, fonksiyon bir sohbet komutuyla çağrılarak canlı olarak gösterilir (Şekil 23a).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[barinak] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\nagent blok ayarla veya eşya [Tahta v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nçağır BarınakYap :: #3455db\n\nfonksiyon BarınakYap :: hat #3455db\n(3) kere tekrarla :: #569138\n(4) kere tekrarla :: #569138\n(5) kere tekrarla :: #569138\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [geri v] yerleştirsin :: #d83b01\nend\nistemci [sağ v] yönüne dönsün :: #d83b01\nend\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [barinak] :: hat #0078d7\nagent teleport to player :: #d83b01\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\ncall BarınakYap :: #3455db\n\nfunction BarınakYap :: hat #3455db\nrepeat (3) :: #569138\nrepeat (4) :: #569138\nrepeat (5) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [back v] :: #d83b01\nend\nagent turn [right v] :: #d83b01\nend\nagent move [up v] by (1) :: #d83b01\nend"
+     },
+     "cap": "<b>Şekil 23a: MakeCode&#x27;da barınak inşa eden kod. </b>Sohbete &quot;barinak&quot; yazıldığında Ajan oyuncunun yanına gelir, envanterine tahta alır ve &quot;BarınakYap&quot; fonksiyonunu çalıştırır. Fonksiyon her katta dört kenar boyunca beşer blok bırakır ve üç kat yükselir. Türkçe arayüzde Ajan blokları &quot;istemci&quot; adıyla görünür."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Code Builder&#x27;ı açar ve Ajan&#x27;ı oyuncunun yanına getiren komutu dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ı ileri götürüp arkasına blok bırakan bir döngüyle tek bir duvar inşa ettirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dört duvarı inşa eden kodu &quot;BarınakYap&quot; fonksiyonunda toplar ve sohbet komutuyla çalıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın barınağı tamamlayıp tamamlamadığını kontrol eder. Hata varsa döngü ve dönme komutlarını düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Barınağa bir çatı ekleyen komutları yazar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[cati] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tahta v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(5) kere tekrarla :: #569138\n(5) kere tekrarla :: #569138\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nend\nistemci [geri v] yönünde (5) kadar ilerlesin :: #d83b01\nistemci [sağ v] yönünde (1) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [cati] :: hat #0078d7\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (5) :: #569138\nrepeat (5) :: #569138\nagent place [down v] :: #d83b01\nagent move [forward v] by (1) :: #d83b01\nend\nagent move [back v] by (5) :: #d83b01\nagent move [right v] by (1) :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"cati\" komutu Ajan'ın tahta bloklarla barınağın üstüne 5x5'lik bir çatı örmesini sağlar.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Bir duvar bloğunu yerleştirmeyerek barınağa kapı boşluğu bırakır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ajan&#x27;ınız barınağı ne kadar sürede inşa etti? Böyle bir sistemin gerçek bir afet durumunda kaç kişiye yardımcı olabileceğini düşünüyorsunuz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Ajan&#x27;ın su kaynağını bulup yerleşim alanına su kanalı inşa edeceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Döngü bloğunu kurmakta veya yön komutlarını sıralamakta zorlanan öğrencilerin yanına gidilir. Tek bir duvarı inşa eden basit bir döngü birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel barınağı hızlı tamamlayan öğrencilere, fonksiyona bir &quot;boyut&quot; parametresi ekleyerek farklı büyüklükte barınaklar inşa edebilen bir kod yazma görevi verilir."
+ ]
+}

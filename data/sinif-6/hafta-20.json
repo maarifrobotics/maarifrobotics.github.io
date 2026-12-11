@@ -1,0 +1,203 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Tinkercad Macerası 2: Oksijen Tankı ve Güneş Paneli",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "İngilizce arayüzde Hole adıyla görünen &quot;Delik&quot; aracını kullanarak bir şeklin içini oyar.",
+  "İngilizce arayüzde Align adıyla görünen &quot;Hizala&quot; aracını kullanarak birden fazla şekli birbirine göre ortalar.",
+  "İçi boş bir oksijen tankı tasarlayarak işlevsel bir parça oluşturur.",
+  "Güneş enerjisiyle çalışan basit bir panel tasarlayarak kaynakların verimli kullanımını modelleyen bir yapı üretir.",
+  "Kopyala-yapıştır ve gruplama araçlarıyla tekrar eden parçaları hızlı ve verimli şekilde çoğaltır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad platformu",
+  "Geçen hafta tasarlanan hayatta kalma kapsülü"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img042.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta tasarlanan kapsüller yansıtılır ve hikâyeye devam edilir: &quot;Kapsülümüz hazır, ama astronotumuzun nefes alması ve enerji üretmesi gerekiyor!&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin iki işlevsel parça tasarlamak olduğu belirtilir. Bunlardan biri oksijen tankı olarak yaşam destek sistemi, diğeri güneş paneli olarak enerji üretim sistemidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek uzay istasyonlarının oksijen ve enerji gibi sınırlı kaynaklarla çalıştığı, bu yüzden her sistemin verimli tasarlanması gerektiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin kaynakları israf etmeden verimli kullandığı açıklanır. Bugün tasarlanacak güneş panelinin güneşten en fazla enerjiyi toplayacak bir yüzeye sahip olması gerektiği ve tasarımın buna göre planlanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Uzayda yaşamın temel ihtiyaçları anlatılır: Uzayda soluyacak hava ve elektrik yoktur. Astronotlar oksijeni tanklarda taşır veya üretir, elektriği güneş panellerinden elde eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hizalama ve gruplama araçları açıklanır: Birden fazla parça hizalama aracıyla düzgünce sıralanır, gruplama ile tek bir nesne hâline getirilir. Böylece parçalar birlikte taşınabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Uluslararası Uzay İstasyonu&#x27;nun büyük güneş panelleri, istasyondaki bütün cihazların elektriğini sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir silindir eklenir, büyütülür ve rengi gri yapılır. Bunun oksijen tankı olacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci ve daha küçük bir silindir &quot;Delik&quot; olarak ayarlanır ve büyük silindirin içine hizalanarak yerleştirilir. İki şekil gruplandırıldığında büyük silindirin içinin oyulduğu ve içi boş bir tank oluştuğu gösterilir (Şekil 20a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img046.jpg",
+     "cap": "<b>Şekil 20a: Delik aracıyla oyulmuş oksijen tankı. </b>Solda gri silindirin içine yerleştirilen çizgili &quot;Delik&quot; silindir görünür. Delik silindir tabandan 3 mm yukarıda durduğu için tankın tabanı kapalı kalır. Sağda iki şekil gruplandırıldıktan sonra ortası boşalmış tank görünür."
+    },
+    {
+     "t": "li",
+     "h": "Güneş paneli için ince bir kutu eklenir, düzleştirilir ve rengi koyu mavi yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Panelin üzerine hücre görünümü veren ince kutucuklar eklenir ve kopyala-yapıştır ile çoğaltılarak gerçekçi bir güneş paneli deseni oluşturulur:",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "1. İnce bir kutu ekle → boyutlandır",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "2. Şekli kopyala (Ctrl+C) ve yapıştır (Ctrl+V)",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "3. Yapıştırılan şekli yanına hizala",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "4. 2. ve 3. adımları istenen hücre sayısı kadar tekrarla",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "5. Tüm hücreleri ve paneli seç → Grupla (Şekil 20b)",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img047.jpg",
+     "cap": "<b>Şekil 20b: Kapsülün yanına yerleştirilen oksijen tankı ve güneş paneli. </b>Lacivert ince kutunun üzerine kopyala-yapıştır yöntemiyle sekiz açık mavi hücre dizilmiş, panel bir ayak üzerine oturtularak güneşe doğru eğilmiştir. Tankın üstüne vana, gövdesine iki mavi bant eklenmiştir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Büyük bir silindir ekler ve küçük bir silindiri &quot;Delik&quot; yaparak içini oyar. Oksijen tankını gruplandırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Güneş paneli için ince bir kutu ekler ve üzerine kopyala-yapıştır yöntemiyle en az dört hücre yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Paneli ve hücreleri gruplandırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tank ve paneli kapsülünün yanına yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tankın üstüne ince bir silindirle vana detayı ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Paneli döndürme tutamacıyla eğerek güneşe daha iyi bakacak bir açıya getirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oksijen tankınızı içi boş yaparken &quot;Delik&quot; aracını nasıl kullandınız? Güneş panelinizi tasarlarken enerjiyi verimli toplaması için nelere dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta üssün girişine asılacak bir isim plakası ve logo tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;Delik&quot; aracını uygulamakta veya iki şekli hizalamakta zorlanan öğrencilerin yanına gidilir. Tek bir delik açma işlemi birlikte adım adım gösterilerek aracın mantığı somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel parçaları hızlı tamamlayan öğrencilere, panel ile tank arasına ince bir bağlantı borusu ve paneli taşıyan bir direk ekleme görevi verilir."
+ ]
+}

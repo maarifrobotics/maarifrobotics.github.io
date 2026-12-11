@@ -1,0 +1,172 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Tinkercad Macerası 1: Hayatta Kalma Kapsülü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Kutu, yarım küre ve silindir gibi temel geometrik şekilleri çalışma düzleminde birleştirir.",
+  "Şekillerin boyut ve konum özelliklerini değiştirerek işlevsel bir tasarım oluşturur.",
+  "Farklı şekil kombinasyonlarını deneyerek en uygun formu merak ederek arar.",
+  "&quot;Kayıp Astronot&quot; senaryosuna uygun basit bir yaşam kapsülü tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad platformu",
+  "Geçen hafta tasarlanan roket"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img042.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta tasarlanan roketlerden birkaçı yansıtılır ve hikâyeye devam edilir: &quot;Roketimiz Mars&#x27;a indi, şimdi astronotumuzun barınacağı bir kapsül inşa etme zamanı!&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin silindir ve yarım küre şekillerini birleştirerek basit bir yaşam kapsülü oluşturmak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir tasarım yaparken &quot;Bu şekli şöyle değiştirsem nasıl görünür?&quot; diye merak ettiği açıklanır. Bugün farklı şekil ve boyut kombinasyonlarının merakla denenerek kapsüle en uygun formun bulunması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Delik (boşluk) şeklinin ne işe yaradığı anlatılır: Tinkercad&#x27;de bir şekil &quot;delik&quot; yapılıp başka bir şeklin içine konursa, o şeklin içini oyar. Kapı, pencere ve iç boşluklar böyle yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçünün önemi açıklanır: Tasarımdaki her parçanın boyu doğru olmalıdır. Örneğin kapsülün kapısı, içine girecek astronottan küçük olmamalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Uzay istasyonlarındaki yaşam modülleri, astronotların içinde rahatça hareket edebileceği ölçülerde tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada çalışma düzlemine bir silindir eklenir ve kapsülün gövdesi olacak şekilde büyütülür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir yarım küre eklenir, silindirin üstüne yerleştirilir ve kapsülün tavanı olarak hizalanır (Şekil 19a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.jpg",
+     "cap": "<b>Şekil 19a: Silindir ve yarım küreden oluşan kapsül. </b>Soldaki modelde yarım küre, silindirin üst yüzüne yerleştirilerek kapsülün tavanı yapılır. Sağdaki modelde silindir yukarı kaldırılır ve altına ters çevrilmiş ikinci bir yarım küre eklenir. Böylece kapsül tamamen kapalı bir forma dönüşür."
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir yarım küre silindirin altına da eklenerek kapsülün tamamen kapalı bir forma dönüşebileceği gösterilir ve &quot;Hangi şekil daha sağlam durur?&quot; diye sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şekiller gruplandırılarak tek bir kapsül nesnesi oluşturulur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tinkercad&#x27;de yeni bir tasarım açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir silindir ekleyerek kapsülün gövdesini oluşturur ve boyutlarını ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yarım küre şekillerini silindirin üst ve/veya alt kısmına ekleyerek farklı kombinasyonları dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Beğendiği tasarımın parçalarını seçip gruplandırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Küçük kutu veya silindir şekilleriyle kapsüle pencere ve kapı detayları ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapsülün altına destek ayakları ekler (Şekil 19b).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.jpg",
+     "cap": "<b>Şekil 19b: Tamamlanmış hayatta kalma kapsülü. </b>Kapsülün gövdesine küçük silindirlerden iki pencere ve ince bir kutudan kapı eklenmiştir. Alttaki dört ince silindir destek ayaklarını, tepedeki ince silindir ve küre ise anteni oluşturur."
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kapsülünüzü tasarlarken hangi şekil kombinasyonlarını merak edip denediniz? En son hangi formda karar kıldınız, neden?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kapsüle oksijen tankı ve güneş paneli ekleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Yarım küreyi silindirle hizalamakta veya boyutlandırmakta zorlanan öğrencilerin yanına gidilir. Hizalama aracının kullanımı tek bir şekil çifti üzerinde birlikte adım adım gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kapsülünü hızlı tamamlayan öğrencilere, kapsülün yanına bir giriş rampası ve ikinci bir bağlantılı oda ekleyerek tasarımı zenginleştirme görevi verilir."
+ ]
+}

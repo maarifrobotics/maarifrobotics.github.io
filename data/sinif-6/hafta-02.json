@@ -1,0 +1,213 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "mBlock: Kozmik Atık Toplayıcı - Bölüm 1",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Zorluklar karşısında pes etmez."
+ },
+ "kazanim": [
+  "mBlock platformunda değişken oluşturma ve kullanma mantığını kavrar.",
+  "Klavye ile kontrol edilen bir karakterin hareket algoritmasını tasarlar.",
+  "Rastgele düşen nesneleri ve koordinat sistemini kullanarak bir oyun kurgusu geliştirir.",
+  "Kod çalışmadığında pes etmeden hatasını bulup düzeltmeye devam eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "mBlock platformu: masaüstü veya web sürümü",
+  "mBlock kütüphanesinden astronot ve meteor ya da çöp gibi uzay atığı kukla görselleri"
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada mBlock açılır. Sahne, kukla listesi, blok kategorileri ve kod alanı kısaca tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uzay boşluğunda bir astronotun düşen atıkları toplamaya çalıştığı basit bir oyun sahnesi gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin yeni bir proje geliştirirken ilk denemede kodun çalışmayabileceğini bildiği, önemli olanın hatayla karşılaşınca pes etmemek olduğu vurgulanır. Asıl başarının, hatayı bulup düzeltene kadar denemeye devam etmek olduğu anlatılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Blok tabanlı kodlamanın mantığı anlatılır: Bloklar, bilgisayara verilen komutların renkli parçalar hâline getirilmiş hâlidir. Bloklar yapboz gibi birbirine eklenerek program oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hareket ve koordinatların ne olduğu açıklanır: Sahnedeki her nokta x (yatay) ve y (dikey) olmak üzere iki sayıyla gösterilir. Karakteri hareket ettirmek bu sayıları değiştirmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Uzayda dünyanın çevresinde dönen eski uydu parçaları ve roket artıkları (uzay çöpü) gerçek bir sorundur. Bilim insanları bu çöpleri toplayacak araçlar üzerinde çalışmaktadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada sahneye bir astronot kuklası eklenir ve &quot;Değişkenler&quot; kategorisinden &quot;skor&quot; adında bir değişken oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Astronotu klavyenin ok tuşlarıyla sağa sola hareket ettiren kod birlikte kurulur ve mantığı açıklanır (Şekil 2a):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\n[skor v] i (0) yap\nx: (0) y: (-140) konumuna git\nsürekli tekrarla\neğer <[sağ ok v] tuşu basılı?> ise\nx'i (10) değiştir\nend\neğer <[sol ok v] tuşu basılı?> ise\nx'i (-10) değiştir\nend\nend",
+      "en": "when @greenFlag clicked\nset [skor v] to (0)\ngo to x: (0) y: (-140)\nforever\nif <key [right arrow v] pressed?> then\nchange x by (10)\nend\nif <key [left arrow v] pressed?> then\nchange x by (-10)\nend\nend"
+     },
+     "cap": "<b>Şekil 2a: mBlock&#x27;ta astronotun hareket kodu. </b>Oyun başladığında skor sıfırlanır ve astronot sahnenin altına yerleşir. Sürekli tekrarla döngüsü içinde sağ ve sol ok tuşlarına basılıp basılmadığı kontrol edilir."
+    },
+    {
+     "t": "li",
+     "h": "Ardından bir &quot;atık&quot; kuklası eklenir ve rastgele bir konumdan aşağı düşmesini sağlayan kod gösterilir (Şekil 2b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-5) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
+      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-5)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+     },
+     "cap": "<b>Şekil 2b: Atık kuklasının düşme kodu. </b>Oyun başladığında atık, -200 ile 200 arasında rastgele seçilen bir x konumundan sahnenin tepesine (y: 180) gider. Sürekli tekrarla döngüsü içinde y değeri her seferinde 5 azalır. Atığın y konumu -170&#x27;ten küçük olduğunda atık yeniden rastgele bir noktadan yukarı gönderilir."
+    },
+    {
+     "t": "li",
+     "h": "Sahnenin ortasının x: 0, y: 0 olduğu, x değerinin sağa, y değerinin yukarı doğru arttığı açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi mBlock projesinde astronot ve atık kuklalarını sahneye ekler ve skor değişkenini oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Astronotun ok tuşlarıyla hareket kodunu yazar ve dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Atığın yukarıdan aşağı düşme kodunu yazar ve dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Atığın döngüsüne, astronota değdiğinde skoru artıran ve atığı yeniden yukarı gönderen bloğu ekler (Şekil 2c):",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-5) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\neğer <[Astronot v] 'a değdi?> ise\n[skor v] i (1) ile değiştir\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
+      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-5)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronot v]?> then\nchange [skor v] by (1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+     },
+     "cap": "<b>Şekil 2c: Atık kuklasının tamamlanmış kodu. </b>Atık rastgele bir x konumundan düşer. Sahnenin altına ulaştığında veya astronota değdiğinde yeniden yukarı gönderilir. Astronota değdiğinde skor 1 artar."
+    },
+    {
+     "t": "li",
+     "h": "Kod beklendiği gibi çalışmazsa, örneğin atık ekranın dışına çıkıp kayboluyorsa veya çarpışma algılanmıyorsa, blokları tek tek kontrol ederek hatayı bulur ve düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayarına kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sahneye bir uzay dekoru ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kuklaya sağ tıklayıp çoğaltarak ikinci bir atık kuklası ekler ve düşme hızını farklı yapar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-8) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\neğer <[Astronot v] 'a değdi?> ise\n[skor v] i (1) ile değiştir\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
+      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-8)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronot v]?> then\nchange [skor v] by (1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Çoğaltılan ikinci atık kuklasının kodu. y değeri her seferinde 8 azaldığı için bu atık ilkinden daha hızlı düşer.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodunuzu ilk çalıştırdığınızda beklediğiniz gibi çalıştı mı? Çalışmadığında ne yaptınız, pes etmeden hangi adımları denediniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu oyuna can, süre sayacı ve bitiş ekranları eklenerek oyunun tamamlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Değişken kavramını ve x, y koordinat mantığını karıştıran öğrencilerin yanına gidilir. &quot;skor&quot; değişkeni parmakla sayma gibi basit bir sayaç örneğiyle somutlaştırılır ve bloklar birlikte adım adım kenetlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel oyunu hızlı tamamlayan öğrencilere, &quot;hız&quot; adında bir değişken oluşturup atığı &quot;y&#x27;yi (0 - hız) değiştir&quot; bloğuyla düşürme ve her yakalamada hız değişkenini 1 artırarak oyunu giderek zorlaştırma görevi verilir."
+ ]
+}

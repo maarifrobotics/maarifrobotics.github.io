@@ -1,0 +1,171 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Yapay Zekâya Giriş ve Okyanuslar İçin AI",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "Yapay zekânın temel çalışma mantığını açıklar.",
+  "Veri seti kavramını tanımlar.",
+  "Makine öğrenmesinin aşamalarını sıralar.",
+  "Bir sınıflandırma probleminde veri etiketleme sürecini uygular."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Code.org platformunda AI for Oceans etkinliği"
+ ],
+ "araclar": [
+  {
+   "ad": "Code.org – AI for Oceans",
+   "logo": "gorseller/img009.jpg",
+   "aciklama": [
+    "Yapay zekâya balık ve çöp örnekleriyle nasıl öğrendiğini deneyimleten Code.org etkinliği.",
+    "<a href=\"https://code.org/oceans\" target=\"_blank\">https://code.org/oceans</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtaya sesli asistan veya öneri sistemi gibi bir yapay zekâ uygulaması örneği yansıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekânın insan gibi düşünmediği, kendisine verilen çok sayıda örnekten, yani veriden örüntü öğrendiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Veri seti&quot; kavramı tanımlanır: Bir yapay zekâya bir şeyi öğretmek için kullanılan çok sayıda örneğe veri seti denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir araştırmacının bir problemi çözerken rastgele hareket etmediği, problem çözme basamaklarını takip ettiği açıklanır. Yapay zekânın da önce veriyi topladığı, sonra bu veriden öğrendiği ve en son karar verdiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekânın ne olduğu anlatılır: Yapay zekâ, bilgisayarların örneklerden öğrenerek tanıma ve tahmin yapabilmesidir. İnsan her kuralı tek tek yazmaz; bilgisayar kuralları örneklerden kendisi çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekânın çevre için nasıl kullanıldığı açıklanır: Okyanuslardaki çöpleri, balık türlerini veya mercan resiflerinin durumunu fotoğraflardan tanıyan yapay zekâ sistemleri, bilim insanlarının işini kolaylaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon kameraları yüzleri tanıyıp odaklanır, harita uygulamaları trafiği tahmin eder. Bunların hepsi yapay zekâ örnekleridir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Code.org AI for Oceans etkinliği açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekranda beliren balık veya çöp gibi nesnelerin yapay zekâya nasıl öğretileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İlk birkaç nesne sınıfla birlikte &quot;Balık&quot; veya balık değil anlamına gelen &quot;Not Balık&quot; düğmeleriyle etiketlenir (Şekil 4a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img010.jpg",
+     "cap": "<b>Şekil 4a: AI for Oceans etiketleme ekranı. </b>Ekrana gelen her görsel &quot;Balık&quot; veya &quot;Not Balık&quot; düğmesiyle etiketlenir. Sağ üstteki sayaç kaç örnek etiketlendiğini gösterir."
+    },
+    {
+     "t": "li",
+     "h": "Birkaç etiketlemenin ardından yapay zekânın kendi başına tahmin yapmaya başladığı gösterilir ve makine öğrenmesinin bu noktada gerçekleştiği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Code.org AI for Oceans etkinliğini açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ekranda beliren görselleri &quot;Balık&quot; veya &quot;Not Balık&quot; düğmeleriyle etiketler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Etiketleme sayısı arttıkça yapay zekânın tahminlerinin nasıl değiştiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bilerek bir görseli yanlış etiketler ve bu hatanın yapay zekânın tahminlerini nasıl etkilediğini fark eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etkinliğin ilerleyen bölümlerinde yapay zekâyı yeni bir veri setiyle (örneğin belirli bir renkteki veya şekildeki balıklarla) yeniden eğitir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekânın en çok hangi örneklerde hata yaptığını not alır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Yapay zekâya bir nesneyi öğretmek için kaç örnek gösterdiniz? Yanlış bir etiketleme yapay zekânın kararlarını nasıl etkiler?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Teachable Machine platformunda kamera kullanılarak öğrencilerin kendi yapay zekâ modellerini eğiteceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Balık ve çöp ayrımını yaparken kararsız kalan öğrencilerin yanına gidilir. Ekrandaki nesnenin yüzgeç, göz ve şekil gibi özellikleri birlikte incelenerek karar verme süreci basitleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Etkinliği hızlı tamamlayan öğrencilere, yapay zekânın yaptığı hata türlerini (örneğin çöpü balık sanmasını) not alma ve bu hataların olası nedenlerini sınıfa sunma görevi verilir."
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Tinkercad Macerası: Hızlı Tekrar ve Keşif Roketi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "5. sınıfta öğrendiği taşıma, boyutlandırma, hizalama, gruplama ve delik araçlarını hatırlar.",
+  "Yinele (Ctrl+D) komutuyla bir parçayı eşit aralıklarla çoğaltır.",
+  "Şekilleri birleştirerek basit bir keşif roketi modeli oluşturur.",
+  "Bir 3 boyutlu tasarım problemini küçük adımlara bölerek çözer."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad platformu"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img042.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Tinkercad açılır ve &quot;Mars&#x27;a ilk adım atılıyor!&quot; temasıyla derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bundan sonraki beş hafta boyunca parça parça bir Mars üssü tasarlanacağı, bu haftanın ilk parçasının basit bir keşif roketi olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tinkercad 5. sınıfta dört hafta kullanıldığı için arayüz yeniden anlatılmaz. Hızlı bir soru-cevapla araçlar hatırlatılır: Şekil nasıl eklenir, siyah üçgen tutamaç ne işe yarar, Hizala ve Grupla ne zaman kullanılır, delik şekli nasıl oluşturulur? Öğrenciler cevapları akıllı tahtada kısa bir uygulamayla gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir araştırmacının karmaşık bir tasarım problemiyle karşılaştığında onu küçük parçalara böldüğü açıklanır. Bugün roketin tek seferde değil, önce gövde, sonra uç eklenerek adım adım oluşturulması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayarda üç boyutlu tasarımın ne olduğu anlatılır: Kâğıt üzerindeki çizimlerde yalnızca en ve boy vardır. Tinkercad&#x27;de derinlik de eklenir ve nesne her yönden döndürülerek incelenebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Basit şekillerle tasarım yapmanın mantığı açıklanır: Tinkercad&#x27;de kutu, silindir, koni gibi hazır şekiller birleştirilir veya birbirinden çıkarılır. Karmaşık nesneler bile bu basit şekillerden oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mühendisler bir roketi üretmeden önce bilgisayarda parça parça tasarlar ve parçaların birbirine uyup uymadığını kontrol eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Roket bu araçlarla hızlıca birlikte kurulur: Gövde için bir silindir eklenir ve boyutlandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Silindirin boyutları köşe tutamaçlarından ayarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir koni eklenir, siyah üçgen tutamaçla yukarı kaldırılarak silindirin üzerine taşınır. İki şekil seçilip &quot;Hizala&quot; aracıyla ortalanır. Bu aracın İngilizce arayüzdeki adı Align&#x27;dır (Şekil 18a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img043.jpg",
+     "cap": "<b>Şekil 18a: Silindir ve koniden oluşan roket. </b>İki şekil seçildiğinde araç çubuğunda Hizala (L) ve Grupla düğmeleri etkin hâle gelir. Sağdaki panelde şeklin rengi ve Katı/Delik seçimi yapılır."
+    },
+    {
+     "t": "li",
+     "h": "Bu yıl yeni öğrenilecek araç tanıtılır: Bir kanatçık seçilip Ctrl+D (Yinele) ile kopyalanır ve döndürülür. Ctrl+D&#x27;ye her basıldığında Tinkercad aynı taşıma ve döndürme işlemini tekrarlar, böylece dört kanatçık gövdenin etrafına eşit aralıklarla yerleşir. Son olarak tüm parçalar seçilip Grupla komutuyla tek bir roket nesnesine dönüştürülür.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi Tinkercad hesabında yeni bir tasarım açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Silindir ve koniyle roketin gövdesini ve ucunu oluşturur, Hizala ile ortalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir kanatçık ekler ve Ctrl+D ile dört kanatçığı gövdenin etrafına eşit aralıklarla yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parçaları seçip gruplandırarak roketini tek bir nesne hâline getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Delik silindirlerle rokete pencereler açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımına &quot;Roket&quot; adını verir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Roketi oluştururken hangi adımı önce, hangisini sonra yaptınız? Karmaşık görünen bir tasarımı küçük parçalara bölmek işinizi nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Mars&#x27;a inen astronot için bir hayatta kalma kapsülü tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> 5. sınıftaki araçları hatırlamakta zorlanan öğrencilerin yanına gidilir. Hizala ve Grupla adımları birlikte yapılır, Ctrl+D yerine kanatçıklar tek tek kopyalanarak yerleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Roketini hızlı tamamlayan öğrencilere, farklı renkler uygulayarak ve küçük pencere ya da detay şekilleri ekleyerek roketini özelleştirme görevi verilir."
+ ]
+}

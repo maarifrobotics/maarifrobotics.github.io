@@ -1,0 +1,206 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Byte Kit Araba: Çizgi İzleyen Robot",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Çizgi izleme sensörünün siyah çizgiyi ve beyaz zemini nasıl ayırt ettiğini açıklar.",
+  "Çizgi izleme sensöründen gelen değeri okuyan kod bloklarını kullanır.",
+  "Sensör değerine göre arabayı çizgi üzerinde tutan koşullu bir algoritma kurar.",
+  "Sensörün algıladığı durum ile arabanın yaptığı dönüş arasındaki neden sonuç ilişkisini açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Çizgi izleme sensörü takılı, monte edilmiş Byte Kit Araba, USB kablosu, dolu piller",
+  "Beyaz zemin üzerinde siyah bantla oluşturulmuş çizgi parkuru",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Çizgi izleme sensörü",
+      "Kapı 9"
+     ],
+     [
+      "2",
+      "DC motorlar",
+      "M1 ve M2 motor kapıları"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img038.jpg",
+    "cap": "<b>Şekil 16a: Çizgi izleme sensörünün bağlantısı. </b>Çizgi izleme sensörü bir bağlantı kablosuyla kartın arka yüzündeki Kapı 9&#x27;a takılır. Kart arabanın üzerindedir. Motorlar araba monte edilirken M1 ve M2 motor kapılarına takılmış olarak gelir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada arabanın altındaki çizgi izleme sensörü gösterilir ve bu sensörün zeminin siyah mı beyaz mı olduğunu algıladığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin arabanın yerdeki siyah çizgiyi takip ederek parkurda ilerlemesi olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörün sol ve sağ olmak üzere iki algılama noktası olduğu, arabanın çizgiden hangi yöne kaydığını bu iki noktadan anladığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir olayın nedenini bulup ona uygun sonucu ürettiği açıklanır. Bugün sol sensörün çizgiden çıkması ile arabanın sağa dönmesi arasındaki ilişkinin kod bloklarıyla kurulması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Çizgi izleyen robotun nasıl çalıştığı anlatılır: Robotun altındaki sensörler zemine ışık gönderir. Siyah çizgi ışığı yutar, beyaz zemin yansıtır. Robot bu farka bakarak çizginin nerede olduğunu anlar ve ona göre döner.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Robotun karar tablosu açıklanır: Sensörlerin gördüğü her durum için ne yapılacağı önceden belirlenir: ikisi de çizgide ise düz git, biri çizgiden çıkarsa o tarafa dön.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Fabrikalarda ve depolarda yükleri taşıyan bazı robotlar yerdeki çizgileri izleyerek yol alır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Çizgi İzleme&quot; kategorisindeki &quot;Çizgi İzleme Kapı (9) Yön (Sol)&quot; bloğu gösterilir. Araba Canlı Mod&#x27;da USB kablosuyla bağlıyken bloğun kutucuğu işaretlenir. Sensör önce siyah bandın, sonra beyaz zeminin üzerine tutularak sahnede görülen değerler tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sol sensör çizgiden çıkıp beyazı gördüğünde arabayı sağa, sağ sensör çizgiden çıktığında sola döndüren, ikisi de çizgi üzerindeyken düz ilerleten kod kurulur (Şekil 16b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <(Çizgi İzleme Kapı [9 v] Yön [Sol v] :: #d6248f) = [beyaz değeri]> ise\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\ndeğilse\neğer <(Çizgi İzleme Kapı [9 v] Yön [Sağ v] :: #d6248f) = [beyaz değeri]> ise\nPINOO Bot [Sol v] Hız [100 v] :: #e5483b\ndeğilse\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nif <(read line follower port [9 v] direction [Left v] :: #d6248f) = [white value]> then\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nelse\nif <(read line follower port [9 v] direction [Right v] :: #d6248f) = [white value]> then\nPINOO Bot [Left v] speed [100 v] :: #e5483b\nelse\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nend\nend"
+     },
+     "cap": "<b>Şekil 16b: Çizgi izleme kodu. </b>Sol sensör beyazı görürse araba sağa, sağ sensör beyazı görürse sola döner. İkisi de çizgideyken düz ilerler. &quot;beyaz değeri&quot; yerine sınıfta ölçülen değer yazılır."
+    },
+    {
+     "t": "li",
+     "h": "&quot;beyaz değeri&quot; yerine, sensör beyaz zemindeyken sahnede görülen sayının yazılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kod Yükleme Modu&#x27;nda karta yüklenir, USB kablosu çıkarılır ve araba parkura bırakılarak çalışması gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Canlı Mod&#x27;da sol ve sağ sensörün siyah ve beyaz üzerindeki değerlerini ölçüp defterine yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Keşfetme bölümündeki çizgi izleme kodunu kendi ölçtüğü değerlerle kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu Yükleme Modu&#x27;nda karta yükler ve arabayı parkurda dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Araba çizgiden çıkıyorsa hangi sensörün hangi tepkiyi tetiklediğini gözlemler ve hızı düşürerek veya koşulları düzelterek yeniden dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Farklı hız değerlerini (100, 180) deneyerek arabanın parkuru en düzgün tamamladığı hızı bulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parkurdaki keskin bir dönemeçte arabanın davranışını gözlemler ve kodunda yaptığı değişikliği defterine not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arabanız çizgiden çıktığında hangi sensör bu durumu algıladı ve arabanız nasıl bir hareket yaptı? Bu neden sonuç ilişkisini kod bloklarında nasıl kurdunuz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta mesafe sensörüyle engelden kaçan otonom bir araç kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sol ve sağ sensör değerlerini karıştıran öğrencilerin yanına gidilir. Araba elle çizginin dışına çıkarılarak hangi sensörün hangi değeri verdiği birlikte gözlemlenir ve tek bir sensör-tepki eşleşmesi adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel algoritmayı hızlı tamamlayan öğrencilere bir kurtarma algoritması ekleme görevi verilir. İki sensör de beyazı gördüğünde, yani araba çizgiyi tamamen kaybettiğinde araba kısa bir süre geri giderek çizgiyi yeniden bulmaya çalışır."
+ ]
+}

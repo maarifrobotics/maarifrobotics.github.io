@@ -1,0 +1,143 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları: Fikir ve Şema",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Dönem boyunca mBlock ve Minecraft Education ile yazılım, Byte Kit ile donanım, Tinkercad ile 3B tasarım alanlarında edindiği birikimi harmanlayarak bir proje fikri belirler.",
+  "Toplumsal fayda odaklı bir problem tanımlar.",
+  "Belirlediği fikrin şemasını ve kullanacağı kod bloklarını kâğıt üzerinde planlar.",
+  "Takım arkadaşlarıyla iş birliği içinde ortak bir proje vizyonu oluşturur."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Şema çizimi için A3 boyutunda boş kâğıtlar",
+  "Renkli kalemler",
+  "Çalışma Kâğıdı 5: Proje Planlama Formu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dönem boyunca öğrenilen mBlock, Byte Kit, Tinkercad ve Minecraft Education kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bundan sonraki üç hafta boyunca yıl sonu proje fuarı için özgün projelerin geliştirileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir projenin teknik beceriden önce gerçek bir probleme çözüm sunma fikriyle başladığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin yalnızca kendisi için değil, insanlığın faydası için hayaller kurduğu açıklanır. Bugün her takımın çevresindeki veya toplumdaki bir soruna, insanlara fayda sağlayacak bir çözüm hayal ederek başlaması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevremizdeki bir sorundan çıkar. &quot;Okulda, evde veya mahallede insanlar neyle zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıda çizilir; hangi malzemelerin kullanılacağı ve grupta kimin ne yapacağı yazılır. Plan, zamanın boşa gitmesini önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST ve TÜBİTAK yarışmalarında ödül alan birçok öğrenci projesi, öğrencilerin kendi çevrelerinde gördükleri bir sorundan doğmuştur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri paylaşılır: Görme engelli bireylere yardımcı olacak mesafe sensörlü bir &quot;Akıllı Baston&quot; veya bitkinin ihtiyacına göre uyarı veren bir &quot;Akıllı Sera&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu örnek fikrin şeması tahtada çizilir: Problem, kullanılacak sensörler/modüller, beklenen çözüm ve gerekli kod mantığı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımların fikir üretirken &quot;Çevremde kim, hangi sorunu yaşıyor?&quot; sorusunu kendilerine sormaları önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 5&#x27;teki Proje Planlama Formu dağıtılarak formun nasıl doldurulacağı kısaca açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler önceden belirlenen takımlarına ayrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlar beyin fırtınası yaparak çözmek istedikleri toplumsal veya çevresel bir problem belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlar probleme uygun çözümü tartışır. mBlock, Byte Kit, Tinkercad ve Minecraft Education arasından hangi araç veya platformu kullanacaklarına karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlar A3 kâğıda projelerinin şemasını çizer: Hangi sensörün/modülün nerede kullanılacağı, kodun genel akışı ve varsa 3B tasarım parçaları.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlar Proje Planlama Formu&#x27;nu doldurarak problem tanımını, çözüm önerisini ve ilk görev dağılımını netleştirir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Takımınızın seçtiği problem neden önemliydi? Bu problemi çözerken kimlerin hayatını kolaylaştırmayı hayal ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu şemaların gerçek kod bloklarına ve prototiplere dönüştürüleceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Problem belirlemekte veya fikir üretmekte zorlanan takımların yanına gidilir. Trafik lambası, ışık ve sıcaklık uyarı sistemi veya engelden kaçan araç gibi dönem boyunca yapılan örnek projelerden birine küçük bir toplumsal amaç eklenerek başlanması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Fikrini hızlı netleştiren takımlara, projelerinde birden fazla platformu bir arada kullanan (örneğin Byte Kit devresini Tinkercad&#x27;de tasarlanmış bir kutuya yerleştiren) daha kapsamlı bir şema geliştirme görevi verilir."
+ ]
+}

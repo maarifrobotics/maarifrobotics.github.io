@@ -1,0 +1,187 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Proje Fuarı Hazırlıkları: Prototipleme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Sorumluluklarını zamanında yerine getirir."
+ },
+ "kazanim": [
+  "Geçen hafta planladığı proje şemasını gerçek kod bloklarına dönüştürür.",
+  "Projesinin donanım veya 3B tasarım parçalarını hazırlar.",
+  "Yazılım ve donanım bileşenlerini birleştirerek çalışan bir sistemi test eder ve ayarlar.",
+  "Takım içindeki görev dağılımına uygun olarak sorumluluğunu zamanında yerine getirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "İlgili platformlar: mBlock, Byte Kit kartı ve modülleri, Tinkercad, Minecraft Education",
+  "Geçen hafta hazırlanan proje şeması ve Proje Planlama Formu",
+  "Çalışma Kâğıdı 6: Proje Tanıtım Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  },
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  },
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img042.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  },
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta hazırlanan proje şemalarından birkaçı hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünün &quot;inşa günü&quot; olduğu, şemada planlanan her şeyin gerçek koda ve prototipe dönüştürüleceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fuar gününe kadar sınırlı bir zaman kaldığı, bu yüzden her takım üyesinin kendine düşen görevi zamanında tamamlaması gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin üstlendiği görevi zamanında yerine getirdiği açıklanır. Bugün her takım üyesinin kendine düşen kod veya donanım parçasını fuar takvimine yetiştirecek şekilde tamamlaması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototipin ne olduğu anlatılır: Prototip, bir fikrin ilk denemesidir. Kusursuz olması gerekmez; amacı fikrin işe yarayıp yaramadığını görmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata bulmanın yolu açıklanır: Proje çalışmazsa her şeyi birden değiştirmek yerine parçalar tek tek denenir: önce kablolar, sonra kod, sonra sensörler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı satışa çıkarmadan önce onlarca deneme aracı üretir ve her birini farklı koşullarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir takımın şeması örnek alınarak çalışma sırası gösterilir: Önce hangi sensörün/modülün bağlanacağı, sonra hangi kod bloklarının yazılacağı planlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Büyük bir görevin (örneğin &quot;akıllı sera&quot;) küçük ve zamanlanabilir alt görevlere nasıl bölüneceği gösterilir: Işık sensörünü bağla → değeri okuyan kodu yaz → LED&#x27;i yakan koşulu ekle → test et.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Maddeler &quot;bugün mutlaka bitecek&quot; ve &quot;sonra eklenebilir&quot; diye ikiye ayrılır. Takımlar kendi planlarını aynı biçimde ikiye ayırır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görev dağılımına göre projenin temel özelliğini kodlar, kurar veya tasarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projeyi çalıştırıp test eder. Karşılaştığı hataları takım arkadaşlarıyla birlikte adım adım bulup düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eşik değerleri ve bekleme süreleri gibi ayarları yaparak sistemi çalışır hâle getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projeyi kaydeder ve Çalışma Kâğıdı 6&#x27;daki proje tanıtım kartını doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planındaki &quot;sonra eklenebilir&quot; özellikleri (örneğin LCD ekranda durum mesajı veya buzzer ile uyarı) ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fuar sunumunun provasını yapar: Problemi, çözümü ve çalışma mantığını birer cümleyle anlatır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün kendinize düşen görevi zamanında tamamlayabildiniz mi? Karşılaştığınız bir hatayı nasıl adım adım çözdünüz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tamamlanan projelerin fuar standında okul topluluğuna sunulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Görevini zamanında yetiştirmekte zorlanan öğrencilerin yanına gidilir. Görev daha küçük ve tek seferde tamamlanabilir adımlara bölünerek önceliklendirmesine yardımcı olunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kendi görevini erken tamamlayan öğrencilere, başka bir takıma test desteği verme veya projeye Tinkercad ile tasarlanmış bir kutu/kılıf görseli ekleme görevi verilir."
+ ]
+}

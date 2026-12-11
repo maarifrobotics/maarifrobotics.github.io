@@ -1,0 +1,150 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Minecraft Education: Sel/Yangın Erken Uyarı Devresi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olası sorunları öngörür."
+ },
+ "kazanim": [
+  "Redstone devre elemanlarını kod bloklarıyla tetikleyen bir sistem kurar.",
+  "Tehlike anında alarmı ve güvenlik kapısını kendiliğinden devreye sokan bir mekanizma tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı",
+  "Oyun içi envanterde Redstone tozu, Redstone bloğu, demir kapı ve nota bloğu gibi Redstone bileşenleri"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada gerçek hayattaki yangın alarmı ve sel kapısı sistemlerinin fotoğrafı gösterilir. Bu sistemlerin tehlikeyi önceden nasıl algılayıp uyardığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, su veya lav yaklaştığında alarm çalan ve güvenlik kapısını kapatan bir Redstone devresi kodlamak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin olası sorunları öngördüğü açıklanır. Bugün kodlanacak erken uyarı sisteminin, bir tehlike gerçekleşmeden önce önlem alınmasını nasıl sağlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Erken uyarı sistemlerinin önemi anlatılır: Sel veya yangın gibi tehlikeler birkaç dakika önce bile fark edilirse insanlar güvenli bir yere ulaşabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uyarı devresinin mantığı açıklanır: Bir sensör tehlikeyi algılar (su seviyesinin yükselmesi, duman), devre de bir ışık veya alarmı çalıştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Evlerdeki duman dedektörleri ve bazı derelerdeki su seviyesi ölçerler, tehlike anında insanları uyaran erken uyarı sistemleridir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Redstone tozu, Redstone bloğu, demir kapı ve nota bloğu tanıtılır. Redstone sinyali geldiğinde demir kapının açıldığı ve nota bloğunun ses çıkardığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın Redstone tozunun ucuna bir Redstone bloğu yerleştirerek sinyali başlattığı ve bloğu kaldırarak sinyali kestiği kod canlı olarak gösterilir (Şekil 28a).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[nobet] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Kızıltaş Bloğu v] sayı (1) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n<[true v] :: #458faa> olduğunda :: #569138\n[onumdeki v] değişkenini (istemci [blok v] [ileri v] inceleme yapsın :: #d83b01) yap :: #c0392b\neğer <<(onumdeki :: #c0392b) [= v] [Su v] :: #458faa> [veya v] <(onumdeki :: #c0392b) [= v] [Lav v] :: #458faa> :: #458faa> ise :: #458faa\nistemci şu yönde [geri v] yerleştirsin :: #d83b01\n[DİKKAT! Tehlike algılandı] deyin :: #0078d7\nkes :: #569138 cap\nend\nduraklat \\(ms\\) (1000) :: #569138\nend",
+      "en": "on chat command [nobet] :: hat #0078d7\nagent set block or item [Block of Redstone v] count (1) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nwhile <[true v] :: #458faa> :: #569138\nset [onumdeki v] to (agent inspect [block v] [forward v] :: #d83b01) :: #c0392b\nif <<(onumdeki :: #c0392b) [= v] [Water v] :: #458faa> [or v] <(onumdeki :: #c0392b) [= v] [Lava v] :: #458faa> :: #458faa> then :: #458faa\nagent place [back v] :: #d83b01\nsay [DİKKAT! Tehlike algılandı] :: #0078d7\nbreak :: #569138 cap\nend\npause \\(ms\\) (1000) :: #569138\nend"
+     },
+     "cap": "<b>Şekil 28a: Erken uyarı kodu. </b>Ajan her saniye önündeki bloğu inceler. Su veya lav algıladığında arkasındaki Redstone hattının ucuna Redstone bloğu koyar, sohbete uyarı yazar ve &quot;kes&quot; bloğuyla döngüden çıkar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir demir kapıyı ve bir nota bloğunu Redstone tozuyla aynı hatta bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın hattın ucuna Redstone bloğu yerleştirerek kapıyı ve alarmı devreye soktuğu kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın önündeki bloğu &quot;incele&quot; bloğuyla kontrol edip su veya lav algıladığında Redstone bloğunu yerleştiren koşulu ekler ve test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tehlike algılandığında sohbete &quot;DİKKAT! Tehlike algılandı&quot; mesajı yazdıran bloğu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz tehlikeyi algıladığında ne oldu? Böyle bir erken uyarı sistemi gerçek hayatta hangi felaketlerin zararını azaltmaya yardımcı olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta önceki altı haftada kurulan tüm sistemlerin sürdürülebilir bir köyde bir araya getirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Redstone bağlantısını kurmakta zorlanan öğrencilerin yanına gidilir. Tek Redstone bloğu ve tek kapıdan oluşan en basit bağlantı birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, alarm çalarken yanıp sönen bir Redstone lambası ekleyerek ışıklı bir uyarı sinyali kurma görevi verilir."
+ ]
+}

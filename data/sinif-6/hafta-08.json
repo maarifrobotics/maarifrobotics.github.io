@@ -1,0 +1,202 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "mBlock: Ses ve Metin Tanıma ile Akıllı Asistan",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olası sorunları öngörür."
+ },
+ "kazanim": [
+  "mBlock&#x27;ta konuşma tanıma bloklarının işlevini tanır.",
+  "Sesli komutları metne çeviren kod blokları oluşturur.",
+  "Metne bağlı koşullu kararlar veren bir akıllı asistan prototipi modeller.",
+  "Sistemin karşılaşabileceği yanlış algılama veya gürültü gibi olası sorunları öngörerek çözüm önerir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Mikrofonlu öğrenci bilgisayarları",
+  "mBlock platformu"
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada mBlock platformu açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ev veya telefonlarda kullanılan ve &quot;Işığı aç&quot; gibi komutlarla çalışan sesli asistanlar örnek gösterilerek konuya giriş yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mikrofona söylenen bir sözün nasıl metne çevrildiği ve kod bloklarında bir karara dönüştüğü kısaca açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin bir sistem tasarlarken karşılaşabilecekleri sorunları öngördüğü açıklanır. Bugün kurulacak sesli asistanda mikrofonun yanlış duyması veya ortam gürültüsü gibi sorunların düşünülerek kodun buna göre planlanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ses tanımanın nasıl çalıştığı anlatılır: Mikrofon sesi bilgisayara iletir, yapay zekâ bu sesin hangi kelimelere karşılık geldiğini tahmin eder ve yazıya çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sesli asistanların çalışma mantığı açıklanır: Asistan önce söyleneni yazıya çevirir, sonra yazının içinde bildiği bir komut olup olmadığına bakar ve ona göre cevap verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlardaki sesli asistanlar, arabalardaki sesli komut sistemleri ve videolardaki otomatik altyazılar ses tanıma ile çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Bilişsel Hizmetler&quot; eklentisindeki konuşma tanıma blokları gösterilir. Dil menüsünden &quot;Türkçe&quot; seçilir (Şekil 8a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img018.jpg",
+     "cap": "<b>Şekil 8a: Konuşma tanıma bloğunun dil menüsü. </b>Dil menüsünden &quot;Türkçe&quot; seçildiğinde blok &quot;Türkçe dilinde konuşmayı 2 saniyede tanı&quot; hâline gelir. Söylenen söz &quot;konuşma tanıma sonucu&quot; bloğunda metin olarak okunur."
+    },
+    {
+     "t": "li",
+     "h": "Söylenen bir cümlenin &quot;konuşma tanıma sonucu&quot; bloğunda metne dönüştüğü, bloğun yanındaki kutucuk işaretlenerek sahnede gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sahneye bir lamba kuklası eklenir ve algılanan metne göre karar veren örnek kod kurulur (Şekil 8b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Türkçe v] dilinde konuşmayı [2 v] saniyede tanı :: #e8348a\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı aç] içeriyor?> ise\ngörün\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı kapat] içeriyor?> ise\ngizlen\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nrecognize [Turkish v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [ışığı aç]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [ışığı kapat]?> then\nhide\nend\nend"
+     },
+     "cap": "<b>Şekil 8b: Sesli komutla çalışan lamba kodu. </b>Döngünün her turunda mikrofon 2 saniye dinlenir ve söylenen söz Türkçe olarak metne çevrilir. Metin &quot;ışığı aç&quot; ifadesini içeriyorsa lamba kuklası görünür, &quot;ışığı kapat&quot; ifadesini içeriyorsa gizlenir."
+    },
+    {
+     "t": "li",
+     "h": "Mikrofonun bazen yanlış algılayabileceği gösterilir ve komut anlaşılamadığında sistemin ne yapması gerektiği sorulur. Döngünün sonuna, komut anlaşılmadığında çalışacak bir koşul bloğu eklenir (Şekil 8c).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Türkçe v] dilinde konuşmayı [2 v] saniyede tanı :: #e8348a\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı aç] içeriyor?> ise\ngörün\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı kapat] içeriyor?> ise\ngizlen\nend\neğer <<(konuşma tanıma sonucu :: #e8348a) [ışığı] içeriyor?> değil> ise\n[Anlayamadım, tekrar söyler misin?] de\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nrecognize [Turkish v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [ışığı aç]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [ışığı kapat]?> then\nhide\nend\nif <not <(speech recognition result :: #e8348a) contains [ışığı]?>> then\nsay [Anlayamadım, tekrar söyler misin?]\nend\nend"
+     },
+     "cap": "<b>Şekil 8c: Anlaşılmayan komutlar için önlem eklenmiş kod. </b>&quot;değil&quot; bloğu, içindeki koşulun tersini kontrol eder. Söylenen sözde &quot;ışığı&quot; kelimesi hiç geçmiyorsa kukla &quot;Anlayamadım, tekrar söyler misin?&quot; der. Böylece mikrofonun yanlış duyması veya ortam gürültüsü gibi sorunlarda kullanıcı bilgilendirilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Bilişsel Hizmetler&quot; eklentisini kendi projesine ekler ve dili Türkçe seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendi akıllı asistan senaryosu için &quot;kapıyı aç&quot;, &quot;müziği başlat&quot;, &quot;selam ver&quot; gibi en az iki komut belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her komut için ayrı bir koşullu blok yazarak sahnedeki kuklaların tepki vermesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Komutları farklı ses tonlarıyla deneyerek sistemin hangi durumlarda yanlış anladığını gözlemler ve projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Komut anlaşılamadığında &quot;Anlayamadım, tekrar söyler misin?&quot; diyen bloğu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üçüncü bir komut ekler ve bu komutta bir ses çaldırır.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Türkçe v] dilinde konuşmayı [2 v] saniyede tanı :: #e8348a\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı aç] içeriyor?> ise\ngörün\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı kapat] içeriyor?> ise\ngizlen\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [müzik çal] içeriyor?> ise\n[Dance Around v] sesini başlat\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nrecognize [Turkish v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [ışığı aç]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [ışığı kapat]?> then\nhide\nend\nif <(speech recognition result :: #e8348a) contains [müzik çal]?> then\nstart sound [Dance Around v]\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Üçüncü komut olarak \"müzik çal\" söylendiğinde kukla bir ses çalar.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz hangi durumlarda komutu yanlış anladı? Bu tür sorunları öngörüp kodunuzda nasıl bir önlem aldınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm mBlock yapay zekâ ve oyun bloklarının birleştirilerek özgün bir proje üretileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Konuşma tanıma bloğunu veya metin karşılaştırma koşulunu kurmakta zorlanan öğrencilerin yanına gidilir. Tek bir komut-tepki eşleşmesi (örneğin yalnızca &quot;merhaba&quot; komutu) birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, dört veya daha fazla sesli komutla çalışan ve her komutta farklı bir kukla ya da dekor değişikliği yapan gelişmiş bir asistan kurma görevi verilir."
+ ]
+}

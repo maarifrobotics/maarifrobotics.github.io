@@ -483,9 +483,22 @@ const DevreSim = (() => {
     }
     sesKutu.addEventListener("change", () => { if (!sesKutu.checked) sesAyarla(false); });
 
+    const degerAl = (x) => {
+      if (x && typeof x === "object" && !Array.isArray(x)) return x.v != null ? (degisken[x.v] ?? 0) : 0;
+      if (Array.isArray(x)) { const [op, a, b] = x, A = degerAl(a), B = degerAl(b); return op === "+" ? A + B : op === "-" ? A - B : op === "*" ? A * B : op === "/" ? (B ? A / B : 0) : 0; }
+      return x;
+    };
+    const kosulDogru = (k) => {
+      if (k.veya) return k.veya.some(kosulDogru);
+      if (k.ve) return k.ve.every(kosulDogru);
+      const v = k.var != null ? (degisken[k.var] ?? 0) : sensorOku(k.sensor, k.kapi);
+      const w = degerAl(k.deger);
+      return k.op === "=" ? v == w : k.op === "<" ? v < w : v > w;
+    };
     function* yurut(dugumler) {
       for (const n of dugumler) {
         if (n.b != null && n.t !== "surekli" && n.t !== "eger") gecis.add(n.b);
+        if (n.ek && n.t !== "lcd") n.ek.forEach((i) => gecis.add(i));
         if (n.t === "set") kapiDurum[n.kapi] = { tip: n.tip, deger: n.deger };
         else if (n.t === "oku") { degisken[n.var] = sensorOku(n.sensor, n.kapi); if (n.rb != null) gecis.add(n.rb); }
         else if (n.t === "servo") kapiDurum[n.kapi] = { tip: "servo", aci: n.aci };
@@ -495,12 +508,16 @@ const DevreSim = (() => {
         else if (n.t === "de") { kuklaDe(n.var != null ? degisken[n.var] : n.yazi); if (n.rb != null) gecis.add(n.rb); }
         else if (n.t === "bekle") yield n.s * 1000;
         else if (n.t === "lcd_hazir") lcd.hazir = n.kapi;
-        else if (n.t === "lcd") { lcd.satir = ["", ""]; lcd.satir[(n.satir || 1) - 1] = n.yazi.slice(0, 16); }
+        else if (n.t === "lcd") {
+          if (n.temizle !== false) lcd.satir = ["", ""];
+          const y = Array.isArray(n.yazi) ? n.yazi.map((p) => (typeof p === "object" ? Math.round(degerAl(p)) : p)).join("") : n.yazi;
+          lcd.satir[(n.satir || 1) - 1] = String(y).slice(0, 16); (n.ek || []).forEach((i) => gecis.add(i));
+        }
+        else if (n.t === "hesap") degisken[n.var] = degerAl(n.ifade);
         else if (n.t === "bot") arabaYon = n.yon;
         else if (n.t === "eger") {
           const k = n.kosul; (k.b || []).forEach((i) => gecis.add(i));
-          const v = k.var != null ? degisken[k.var] : sensorOku(k.sensor, k.kapi);
-          const dogru = k.op === "=" ? v == k.deger : k.op === "<" ? v < k.deger : v > k.deger;
+          const dogru = kosulDogru(k);
           yield* yurut(dogru ? n.ise : n.degilse || []);
         } else if (n.t === "surekli") {
           while (true) { yield* yurut(n.ic); yield 120; }

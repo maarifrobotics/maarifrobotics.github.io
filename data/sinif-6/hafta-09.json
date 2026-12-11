@@ -1,0 +1,154 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "mBlock: Özgün Yapay Zekâ Projesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Öğrendiği mBlock yapay zekâ ve oyun bloklarını birleştirerek günlük hayatı kolaylaştıran bir yazılım üretir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Kameralı ve mikrofonlu öğrenci bilgisayarları",
+  "mBlock platformu",
+  "Çalışma Kâğıdı 2: Yapay Zekâ Proje Fikir Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son üç haftada kullanılan mBlock yapay zekâ eklentileri kısaca hatırlatılır. Bunlar Makine Öğrenimi eklentisi ile duygu, yaş ve konuşma tanıma özellikleri olan Bilişsel Hizmetler eklentisidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün bu bloklardan istenilenler seçilerek özgün projelerin tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 2&#x27;deki Yapay Zekâ Proje Fikir Kartı dağıtılarak çevrede fark edilen bir ihtiyacın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin aklındaki fikri yalnızca düşünce olarak bırakmadığı, onu somut bir ürüne dönüştürdüğü açıklanır. Bugün her öğrencinin kendi fikrini gerçek bir mBlock projesine dönüştürmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kendi yapay zekâ projesini tasarlamanın adımları anlatılır: Önce çözülecek bir sorun seçilir, sonra modelin neyi tanıyacağı belirlenir, örnekler toplanır, model eğitilir ve programa eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje fikrinin neden önemli olduğu açıklanır: Yapay zekâ bir amaç için kullanılır. &quot;Bu proje kimin işine yarar?&quot; sorusu iyi bir projenin başlangıcıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Görme engelliler için çevredeki nesneleri sesli söyleyen uygulamalar, yapay zekânın insanlara yardım etmek için kullanıldığı projelerdir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Unutkan öğrencilerin ödevlerini hatırlaması için kameradan bir el hareketi algılayıp hatırlatma mesajı veren bir &quot;Hatırlatıcı Asistan&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi bloklarla gerçekleştirilebileceği sınıfla birlikte planlanır: Makine Öğrenimi ile el hareketini algılama, koşullu bloklarla hatırlatma mesajı verme.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı ihtiyaca uygun olan Makine Öğrenimi veya Bilişsel Hizmetler eklentisini projesine ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardaki kodlardan birini temel alarak koşulu ve kuklanın tepkisini kendi fikrine göre değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini test eder. Beklenmedik bir sonuçta kodunu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikrine uygun kukla ve dekor görsellerini seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesine bir skor veya sayaç değişkeni ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Çevrenizde fark ettiğiniz ihtiyaç neydi ve bu ihtiyacı hangi kod bloklarıyla çözmeye çalıştınız? Projenizde en çok hangi bloğu kullanmaktan keyif aldınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit ile günlük hayattaki problemlere çözüm üretilmeye başlanacağı ve ilk olarak akıllı bir kapı tabelası yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İhtiyaç veya proje fikri belirlemekte zorlanan öğrencilerin yanına gidilir. Kukla hareket ettiren model, duygu analizi veya akıllı asistan gibi daha önce yapılan örnek projelerden birine küçük bir değişiklik yapılarak kendi versiyonunun oluşturulması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan öğrencilere, birden fazla yapay zekâ özelliğini (örneğin hem duygu analizini hem konuşma tanımayı) aynı projede birleştiren gelişmiş bir versiyon geliştirme görevi verilir."
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "mBlock: Kozmik Atık Toplayıcı - Bölüm 2",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Yenilikçi fikirler üretir."
+ },
+ "kazanim": [
+  "Oyuna can, yani yaşam hakkı mekanizması ekleyerek koşullu kod blokları kurar.",
+  "Süre sayacı değişkeni oluşturarak zamana bağlı oyun mantığı kurar.",
+  "&quot;ve&quot; ile &quot;veya&quot; gibi mantıksal operatörleri kullanarak birden fazla koşulu aynı anda değerlendirir.",
+  "Oyuna &quot;Game Over&quot; ve &quot;Tebrikler&quot; ekranları ekleyerek kullanıcı deneyimini yenilikçi bir yaklaşımla geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "mBlock platformu ve geçen hafta kaydedilen &quot;Kozmik Atık Toplayıcı&quot; projesi",
+  "Meteor kuklası ile &quot;Game Over&quot; ve &quot;Tebrikler&quot; dekorları. Bunlar mBlock kütüphanesinden alınabilir veya öğrenci tarafından çizilebilir."
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta oluşturulan Kozmik Atık Toplayıcı projesi açılır. Oyunun şu an yalnızca atık toplama özelliğine sahip olduğu, bugün gerçek bir oyuna dönüştürüleceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tehlikeli meteorların, can kaybının, süre sayacının ve bitiş ekranlarının ekleneceği kısaca gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin var olan bir ürünü yenilikçi fikirlerle sürekli geliştirdiği açıklanır. Geçen hafta yazılan basit oyunun, bugün eklenecek yeni fikirlerle çok daha eğlenceli bir hâle geleceği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Oyunlarda değişken ve puanın nasıl kullanıldığı anlatılır: Oyun, toplanan atık sayısını ve kalan süreyi değişkenlerde tutar. Bir koşul gerçekleşince (çarpışma gibi) değişkenin değeri değişir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çarpışma algılama açıklanır: Program, iki karakterin birbirine değip değmediğini sürekli kontrol eder. Değdiğinde puan artırmak gibi bir tepki verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlardaki birçok oyun, karakterlerin birbirine değip değmediğini kontrol eden bu basit kuralla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;can&quot; ve &quot;süre&quot; adında iki yeni değişken oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir meteor kuklası eklenir. Atıktaki düşme kodu meteora uyarlanır ve meteor astronota değdiğinde canı 1 azaltan blok eklenir (Şekil 3a):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\n[can v] i (3) yap\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-6) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\neğer <[Astronot v] 'a değdi?> ise\n[can v] i (-1) ile değiştir\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
+      "en": "when @greenFlag clicked\nset [can v] to (3)\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-6)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronot v]?> then\nchange [can v] by (-1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+     },
+     "cap": "<b>Şekil 3a: Meteor kodu. </b>Meteor astronota değdiğinde can 1 azalır ve meteor hemen yukarı gönderilir. Böylece tek çarpışmada yalnızca 1 can gider."
+    },
+    {
+     "t": "li",
+     "h": "Çarpmadan hemen sonra meteorun yeniden yukarı gönderildiği, böylece tek bir çarpışmada yalnızca 1 can azaldığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sahnenin kod alanına zamanla azalan bir geri sayım kodu eklenir (Şekil 3b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\n[süre v] i (60) yap\n<(süre) = (0)> olana kadar tekrarla\n(1) saniye bekle\n[süre v] i (-1) ile değiştir\nend",
+      "en": "when @greenFlag clicked\nset [süre v] to (60)\nrepeat until <(süre) = (0)>\nwait (1) seconds\nchange [süre v] by (-1)\nend"
+     },
+     "cap": "<b>Şekil 3b: Sahnedeki geri sayım kodu. </b>Süre 60&#x27;tan başlar ve 0 olana kadar her saniye 1 azalır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi projesinde can ve süre değişkenlerini oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Meteor kuklasını ekler ve Keşfetme bölümündeki can kodunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sahneye geri sayım kodunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Game Over&quot; ve &quot;Tebrikler&quot; adında iki dekor ekler ve oyunun nasıl biteceğini belirleyen kodu Sahne&#x27;ye yazar (Şekil 3c):",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\n[Uzay v] dekoruna geç\n<<(can) = (0)> veya <(süre) = (0)>> olana kadar bekle\neğer <<(can) > (0)> ve <(skor) > (10)>> ise\n[Tebrikler v] dekoruna geç\ndeğilse\n[Game Over v] dekoruna geç\nend\ndur [hepsi v]",
+      "en": "when @greenFlag clicked\nswitch backdrop to [Uzay v]\nwait until <<(can) = (0)> or <(süre) = (0)>>\nif <<(can) > (0)> and <(skor) > (10)>> then\nswitch backdrop to [Tebrikler v]\nelse\nswitch backdrop to [Game Over v]\nend\nstop [all v]"
+     },
+     "cap": "<b>Şekil 3c: Sahnede oyunun bitişini belirleyen kod. </b>Can veya süre bitene kadar beklenir. Can kaldıysa ve skor 10&#x27;u geçtiyse &quot;Tebrikler&quot;, değilse &quot;Game Over&quot; dekoruna geçilir ve tüm kodlar durur."
+    },
+    {
+     "t": "li",
+     "h": "Oyunu oynayarak hem canın bittiği hem de sürenin dolduğu durumları test eder ve projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Can, skor ve süre değişkenlerinin sahnede göründüğünü kontrol eder. Bunun için Değişkenler kategorisinde değişkenin yanındaki kutucuk işaretli olmalıdır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Meteor astronota değdiğinde kısa bir ses çaldırır.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\n[can v] i (3) yap\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-6) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\neğer <[Astronot v] 'a değdi?> ise\n[can v] i (-1) ile değiştir\n[Pop v] sesini başlat\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
+      "en": "when @greenFlag clicked\nset [can v] to (3)\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-6)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronot v]?> then\nchange [can v] by (-1)\nstart sound [Pop v]\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Meteor astronota değdiğinde \"sesini başlat\" bloğu kısa bir çarpışma sesi çalar.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Oyununuza eklediğiniz can ve süre sayacı oyunu oynarken heyecanı nasıl etkiledi? &quot;ve&quot; ile &quot;veya&quot; bloklarının farkı oyunun sonunu nasıl değiştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta &quot;Okyanuslar İçin Yapay Zekâ&quot; etkinliğiyle makine öğrenmesinin temel mantığının keşfedileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Can ve süre değişkenlerini karıştıran veya koşulları kurmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca can mekanizması kurulur. Süre sayacı ayrı bir adımda eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel mekanikleri hızlı tamamlayan öğrencilere, süre 30&#x27;un altına düştüğünde meteorun daha hızlı düşmesini sağlayan bir zorluk seviyesi ekleme görevi verilir. Bunun için meteorun döngüsüne &quot;eğer &lt;(süre) &lt; 30&gt; ise y&#x27;yi -10 değiştir, değilse y&#x27;yi -6 değiştir&quot; bloğu eklenir."
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Tinkercad Macerası 4: Mars Üssünü Birleştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Önceki haftalarda tasarladığı roket, kapsül, tank, panel ve isim plakası gibi parçaları tek bir çalışma düzleminde bir araya getirir.",
+  "Parça-bütün ilişkisini gözeterek nesneleri birbirine göre doğru konumlandırır.",
+  "Üssüne yeni ve özgün bir yapı veya detay ekleyerek fikrini geliştirir.",
+  "Ortaya çıkan ürünü bütünsel bir kompozisyon olarak sunar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad platformu",
+  "Önceki haftalarda tasarlanan tüm parçalar"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img042.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada önceki dört haftada tasarlanan roket, kapsül, tank, panel ve isim plakası sırayla hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünün &quot;büyük final&quot; günü olduğu, tüm parçaların tek bir Mars üssünde birleştirileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek bir üssün ayrı parçalardan değil, birbirine bağlı ve işlevsel bir bütünden oluştuğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin fikirlerini dağınık parçalar hâlinde bırakmadığı, tamamlanmış bir ürüne dönüştürdüğü açıklanır. Bugün dağınık duran parçaların tek bir üsse dönüşmesiyle fikrin gerçek bir üretime dönüştüğü vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Parçaları birleştirerek büyük bir yapının nasıl oluşturulduğu anlatılır: Önceki haftalarda yapılan kapsül, tank ve paneller tek bir üs hâline getirilir. Parçaların birbirine doğru oturması için ölçüler kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarımı sunmanın önemi açıklanır: Tamamlanan model farklı açılardan gösterilir ve her parçanın ne işe yaradığı anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mimarlar bir binayı yapmadan önce bütün bölümlerini bilgisayarda birleştirip müşteriye üç boyutlu olarak gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada yeni bir tasarım açılır. Önceki tasarımlardan roket, kapsül, tank, panel ve isim plakası sırayla açılıp Ctrl+C ile kopyalanarak yeni tasarıma Ctrl+V ile yapıştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Parçalar yerleştirilirken mantıklı bir yerleşim düşünülmesi gösterilir: Kapsül ortada, tank ve panel yanında, roket biraz uzakta bir iniş alanında, isim plakası girişte.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üsse yeni bir özgün detay eklenir: İnce ve uzun kutularla kapsüle uzanan bir yürüyüş yolu veya küçük kürelerle kayalık bir Mars zemini (Şekil 22a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 22a: Parçaları birleştirilmiş Mars üssü. </b>Kapsül ortada, oksijen tankları ve güneş panelleri yanında, roket ise iniş pistinde durur. Pistten kapsüle uzanan yürüyüş yolu, haberleşme kulesi, kayalık Mars zemini, çit direkleri ve girişteki &quot;MARS ÜSSÜ&quot; plakası üsse eklenen özgün detaylardır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir tasarım açar ve roket, kapsül, tank, panel ve isim plakası gibi kendi parçalarını kopyala-yapıştır ile bu tasarıma taşır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parçaları kendi belirlediği yerleşim planına göre konumlandırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üsse yürüyüş yolu, rampa, kayalık zemin, güvenlik çiti, anten veya iniş pisti ışıkları gibi en az bir yeni özgün detay ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımına &quot;Mars Üssü&quot; adını verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sahneyi renk ve boyut uyumu açısından gözden geçirerek son düzenlemeleri yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üssün çevresine ince silindirlerle bir anten veya haberleşme kulesi ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Parçalarınızı bir araya getirirken hangi yerleşim planını seçtiniz, neden? Üssünüze eklediğiniz yeni detay üssün işlevine veya görünümüne ne kattı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Minecraft Education&#x27;da Ajan&#x27;a kod yazdırılarak afet sonrası hızlı kurulabilen barınaklar inşa edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Parçaları tek tasarıma taşımakta veya konumlandırmakta zorlanan öğrencilerin yanına gidilir. Parçalar tek tek kopyalanıp yerleştirilerek sıra birlikte uygulanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Üssünü hızlı tamamlayan öğrencilere, üssün yanına kutu ve silindirlerden tekerlekli küçük bir Mars aracı ile sera veya laboratuvar gibi ikinci bir bağlantılı modül tasarlama görevi verilir."
+ ]
+}

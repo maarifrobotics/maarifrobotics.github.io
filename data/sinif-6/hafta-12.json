@@ -1,0 +1,305 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "Byte Kit: Işığa Duyarlı Akıllı Perde",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Işık algılayıcıdan gelen değeri okuyarak ortamın aydınlık durumunu değerlendirir.",
+  "Potansiyometreyle kullanıcının ayarlayabildiği bir eşik değeri oluşturur.",
+  "Ölçülen değeri eşikle karşılaştırarak servo motorla bir perdeyi açıp kapatan sistem kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Byte Kit kontrol kartı ve USB kablosu",
+  "Işık algılayıcı (LDR) modülü, potansiyometre modülü, servo motor modülü",
+  "Servo koluna yapıştırılacak küçük bir karton perde",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar",
+  "Çalışma Kâğıdı 3: Problem Çözme Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Potansiyometre ve ışık algılayıcı analog kapılara (7–10) takılmalıdır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Servo motor modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Potansiyometre modülü",
+      "Kapı 7, analog kapı"
+     ],
+     [
+      "3",
+      "Işık algılayıcı (LDR) modülü",
+      "Kapı 8, analog kapı"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "servo",
+       "kapi": 1
+      },
+      {
+       "tip": "pot",
+       "kapi": 7
+      },
+      {
+       "tip": "isik",
+       "kapi": 8
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "esik",
+           "sensor": "pot",
+           "kapi": 7,
+           "b": 2,
+           "rb": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "sensor": "isik",
+            "kapi": 8,
+            "op": ">",
+            "deger": {
+             "v": "esik"
+            },
+            "b": [
+             5,
+             6,
+             7
+            ]
+           },
+           "ise": [
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 0,
+             "b": 8
+            }
+           ],
+           "degilse": [
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 90,
+             "b": 9
+            }
+           ]
+          },
+          {
+           "t": "bekle",
+           "s": 0.2,
+           "b": 10
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[esik v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) > (esik)> ise\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\ndeğilse\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nend\n(0.2) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset [esik v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (esik)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nend\nwait (0.2) seconds\nend"
+       }
+      }
+     ]
+    },
+    "cap": "<b>Şekil 12a: </b>Akıllı perde bağlantıları. Servo motor Kapı 1&#x27;e, potansiyometre arka yüzdeki Kapı 7&#x27;ye, ışık algılayıcı Kapı 8&#x27;e takılır.",
+    "src": "gorseller/img031.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Güneşli günlerde akıllı tahtanın yansıma yüzünden okunamadığı ve birinin sürekli kalkıp perdeyi çekmesi gerektiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Problem Çözme Kartı birlikte doldurulur: Girdi ortamın ışık değeri, çıkış perdeyi hareket ettiren servo motordur. Her sınıfın güneş alma durumu farklı olduğu için perdenin hangi ışıkta kapanacağını kullanıcının ayarlayabilmesi gerektiği, bunun için potansiyometre kullanılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Araştırmacı bireylerin merak edip denediği açıklanır. Bugün potansiyometre farklı konumlara getirilerek perdenin hangi ışık değerinde kapandığının merakla gözlemlenmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Işık sensörünün nasıl çalıştığı anlatılır: Işık sensörü, ortamdaki ışığa göre farklı bir değer verir. Program bu değere bakarak ortamın karanlık mı aydınlık mı olduğuna karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eşik değerinin ne olduğu açıklanır: Eşik, kararın değiştiği sınırdır. Örneğin ışık değeri 30&#x27;un altındaysa perde açılır, üstündeyse kapanır. Eşik ölçüm yapılarak belirlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon ekranlarının parlaklığının ortam ışığına göre kendiliğinden ayarlanması ve sokak lambalarının akşam kendiliğinden yanması ışık sensörüyle olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Işık Algılayıcı Kapı (8) Oku&quot; ve &quot;Potansiyometre Sensörü Kapı (7) Oku&quot; bloklarının kutucukları işaretlenerek iki değerin de 0 ile 1023 arasında değiştiği izlenir. Işık algılayıcının üzeri elle kapatıldığında değerin düştüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eşik kavramı açıklanır: Işık değeri potansiyometreyle ayarlanan eşikten büyükse ortam çok parlaktır ve perde kapanır, değilse perde açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek kod kurulur ve servo koluna karton bir perde yapıştırılarak test edilir (Şekil 12b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[esik v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) > (esik)> ise\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\ndeğilse\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nend\n(0.2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset [esik v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (esik)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nend\nwait (0.2) seconds\nend"
+     },
+     "cap": "<b>Şekil 12b: </b>Akıllı perde kodu. Potansiyometre değeri &quot;esik&quot; değişkenine aktarılır. Işık değeri eşikten büyükse Kapı 1&#x27;deki servo 0 dereceye dönerek perdeyi kapatır, değilse 90 dereceye dönerek açar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 3&#x27;teki Problem Çözme Kartı&#x27;nı doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte modülleri tablodaki kapılara takar (Şekil 12a) ve servo koluna karton perdeyi yapıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;esik&quot; değişkenini oluşturup akıllı perde kodunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Işık algılayıcıya fenerle ışık tutarak ve potansiyometreyi çevirerek sistemi test eder. Projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Perde kapalıyken bir LED&#x27;in yanmasını sağlayarak durum göstergesi ekler.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[esik v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) > (esik)> ise\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(0.2) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nforever\nset [esik v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (esik)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c\nend\nwait (0.2) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Perde kapandığında (servo 0 derecedeyken) Kapı 2'deki LED yanar, perde açıkken söner.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Perdenin bir anda değil, 10&#x27;ar derecelik adımlarla yavaşça kapanmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\n[aci v] i (90) yap\n(9) kez tekrarla\n[aci v] i (-10) kadar değiştir\nServo Motor Kapı [1 v] Açısını (aci) Yap :: #e5483b\n(0.3) saniye bekle\nend",
+      "en": "when @greenFlag clicked\nset [aci v] to (90)\nrepeat (9)\nchange [aci v] by (-10)\nset servo motor port [1 v] angle (aci) :: #e5483b\nwait (0.3) seconds\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Perdeyi yavaşça kapatan kod. \"aci\" değişkeni 90'dan başlar ve 9 kez 10'ar derece azalır. Her adımdan sonra servo yeni açıya döner ve kısa bir süre beklenir.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Eşiği neden sabit bir sayı yerine potansiyometreyle ayarladık? Sizin sınıfınız için en uygun eşik değeri neydi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta birden fazla sensörün bilgisini aynı ekranda toplayan bir sınıf konfor panosu yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Eşik karşılaştırmasında zorlanan öğrencilerin yanına gidilir. Önce potansiyometre yerine 500 gibi sabit bir eşik kullanılır, sistem çalışınca potansiyometre eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel sistemi hızlı tamamlayan öğrencilere, perdenin yalnızca ışık eşiği 3 saniye boyunca aşıldığında kapanmasını sağlayan ve böylece bir bulutun geçmesiyle perdenin gereksiz yere açılıp kapanmasını önleyen bir sürüm geliştirme görevi verilir."
+ ]
+}

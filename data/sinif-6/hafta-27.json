@@ -1,0 +1,171 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Minecraft Education: Topluluk Bahçesi ve Otomatik Sulama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "Toplumsal dayanışmaya katkıda bulunur."
+ },
+ "kazanim": [
+  "Ajan&#x27;a toprağı sürdürüp tohum ektiren kod bloklarını kullanır.",
+  "Döngü kullanarak düzenli aralıklarla sulama yapan bir kod yazar.",
+  "Paylaşımlı bir üretim alanının topluma katkısını fark eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir mahalle bahçesi, yani topluluk bahçesi fotoğrafı gösterilir. Komşuların birlikte bir bahçe yetiştirmesinin ne gibi faydaları olabileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin Ajan&#x27;a bir topluluk sebze bahçesi kurdurup düzenli aralıklarla sulama yaptıran bir sistem kodlamak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Merhametli bireylerin toplumsal dayanışmaya katkıda bulunduğu açıklanır. Bugün kodlanacak topluluk bahçesinin, paylaşımlı bir üretim alanı olarak dayanışmaya nasıl katkı sağlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Topluluk bahçelerinin faydası anlatılır: Mahalle sakinlerinin birlikte bakım yaptığı bahçeler, hem sebze ve meyve üretir hem de insanları bir araya getirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Otomatik sulamanın mantığı açıklanır: Sensörler toprağın kuruduğunu algıladığında sulama başlar, toprak yeterince ıslanınca durur. Böylece su boşa harcanmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Seralarda ve parklarda kullanılan damla sulama sistemleri, suyu yalnızca bitkinin köküne ve gerektiği kadar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Ajan&#x27;ın toprağı sürme komutu ve envanterdeki tohumu önündeki toprağa yerleştirme komutu tanıtılır. Sürme komutunun İngilizce adı till&#x27;dir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir tarla şeridini süren ve tohum eken döngü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;duraklat (ms)&quot; bloğuyla belirli aralıklarla tarlanın yanındaki su yoluna su yerleştiren basit bir sulama kodu canlı olarak gösterilir (Şekil 27a).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[bahce] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\nagent blok ayarla veya eşya [Tohum v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(8) kere tekrarla :: #569138\nistemci [sol v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] toprağı sürsün :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nend\n\n[sula] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Su v] sayı (1) yuva (2) :: #d83b01\nistemci (2) yuvasını etkin olarak belirlesin :: #d83b01\n(3) kere tekrarla :: #569138\nistemci şu yönde [sol v] yerleştirsin :: #d83b01\nduraklat \\(ms\\) (10000) :: #569138\nistemci şu yönde yok etsin; [sol v] :: #d83b01\nduraklat \\(ms\\) (20000) :: #569138\nend",
+      "en": "on chat command [bahce] :: hat #0078d7\nagent teleport to player :: #d83b01\nagent set block or item [Seeds v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (8) :: #569138\nagent move [left v] by (1) :: #d83b01\nagent till [forward v] :: #d83b01\nagent place [forward v] :: #d83b01\nend\n\non chat command [sula] :: hat #0078d7\nagent set block or item [Water v] count (1) in slot (2) :: #d83b01\nagent set active slot (2) :: #d83b01\nrepeat (3) :: #569138\nagent place [left v] :: #d83b01\npause \\(ms\\) (10000) :: #569138\nagent destroy [left v] :: #d83b01\npause \\(ms\\) (20000) :: #569138\nend"
+     },
+     "cap": "<b>Şekil 27a: Ekim ve sulama kodları. </b>&quot;bahce&quot; komutunda Ajan her adımda bir blok sola kayar, önündeki toprağı sürer ve tohum eker. &quot;sula&quot; komutu su bloğunu 10 saniye açık tutup kaldırır ve bunu 30 saniyelik aralıklarla üç kez tekrarlar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;ın envanterine tohum koyar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ajan&#x27;a bir tarla şeridini sürdürüp tohum ektiren bir döngü kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tarlanın yanına su yerleştiren ve bunu belirli aralıklarla tekrarlayan sulama kodunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalıştırıp bahçenin ekilip sulandığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir tarla şeridi ekleyerek bahçeyi genişletir.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[bahce2] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tohum v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nistemci [geri v] yönünde (1) kadar ilerlesin :: #d83b01\n(8) kere tekrarla :: #569138\nistemci [sağ v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [ileri v] toprağı sürsün :: #d83b01\nistemci şu yönde [ileri v] yerleştirsin :: #d83b01\nend",
+      "en": "on chat command [bahce2] :: hat #0078d7\nagent set block or item [Seeds v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nagent move [back v] by (1) :: #d83b01\nrepeat (8) :: #569138\nagent move [right v] by (1) :: #d83b01\nagent till [forward v] :: #d83b01\nagent place [forward v] :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"bahce2\" komutu Ajan'ı bir sıra geriye alır ve ilk şeridin yanına ikinci bir 8 bloklu tarla şeridi eker.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Otomatik sulama sistemi bahçenin bakımını nasıl kolaylaştırdı? Paylaşımlı bir bahçe topluluğa ne gibi faydalar sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Redstone devre elemanlarıyla bir sel ve yangın erken uyarı sisteminin kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tarım kodunu veya sulama döngüsünü kurmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca ekim kodu birlikte kurulur. Sulama daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel bahçeyi hızlı tamamlayan öğrencilere, havuç, patates ve buğday gibi farklı sebze türleri için ayrı ekim alanları oluşturan bir kod yazma görevi verilir."
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Minecraft Education: Sürdürülebilir Köy Projesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+ },
+ "kazanim": [
+  "Önceki altı haftada kurduğu barınak, su, enerji, geri dönüşüm, tarım ve erken uyarı sistemlerini tek bir dünyada birleştirir.",
+  "Bir topluluğun temel ihtiyaçlarını karşılayan bütünleşik bir sistem tasarlar.",
+  "Sınıf arkadaşlarıyla iş birliği yaparak ortak bir dünya üzerinde çalışır."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programında çok oyunculu modda ortak dünya"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada önceki altı haftada kodlanan barınak, su kanalı, aydınlatma, geri dönüşüm, bahçe ve erken uyarı sistemleri kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünün &quot;büyük birleştirme&quot; günü olduğu, tüm sınıfın ortak bir dünyada bu sistemleri birleştirerek kendi kendine yeten, sürdürülebilir bir köy inşa edeceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin yalnızca kendi ihtiyacı için değil, bir topluluğun maddi ve manevi ihtiyaçlarına yönelik ürün ürettiği açıklanır. Bugün kurulacak köyün bir topluluğun temel ihtiyaçlarını karşılayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sürdürülebilirliğin ne olduğu anlatılır: Sürdürülebilirlik, bugünün ihtiyaçlarını karşılarken gelecek nesillerin kaynaklarını tüketmemektir. Temiz enerji, su tasarrufu ve geri dönüşüm bunun parçalarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardaki sistemlerin birleşmesi açıklanır: Barınak, su, enerji, geri dönüşüm ve bahçe sistemleri tek bir köyde birleşince birbirini destekleyen bir bütün oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı ülkelerde enerjisini güneş ve rüzgârdan sağlayan, atıklarını geri dönüştüren örnek köyler ve mahalleler kurulmuştur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada önceki haftalardan gelen &quot;BarınakYap&quot; ve &quot;KutuYap&quot; gibi fonksiyonların tek bir ana kodda nasıl art arda çağrılabileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf gruplara ayrılır. Her grubun barınma, su, enerji, geri dönüşüm, tarım ve güvenlik alt sistemlerinden hangisinden sorumlu olacağı belirlenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ortak dünyaya katılır ve grubuna ayrılan bölgeye geçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grubunun alt sistemini önceki haftalarda yazdığı kodları kullanarak kurar. Barınma grubu evleri, su ve enerji grubu kanal ve aydınlatmayı, geri dönüşüm ve tarım grubu istasyonu ve bahçeyi, güvenlik grubu erken uyarı devresini kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grubundaki arkadaşlarıyla görev paylaşarak sistemin çalıştığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Diğer grupların bölgelerini gezerek köyün genel yapısını inceler ve bir öneri sunar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Grubunuzun kurduğu sistem köyün hangi ihtiyacını karşılıyor? Farklı grupların sistemleri bir araya geldiğinde ortaya nasıl bir bütün çıktı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yıl sonu proje fuarı için özgün proje fikirlerinin belirleneceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Grup içinde görev almakta veya kendi alt sistemini kurmakta zorlanan öğrencilerin yanına gidilir. Öğrenciye tek bir basit alt görev (örneğin bir ev inşa etmek) verilerek katkı sağlaması desteklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Kendi alt sistemini hızlı tamamlayan öğrencilere, farklı grupların sistemlerini birbirine bağlayan ek bir bağlantı kodu (örneğin bahçeden evlere giden bir yol ve aydınlatma hattı) tasarlama görevi verilir."
+ ]
+}

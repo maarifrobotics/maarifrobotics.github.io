@@ -1,0 +1,166 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Tinkercad Macerası 3: İsim ve Logo Tasarımı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "İngilizce arayüzde Text adıyla görünen Metin şeklini kullanarak çalışma düzlemine yazı ekler.",
+  "İngilizce arayüzde Scribble adıyla görünen &quot;Karalama&quot; aracını kullanarak özgün bir çizim veya logo oluşturur.",
+  "Mars üssü için estetik bir isim plakası tasarlar.",
+  "Renk ve şekil seçimlerinde estetik bakış açısını gözeterek tasarımını zenginleştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Tinkercad platformu"
+ ],
+ "araclar": [
+  {
+   "ad": "Tinkercad",
+   "logo": "gorseller/img042.jpg",
+   "aciklama": [
+    "Tarayıcıda çalışan ücretsiz 3B tasarım programı. Öğrenciler öğretmenin sınıf koduyla giriş yapar.",
+    "<a href=\"https://www.tinkercad.com\" target=\"_blank\">https://www.tinkercad.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta tasarlanan tank ve paneller yansıtılır ve hikâyeye devam edilir: &quot;Üssümüzün teknik sistemleri hazır, ama bir kimliği yok! Bugün üssümüze bir isim ve logo kazandıracağız.&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek uzay görevlerinde her ekibin kendine özgü bir isim ve armaya sahip olduğu, bunun hem işlevsel hem de estetik bir değer taşıdığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. Bugün yalnızca işlevsel değil, renk ve şekil uyumuna dikkat edilmiş, göze hoş görünen bir isim plakası tasarlanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tasarımda yazı ve logonun yeri anlatılır: Logo, bir takımı veya ürünü tanıtan basit ve akılda kalıcı bir işarettir. İyi bir logo küçük boyutta bile kolayca tanınır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tinkercad&#x27;de yazı eklemenin yolu açıklanır: Metin şekli kullanılarak harfler üç boyutlu olarak eklenir; yüksekliği ve yazı tipi ayarlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Uzay ajanslarının görevleri için hazırlanan arma ve logolar, astronotların kıyafetlerine ve araçların üzerine yerleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada şekil kütüphanesinden Metin şekli çalışma düzlemine eklenir ve yazı &quot;MARS ÜSSÜ&quot; olarak değiştirilir (Şekil 21a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img048.jpg",
+     "cap": "<b>Şekil 21a: Metin şekliyle isim plakası. </b>Sağdaki panelin &quot;Text&quot; kutusuna yazılan ifade 3 boyutlu yazıya dönüşür. Yazı tipi ve yükseklik aynı panelden değiştirilir."
+    },
+    {
+     "t": "li",
+     "h": "Metnin yüksekliği, kalınlığı ve rengi değiştirilerek nasıl daha okunaklı ve dikkat çekici hâle getirilebileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Karalama&quot; aracıyla fare kullanılarak basit bir logo (örneğin bir yıldız veya gezegen halkası) çizilir ve çizimin 3 boyutlu bir şekle dönüştüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İnce bir kutuyla plaka zemini oluşturulur. Metin ve logo zeminin üzerine yerleştirilip gruplandırılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İnce bir kutuyla plaka zemini oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Metin şekliyle üssüne bir isim verir. Yazının boyutunu ve rengini ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Karalama aracıyla kendi logosunu çizer veya şekil kütüphanesinden yıldız, kalp gibi bir sembol seçerek plakaya ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parçaları hizalayıp gruplandırarak isim plakasını tamamlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Metin, logo ve zemin renklerini birbiriyle uyumlu olacak şekilde düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Plakanın kenarlarına ince bir çerçeve ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Plakanızı tasarlarken renk ve şekil seçimlerinde nelere dikkat ettiniz? Tasarımınızı daha estetik hâle getirmek için hangi değişiklikleri yaptınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta roket, kapsül, tank, panel ve isim plakası gibi tüm parçaların bir araya getirilerek Mars üssünün tamamlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Karalama aracıyla çizim yapmakta veya metni biçimlendirmekte zorlanan öğrencilerin yanına gidilir. Serbest çizim yerine şekil kütüphanesinden basit bir sembol seçmesine rehberlik edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Plakasını hızlı tamamlayan öğrencilere, ekip üyelerinin baş harflerinden oluşan ikinci bir küçük arma tasarlama ve plakanın yanına yerleştirme görevi verilir."
+ ]
+}

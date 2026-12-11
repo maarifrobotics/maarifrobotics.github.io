@@ -1,0 +1,348 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "Byte Kit: Kütüphane Ziyaretçi Sayacı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Toplumsal kurallara uyar."
+ },
+ "kazanim": [
+  "LCD ekran modülünü hazırlayan ve ekrana bilgi yazdıran kod bloklarını kullanır.",
+  "Mesafe sensörüyle kapıdan geçen kişileri algılayıp bir değişkende sayar.",
+  "Sayı belirlenen kapasiteyi aştığında sesli uyarı veren bir sistem kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Byte Kit kontrol kartı ve USB kablosu",
+  "Mesafe sensörü modülü, LCD ekran modülü, buzzer modülü",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar",
+  "Çalışma Kâğıdı 3: Problem Çözme Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Mesafe sensörü kapı girişine yandan bakacak şekilde masanın kenarına yerleştirilir."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Buzzer modülü",
+      "Kapı 2"
+     ],
+     [
+      "2",
+      "Mesafe sensörü",
+      "Kapı 5"
+     ],
+     [
+      "3",
+      "LCD ekran modülü",
+      "Kapı 10 (kodda \"LCD Kapı (10) Hazırla\")"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "buzzer",
+       "kapi": 2
+      },
+      {
+       "tip": "mesafe",
+       "kapi": 5
+      },
+      {
+       "tip": "lcd",
+       "kapi": 10
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "lcd_hazir",
+         "kapi": 10,
+         "b": 1
+        },
+        {
+         "t": "hesap",
+         "var": "kisi",
+         "ifade": 0,
+         "b": 2
+        },
+        {
+         "t": "hesap",
+         "var": "kapasite",
+         "ifade": 10,
+         "b": 3
+        },
+        {
+         "t": "surekli",
+         "b": 4,
+         "ic": [
+          {
+           "t": "eger",
+           "b": 5,
+           "kosul": {
+            "sensor": "mesafe",
+            "kapi": 5,
+            "op": "<",
+            "deger": 20,
+            "b": [
+             6,
+             7
+            ]
+           },
+           "ise": [
+            {
+             "t": "hesap",
+             "var": "kisi",
+             "ifade": [
+              "+",
+              {
+               "v": "kisi"
+              },
+              1
+             ],
+             "b": 8
+            },
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": [
+              "Kisi: ",
+              {
+               "v": "kisi"
+              }
+             ],
+             "b": 9,
+             "ek": [
+              10,
+              11
+             ]
+            },
+            {
+             "t": "bekle",
+             "s": 1,
+             "b": 12
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": 13,
+           "kosul": {
+            "var": "kisi",
+            "op": ">",
+            "deger": {
+             "v": "kapasite"
+            },
+            "b": [
+             14,
+             15,
+             16
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 1,
+             "b": 17
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 0,
+             "b": 18
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\n[kisi v] i (0) yap\n[kapasite v] i (10) yap\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (20)> ise\n[kisi v] i (1) kadar değiştir\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Kisi:] ve (kisi) 'i birleştir :: operators) :: #d4b21c\n(1) saniye bekle\nend\neğer <(kisi) > (kapasite)> ise\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+        "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nset [kisi v] to (0)\nset [kapasite v] to (10)\nforever\nif <(read distance sensor port [5 v] :: #ff7f1a) < (20)> then\nchange [kisi v] by (1)\nclear LCD and write row [1 v] column [1 v] (join [Kisi:] (kisi)) :: #d4b21c\nwait (1) seconds\nend\nif <(kisi) > (kapasite)> then\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+       }
+      }
+     ]
+    },
+    "cap": "<b>Şekil 11a: </b>Ziyaretçi sayacı bağlantıları. Buzzer Kapı 2&#x27;ye, mesafe sensörü Kapı 5&#x27;e, LCD ekran kartın arka yüzündeki Kapı 10&#x27;a takılır.",
+    "src": "gorseller/img029.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Okul kütüphanesi, laboratuvar veya asansör gibi alanların kapasitesinin neden sınırlı olduğu sorulur. Kapasite aşıldığında hangi sorunların yaşanabileceği tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Problem Çözme Kartı birlikte doldurulur: Problem kütüphaneye kapasiteden fazla kişi girmesi, girdi kapıdan geçen kişi, çıkış içerideki kişi sayısını gösteren bir ekran ve kapasite aşılınca çalan uyarı sesidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Sorumluluk sahibi bireylerin ortak alanlardaki kurallara uyduğu açıklanır. Bugün yapılacak sistemin, insanların bu kurala uymasına yardım eden bir araç olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sayaçların nasıl çalıştığı anlatılır: Bir sensör her geçişte sinyal verir, program da bu sinyal geldikçe bir değişkeni bir artırır. Böylece içeri girenler sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Doğru saymanın zorluğu açıklanır: Bir kişi sensörün önünde biraz beklerse birden fazla sayılabilir. Program, aynı kişiyi iki kez saymamak için sinyalin bitmesini bekler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mağaza ve müze girişlerindeki ziyaretçi sayaçları ve turnikeler aynı mantıkla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mesafe sensörünün kapı girişine yandan bakacak şekilde konumlandırılacağı, biri önünden geçtiğinde ölçülen mesafenin kısaldığı açıklanır. &quot;Mesafe Sensörü Kapı (5) Oku&quot; bloğunun kutucuğu işaretlenip sensörün önünden el geçirilerek değer izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Ekranlar&quot; kategorisindeki &quot;LCD Kapı (10) Hazırla&quot; ve &quot;LCD&#x27;yi Temizle ve Yaz&quot; blokları tanıtılır. LCD&#x27;nin bir satırına 16 karakter sığdığı ve ç, ğ, ı, ö, ş, ü gibi Türkçe karakterleri göstermeyebileceği, bu yüzden &quot;Kişi&quot; yerine &quot;Kisi&quot; yazıldığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek kod kurulur (Şekil 11b). Mesafe 20 santimetreden kısaysa kişi sayısı 1 artırılır ve ekrana yazılır. 1 saniyelik bekleme, aynı kişinin birden çok kez sayılmasını önler.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\n[kisi v] i (0) yap\n[kapasite v] i (10) yap\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (20)> ise\n[kisi v] i (1) kadar değiştir\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Kisi:] ve (kisi) 'i birleştir :: operators) :: #d4b21c\n(1) saniye bekle\nend\neğer <(kisi) > (kapasite)> ise\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nset [kisi v] to (0)\nset [kapasite v] to (10)\nforever\nif <(read distance sensor port [5 v] :: #ff7f1a) < (20)> then\nchange [kisi v] by (1)\nclear LCD and write row [1 v] column [1 v] (join [Kisi:] (kisi)) :: #d4b21c\nwait (1) seconds\nend\nif <(kisi) > (kapasite)> then\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Şekil 11b: </b>Ziyaretçi sayacı kodu. LCD bir kez hazırlanır, kişi sayısı 0, kapasite 10 olarak başlar. Mesafe 20 santimetrenin altına düştüğünde kişi sayısı 1 artar ve LCD&#x27;ye yazılır. Kişi sayısı kapasiteyi aşarsa Kapı 2&#x27;deki buzzer çalar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 3&#x27;teki Problem Çözme Kartı&#x27;nı doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte modülleri tablodaki kapılara takar (Şekil 11a).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;kisi&quot; ve &quot;kapasite&quot; değişkenlerini oluşturup sayaç kodunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Test için kapasiteyi 3 yapar, sensörün önünden dört kez el geçirerek ekranı ve uyarı sesini kontrol eder. Projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LCD&#x27;nin ikinci satırına kapasite dolunca &quot;Kapasite dolu!&quot; yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\n[kisi v] i (0) yap\n[kapasite v] i (10) yap\nsürekli tekrarla\neğer <(Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) < (20)> ise\n[kisi v] i (1) kadar değiştir\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Kisi:] ve (kisi) 'i birleştir :: operators) :: #d4b21c\n(1) saniye bekle\nend\neğer <(kisi) > (kapasite)> ise\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\nLCD'ye Yaz Satır [2 v] Sütun [1 v] [Kapasite dolu!] :: #d4b21c\ndeğilse\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\n[kisi v] i (0) yap\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] ([Kisi:] ve (kisi) 'i birleştir :: operators) :: #d4b21c\nend\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nset [kisi v] to (0)\nset [kapasite v] to (10)\nforever\nif <(read distance sensor port [5 v] :: #ff7f1a) < (20)> then\nchange [kisi v] by (1)\nclear LCD and write row [1 v] column [1 v] (join [Kisi:] (kisi)) :: #d4b21c\nwait (1) seconds\nend\nif <(kisi) > (kapasite)> then\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwrite on LCD row [2 v] column [1 v] [Kapasite dolu!] :: #d4b21c\nelse\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [kisi v] to (0)\nclear LCD and write row [1 v] column [1 v] (join [Kisi:] (kisi)) :: #d4b21c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kapasite aşılınca LCD'nin ikinci satırına \"Kapasite dolu!\" yazılır. Kapı 4'teki butona basılınca kişi sayısı sıfırlanır ve ekran yenilenir.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Kapı 4&#x27;e takılan bir butonla sayacı sıfırlayan bir bölüm ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Aynı kişinin iki kez sayılmasını nasıl önlediniz? Bu sistem okulda başka hangi alanlarda kullanılabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta güneş ışığının tahtayı okunmaz hâle getirmesi sorununa çözüm olarak ışığa duyarlı bir akıllı perde yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Sayaç mantığında zorlanan öğrencilerin yanına gidilir. Önce yalnızca mesafeyi ekrana yazdıran kod kurulur, ardından sayma bölümü eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel sistemi hızlı tamamlayan öğrencilere, girişte ve çıkışta iki ayrı mesafe sensörü (Kapı 5 ve Kapı 6) kullanarak içerideki kişi sayısını hem artıran hem azaltan bir sürüm geliştirme görevi verilir."
+ ]
+}

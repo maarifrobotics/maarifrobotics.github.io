@@ -1,0 +1,202 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "mBlock: Bilişsel Hizmetler ile Duygu Analizi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "mBlock&#x27;taki &quot;Cognitive Services&quot; adlı Bilişsel Hizmetler eklentisinin işlevini tanır.",
+  "Kameradan alınan görüntü üzerinden duygu analizi yapan kod blokları oluşturur.",
+  "Yaş tanıma bloklarını kullanarak tahmini yaşı sahnede gösteren bir kod kurar.",
+  "Algılanan duyguyla sahnede gerçekleşen değişiklik arasında neden sonuç ilişkisi kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı öğrenci bilgisayarları",
+  "mBlock platformu"
+ ],
+ "araclar": [
+  {
+   "ad": "mBlock",
+   "logo": "gorseller/img002.jpg",
+   "aciklama": [
+    "Scratch tabanlı blok kodlama platformu. Yapay zekâ eklentileri vardır; masaüstünde veya tarayıcıda çalışır.",
+    "<a href=\"https://ide.mblock.cc\" target=\"_blank\">https://ide.mblock.cc</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada mBlock platformu açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta öğrencilerin kendi eğittiği modelin kullanıldığı, bugün ise hazır ve bulut tabanlı bir yapay zekâ servisiyle çalışılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Bilişsel Hizmetler&quot; eklentisinin kameradaki bir yüzün mutlu, üzgün, şaşırmış gibi duygularını ve yaklaşık yaşını tahmin edebildiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir araştırmacının bir olayın nedenini ve sonucunu birbirinden ayırt edebildiği açıklanır. Bugün kameradaki yüzün mutlu olması ile sahnenin değişmesi arasındaki bağlantının kod bloklarıyla kurulması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Duygu analizinin ne olduğu anlatılır: Bilgisayar bir yazının veya bir yüz ifadesinin mutlu mu, üzgün mü, kızgın mı olduğunu tahmin edebilir. Buna duygu analizi denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bilişsel hizmetlerin ne olduğu açıklanır: Bilişsel hizmetler, büyük şirketlerin önceden eğittiği ve internet üzerinden kullanılabilen hazır yapay zekâ araçlarıdır. Bu araçları kullanmak için modeli kendimiz eğitmemiz gerekmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı şirketler müşteri yorumlarını okuyarak hangilerinin olumlu, hangilerinin olumsuz olduğunu otomatik olarak ayırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;uzantı&quot; düğmesinden &quot;Cognitive Services&quot; adlı Bilişsel Hizmetler eklentisi eklenir ve blokları tanıtılır (Şekil 7a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg",
+     "cap": "<b>Şekil 7a: Bilişsel Hizmetler eklentisinin yaş ve duygu blokları. </b>&quot;insanların yaşını ... tanı&quot; ve &quot;duyguyu ... tanı&quot; blokları kamerayı açıp görüntüyü analiz eder. Sonuç &quot;yaş tanıma sonucu&quot; ve &quot;mutlu duygusunda mı?&quot; bloklarıyla okunur. Duygu listesinde mutlu, nötr, şaşırmış, üzgün, öfkeli gibi seçenekler bulunur."
+    },
+    {
+     "t": "li",
+     "h": "Sahneye sarı ve mavi iki dekor eklenir. Ardından algılanan duyguya göre dekoru değiştiren örnek kod kurulur (Şekil 7b):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nduyguyu [1 v] saniye sonra tanı :: #e8348a\neğer <[mutlu v] duygusunda mı ? :: #e8348a> ise\n[Sarı v] dekoruna geç\nend\neğer <[üzgün v] duygusunda mı ? :: #e8348a> ise\n[Mavi v] dekoruna geç\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nrecognize emotion after [1 v] seconds :: #e8348a\nif <emotion is [happy v]? :: #e8348a> then\nswitch backdrop to [Sarı v]\nend\nif <emotion is [sad v]? :: #e8348a> then\nswitch backdrop to [Mavi v]\nend\nend"
+     },
+     "cap": "<b>Şekil 7b: Duyguya göre dekor değiştiren kod. </b>Döngünün her turunda &quot;duyguyu 1 saniye sonra tanı&quot; bloğu kamerayı açar ve yüzdeki duyguyu analiz eder. Duygu mutlu ise sahne Sarı, üzgün ise Mavi dekora geçer."
+    },
+    {
+     "t": "li",
+     "h": "&quot;duyguyu 1 saniye sonra tanı&quot; bloğu çalıştığında kameranın açıldığı ve 1 saniye sonra görüntünün analiz edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yaş tanıma bloklarıyla kuklanın tahmini yaşı söylemesini sağlayan kod gösterilir (Şekil 7c):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\ninsanların yaşını [1 v] saniye sonra tanı :: #e8348a\n((yaş tanıma sonucu :: #e8348a) ile [yaşında görünüyorsun] birleştir) de",
+      "en": "when @greenFlag clicked\nrecognize people's age after [1 v] seconds :: #e8348a\nsay (join (age recognition result :: #e8348a) [yaşında görünüyorsun])"
+     },
+     "cap": "<b>Şekil 7c: Tahmini yaşı söyleyen kod. </b>&quot;insanların yaşını 1 saniye sonra tanı&quot; bloğu kameradaki yüzün yaşını tahmin eder. &quot;birleştir&quot; bloğu, tahmin edilen yaşı &quot;yaşında görünüyorsun&quot; ifadesiyle birleştirir ve kukla bu cümleyi söyler."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Bilişsel Hizmetler&quot; eklentisini kendi projesine ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sahneye iki dekor ekler ve Keşfetme bölümündeki duygu kodunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gülümseme ve kaş çatma gibi farklı yüz ifadeleri deneyerek hangi ifadenin hangi sahne değişikliğine neden olduğunu test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yaş tanıma kodunu ekleyerek kuklanın tahmini yaşı söylemesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üçüncü bir duygu (örneğin şaşırmış) için farklı bir sahne değişikliği tanımlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "mblock",
+      "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nduyguyu [1 v] saniye sonra tanı :: #e8348a\neğer <[mutlu v] duygusunda mı ? :: #e8348a> ise\n[Sarı v] dekoruna geç\nend\neğer <[üzgün v] duygusunda mı ? :: #e8348a> ise\n[Mavi v] dekoruna geç\nend\neğer <[şaşırmış v] duygusunda mı ? :: #e8348a> ise\n[Mor v] dekoruna geç\nend\nend",
+      "en": "when @greenFlag clicked\nforever\nrecognize emotion after [1 v] seconds :: #e8348a\nif <emotion is [happy v]? :: #e8348a> then\nswitch backdrop to [Sarı v]\nend\nif <emotion is [sad v]? :: #e8348a> then\nswitch backdrop to [Mavi v]\nend\nif <emotion is [surprised v]? :: #e8348a> then\nswitch backdrop to [Mor v]\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Üçüncü \"eğer\" bloğu şaşırmış duygusunu kontrol eder ve sahneyi Mor dekora geçirir.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Yüzünüzdeki hangi ifade hangi sahne değişikliğine neden oldu? Bu neden sonuç ilişkisini kod bloklarında nasıl kurdunuz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta aynı eklentinin konuşma tanıma bloklarıyla sesli komutlarla çalışan bir akıllı asistan tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Koşullu blokları kurmakta zorlanan öğrencilerin yanına gidilir. Duygu adları bloğun açılır listesinden seçtirilir ve tek bir duygu-sonuç eşleşmesi birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, üç veya daha fazla duyguya karşılık gelen farklı ses efektleri çalan gelişmiş bir kod kurma görevi verilir."
+ ]
+}

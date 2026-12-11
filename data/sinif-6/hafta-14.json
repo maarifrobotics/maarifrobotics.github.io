@@ -1,0 +1,173 @@
+{
+ "no": 14,
+ "meta": {
+  "Konu": "Byte Kit: Özgün Robotik Proje Geliştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Öğrendiği LED, buzzer, buton, potansiyometre, servo motor, mesafe, ışık ve sıcaklık sensörleri ve LCD ekran gibi Byte Kit modüllerini bir arada kullanır.",
+  "Günlük hayattaki bir problemi çözmeye yönelik özgün bir robotik proje fikri geliştirir.",
+  "Geliştirdiği fikri donanım ve kod bloklarını birleştirerek çalışan bir prototipe dönüştürür.",
+  "Kendi tasarladığı sistemin sınama ve düzeltme sürecini yürütür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Byte Kit kontrol kartı, USB kablosu ve tüm modüller: LED&#x27;ler, buzzer, buton, potansiyometre, servo motor, mesafe sensörü, ışık algılayıcı, DHT sıcaklık sensörü, LCD ekran",
+  "Çalışma Kâğıdı 4: Byte Kit Proje Fikir Kartı",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son dört haftada çözülen problemler ve kullanılan Problem Çözme Kartı hatırlatılır: akıllı kapı tabelası, ziyaretçi sayacı, akıllı perde ve sınıf konfor panosu.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün bu modüllerden istenilenler seçilerek özgün robotik projelerin tasarlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 4&#x27;teki Byte Kit Proje Fikir Kartı dağıtılarak okulda, evde veya mahallede fark edilen bir problemin Problem Çözme Kartı&#x27;ndaki beş soruyla kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin aklındaki fikri yalnızca düşünce olarak bırakmadığı, onu somut bir ürüne dönüştürdüğü açıklanır. Bugün her öğrencinin kendi fikrini gerçek bir robotik prototipe dönüştürmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Özgün proje geliştirmenin adımları anlatılır: Sorun seçilir, kullanılacak sensör ve çıkış elemanları belirlenir, çizim yapılır, kod yazılır ve test edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Test etmenin önemi açıklanır: Proje bir kez çalıştı diye bitmiş sayılmaz. Farklı durumlarda denenmeli ve hatalar düzeltilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir oyun piyasaya çıkmadan önce yüzlerce kişi tarafından oynanır ve bulunan hatalar düzeltilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Mesafe sensörüyle yaklaşan birini algılayıp LED yakan ve buzzer çalan bir &quot;Akıllı Kapı Zili&quot; (Şekil 14a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 14a: Örnek proje bağlantısı: Akıllı Kapı Zili. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, mesafe sensörü Kapı 5&#x27;e takılır. Takımlar kendi projelerinin kapı numaralarını bu örnekteki gibi Çalışma Kâğıdı 4&#x27;e yazar."
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi modüllerle gerçekleştirilebileceği sınıfla birlikte planlanır: Mesafe sensörüyle algılama, LED ile görsel uyarı, buzzer ile sesli uyarı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikir seçilirken önce probleme, sonra bu problemi çözecek sensör ve modüllere odaklanılması önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartları hızlıca kontrol edilerek her öğrencinin bir fikre sahip olduğundan emin olunur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte belirlediği probleme uygun modülleri karta takar ve kapı numaralarını Çalışma Kâğıdı 4&#x27;e yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardaki kodlardan birini temel alarak sensör okuma, koşul ve çıkış bloklarını kendi fikrine göre düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Prototipini Canlı Mod&#x27;da test eder. Beklenmedik bir sonuçta bağlantıyı veya kodu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesine ikinci bir çıkış modülü (örneğin LCD ekranda bir durum mesajı) ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesinin çalışma mantığını iki cümleyle Proje Fikir Kartı&#x27;ndaki &quot;çalışma mantığı&quot; bölümüne yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fikriniz neydi ve bu fikri hangi sensör ve modülleri kullanarak gerçeğe dönüştürdünüz? Prototipiniz ilk denemede çalıştı mı, çalışmadıysa nasıl düzelttiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit Araba ile motor kontrolüne geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Proje fikri belirlemekte zorlanan öğrencilerin yanına gidilir. Son dört haftada yapılan projelerden birine küçük bir değişiklik yapılarak (örneğin ziyaretçi sayacı otopark girişine uyarlanarak) kendi sürümünün oluşturulması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan öğrencilere, birden fazla sensörü (örneğin hem mesafe hem ışık sensörünü) aynı projede birleştiren gelişmiş bir versiyon geliştirme görevi verilir."
+ ]
+}

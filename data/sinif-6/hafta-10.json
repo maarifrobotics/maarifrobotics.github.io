@@ -1,0 +1,367 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "Byte Kit: Problemden Projeye – Akıllı Kapı Tabelası",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Önceki yıllarda öğrendiği Byte Kit kartı, LED ve buton modüllerini hatırlar.",
+  "Günlük hayattaki bir problemi tanımlayıp girdi ve çıkış elemanlarını belirleyerek çözüm planı yapar.",
+  "Bir değişkenle sistemin durumunu tutarak butona her basışta durumu değiştiren bir program kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Chrome tarayıcılı öğrenci bilgisayarları",
+  "Byte Kit kontrol kartı ve USB kablosu",
+  "Kırmızı ve yeşil LED modülü, buton modülü ve erken bitirenler için buzzer modülü",
+  "Çalışma Kâğıdı 3: Problem Çözme Kartı",
+  "Byte Kit yazılımı: Pinoo Studio → Byte Kit kartı → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img023.jpg",
+   "aciklama": [
+    "Byte Kit kartını ve Byte Kit Araba&#x27;yı bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Kırmızı LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Yeşil LED modülü",
+      "Kapı 2"
+     ],
+     [
+      "3",
+      "Buton modülü",
+      "Kapı 4"
+     ],
+     [
+      "4",
+      "Ek Etkinlik adımı için buzzer modülü",
+      "Kapı 5"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "led",
+       "kapi": 2
+      },
+      {
+       "tip": "buton",
+       "kapi": 4
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 5,
+       "secimli": "ek"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "hesap",
+         "var": "durum",
+         "ifade": 0,
+         "b": 1
+        },
+        {
+         "t": "surekli",
+         "b": 2,
+         "ic": [
+          {
+           "t": "eger",
+           "b": 3,
+           "kosul": {
+            "sensor": "buton",
+            "kapi": 4,
+            "op": "=",
+            "deger": 1,
+            "b": [
+             4,
+             5
+            ]
+           },
+           "ise": [
+            {
+             "t": "hesap",
+             "var": "durum",
+             "ifade": [
+              "-",
+              1,
+              {
+               "v": "durum"
+              }
+             ],
+             "b": 6,
+             "ek": [
+              7,
+              8
+             ]
+            },
+            {
+             "t": "bekle",
+             "s": 0.5,
+             "b": 9
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": 10,
+           "kosul": {
+            "var": "durum",
+            "op": "=",
+            "deger": 1,
+            "b": [
+             11,
+             12
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 1,
+             "b": 13
+            },
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 2,
+             "deger": 0,
+             "b": 14
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 0,
+             "b": 15
+            },
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 2,
+             "deger": 1,
+             "b": 16
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\n[durum v] i (0) yap\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\n[durum v] i ((1) - (durum)) yap\n(0.5) saniye bekle\nend\neğer <(durum) = (1)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\nend\nend",
+        "en": "when @greenFlag clicked\nset [durum v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [durum v] to ((1) - (durum))\nwait (0.5) seconds\nend\nif <(durum) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
+       }
+      }
+     ]
+    },
+    "cap": "<b>Şekil 10a: </b>Akıllı kapı tabelası bağlantıları. Kırmızı LED Kapı 1&#x27;e, yeşil LED Kapı 2&#x27;ye, buton Kapı 4&#x27;e takılır. Ek Etkinlik için buzzer Kapı 5&#x27;e takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img024.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa şu durum anlatılır: Öğretmenler odasında veya rehberlik servisinde görüşme yapılırken kapı sık sık çalınıyor ve içerideki görüşme bölünüyor. Kapının önünden içerinin müsait olup olmadığını anlamanın bir yolu olup olmadığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu yıl Byte Kit çalışmalarının yeni modül öğrenmek yerine günlük hayattaki problemleri çözmek üzerine kurulacağı duyurulur. Her hafta kullanılacak Problem Çözme Kartı (Çalışma Kâğıdı 3) tanıtılır: 1) Problem ne? 2) Kimi etkiliyor? 3) Ne algılanmalı (girdi)? 4) Ne yapılmalı (çıkış)? 5) Nasıl test edilecek?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Byte Kit kartı, kapı numaraları ve yazılım 3, 4 ve 5. sınıfta öğrenilenlerden hızlıca hatırlatılır (Şekil 10b ve Şekil 10c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img025.jpg",
+     "cap": "<b>Şekil 10b: </b>Byte Kit kontrol kartı ve kabloları. Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır, mavi USB kablosu kartı bilgisayara bağlar."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img026.jpg",
+     "cap": "<b>Şekil 10c: </b>Byte Kit yazılımı editörü. 1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak."
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Sorumluluk sahibi bireylerin bir işe başlamadan önce plan yaptığı açıklanır. Bugün modüller takılmadan önce Problem Çözme Kartı doldurularak çözümün plana dökülmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Problemden projeye giden yol anlatılır: Önce günlük hayattan bir sorun belirlenir, sonra bu sorunu çözecek bir düzenek tasarlanır. Kod en son yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Işıklı durum göstergesinin ne işe yaradığı açıklanır: Kırmızı ve yeşil ışık, bir yerin meşgul mü müsait mi olduğunu uzaktan bile anlaşılır kılar. Işığın rengi koddaki bir değişkene göre seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hastanelerde ameliyathane kapılarının üstündeki &quot;Ameliyat var, girmeyiniz&quot; ışıklı tabelaları ve otoparklarda boş yeri yeşil, dolu yeri kırmızı gösteren ışıklar bu tür göstergelere örnektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Problem Çözme Kartı sınıfla birlikte doldurulur: Problem kapının gereksiz çalınması, girdi odadaki kişinin bastığı buton, çıkış kapının dışındaki kırmızı &quot;meşgul&quot; ve yeşil &quot;müsait&quot; ışıklarıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Butona basıldığında ışığın bir kez değişip öyle kalması gerektiği, bunun için sistemin o anki durumunu hatırlayan bir değişkene ihtiyaç olduğu açıklanır. &quot;durum&quot; değişkeni 0 iken &quot;müsait&quot;, 1 iken &quot;meşgul&quot; anlamına gelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;1 − durum&quot; işleminin durumu her basışta 0&#x27;dan 1&#x27;e, 1&#x27;den 0&#x27;a çevirdiği tahtada gösterilir. 0,5 saniyelik beklemenin, butona tek basışın birden çok kez sayılmasını önlediği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek kod birlikte kurulur ve yeşil bayrağa basılarak çalıştırılır (Şekil 10d):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\n[durum v] i (0) yap\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\n[durum v] i ((1) - (durum)) yap\n(0.5) saniye bekle\nend\neğer <(durum) = (1)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nset [durum v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [durum v] to ((1) - (durum))\nwait (0.5) seconds\nend\nif <(durum) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Şekil 10d: </b>Akıllı kapı tabelası kodu. Kapı 4&#x27;teki butona her basıldığında durum değişkeni 0 ile 1 arasında değişir. Durum 1 ise Kapı 1&#x27;deki kırmızı LED, 0 ise Kapı 2&#x27;deki yeşil LED yanar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışma Kâğıdı 3&#x27;teki Problem Çözme Kartı&#x27;nı doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grubuyla birlikte LED&#x27;leri ve butonu tablodaki kapılara takar (Şekil 10a), kartı bilgisayara bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;durum&quot; değişkenini oluşturur ve tabela kodunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Butona birkaç kez basarak ışığın her basışta değiştiğini test eder ve projesini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tabela &quot;meşgul&quot; durumuna geçerken Kapı 5&#x27;teki buzzer&#x27;ın kısa bir bip sesi çıkarmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\n[durum v] i (0) yap\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\n[durum v] i ((1) - (durum)) yap\neğer <(durum) = (1)> ise\nBuzzer Kapı [5 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.2) saniye bekle\nBuzzer Kapı [5 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(0.5) saniye bekle\nend\neğer <(durum) = (1)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nset [durum v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [durum v] to ((1) - (durum))\nif <(durum) = (1)> then\nset buzzer port [5 v] value [1 v] :: #0e9a6c\nwait (0.2) seconds\nset buzzer port [5 v] value [0 v] :: #0e9a6c\nend\nwait (0.5) seconds\nend\nif <(durum) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Butona basılıp durum 1 olduğunda Kapı 5'teki buzzer 0,2 saniye öter. Böylece tabela \"meşgul\" durumuna geçerken kısa bir bip sesi duyulur.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Sarı LED ekleyerek üçüncü bir durum tasarlar: &quot;Birazdan müsait&quot;.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Problem Çözme Kartı&#x27;nı doldurmak kodlamayı nasıl kolaylaştırdı? &quot;durum&quot; değişkeni olmasaydı sistem nasıl çalışırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kapasitesi sınırlı bir alana giren kişileri sayan bir kütüphane ziyaretçi sayacı yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Değişken mantığında zorlanan öğrencilerin yanına gidilir. Önce butona basılı tutulduğu sürece kırmızı, bırakıldığında yeşil yanan değişkensiz sürüm kurulur, ardından değişken eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel sistemi hızlı tamamlayan öğrencilere, meşgul durumunda kaç dakikadır meşgul olunduğunu sayan ve 10 dakikayı geçince sarı LED&#x27;i yakan bir sürüm geliştirme görevi verilir."
+ ]
+}

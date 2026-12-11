@@ -1,0 +1,160 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Minecraft Education: Geri Dönüşüm ve Atık Ayrıştırma İstasyonu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+ },
+ "kazanim": [
+  "Parametreli bir fonksiyon kullanarak aynı yapıyı farklı özelliklerle inşa eden bir kod yazar.",
+  "Plastik, cam ve organik gibi atık türlerine göre ayrı toplama kutuları inşa eden ve etiketleyen bir sistem kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Minecraft Education programı"
+ ],
+ "araclar": [
+  {
+   "ad": "Minecraft Education",
+   "logo": "gorseller/img050.jpg",
+   "aciklama": [
+    "Minecraft&#x27;ın eğitim sürümü. Okul hesabıyla giriş yapılır; Ajan, Code Builder&#x27;daki bloklarla kodlanır.",
+    "<a href=\"https://education.minecraft.net\" target=\"_blank\">https://education.minecraft.net</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada plastik, cam ve organik atıklar için farklı renklerdeki geri dönüşüm kutularının fotoğrafı gösterilir. Atıkların türüne göre ayrılmasının çevreye neden katkı sağladığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin &quot;KutuYap&quot; adında bir fonksiyon yazıp bu fonksiyonu farklı malzemelerle çağırarak üç farklı atık toplama istasyonu inşa etmek olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettikleri çözümlerle toplumsal sorunların çözümüne katkı sağladığı açıklanır. Bugün kodlanacak geri dönüşüm istasyonunun çevre kirliliği sorununa küçük bir çözüm sunduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geri dönüşümün önemi anlatılır: Kâğıt, plastik, cam ve metal atıklar ayrı toplanırsa yeniden kullanılabilir. Bu, doğal kaynakları ve enerjiyi korur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Otomatik ayrıştırmanın mantığı açıklanır: Ayrıştırma tesislerinde atıklar bantlar üzerinde ilerler; makineler her atığı türüne göre farklı bölmelere yönlendirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Büyük geri dönüşüm tesislerinde mıknatıslar metalleri, hava üfleyiciler hafif plastikleri, kameralar da farklı renkteki camları ayırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada 23. haftada yazılan &quot;BarınakYap&quot; fonksiyonu hatırlatılır ve aynı kodu tekrar tekrar yazmak yerine fonksiyon kullanmanın neden daha verimli olduğu tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;KutuYap&quot; fonksiyonuna bir blok türü parametresi eklenir. Fonksiyon farklı renkte yünlerle çağrıldığında farklı renkte kutular inşa edildiği canlı olarak gösterilir (Şekil 26a).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[kutular] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\nçağır KutuYap [Sarı Yün v] :: #3455db\nistemci [sol v] yönünde (4) kadar ilerlesin :: #d83b01\nçağır KutuYap [Açık Mavi Yün v] :: #3455db\nistemci [sol v] yönünde (4) kadar ilerlesin :: #d83b01\nçağır KutuYap [Yeşil Yün v] :: #3455db\n\nfonksiyon KutuYap (malzeme :: #c0392b) :: hat #3455db\nagent blok ayarla veya eşya (malzeme :: #c0392b) sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(2) kere tekrarla :: #569138\n(4) kere tekrarla :: #569138\n(2) kere tekrarla :: #569138\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [geri v] yerleştirsin :: #d83b01\nend\nistemci [sağ v] yönüne dönsün :: #d83b01\nend\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nend\nistemci [düşük v] yönünde (2) kadar ilerlesin :: #d83b01",
+      "en": "on chat command [kutular] :: hat #0078d7\nagent teleport to player :: #d83b01\ncall KutuYap [Yellow Wool v] :: #3455db\nagent move [left v] by (4) :: #d83b01\ncall KutuYap [Light Blue Wool v] :: #3455db\nagent move [left v] by (4) :: #d83b01\ncall KutuYap [Green Wool v] :: #3455db\n\nfunction KutuYap (malzeme :: #c0392b) :: hat #3455db\nagent set block or item (malzeme :: #c0392b) count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (2) :: #569138\nrepeat (4) :: #569138\nrepeat (2) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [back v] :: #d83b01\nend\nagent turn [right v] :: #d83b01\nend\nagent move [up v] by (1) :: #d83b01\nend\nagent move [down v] by (2) :: #d83b01"
+     },
+     "cap": "<b>Şekil 26a: Parametreli KutuYap fonksiyonu. </b>&quot;malzeme&quot; parametresi Ajan&#x27;ın envanterine konacak bloğu belirler. Fonksiyon sarı, açık mavi ve yeşil yünle üç kez çağrılarak üç ayrı atık kutusu inşa edilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;KutuYap&quot; fonksiyonunu bir blok türü parametresiyle tanımlayan kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyonu plastik, cam ve organik atıklar için üç farklı renkte blok türüyle çağırarak üç ayrı toplama kutusu inşa eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kutuların hangi atık türüne ait olduğunu belirtmek için her kutunun önüne bir tabela yerleştirir ve üzerine yazı yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kutuları yan yana ve eşit aralıklarla dizen bir döngü ekler.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "minecraft",
+      "tr": "[sira] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\n(4) kere tekrarla :: #569138\nçağır KutuYap [Sarı Yün v] :: #3455db\nistemci [sol v] yönünde (5) kadar ilerlesin :: #d83b01\nend",
+      "en": "on chat command [sira] :: hat #0078d7\nagent teleport to player :: #d83b01\nrepeat (4) :: #569138\ncall KutuYap [Yellow Wool v] :: #3455db\nagent move [left v] by (5) :: #d83b01\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Döngü KutuYap fonksiyonunu dört kez çağırır. Her kutudan sonra Ajan 5 blok sola kayarak kutuları eşit aralıklarla dizer.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fonksiyon kullanmadan bu üç kutuyu yapsaydınız kodunuz nasıl olurdu? Atıkların ayrıştırılması çevreye nasıl bir katkı sağlar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Ajan&#x27;a bir topluluk bahçesi kurdurulup otomatik sulama sisteminin kodlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fonksiyon tanımlamakta veya parametre kullanmakta zorlanan öğrencilerin yanına gidilir. Parametresiz, sabit renkli tek bir kutu kodu birlikte kurulur. Parametre daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Üç kutuyu hızlı tamamlayan öğrencilere, pil ve elektronik atıklar için dördüncü bir kutu ve özel bir uyarı tabelası ekleme görevi verilir."
+ ]
+}
