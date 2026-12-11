@@ -1,0 +1,166 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Teachable Machine ile Yapay Zekâ Modelleri",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Elde ettiği bilgileri sorgular."
+ },
+ "kazanim": [
+  "Google Teachable Machine platformunun temel arayüzünü tanır.",
+  "Kamera kullanarak görsel sınıflandırma modeli oluşturur.",
+  "Farklı sınıflar (kategoriler) için örnek veri toplar.",
+  "Eğittiği modelin tahminlerini sorgulayarak doğruluğunu değerlendirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı öğrenci bilgisayarları",
+  "Google Teachable Machine platformu"
+ ],
+ "araclar": [
+  {
+   "ad": "Google Teachable Machine",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Kod yazmadan, örneklerle görüntü, ses ve poz sınıflandırma modeli eğitilen tarayıcı tabanlı araç.",
+    "<a href=\"https://teachablemachine.withgoogle.com\" target=\"_blank\">https://teachablemachine.withgoogle.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Google Teachable Machine platformu açılarak derse başlanır. Geçen hafta yapay zekânın günlük hayattaki örneklerinin konuşulduğu, bugün ise kendi yapay zekâ modellerinin eğitileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Platformun ekrandaki görüntüyü sınıflara ayırarak öğrendiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin elde ettiği bilgiyi olduğu gibi kabul etmediği, sürekli sorguladığı açıklanır. Bugün eğitilen yapay zekâ modelinin verdiği her tahminin sorgulanarak modelin doğru mu yanlış mı öğrendiğinin birlikte test edileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir yapay zekâ modelinin nasıl eğitildiği anlatılır: Model, her sınıf için gösterilen örneklerden öğrenir. Ne kadar çok ve çeşitli örnek gösterilirse model o kadar iyi tanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin neden yanılabileceği açıklanır: Model yalnızca gördüğü örneklere benzeyen şeyleri tanır. Hep aynı ışıkta çekilen fotoğraflarla eğitilen model farklı bir ortamda yanılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon galerileri fotoğrafları kişilere, hayvanlara ve yemeklere göre kendiliğinden gruplar. Bu, milyonlarca örnekle eğitilmiş modellerle yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Image Project adlı yeni bir görsel proje oluşturulur. Ekranda &quot;Class 1&quot; ve &quot;Class 2&quot; adlı iki sınıf görülür. Arayüzün İngilizce olduğu belirtilir ve düğmelerin anlamı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 2a: Teachable Machine görsel proje ekranı.</b> 1: Kalem simgesiyle değiştirilen sınıf adı. 2: Webcam ile örnek toplama. 3: Dosyadan örnek yükleme. 4: Yeni sınıf ekleme. 5: Modeli eğiten Train Model düğmesi. 6: Canlı önizleme gösteren Preview bölümü."
+    },
+    {
+     "t": "li",
+     "h": "Kameraya bir nesne (örneğin bir kalem) tutularak &quot;Class 1&quot; için örnek görüntüler kaydedilir. Farklı bir nesne (örneğin bir defter) gösterilerek &quot;Class 2&quot; için örnek görüntüler kaydedilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Train Model&quot; düğmesine basılarak modelin eğitim süreci başlatılır. Eğitim tamamlandığında &quot;Preview&quot; bölümünde modelin tahminleri gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kamera yanlış bir açıya çevrilerek modelin bazen hatalı tahmin yapabileceği gösterilir ve bu durumun nedeni sınıfa sorulur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Teachable Machine&#x27;de yeni bir görsel proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az iki farklı sınıf belirler (örneğin iki farklı el hareketi veya iki farklı nesne).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her sınıf için kamera aracılığıyla örnek görüntüler toplar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Train Model&quot; düğmesiyle modeli eğitir ve &quot;Preview&quot; bölümünde farklı açılardan test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin yanlış tahmin yaptığı durumları not alır. Bu hataların yetersiz veri, benzer görüntüler veya ışık farkı gibi hangi nedenlerden kaynaklanabileceğini tartışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hatalı tahmin edilen sınıfa yeni örnekler ekleyip modeli yeniden eğitir ve sonucu karşılaştırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Modeliniz hangi durumlarda yanlış tahmin yaptı? Modelin doğruluğunu artırmak için ne yapılabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Byte Kit kartının bilgisayara bağlanacağı ve hazır nesne tanıma bloklarıyla bir uyarı sisteminin kurulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kamera ile veri toplarken veya sınıf oluştururken zorlanan öğrencilerin yanına gidilir. Basit ve net iki nesne (örneğin kalem ve silgi) önerilerek süreç somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Modelini hızlı tamamlayan öğrencilere üçüncü bir sınıf ekleyerek modelin ayrım yapma başarısını test etme ve farklı arka plan koşullarında modeli yeniden değerlendirme görevi verilir."
+ ]
+}

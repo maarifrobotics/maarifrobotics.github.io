@@ -1,0 +1,154 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Python: Özgün Proje – Küçük Oyun veya Uygulama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Koşul, döngü, liste ve fonksiyon gibi öğrendiği Python yapılarını birleştirerek özgün bir konsol oyunu veya uygulaması geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı",
+  "Çalışma Kâğıdı 2: Python Proje Fikir Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son yedi haftada öğrenilen if-elif-else, mantıksal operatörler, while ve for döngüleri, listeler ve fonksiyonlar kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün bu yapılardan en az üçü seçilerek bilgi yarışması, hesaplayıcı, kelime oyunu veya not ortalaması hesaplayıcı gibi özgün bir konsol uygulaması yazılacağı duyurulur. Çalışma Kâğıdı 2&#x27;deki Python Proje Fikir Kartı dağıtılarak geliştirilmek istenen programın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedefler belirlediği açıklanır. Bugün her öğrencinin çok büyük ve karmaşık bir fikir yerine, 40 dakikada gerçekten tamamlanabilecek net ve ulaşılabilir bir hedef belirlemesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenilenlerin bir projede birleştirilmesi anlatılır: Liste, döngü, koşul ve fonksiyon birlikte kullanılınca küçük ama gerçek bir uygulama ortaya çıkar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programı adım adım geliştirmenin faydası açıklanır: Önce en basit hâli yazılır ve çalıştırılır, sonra her seferinde tek bir özellik eklenip denenir. Böylece hata çıktığında nereden geldiği kolayca bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bilgi yarışması uygulamaları da soruları bir listede tutar, döngüyle sorar, koşulla cevabı kontrol eder ve puanı bir değişkende toplar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje sunulur: soruları ve cevapları iki listede tutan, her cevabı bir fonksiyonla kontrol eden ve toplam puanı hesaplayan bir &quot;Bilgi Yarışması&quot; (Şekil 18a).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programın hangi yapılarla kurulduğu sınıfla birlikte incelenir: sorular ve cevaplar listede tutulur, for döngüsü soruları sırayla sorar, kontrol_et() fonksiyonu cevabı karşılaştırır ve kazanılan puanı döndürür. lower() komutunun &quot;Ankara&quot; ile &quot;ankara&quot; cevabını eşit saymak için kullanıldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img029.jpg",
+     "cap": "<b>Şekil 18a: </b>&quot;Bilgi Yarışması&quot; programı. 1: Kod. Sorular ve cevaplar iki listede tutulur, kontrol_et() fonksiyonu doğru cevapta 10, yanlışta 0 döndürür. 2: Çıktı. Üç sorudan ikisi doğru cevaplandığı için toplam puan 20 olur."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı programı kodlamaya başlar. Programında en az bir liste, bir döngü ve bir fonksiyon kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu çalıştırıp test eder. Hata mesajlarını okuyarak düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını proje.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programına oyunun sonunda &quot;Tekrar oynamak ister misiniz?&quot; sorusunu soran bir while döngüsü ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çıktıyı f-string ve çizgilerle daha okunaklı hâle getirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün kendinize belirlediğiniz hedefe ulaşabildiniz mi? Hedefinizi belirlerken nelere dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta 7. sınıfta tanınan Kodular&#x27;a geri dönülerek listelerle çalışan bir mobil uygulama geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Çok büyük bir hedef belirleyip başlangıçta zorlanan öğrencilerin yanına gidilir. Hedef daha küçük, tek bir özelliğe (örneğin yalnızca tek bir hesaplama) indirgenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hedefini hızlı tamamlayan öğrencilere, programlarına ek bir özellik (örneğin sonuçları sayma veya işlemi tekrarlama) kazandırma görevi verilir."
+ ]
+}

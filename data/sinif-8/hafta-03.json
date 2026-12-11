@@ -1,0 +1,345 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Byte Kit: Nesne Tanıma ile Akıllı Uyarı Sistemi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "Pinoo Studio&#x27;da &quot;Nesne Tanıma&quot; eklentisini projeye ekler.",
+  "Kartı bilgisayara bağlayıp kodunu Canlı Mod&#x27;da çalıştırır.",
+  "Kameranın algıladığı nesneye göre LED ve buzzer&#x27;ı açıp kapatan bir kod kurar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, LED ve Buzzer modülleri, bağlantı kabloları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki tabloya göre takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır (Şekil 3a, Şekil 3b)."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Buzzer modülü",
+      "Kapı 2"
+     ],
+     [
+      "3",
+      "USB kablosu",
+      "Kart ile bilgisayar arasına"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img004.jpg",
+    "cap": "<b>Şekil 3a: Byte Kit kontrol kartı (Pinoo Shield) ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 2,
+         "ic": [
+          {
+           "t": "bilgi",
+           "b": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "yz": "kamera",
+            "op": "=",
+            "deger": "insan",
+            "b": [
+             5
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 1,
+             "b": 6
+            },
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 1,
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 0,
+             "b": 8
+            },
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 0,
+             "b": 9
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #4cbf56\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4cbf56\neğer <[insan v] algılandı mı? :: #4cbf56> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+        "en": "when @greenFlag clicked\nturn video [on v] on stage :: #4cbf56\nforever\nanalyze image from [stage v] :: #4cbf56\nif <is [person v] detected? :: #4cbf56> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "kamera",
+       "tr": "Kamerada",
+       "en": "On camera",
+       "sec": [
+        {
+         "v": "insan",
+         "tr": "👤 İnsan",
+         "en": "👤 Person"
+        },
+        {
+         "v": "tel",
+         "tr": "📱 Cep telefonu",
+         "en": "📱 Cell phone"
+        },
+        {
+         "v": "",
+         "tr": "Hiçbiri",
+         "en": "None"
+        }
+       ],
+       "ilk": ""
+      }
+     ]
+    },
+    "cap": "<b>Şekil 3b: LED ve buzzer bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img005.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılarak derse başlanır. Geçen hafta bir modelin örneklerle nasıl eğitildiğinin görüldüğü, bugünden itibaren ise kameranın gördüğü nesneleri tanıyan, önceden eğitilmiş hazır yapay zekâ bloklarının kullanılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kameranın bir nesneyi tanıdığı an, bu bilginin bir karttaki LED veya buzzer&#x27;ı nasıl tetikleyebileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Bugün kurulacak sistemin, yapay zekâ ile fiziksel donanımın birlikte çalıştığı güncel bir teknolojiyi temsil ettiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekâ ile elektroniğin birleşmesi anlatılır: Kamera ve yapay zekâ bir nesneyi tanır, kontrol kartı da bu karara göre LED yakar veya buzzer çaldırır. Böylece yapay zekâ fiziksel bir tepkiye dönüşür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güven değerinin anlamı açıklanır: Model her tanımada ne kadar emin olduğunu gösteren bir sayı verir. Bu sayı düşükse sistemin harekete geçmemesi daha güvenlidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı fabrikalarda kameralar banttan geçen ürünleri inceler; hatalı bir ürün gördüğünde ışıklı ve sesli uyarı verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada pinoocode.com açılır. &quot;Pinoo Shield&quot; kartı ve &quot;Dikey Bloklar&quot; seçilerek &quot;Editörü Başlat&quot; düğmesine basılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Karta Bağlan&quot; düğmesiyle kart bağlanır ve &quot;Canlı Mod&quot; seçeneğinin işaretli olduğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img006.jpg",
+     "cap": "<b>Şekil 3c: Pinoo Studio editörü.</b> 1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Eklenen eklentinin blokları. 6: Kodu başlatan yeşil bayrak."
+    },
+    {
+     "t": "li",
+     "h": "Sol alttaki eklenti düğmesine basılır. &quot;Yapay Zekâ (AI)&quot; süzgecinden &quot;Nesne Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img007.jpg",
+     "cap": "<b>Şekil 3d: Eklenti kütüphanesi.</b> 1: Yapay Zekâ (AI) süzgeci. 2: Yüz Tanıma. 3: Nesne Tanıma. 4: El Tanıma. 5: Gerçek Zamanlı Konuşma Tanıma. Kart Tanıma eklentisi listenin devamındadır."
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod adım adım kurulur ve yeşil bayrağa basılarak çalıştırılır. Kameraya bir kişi girdiğinde LED&#x27;in yanması ve buzzer&#x27;ın ötmesi, kişi çıktığında ikisinin de kapanması beklenir.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #4cbf56\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4cbf56\neğer <[insan v] algılandı mı? :: #4cbf56> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #4cbf56\nforever\nanalyze image from [stage v] :: #4cbf56\nif <is [person v] detected? :: #4cbf56> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Şekil 3e: Nesne tanıma ile uyarı sistemi.</b> 1: Kod yeşil bayrakla başlar. 2: Kamera açılır. 3: Her turda görüntü yeniden analiz edilir. 4: Koşul: insan algılandı mı? 5: Algılandıysa LED ve buzzer açılır. 6: Algılanmadıysa ikisi de kapanır."
+    },
+    {
+     "t": "li",
+     "h": "Bloklar &quot;sürekli tekrarla&quot; içinde olduğu için denetimin durmadan yinelendiği, bu blok olmasaydı koşula yalnızca bir kez bakılacağı açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pinoo Studio&#x27;yu açar, kartı bağlar ve &quot;Nesne Tanıma&quot; eklentisini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şekil 3e&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Kameranın önüne geçip çekilerek LED ve buzzer&#x27;ın tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;insan&quot; yerine menüden başka bir nesne (örneğin cep telefonu) seçerek sistemi yeniden test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Buzzer Ses Çıkar Kapı (2) Nota (C4) Aralık (0.25)&quot; bloğuyla uyarıyı tek bir nota olarak çaldırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir &quot;eğer&quot; bloğu ekleyerek iki farklı nesne için farklı tepki tanımlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #4cbf56\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4cbf56\neğer <[insan v] algılandı mı? :: #4cbf56> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\neğer <[cep telefonu v] algılandı mı? :: #4cbf56> ise\nBuzzer Ses Çıkar Kapı [2 v] Nota [C4 v] Aralık [0.25 v] :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #4cbf56\nforever\nanalyze image from [stage v] :: #4cbf56\nif <is [person v] detected? :: #4cbf56> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nif <is [cell phone v] detected? :: #4cbf56> then\nbuzzer play port [2 v] note [C4 v] beat [0.25 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> İnsan algılandığında LED yanar. Cep telefonu algılandığında buzzer \"Ses Çıkar\" bloğuyla tek bir nota çalar.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Modeliniz bir nesneyi tanıdığında LED ve buzzer nasıl tepki verdi? Yapay zekâ ile donanımı birleştirmek size ne gibi bir güç kazandırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yüz ifadesi tanıma ile LED kontrolünün yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;Nesne Tanıma&quot; bloklarını bulmakta veya koşullu bloğu kurmakta zorlanan öğrencilerin yanına gidilir. Yalnızca &quot;insan&quot; algılandığında LED yakmak gibi tek bir nesne-tepki eşleşmesi birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, üç veya daha fazla nesne sınıfı için farklı buzzer notaları ve LED yanıp sönme desenleri (örneğin bir, iki ya da üç kez yanıp sönme) tanımlayan gelişmiş bir uyarı sistemi kurma görevi verilir."
+ ]
+}

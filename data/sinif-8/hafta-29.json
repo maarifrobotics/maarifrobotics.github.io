@@ -1,0 +1,161 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Özgün Ürün Tasarımı ve Sunum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+ },
+ "kazanim": [
+  "Çevresinde fark ettiği bir ihtiyaca yönelik ürün fikri geliştirir.",
+  "Eskizden modele, modelden sunuma uzanan tasarım sürecini kullanarak özgün bir ürün tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı",
+  "Çalışma Kâğıdı 4: Ürün Tasarım Kartı",
+  "Cetvel"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Son dört haftada tasarlanan biblo, dondurma, kupa ve telefon standı hatırlatılır. Her ürünün hangi ihtiyaca cevap verdiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün her öğrencinin okulda, evde veya sınıfta fark ettiği bir ihtiyaca yönelik kendi ürününü tasarlayacağı duyurulur. Kalemlik, anahtarlık, kulaklık askısı, bitki saksısı veya kablo düzenleyici gibi örnekler verilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. İyi bir ürün fikrinin çoğu zaman günlük hayatta karşılaşılan küçük bir sorundan doğduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tasarım sürecinin adımları anlatılır: İhtiyaç belirlenir, eskiz çizilir, ölçülere karar verilir, model yapılır, değerlendirilir ve geliştirilir. Bu adımlar tekrar edilerek ürün iyileştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç boyutlu yazıcının nasıl çalıştığı açıklanır: Üç boyutlu yazıcı, bilgisayardaki modeli, eritilmiş plastiği ince katmanlar hâlinde üst üste dökerek gerçek bir nesneye dönüştürür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hastanelerde hastaya özel protezler ve yedek parçalar, bilgisayarda tasarlanıp üç boyutlu yazıcıyla basılarak üretilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tahtada tasarım süreci beş adım olarak yazılır: ihtiyacı belirle, eskiz çiz, ölçülere karar ver, modelle, değerlendir ve geliştir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek bir ürün üzerinden süreç gösterilir: Sınıfta kalemlerin dağılması ihtiyacı için bölmeli bir kalemlik eskizi çizilir. Cylinder ile gövde oluşturulur, 27. haftadaki gibi Split Face ve itme ile içi boşaltılır, iç kısma ince bir bölme bırakılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SolidWorks for Kids&#x27;in Print It bölümünün, modelin üç boyutlu yazıcıda basılabilmesi için dosya hazırladığı gösterilir. Okulda üç boyutlu yazıcı varsa en iyi tasarımların fuar için basılabileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ürün sunumunda ürünün adı, çözdüğü ihtiyaç, kullanılan araçlar ve bir sonraki sürümde yapılacak geliştirme olmak üzere dört bilginin yer alacağı açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fark ettiği ihtiyacı ve ürün fikrini Çalışma Kâğıdı 4&#x27;teki Ürün Tasarım Kartı&#x27;na bir cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürününün ölçülü eskizini kartına çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürününü SolidWorks for Kids&#x27;te modeller ve Style It ile renklendirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürününün ekran görüntüsünü alır ve dört bilgilik kısa sunumunu hazırlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Print It ile ürününü üç boyutlu baskıya hazırlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir arkadaşının ürününü inceleyip bir geliştirme önerisi yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci ürününü bir dakikada sunar. Ders şu sorularla değerlendirilir: Ürününüz hangi ihtiyaca cevap veriyor? Bir sonraki sürümde neyi değiştirirdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yıl sonu proje fuarı için takımların kurulacağı ve proje fikirlerinin planlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>İhtiyaç bulmakta zorlanan öğrencilere tahtadaki örnek listeden biri seçtirilir. Modelleme 27. veya 28. haftadaki adımlar takip edilerek yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Ürününü hızlı tamamlayan öğrencilere, birbirine geçen iki parçadan oluşan bir ürün (kapaklı kutu gibi) tasarlama ve parçaların uyumu için ölçü payı bırakma görevi verilir."
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "no": 14,
+ "meta": {
+  "Konu": "Python: For Döngüsü ve range()",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Zamanı etkili ve verimli kullanır."
+ },
+ "kazanim": [
+  "for döngüsünün yapısını ve range() fonksiyonunun kullanımını açıklar.",
+  "Belirli bir sayı aralığında toplam veya çarpım hesaplayan bir döngü kodu yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada geçen hafta öğrenilen while döngüsü hatırlatılır: while bir koşul doğru olduğu sürece çalışır, kaç kez döneceği önceden bilinmez. Ardından 1&#x27;den 10&#x27;a kadar sayıları yazdırmak gibi tekrar sayısının baştan bilindiği bir durum tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tekrar sayısı belli olduğunda for döngüsünün daha kısa ve okunaklı olduğu açıklanır. Aynı işin while ve for ile iki farklı yazımı yan yana gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin zamanını etkili ve verimli kullandığı açıklanır. Bugün öğrenilecek döngülerin, tekrar eden işlemleri elle yazmak yerine birkaç satırda çözerek zamanın verimli kullanılmasını sağlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "for döngüsünün while&#x27;dan farkı anlatılır: for, kaç kez döneceği baştan belli olan işler için kullanılır. range() ile verilen sayıları tek tek gezer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "range() fonksiyonu açıklanır: range(1, 6) 1&#x27;den başlar, 6&#x27;ya gelmeden durur; yani 1, 2, 3, 4, 5 sayılarını üretir. İkinci sayının dâhil olmadığı unutulmamalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir antrenör sporcuya &quot;10 tur koş&quot; dediğinde tur sayısı baştan bellidir. Bilgisayar da bu tür tekrarları for döngüsüyle yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada for döngüsüyle 1&#x27;den 5&#x27;e kadar sayıları yazdıran kod gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(1, 6):               # 1&#x27;den 5&#x27;e kadar sayar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(i)                        # sayıyı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "range(1, 6) ifadesinin 1&#x27;den başlayıp 6&#x27;ya gelmeden durduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aynı döngü kullanılarak 1&#x27;den 10&#x27;a kadar sayıların toplamının hesaplandığı kod kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "toplam = 0                          # toplam 0&#x27;dan başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(1, 11):              # 1&#x27;den 10&#x27;a kadar sayar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    toplam = toplam + i             # sayıyı toplama ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Toplam:&quot;, toplam)            # toplamı yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img025.jpg",
+     "cap": "<b>Şekil 14a: for döngüsüyle toplam.</b> 1: Kod. 2: Çıktı: Toplam: 55."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "for döngüsü kullanarak 1&#x27;den 20&#x27;ye kadar sayıları ekrana yazdıran bir kod yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir toplam değişkeni oluşturarak 1&#x27;den 100&#x27;e kadar sayıların toplamını hesaplar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "range() değerlerini (döngü sınırlarını) değiştirerek çıktının nasıl değiştiğini gözlemler. Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir çarpım değişkeniyle 1&#x27;den 5&#x27;e kadar sayıların çarpımını hesaplar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "carpim = 1                          # çarpım 1&#x27;den başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(1, 6):               # 1&#x27;den 5&#x27;e kadar sayar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    carpim = carpim * i             # sayıyla çarpar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Çarpım:&quot;, carpim)            # çarpımı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "range(2, 21, 2) ile yalnızca çift sayıları yazdırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Aynı işlemi döngü kullanmadan yazmaya çalışsaydınız ne kadar zaman kaybederdiniz? for döngüsünü hangi tür işlemlerde kullanmayı tercih edersiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta birden fazla veriyi tek bir değişkende saklamayı sağlayan listelerin öğrenileceği ve for döngüsünün listelerle birlikte kullanılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> range() fonksiyonunun başlangıç ve bitiş mantığını karıştıran öğrencilerin yanına gidilir. 1&#x27;den 3&#x27;e kadar gibi küçük bir aralıkla döngü birlikte adım adım izlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel döngüleri hızlı tamamlayan öğrencilere, iç içe iki döngü kullanarak basit bir çarpım tablosu yazdıran bir kod geliştirme görevi verilir. İç içe döngüye nested loop denir."
+ ]
+}

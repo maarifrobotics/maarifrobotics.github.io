@@ -399,6 +399,20 @@ const DevreSim = (() => {
       b.addEventListener("click", () => { arabaX = 30; arabaCizim(); });
       denetimler.push(() => { dg.textContent = `${mesafeCm()} cm`; });
     }
+    // yapay zekâ girdileri (kamera / mikrofon): seçenek düğmeleri
+    const yz = {};
+    (spec.yz || []).forEach((g) => {
+      yz[g.id] = g.ilk ?? "";
+      const ad = g[dil === "en" ? "en" : "tr"];
+      sk.insertAdjacentHTML("beforeend", `<div class="ds-sd ds-yz"><span>${ad}:</span> ${g.sec.map((o, i) => `<button type="button" class="ds-btn ds-yzb" data-i="${i}">${o[dil === "en" ? "en" : "tr"]}</button>`).join(" ")}</div>`);
+      const satir = sk.lastChild, dugmeler = [...satir.querySelectorAll("button")];
+      let zt;
+      dugmeler.forEach((b) => b.addEventListener("click", () => {
+        const o = g.sec[+b.dataset.i]; yz[g.id] = o.v;
+        if (g.anlik) { clearTimeout(zt); zt = setTimeout(() => { yz[g.id] = g.ilk ?? ""; }, 1500); }
+      }));
+      denetimler.push(() => dugmeler.forEach((b) => b.classList.toggle("secili", g.sec[+b.dataset.i].v === yz[g.id])));
+    });
     if (!denetimler.length) kap.querySelector(".ds-sensor").remove();
     const denetimGuncelle = () => denetimler.forEach((f) => f());
     denetimGuncelle();
@@ -491,7 +505,7 @@ const DevreSim = (() => {
     const kosulDogru = (k) => {
       if (k.veya) return k.veya.some(kosulDogru);
       if (k.ve) return k.ve.every(kosulDogru);
-      const v = k.var != null ? (degisken[k.var] ?? 0) : sensorOku(k.sensor, k.kapi);
+      const v = k.yz != null ? yz[k.yz] : k.var != null ? (degisken[k.var] ?? 0) : sensorOku(k.sensor, k.kapi);
       const w = degerAl(k.deger);
       return k.op === "=" ? v == w : k.op === "<" ? v < w : v > w;
     };

@@ -1,0 +1,184 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Ürün Tasarımı – Dondurma Modeli",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Box, Cone, Cylinder ve Globe gibi temel geometrik şekilleri ekleyip çıkarma, Bridge adlı köprüleme ve boyutlandırma araçlarını kullanarak bir külahlı dondurma modeli tasarlar.",
+  "&quot;Style It&quot; bölümündeki Bucket ve Paint araçlarıyla modelini renklendirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada gerçek bir külahlı dondurma fotoğrafı gösterilerek derse başlanır. Bir dondurmanın külah, dondurma topları ve üzerindeki sos olmak üzere üç ana parçadan oluştuğu sınıfa hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, bu parçaları tek tek modelleyip birleştirerek bir külahlı dondurma tasarlamak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin fikirlerini gerçekleştirmek için uygun ve ulaşılabilir bir hedef belirlediği açıklanır. Bugün her öğrencinin &quot;kendi dondurmamı tasarlayacağım&quot; hedefiyle adım adım ilerleyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tasarımda renk ve ayrıntının yeri anlatılır: Temel şekil tamamlandıktan sonra renk, doku ve küçük ayrıntılar eklenir. Ayrıntılar tasarımı gerçeğe yaklaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Döndürme ile şekil oluşturma açıklanır: Bir yarım çizim kendi ekseni etrafında döndürülerek külah gibi yuvarlak nesneler oluşturulabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Dondurma, çikolata ve bisküvi gibi ürünlerin kalıpları üretilmeden önce bilgisayarda üç boyutlu olarak tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada aşağıdaki adımlar tek tek gösterilerek uygulanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir proje sayfası açılması gerektiği belirtilir. Ekranın sağ üst köşesindeki + simgesine tıklanıp açılan seçeneklerden Shape It seçilerek yeni proje ekranı açılır. Ekranın alt alanındaki butonlarla araçların nasıl aktif edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarım ekranına bir Box şekli eklenir, şeklin üst alanı seçilir ve Remove seçeneğiyle o alan silinerek çıkarma mantığı öğretilir (Şekil 26a).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Shapes butonundan bir Cone şekli eklenir. CTRL tuşu basılıyken Cone şeklinin üst ve alt alanları birlikte seçilip Bridge özelliğiyle külahın içi boşaltılır. Üst alan genişletilip orta ve alt kısım daraltılarak külahın konik ve dalgalı görünümü elde edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görüntü ters çevrilip bir Cylinder şekli eklenir. Kırmızı ve yeşil okların ucundaki sarı konik uçlara tıklanarak boyutlandırma sırasında ilgili eksenlerin kilitlendiği açıklanır. Mavi ok yardımıyla küçültme yapılıp şekil külahın ucuna indirilir ve boyutlandırılır (Şekil 26b).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekran tekrar döndürülüp Globe şekliyle dondurma topları oluşturulur, üzerine sos hazırlanır ve külah tasarımı geliştirilerek dondurma tamamlanır (Şekil 26b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img042.jpg",
+     "cap": "<b>Şekil 26a: Çıkarma ve Bridge adım adım. </b>Box şeklinin üst alanı seçilip Remove ile silinir. Cone eklenir, CTRL basılıyken üst ve alt alan birlikte seçilir ve Bridge ile külahın içi boşaltılır. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img043.jpg",
+     "cap": "<b>Şekil 26b: Külah, uç ve dondurma topları adım adım. </b>Cone ters çevrilip üstü genişletilerek külah yapılır. Eksenler kilitlenerek küçültülen Cylinder külahın ucuna eklenir. Globe şekilleri dondurma topu olur. Style It ekranında Bucket ve Paint ile renkler ve sos eklenir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir proje açar. Cone şekliyle külahı oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Globe şekliyle en az bir dondurma topu ekler ve külahın üzerine yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parçaları oklar ve sarı konik uçlarla boyutlandırıp hizalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Style It&quot; bölümünde Bucket aracıyla külahı ve dondurma topunu renklendirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bridge özelliğiyle külahın içini boşaltır. Cylinder şekliyle külahın ucunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tasarımına kendi eklemelerini yapar: ek dondurma topu, sos, fındık parçaları veya farklı bir külah deseni.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrencinin tasarımı sınıfa gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Külahı oluştururken hangi adım en zorlayıcıydı, nasıl çözüldü? Tasarıma kendinizden ne eklediniz? Bu eklemeyi yaparken kendinize hangi hedefi belirlediniz? Bir fikri gerçeğe dönüştürmek için hedefi küçük adımlara bölmek neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bugün öğrenilen içini boşaltma ve Bridge araçlarıyla günlük hayatta kullanılan bir ürünün tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bridge ve eksen kilitleme adımlarında zorlanan öğrencilerin yanına gidilir. Önce yalnızca külah için Cone ve tek top için Globe şekliyle basit bir dondurma tamamlatılır. Sos ve Cylinder ayrıntıları bu öğrencilerden beklenmez.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel dondurmayı hızlı tamamlayan öğrencilere, birden fazla dondurma topu, akan sos efekti, külah üzerinde desen çalışması veya dondurmayı tutan bir stand tasarlama görevi verilir. Bu öğrenciler ayrıca yeni bir projede &quot;Ball&quot; şeklini ekleyip Bucket ve Paint araçlarıyla desenlendirerek, &quot;Sticker&quot; ve &quot;Scene&quot; kategorilerinden çıkartma ve arka plan ekleyerek bir top modeli tasarlayabilir."
+ ]
+}

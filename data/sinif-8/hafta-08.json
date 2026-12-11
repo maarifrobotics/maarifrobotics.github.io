@@ -1,0 +1,341 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "Byte Kit: Sayı Kartları Tanıma ile Sayı Tahmin Oyunu ve LCD Ekran",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "&quot;Kart Tanıma&quot; eklentisiyle sayı kartlarını tanıyan bir kod kurar.",
+  "Tanınan sayıyı LCD ekranda gösteren bir kod yazar.",
+  "Tanınan sayıyı kullanıcının tahminiyle karşılaştıran oyun mantığını açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu ve LCD ekran modülü",
+  "Sayı kartları (0–9)",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LCD ekran modülü",
+      "Kapı 10 (kodda \"LCD Kapı (10) Hazırla\")"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "lcd",
+       "kapi": 10
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "lcd_hazir",
+         "kapi": 10,
+         "b": 1
+        },
+        {
+         "t": "surekli",
+         "b": 3,
+         "ic": [
+          {
+           "t": "bilgi",
+           "b": 4
+          },
+          {
+           "t": "eger",
+           "b": 5,
+           "kosul": {
+            "yz": "kart",
+            "op": "=",
+            "deger": 1,
+            "b": [
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": "Kart: 1",
+             "b": 7
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": 8,
+           "kosul": {
+            "yz": "kart",
+            "op": "=",
+            "deger": 2,
+            "b": [
+             9
+            ]
+           },
+           "ise": [
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": "Kart: 2",
+             "b": 10
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": 11,
+           "kosul": {
+            "yz": "kart",
+            "op": "=",
+            "deger": 3,
+            "b": [
+             12
+            ]
+           },
+           "ise": [
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": "Kart: 3",
+             "b": 13
+            }
+           ],
+           "degilse": []
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\nend",
+        "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 3] :: #d4b21c\nend\nend"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "kart",
+       "tr": "Kameradaki sayı kartı",
+       "en": "Number card on camera",
+       "sec": [
+        {
+         "v": 1,
+         "tr": "1",
+         "en": "1"
+        },
+        {
+         "v": 2,
+         "tr": "2",
+         "en": "2"
+        },
+        {
+         "v": 3,
+         "tr": "3",
+         "en": "3"
+        },
+        {
+         "v": "",
+         "tr": "Hiçbiri",
+         "en": "None"
+        }
+       ],
+       "ilk": ""
+      }
+     ]
+    },
+    "cap": "<b>Şekil 8a: LCD ekran bağlantısı. </b>LCD ekran modülü kartın arka yüzündeki Kapı 10&#x27;a takılır. Kodda &quot;LCD Kapı (10) Hazırla&quot; bloğundaki kapı numarası, LCD&#x27;nin takıldığı kapıyla aynı olmalıdır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img015.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada sayı kartları gösterilerek derse başlanır. Bir kameranın bu kartlardaki sayıları tanıyıp tanıyamayacağı sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, kameraya gösterilen bir sayı kartını tanıyıp bu sayıyı LCD ekranda gösteren ve bir tahmin oyunu kuran bir sistem oluşturmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Araştırmacı bireylerin bir olayın nedenini ve sonucunu birbirinden ayırt edebildiği açıklanır. Bugün kameraya gösterilen kart ile LCD ekranda görünen sayı arasındaki bağlantının kod bloklarıyla kurulacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "LCD ekranın ne işe yaradığı anlatılır: LCD ekran, sistemin bilgisayara bağlı olmadan da kullanıcıya yazı ve sayı göstermesini sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Rakam tanımanın tarihçesi açıklanır: El yazısı rakamları tanımak, yapay zekânın ilk başarılı kullanım alanlarından biridir. Postaneler zarflardaki posta kodlarını otomatik okumak için bu teknolojiyi kullanmıştır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bankalar çeklerdeki el yazısı tutarları, otoyol gişeleri de araç plakalarındaki rakamları yapay zekâ ile okur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır, kart bağlanır ve sol alttaki eklenti düğmesinden &quot;Kart Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve çalıştırılır. Kameraya 1, 2 ve 3 kartları gösterilerek LCD&#x27;deki yazı izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 3] :: #d4b21c\nend\nend"
+     },
+     "cap": "<b>Şekil 8b: Sayı kartını LCD&#x27;de gösterme.</b> 1: LCD kullanılmadan önce bir kez hazırlanır. 2: Görüntü analiz edilir. 3: Koşul: 1 sayı kartı görüldü mü? 4: Görüldüyse LCD temizlenir ve &quot;Kart: 1&quot; yazılır. 5: Aynı kalıp 2 ve 3 kartları için yinelenir."
+    },
+    {
+     "t": "li",
+     "h": "LCD ekranın ç, ğ, ı, ö, ş, ü gibi Türkçe karakterleri göstermeyebileceği, bu nedenle yazıların bu harfler kullanılmadan yazıldığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodun bir tahmin oyununa nasıl dönüştürülebileceği akıllı tahtada gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\n[Tahminin kaç?] diye sor ve bekle\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <(cevap) sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Bildin!] :: #d4b21c\nend\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nask [Tahminin kaç?] and wait\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is (answer) number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Bildin!] :: #d4b21c\nend\nend"
+     },
+     "cap": "<b>Şekil 8c: Sayı tahmin oyunu.</b> 1: Oyuncu tahminini klavyeden yazar. 2: Yazılan tahmin &quot;cevap&quot; bloğunda tutulur ve kart menüsünün yerine yerleştirilir. 3: Gösterilen kart tahminle aynıysa LCD&#x27;ye &quot;Bildin!&quot; yazılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Kart Tanıma&quot; eklentisini ekler ve Şekil 8b&#x27;deki kodu 1, 2 ve 3 kartları için kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Kartları kameraya göstererek LCD&#x27;de doğru sayının yazıldığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu 4 ve 5 kartlarını da tanıyacak şekilde genişletir.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\neğer <[4 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 4] :: #d4b21c\nend\neğer <[5 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 5] :: #d4b21c\nend\nend",
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 3] :: #d4b21c\nend\nif <is [4 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 4] :: #d4b21c\nend\nif <is [5 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 5] :: #d4b21c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> 4 ve 5 numaralı kartlar için iki \"eğer\" bloğu daha eklenir.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Şekil 8c&#x27;deki tahmin oyununu kurar ve bir arkadaşıyla oynar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tahmin tutmadığında LCD&#x27;ye farklı bir mesaj yazdırmanın yolunu arar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kameraya gösterdiğiniz sayı LCD ekranda doğru göründü mü? Tahmininiz kartla eşleştiğinde sisteminiz nasıl bir sonuç üretti?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta el algılamayla dokunmadan çalışan bir kontrol sisteminin kurulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> LCD ekrana veri yazdırmakta zorlanan öğrencilerin yanına gidilir. Önce sabit bir sayı yazdırma kodu birlikte kurulur, kameradan gelen veri daha sonra bağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, tüm sayı kartlarını (0–9) tanıyan ve doğru/yanlış tahminde LCD&#x27;de farklı mesajlar gösteren gelişmiş bir oyun kurma görevi verilir."
+ ]
+}

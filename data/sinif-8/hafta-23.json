@@ -1,0 +1,265 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Kodular: Sensör Kullanımı (GPS/Kamera)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kendisine emanet edilenlere sahip çıkar."
+ },
+ "kazanim": [
+  "Telefonun konum veya kamera gibi donanım sensörlerinden birini tanır.",
+  "Bu sensörü kullanan bir bileşeni uygulamaya entegre eder."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada telefonların konum paylaşma veya fotoğraf çekme özelliklerinin harita uygulamaları ve sosyal medya gibi alanlarda günlük hayatta nasıl kullanıldığı örneklenerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, telefonun GPS veya kamera sensörünü kullanan basit bir uygulama geliştirmek olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Güvenilir bireylerin kendisine emanet edilenlere sahip çıktığı açıklanır. Bugün geliştirilecek konum veya kamera kullanan bir uygulamanın, konum ve fotoğraf gibi güven gerektiren hassas bilgileri sorumlu bir şekilde kullanması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Telefonun içindeki sensörler anlatılır: Akıllı telefonlarda kamera, konum (GPS), ivmeölçer, mikrofon ve ışık sensörü vardır. Uygulamalar bu sensörleri kullanarak çevreyi algılar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "GPS&#x27;in nasıl çalıştığı ve gizlilik açıklanır: Telefon, uzaydaki uydulardan gelen sinyallerle konumunu bulur. Konum kişisel bir bilgidir; uygulamalar konumu kullanmak için kullanıcıdan izin ister.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Harita uygulamaları, yemek sipariş uygulamaları ve taksi uygulamaları konumu, belge tarama uygulamaları ise kamerayı kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Kodular&#x27;da Kamera bileşeni eklenir. Butona basıldığında fotoğraf çeken ve bu fotoğrafı ekranda gösteren kod kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    call Camera1.TakePicture        # kamerayı açıp fotoğraf çeker"
+    },
+    {
+     "t": "kodsatir",
+     "h": "when Camera1.AfterPicture (image) do  # fotoğraf çekilince"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Image1.Picture to image     # fotoğrafı ekranda gösterir"
+    },
+    {
+     "t": "li",
+     "h": "LocationSensor adlı konum bileşeni eklenir. Butona basıldığında enlem ve boylamdan oluşan anlık konum bilgisinin etikette gösterildiği kod kurulur (Şekil 23a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "when Button2.Click do               # Button2&#x27;ye tıklanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # konumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Label1.Text to join(&quot;Enlem: &quot;, LocationSensor1.Latitude,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                           # boylamı da ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                           &quot; Boylam: &quot;, LocationSensor1.Longitude)"
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "when [Button1 v] .Click :: hat #e6a01e\ncall [Camera1 v] .TakePicture :: #7e57c2\n\nwhen [Camera1 v] .AfterPicture (image :: #e65722) :: hat #e6a01e\nset [Image1 v] . [Picture v] to (get [image v] :: #e65722) :: #439843\n\nwhen [Button2 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (join (“ Enlem: ” :: #b32d5e) ([LocationSensor1 v] . [Latitude v] :: #7ac043) (“ Boylam: ” :: #b32d5e) ([LocationSensor1 v] . [Longitude v] :: #7ac043) :: #b32d5e) :: #439843",
+      "en": "when [Button1 v] .Click :: hat #e6a01e\ncall [Camera1 v] .TakePicture :: #7e57c2\n\nwhen [Camera1 v] .AfterPicture (image :: #e65722) :: hat #e6a01e\nset [Image1 v] . [Picture v] to (get [image v] :: #e65722) :: #439843\n\nwhen [Button2 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (join (“ Enlem: ” :: #b32d5e) ([LocationSensor1 v] . [Latitude v] :: #7ac043) (“ Boylam: ” :: #b32d5e) ([LocationSensor1 v] . [Longitude v] :: #7ac043) :: #b32d5e) :: #439843",
+      "appsim": {
+       "baslik": "Kamera ve Konum",
+       "bilesenler": [
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Fotoğraf çek"
+        },
+        {
+         "tip": "Image",
+         "ad": "Image1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button2",
+         "metin": "Konumumu göster"
+        },
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Camera",
+         "ad": "Camera1"
+        },
+        {
+         "tip": "LocationSensor",
+         "ad": "LocationSensor1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "foto",
+          "Camera1"
+         ]
+        ],
+        "Camera1.AfterPicture": [
+         [
+          "resim",
+          "Image1",
+          [
+           "get",
+           "image"
+          ]
+         ]
+        ],
+        "Button2.Click": [
+         [
+          "set",
+          "Label1",
+          [
+           "join",
+           "Enlem: ",
+           [
+            "konum",
+            "lat"
+           ],
+           " Boylam: ",
+           [
+            "konum",
+            "lon"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Şekil 23a: Kamera ve konum blokları. </b>Button1 fotoğraf çeker. Camera1.AfterPicture olayı çekilen fotoğrafı Image1&#x27;de gösterir. Button2, LocationSensor1&#x27;in enlem ve boylam değerlerini etikette birleştirerek yazar."
+    },
+    {
+     "t": "li",
+     "h": "Uygulama ilk çalıştığında telefonun sorduğu izin sorusuna &quot;İzin ver&quot; denmesi gerektiği gösterilir. Konum sensörünün kapalı alanda değer vermeyebileceği, bu durumda pencere kenarında denenmesi gerektiği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Designer ekranına bir Kamera bileşeni, bir buton ve bir resim bileşeni ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Butona basıldığında fotoğraf çekip ekranda gösteren kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder. İzin sorusunu yanıtlayarak sensörün çalıştığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasına LocationSensor (konum) bileşeni ve ikinci bir buton ekleyerek enlem ve boylam bilgisini etikette gösterir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kullandığınız GPS veya kamera sensörü uygulamanıza ne kazandırdı? Bu tür hassas bilgileri kullanan bir uygulama geliştirirken nelere dikkat edilmelidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm Kodular bileşenlerinin birleştirilerek özgün bir mobil uygulama geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Sensör bileşenini eklemekte veya izinleri ayarlamakta zorlanan öğrencilerin yanına gidilir. Kamera bileşeniyle basit bir fotoğraf çekme kodu birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, hem konum hem kamera bileşenini aynı uygulamada birleştiren gelişmiş bir versiyon geliştirme görevi verilir."
+ ]
+}

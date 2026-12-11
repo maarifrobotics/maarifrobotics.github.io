@@ -1,0 +1,179 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "Python: Hızlı Tekrar ve Koşul Zincirleri (if-elif-else)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Karar alırken seçenekleri değerlendirir."
+ },
+ "kazanim": [
+  "if-elif-else yapısını kullanarak birden fazla durumu değerlendiren programlar yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada 7. sınıfta öğrenilen Python yapıları kısa bir soru-cevapla hatırlatılır: print(), değişken, input() ile veri alma, int() ile sayıya çevirme ve if-else. Tahtaya yazılan iki satırlık bir yaş kontrol koduyla hatırlatma tamamlanır. Ardından if-else yapısının yalnızca iki seçenek sunduğu, gerçek hayatta ise çoğu zaman daha fazla seçenek olduğu fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, birden fazla durumu sırayla değerlendiren if-elif-else yapısını öğrenmek olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bilinçli bireylerin karar alırken seçenekleri değerlendirdiği açıklanır. Bugün bir sıcaklık değerinin hangi hava durumu kategorisine karşılık geldiğine karar verirken tüm olası seçeneklerin sırayla değerlendirilmesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Koşul zincirinin ne olduğu anlatılır: Gerçek hayatta kararlar çoğu zaman iki seçenekten fazladır. if-elif-else yapısı, koşulları yukarıdan aşağı sırayla kontrol eder ve doğru olan ilk koşulun altındaki satırları çalıştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Koşul sırasının önemi açıklanır: Sıra yanlış kurulursa program hatalı sonuç verir. Örneğin önce &quot;25&#x27;ten küçük mü?&quot; diye sorulursa -5 derece de &quot;Ilık&quot; çıkar; bu yüzden en dar koşul en üste yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Klimalar ve kombiler ortam sıcaklığına göre ısıtma, bekleme veya soğutma kararını bu şekilde sırayla kontrol ederek verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada if-elif-else yapısıyla bir örnek kod yazılır ve canlı olarak çalıştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "sicaklik = int(input(&quot;Sıcaklığı giriniz: &quot;))  # sıcaklığı sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if sicaklik &lt;= 0:                   # 0 veya altı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Dondurucu&quot;)              # sonucu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif sicaklik &lt;= 15:                # değilse 15 veya altı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Soğuk&quot;)                  # sonucu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif sicaklik &lt;= 25:                # değilse 25 veya altı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Ilık&quot;)                   # sonucu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Sıcak&quot;)                  # sonucu yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img022.jpg",
+     "cap": "<b>Şekil 11a: if-elif-else ile hava durumu.</b> 1: Kod. 2: 10 değeri girildiğinde &quot;Soğuk&quot; çıktısı."
+    },
+    {
+     "t": "li",
+     "h": "Farklı sıcaklık değerleri girilerek her durumda hangi kategorinin çıktığı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan bir sıcaklık değeri alıp if-elif-else yapısıyla dondurucu, soğuk, ılık veya sıcak gibi bir hava durumu kategorisine dönüştüren kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu -5, 10, 20 ve 30 değerleriyle, ardından sınır değerleriyle (0, 15, 25) test eder. Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Nem oranına göre &quot;kuru&quot;, &quot;normal&quot; veya &quot;nemli&quot; gibi farklı bir mesaj üreten ikinci bir koşullu kod yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodunuzu yazmadan önce hangi olası durumları düşündünüz? if-elif-else sırasını değiştirseydiniz sonuç nasıl değişirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta birden fazla koşulu tek bir if satırında birleştirmeyi sağlayan mantıksal operatörlerin öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> elif sırasını karıştıran öğrencilerin yanına gidilir. Önce elif olmadan tek bir if-else yapısı birlikte adım adım kurulur, ardından elif eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel kodu hızlı tamamlayan öğrencilere, sıcaklığa göre hem hava durumu hem de giyim önerisi veren, dört ya da beş durumlu bir if-elif-else zinciri yazma görevi verilir."
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "Byte Kit: Trafik Kartları Tanıma ile DC Motor Kontrolü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "&quot;Kart Tanıma&quot; eklentisiyle trafik kartlarını tanıyan bir kod kurar.",
+  "Tanınan karta göre robot arabanın DC motorlarını çalıştıran ve durduran bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı takılı, iki DC motorlu robot araba, USB kablosu",
+  "Git, Dur, Sola Dön ve Sağa Dön trafik kartları",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "DC motorlar",
+      "M1 ve M2 motor kapıları"
+     ]
+    ]
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dur, git, sola dön ve sağa dön gibi gerçek trafik işaretlerinin fotoğrafları gösterilerek derse başlanır. Otonom araçların bu işaretleri nasıl tanıyıp tepki verdiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, kameraya gösterilen trafik kartına göre robot arabanın motorlarını çalıştıran veya durduran bir sistem kurmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sorumluluk sahibi bireylerin bir çalışmaya başlamadan önce plan yaptığı açıklanır. Bugün her trafik kartı için motorun durma, gitme veya dönme gibi ne yapacağının net bir şekilde önceden planlanması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Trafik işaretlerini tanımanın önemi anlatılır: Sürücüsüz araçlar yoldaki işaretleri kamerayla görür ve yapay zekâ ile tanır. Dur işaretini gören araç yavaşlar ve durur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "DC motorun nasıl kontrol edildiği açıklanır: Motor sürücü, kontrol kartından gelen sinyale göre motoru döndürür, durdurur veya yönünü değiştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı yeni arabalar hız sınırı tabelalarını kamerayla okuyup göstergede sürücüye gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır, kart bağlanır ve sol alttaki eklenti düğmesinden &quot;Kart Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılarak çalıştırılır. Kameraya sırayla Git ve Dur kartları gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[Dur v] trafik kartı tespit edildi mi? :: #4a5fc1> ise\nPINOO Bot Dur :: #e5483b\nend\neğer <[Git v] trafik kartı tespit edildi mi? :: #4a5fc1> ise\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [Stop v] traffic card detected? :: #4a5fc1> then\nPINOO Bot stop :: #e5483b\nend\nif <is [Go v] traffic card detected? :: #4a5fc1> then\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nend"
+     },
+     "cap": "<b>Şekil 7a: Trafik kartıyla robot kontrolü.</b> 1: Görüntü analiz edilir. 2: Koşul: Dur kartı görüldü mü? 3: Görüldüyse robot durur. 4: Koşul: Git kartı görüldü mü? 5: Görüldüyse robot 100 hızıyla ileri gider."
+    },
+    {
+     "t": "li",
+     "h": "&quot;PINOO Bot&quot; bloğundaki İleri, Geri, Sol ve Sağ yön seçenekleri ile 0, 100, 180, 200 ve 255 hız seçenekleri gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Defterine iki satırlık bir plan yazar: hangi kart görülünce robot ne yapacak?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Kart Tanıma&quot; eklentisini ekler ve Şekil 7a&#x27;daki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Git ve Dur kartlarını kameraya göstererek motorların tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planına &quot;Sola Dön&quot; ve &quot;Sağa Dön&quot; kartlarını ekler. Bu kartlar için &quot;PINOO Bot (Sol)&quot; ve &quot;PINOO Bot (Sağ)&quot; bloklarını kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[Dur v] trafik kartı tespit edildi mi? :: #4a5fc1> ise\nPINOO Bot Dur :: #e5483b\nend\neğer <[Git v] trafik kartı tespit edildi mi? :: #4a5fc1> ise\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nend\neğer <[Sola Dön v] trafik kartı tespit edildi mi? :: #4a5fc1> ise\nPINOO Bot [Sol v] Hız [100 v] :: #e5483b\nend\neğer <[Sağa Dön v] trafik kartı tespit edildi mi? :: #4a5fc1> ise\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [Stop v] traffic card detected? :: #4a5fc1> then\nPINOO Bot stop :: #e5483b\nend\nif <is [Go v] traffic card detected? :: #4a5fc1> then\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nend\nif <is [Turn Left v] traffic card detected? :: #4a5fc1> then\nPINOO Bot [Left v] speed [100 v] :: #e5483b\nend\nif <is [Turn Right v] traffic card detected? :: #4a5fc1> then\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"Sola Dön\" ve \"Sağa Dön\" kartları için iki \"eğer\" bloğu daha eklenir. Robot kartın gösterdiği yöne döner.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Hız değerini değiştirerek robotun davranışını karşılaştırır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Robotunuz her trafik kartına doğru tepki verdi mi? Gerçek bir otonom aracın trafik kurallarına uyması neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sayı kartlarının tanınıp LCD ekranda gösterileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İki kartlı sistemi kurmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca Dur kartı ile başlanır, Git kartı daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, &quot;Sola Dön&quot; kartı görüldüğünde robotun &quot;1 saniye bekle&quot; bloğu yardımıyla 1 saniye sola dönüp durmasını sağlayan bir davranış tanımlama görevi verilir."
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Python: While Döngüsü ile Şifre Kontrolü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kendisine emanet edilenlere sahip çıkar."
+ },
+ "kazanim": [
+  "while döngüsünün bir koşul doğru olduğu sürece çalıştığını açıklar.",
+  "Sayaç kullanan ve sonsuz döngüye girmeyen bir while döngüsü yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir telefonun kilit ekranı gösterilir. Yanlış şifre girildiğinde telefonun ne yaptığı ve kaç deneme hakkı verdiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün, doğru şifre girilene kadar soru sormaya devam eden ama deneme hakkı bitince duran bir program yazılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Güvenilir bireylerin kendisine emanet edilen bilgilere sahip çıktığı açıklanır. Şifrelerin kimseyle paylaşılmaması ve deneme hakkı sınırının hesapları korumak için kullanıldığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "while döngüsünün mantığı anlatılır: while, bir koşul doğru olduğu sürece altındaki satırları tekrar eder. Kaç kez döneceği önceden bilinmeyen işlerde kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sonsuz döngü tehlikesi açıklanır: Döngünün içinde koşulu değiştiren bir satır (hakkı azaltma gibi) yoksa döngü hiç bitmez ve program donar. Böyle bir durumda Thonny&#x27;deki Stop düğmesiyle program durdurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlar ve banka kartları, şifre belirli sayıda yanlış girildiğinde kendini kilitler. Bu, kötü niyetli kişilerin şifreyi deneme yoluyla bulmasını önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "while döngüsünün yapısı açıklanır: while koşul: satırının altındaki girintili komutlar koşul doğru olduğu sürece tekrar tekrar çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce 1&#x27;den 5&#x27;e kadar sayan basit bir döngü gösterilir: sayac = 1, while sayac &lt;= 5: print(sayac) ve sayac = sayac + 1. Son satır silinirse döngünün hiç bitmeyeceği, buna sonsuz döngü denildiği ve Thonny&#x27;deki Stop düğmesiyle durdurulabileceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şifre programı satır satır kurulur ve çalıştırılır (Şekil 13a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "sifre = &quot;robot&quot;                     # doğru şifre"
+    },
+    {
+     "t": "kodsatir",
+     "h": "deneme = &quot;&quot;                         # girilen şifre, başta boş"
+    },
+    {
+     "t": "kodsatir",
+     "h": "hak = 3                             # 3 deneme hakkı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "while deneme != sifre and hak &gt; 0:  # şifre yanlış ve hak varken döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    deneme = input(&quot;Şifre: &quot;)       # şifreyi sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    hak = hak - 1                   # hakkı 1 azaltır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if deneme != sifre:             # şifre yanlış mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Yanlış! Kalan hak:&quot;, hak)  # kalan hakkı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if deneme == sifre:                 # şifre doğru mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Giriş başarılı!&quot;)        # doğruysa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Hesap kilitlendi.&quot;)      # haklar bitince"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img024.jpg",
+     "cap": "<b>Şekil 13a: </b>while ile şifre kontrolü. 1: Kod. Döngü, şifre bulunmadığı ve hak kaldığı sürece çalışır; geçen hafta öğrenilen and operatörü burada kullanılır. 2: Çıktı. İlk denemede &quot;kedi&quot; yazılınca kalan hak 2 olur, ikinci denemede &quot;robot&quot; yazılınca giriş başarılı olur."
+    },
+    {
+     "t": "li",
+     "h": "Program bu kez üç yanlış şifreyle çalıştırılır ve &quot;Hesap kilitlendi.&quot; mesajı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "1&#x27;den 10&#x27;a kadar sayan bir while döngüsü yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şifre programını yazar. Hem doğru hem yanlış şifrelerle test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Deneme hakkını 5&#x27;e çıkarıp programın nasıl değiştiğini gözlemler. Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcı &quot;çıkış&quot; yazana kadar girilen kelimeleri ekrana tekrar yazan bir &quot;yankı&quot; programı yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Girilen sayıları, kullanıcı 0 yazana kadar toplayan bir program yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Döngü koşulu hiç yanlış olmazsa ne olur? Deneme hakkı sınırı neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tekrar sayısı baştan belli olan işler için kullanılan for döngüsünün öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Sonsuz döngüye giren öğrencilerin yanına gidilir. Döngü değişkeninin değeri her turda kâğıda yazılarak döngü birlikte adım adım izlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel programı hızlı tamamlayan öğrencilere, şifrenin en az 6 karakter olmasını ve içinde rakam bulunmasını kontrol eden bir &quot;şifre oluşturma&quot; programı yazma görevi verilir. len() komutu ipucu olarak verilir."
+ ]
+}

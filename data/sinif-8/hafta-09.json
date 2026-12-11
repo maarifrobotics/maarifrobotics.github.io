@@ -1,0 +1,203 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "Byte Kit: El Algılama ile Dokunmadan Kontrol",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "&quot;El Tanıma&quot; eklentisindeki &quot;el sayısı&quot; bloğuyla kamerada el olup olmadığını belirler.",
+  "El algılandığında robot arabayı ve LED&#x27;i çalıştıran, algılanmadığında durduran bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı takılı, iki DC motorlu robot araba, USB kablosu, LED modülü. Ek Etkinlik adımı için Buzzer modülü",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "DC motorlar",
+      "M1 ve M2 motor kapıları"
+     ],
+     [
+      "3",
+      "Ek Etkinlik adımı için buzzer modülü",
+      "Kapı 2"
+     ]
+    ]
+   },
+   {
+    "t": "img",
+    "src": "gorseller/img009.jpg",
+    "cap": "<b>Şekil 9a: El algılama sistemi bağlantıları. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlik adımı için buzzer modülü Kapı 2&#x27;ye takılır. Robot arabanın DC motorları M1 ve M2 motor kapılarına takılı olarak gelir. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada el hareketleriyle kontrol edilen televizyon veya oyun konsollarının görselleri gösterilerek derse başlanır. Dokunmadan, sadece el hareketiyle bir cihazı yönetmenin nasıl mümkün olduğu sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, elin algılanmasına göre bir motor veya LED&#x27;i kontrol eden yenilikçi bir sistem kurmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde yenilikçi yöntemlerden istifade ettiği açıklanır. Bugün dokunmatik olmayan, el hareketiyle çalışan bir kontrol sisteminin, alışılmışın dışında yenilikçi bir yaklaşım olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "El algılamanın nasıl çalıştığı anlatılır: Yapay zekâ kamera görüntüsünde eli bulur ve parmakların konumunu takip eder. Böylece el hareketi bir komuta dönüşebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dokunmadan kontrolün faydası açıklanır: Hijyenin önemli olduğu yerlerde veya ellerin kirli olduğu durumlarda cihazlara dokunmadan komut vermek kolaylık sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hastanelerde ameliyat sırasında doktorlar, bazı ekranlardaki görüntüleri dokunmadan el hareketleriyle değiştirebilir. Bazı araçlarda da müziğin sesi el hareketiyle ayarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır, kart bağlanır ve sol alttaki eklenti düğmesinden &quot;El Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve çalıştırılır. El kameraya gösterilip çekilerek LED&#x27;in ve motorların tepkisi izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #8e54d6\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #8e54d6\neğer <(el sayısı :: #8e54d6) > (0)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nPINOO Bot Dur :: #e5483b\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #8e54d6\nforever\nanalyze image from [stage v] :: #8e54d6\nif <(hand count :: #8e54d6) > (0)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nPINOO Bot stop :: #e5483b\nend\nend"
+     },
+     "cap": "<b>Şekil 9b: El algılama ile dokunmadan kontrol.</b> 1: Görüntü analiz edilir. 2: Koşul: el sayısı 0&#x27;dan büyük mü? 3: El varsa LED yanar ve robot ileri gider. 4: El yoksa LED söner ve robot durur."
+    },
+    {
+     "t": "li",
+     "h": "Bu kodun el işaretlerini birbirinden ayırt etmediği, yalnızca kamerada el olup olmadığına baktığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;El Tanıma&quot; eklentisini ekler ve Şekil 9b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Elini kameraya gösterip çekerek sistemin tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Robotun hızını 180 yaparak farkı gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "El algılandığında Kapı 2&#x27;deki buzzer&#x27;ın kısa bir ses vermesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #8e54d6\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #8e54d6\neğer <(el sayısı :: #8e54d6) > (0)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.5) saniye bekle\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nPINOO Bot Dur :: #e5483b\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #8e54d6\nforever\nanalyze image from [stage v] :: #8e54d6\nif <(hand count :: #8e54d6) > (0)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (0.5) seconds\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nPINOO Bot stop :: #e5483b\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> El algılandığında Kapı 2'deki buzzer yarım saniye öter.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Elinizi gösterdiğinizde ve çektiğinizde sisteminiz nasıl tepki verdi? Böyle bir kontrol yöntemi hangi durumlarda faydalı olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen yapay zekâ eklentilerinden biriyle özgün bir projenin geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> &quot;El Tanıma&quot; bloklarını bulmakta veya koşullu bloğu kurmakta zorlanan öğrencilerin yanına gidilir. Yalnızca LED&#x27;i yakan tek bir el algılama-tepki eşleşmesi birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, bir el gösterildiğinde ileri, iki el gösterildiğinde geri giden bir sistem kurma görevi verilir."
+ ]
+}

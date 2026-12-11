@@ -1,0 +1,223 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Kodular: Özgün Proje",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+ },
+ "kazanim": [
+  "Öğrendiği tüm Kodular bileşen ve bloklarını birleştirerek günlük hayata yönelik özgün bir mobil uygulama üretir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet",
+  "Çalışma Kâğıdı 3: Mobil Uygulama Proje Fikir Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son beş haftada öğrenilen ListView ile liste gösterme, listeden seçme ve silme, TinyDB ile veriyi kalıcı saklama, ivmeölçer, kamera ve konum sensörleri kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu yapılardan istenilenin seçilerek kendi özgün mobil uygulamalarının tasarlanacağı duyurulur. Çalışma Kâğıdı 3&#x27;teki Mobil Uygulama Proje Fikir Kartı dağıtılarak çevrede fark edilen bir ihtiyacın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettikleri çözümlerle toplumsal sorunların çözümüne katkı sağladığı açıklanır. Bugün her öğrencinin kendi fikrini gerçek bir mobil uygulamaya dönüştürmesi istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir mobil uygulama projesinin adımları anlatılır: Önce uygulamanın kimin hangi sorununu çözeceği belirlenir, sonra ekranlar kâğıda çizilir, en son bloklar yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir arayüzün özellikleri açıklanır: Düğmeler parmakla rahatça basılacak büyüklükte, yazılar okunaklı olmalıdır. Kullanıcı ne yapacağını düşünmeden anlayabilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok başarılı uygulama, okulda veya mahallede fark edilen küçük bir sorunu çözmek için yapılmış basit uygulamalar olarak başlamıştır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Örneğin öğrencilerin günlük su tüketimini takip eden ve belirli aralıklarla hatırlatan bir &quot;Su İçme Takip Uygulaması&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi yapılarla gerçekleştirilebileceği sınıfla birlikte planlanır: buton ile su içildiğini kaydetme, değişkenle günlük toplamı tutma, koşulla hedefe ulaşılıp ulaşılmadığını kontrol etme (Şekil 24a).",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "initialize global [bardak] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global bardak v] to ((get [global bardak v] :: #e65722) + (1) :: #3f51b5) :: #e65722\nset [Label1 v] . [Text v] to (join (“ İçilen bardak:  ” :: #b32d5e) (get [global bardak v] :: #e65722) :: #b32d5e) :: #439843\nif <(get [global bardak v] :: #e65722) [≥ v] (8) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Günlük hedefe ulaştın! ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [bardak] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global bardak v] to ((get [global bardak v] :: #e65722) + (1) :: #3f51b5) :: #e65722\nset [Label1 v] . [Text v] to (join (“ İçilen bardak:  ” :: #b32d5e) (get [global bardak v] :: #e65722) :: #b32d5e) :: #439843\nif <(get [global bardak v] :: #e65722) [≥ v] (8) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Günlük hedefe ulaştın! ” :: #b32d5e) :: #439843\nend",
+      "appsim": {
+       "degiskenler": {
+        "bardak": 0
+       },
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Text for Button1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "var",
+          "bardak",
+          [
+           "+",
+           [
+            "get",
+            "bardak"
+           ],
+           1
+          ]
+         ],
+         [
+          "set",
+          "Label1",
+          [
+           "join",
+           "İçilen bardak: ",
+           [
+            "get",
+            "bardak"
+           ]
+          ]
+         ],
+         [
+          "if",
+          [
+           ">=",
+           [
+            "get",
+            "bardak"
+           ],
+           8
+          ],
+          [
+           [
+            "set",
+            "Label1",
+            "Günlük hedefe ulaştın!"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Şekil 24a: Su İçme Takip Uygulaması için örnek bloklar. &quot;bardak&quot; değişkeni</b> her tıklamada 1 artar ve etikette gösterilir. 8 bardağa ulaşıldığında &quot;Günlük hedefe ulaştın!&quot; mesajı yazdırılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı ihtiyaca uygun buton, etiket ve metin kutusu gibi arayüz bileşenlerini yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fikrini gerçekleştirecek kod bloklarını kurar. En az bir liste ve bir koşul kullanır. Veriler kalıcı olacaksa TinyDB ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını Companion ile telefonda veya tablette test eder. Beklenmedik bir sonuçta kodunu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasına ivmeölçer, kamera veya konum sensörlerinden birini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arayüzün renk ve yazı düzenini iyileştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fikriniz neydi ve bu fikri hangi Kodular yapılarını kullanarak gerçeğe dönüştürdünüz? Uygulamanız hangi günlük soruna katkı sağlıyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta 7. sınıfta tanınan SolidWorks for Kids araçlarıyla doğrudan ürün tasarımına geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Proje fikri belirlemekte veya birden fazla yapıyı bir araya getirmekte zorlanan öğrencilerin yanına gidilir. Yapılacaklar listesi veya salla-zar gibi daha önce yapılan bir örnek üzerinden küçük bir değişiklikle başlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Uygulamasını hızlı tamamlayan öğrencilere, birden fazla ekran (Screen) kullanarak uygulamalarını çok sayfalı bir yapıya dönüştürme görevi verilir."
+ ]
+}

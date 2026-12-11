@@ -85,6 +85,7 @@ const PinooBloklari = (() => {
         CONTROL_ELSE: "değilse", LOOKS_SAY: "%1 de", CONTROL_WAIT: "%1 saniye bekle", DATA_SETVARIABLETO: "%1 i %2 yap",
         CONTROL_REPEAT: "%1 kez tekrarla", DATA_CHANGEVARIABLEBY: "%1 i %2 kadar değiştir",
         OPERATORS_JOIN: "%1 ve %2 'i birleştir", OPERATORS_OR: "%1 veya %2", OPERATORS_AND: "%1 ve %2",
+        SENSING_ASKANDWAIT: "%1 diye sor ve bekle", SENSING_ANSWER: "cevap",
       }, "Pinoo TR"),
       // mBlock 5 (Türkçe arayüz)
       mbltr: klon(en, {

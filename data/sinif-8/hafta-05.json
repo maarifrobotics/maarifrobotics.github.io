@@ -1,0 +1,295 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Byte Kit: Yüz Algılama ile Servo Aç/Kapat",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kendisine emanet edilenlere sahip çıkar."
+ },
+ "kazanim": [
+  "&quot;Yüz Tanıma&quot; eklentisindeki &quot;yüz sayısını al&quot; bloğuyla kamerada yüz olup olmadığını belirler.",
+  "&quot;Servo Motor Kapı (1) Açısını (90) Yap&quot; bloğuyla servo motoru açık/kapalı konuma getiren bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, servo motor modülü. Ek Etkinlik adımı için LED modülü",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki gibi takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır (Şekil 5a)."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Servo motor modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Ek Etkinlik adımı için LED modülü",
+      "Kapı 2"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "servo",
+       "kapi": 1
+      },
+      {
+       "tip": "led",
+       "kapi": 2,
+       "secimli": "ek"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 2,
+         "ic": [
+          {
+           "t": "bilgi",
+           "b": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "yz": "yuz",
+            "op": ">",
+            "deger": 0,
+            "b": [
+             5,
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 90,
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 0,
+             "b": 8
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <(yüz sayısını al :: #0fbd8c) > (0)> ise\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\ndeğilse\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nend\nend",
+        "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <(get face count :: #0fbd8c) > (0)> then\nset servo motor port [1 v] angle (90) :: #e5483b\nelse\nset servo motor port [1 v] angle (0) :: #e5483b\nend\nend"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "yuz",
+       "tr": "Kameradaki yüz sayısı",
+       "en": "Faces on camera",
+       "sec": [
+        {
+         "v": 0,
+         "tr": "0",
+         "en": "0"
+        },
+        {
+         "v": 1,
+         "tr": "1 🙂",
+         "en": "1 🙂"
+        },
+        {
+         "v": 2,
+         "tr": "2 🙂🙂",
+         "en": "2 🙂🙂"
+        }
+       ],
+       "ilk": 0
+      }
+     ]
+    },
+    "cap": "<b>Şekil 5a: Servo motor bağlantıları. </b>Servo motor modülü Kapı 1&#x27;e takılır. Ek Etkinlik adımı için LED modülü Kapı 2&#x27;ye takılır. Kodda &quot;Servo Motor Kapı (1)&quot; bloğundaki kapı numarası, servonun takıldığı kapıyla aynı olmalıdır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img011.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada parmak izi veya yüz tanımalı kapı kilitlerinin görselleri gösterilerek derse başlanır. Bu tür sistemlerin bir yüz algıladığında nasıl tepki verdiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, bir yüz algılandığında bir servo motorla bir kapı veya bariyer mekanizmasını açmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Güvenilir bireylerin kendisine emanet edilenlere sahip çıktığı açıklanır. Bugün kurulacak sistemin, bir yüz algılandığında erişime izin vererek bir alanı veya eşyayı korumaya yardımcı olacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Servo motorun ne olduğu anlatılır: Servo motor sürekli dönmez; istenen açıya gider ve orada durur. Kapı, bariyer ve kol gibi belirli bir açıda durması gereken hareketlerde kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yüz algılamanın kontrol için nasıl kullanıldığı açıklanır: Kamera bir yüz algılayınca program servoyu döndürür, yüz kaybolunca geri getirir. Böylece kimse düğmeye basmadan bir kapak açılıp kapanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otopark bariyerleri, uzaktan kumandalı uçakların kanatları ve robot kolların eklemleri servo motorlarla hareket eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır, kart bağlanır ve sol alttaki eklenti düğmesinden &quot;Yüz Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Motor Blokları&quot; kategorisindeki &quot;Servo Motor Kapı (1) Açısını (90) Yap&quot; bloğu gösterilir. Açı değeri değiştirilerek servo kolunun döndüğü izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılarak çalıştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <(yüz sayısını al :: #0fbd8c) > (0)> ise\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\ndeğilse\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <(get face count :: #0fbd8c) > (0)> then\nset servo motor port [1 v] angle (90) :: #e5483b\nelse\nset servo motor port [1 v] angle (0) :: #e5483b\nend\nend"
+     },
+     "cap": "<b>Şekil 5b: Yüz algılama ile servo kontrolü.</b> 1: Görüntü analiz edilir. 2: Koşul: yüz sayısı 0&#x27;dan büyük mü? 3: Yüz varsa servo 90 dereceye dönerek kapıyı açar. 4: Yüz yoksa 0 dereceye dönerek kapıyı kapatır."
+    },
+    {
+     "t": "li",
+     "h": "Bu kodun kişileri birbirinden ayırt etmediği, yalnızca kamerada bir yüz olup olmadığına baktığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yüz Tanıma&quot; eklentisini ekler ve Şekil 5b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Kameranın önüne geçip çekilerek servo motorun açılıp kapandığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Açık ve kapalı konum için farklı açılar (örneğin 45 ve 135) dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapı açıkken Kapı 2&#x27;deki LED&#x27;in de yanmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <(yüz sayısını al :: #0fbd8c) > (0)> ise\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <(get face count :: #0fbd8c) > (0)> then\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\nelse\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Kapı açıldığında Kapı 2'deki LED yanar, kapı kapandığında söner.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz kamerada yüz olduğunda ve olmadığında doğru tepki verdi mi? Böyle bir sistem gerçek hayatta hangi eşyaları veya alanları korumaya yardımcı olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sesli komutlarla otomatik kapı kontrolünün yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Servo açısı bloğunu kurmakta veya yüz algılama koşuluna bağlamakta zorlanan öğrencilerin yanına gidilir. Sadece servo motorun sabit bir açıya dönmesini sağlayan basit bir kod birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, kamerada birden fazla yüz olduğunda (yüz sayısı 1&#x27;den büyükse) buzzer ile uyarı veren gelişmiş bir güvenlik sistemi kurma görevi verilir."
+ ]
+}

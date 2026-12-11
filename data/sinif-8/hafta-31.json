@@ -1,0 +1,184 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Proje Fuarı: Geliştirme Atölyesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "İş birliği ve dayanışma içerisinde grup çalışmalarına katılır."
+ },
+ "kazanim": [
+  "Takımıyla birlikte planladığı projenin çalışan bir prototipini üretir.",
+  "Prototipini test ederek karşılaştığı sorunları giderir.",
+  "Takım adı, problem ve çözüm özetini içeren proje tanıtım kartını hazırlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "İlgili platformlar ve setler: Teachable Machine, Byte Kit, Python, Kodular, SolidWorks for Kids",
+  "Geçen hafta doldurulan Proje Planlama Formları",
+  "Çalışma Kâğıdı 6: Proje Tanıtım Kartı"
+ ],
+ "araclar": [
+  {
+   "ad": "Google Teachable Machine",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Kod yazmadan, örneklerle görüntü, ses ve poz sınıflandırma modeli eğitilen tarayıcı tabanlı araç.",
+    "<a href=\"https://teachablemachine.withgoogle.com\" target=\"_blank\">https://teachablemachine.withgoogle.com</a>"
+   ]
+  },
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  },
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  },
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  },
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta doldurulan Proje Planlama Formları dağıtılır. Her takım bugünkü hedefini bir cümleyle söyler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders sonunda her projenin çalışır durumda ve fuara hazır olması gerektiği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin iş birliği ve dayanışma içerisinde grup çalışmalarına katıldığı açıklanır. Bugün her takım üyesinin kendi görevini üstlenirken arkadaşlarının işine de destek olmasının, projenin zamanında bitmesini sağlayacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototipin ne olduğu anlatılır: Prototip, bir fikrin ilk denemesidir. Kusursuz olması gerekmez; amacı fikrin işe yarayıp yaramadığını görmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata bulmanın yolu açıklanır: Proje çalışmazsa her şeyi birden değiştirmek yerine parçalar tek tek denenir: önce kablolar, sonra kod, sonra sensörler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı satışa çıkarmadan önce onlarca deneme aracı üretir ve her birini farklı koşullarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada kısa bir çalışma sırası gösterilir: önce en önemli özellik çalıştırılır, sonra test edilir, en son görsel düzenlemeler yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir takımın planı örnek alınarak maddeler &quot;bugün mutlaka bitecek&quot; ve &quot;sonra eklenebilir&quot; diye birlikte ikiye ayrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takımlar kendi planlarını aynı biçimde ikiye ayırır ve çalışmaya başlar.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görev dağılımına göre projenin temel özelliğini kodlar veya tasarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projeyi çalıştırıp test eder. Karşılaştığı hataları takım arkadaşlarıyla birlikte düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projeyi kaydeder ve Çalışma Kâğıdı 6&#x27;daki proje tanıtım kartını doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planındaki &quot;sonra eklenebilir&quot; özellikleri ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fuar sunumunun provasını yapar: problemi, çözümü ve çalışma mantığını birer cümleyle anlatır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Takımınızda kim hangi görevi üstlendi? Birbirinize en çok hangi konuda yardım ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tamamlanan projelerin fuar standında okul topluluğuna sunulacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Görev paylaşımında geri planda kalan öğrencilerin yanına gidilir. Öğrenciye küçük ve net bir görev (örneğin tanıtım kartını yazmak veya testi yapmak) verilerek takıma katılımı desteklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini erken tamamlayan takımlara, projelerine ikinci bir platformu (örneğin SolidWorks for Kids ile tasarlanmış bir kılıf görseli) ekleme veya başka bir takıma test desteği verme görevi verilir."
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Python: Mini Oyun – Sayı Tahmin Oyunu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Zorluklar karşısında pes etmez."
+ },
+ "kazanim": [
+  "random modülüyle rastgele sayı üretir.",
+  "while döngüsü, if-elif yapısı ve sayaç değişkenini birleştirerek bir tahmin oyunu yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfla sözlü bir oyun oynanır: Öğretmen 1 ile 100 arasında bir sayı tutar, öğrenciler tahmin eder, öğretmen yalnızca &quot;daha büyük&quot; ya da &quot;daha küçük&quot; der. Sayının kaç tahminde bulunduğu sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün bu oyunun bilgisayarın sayı tuttuğu bir sürümünün yazılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Girişimci bireylerin zorluklar karşısında pes etmediği açıklanır. Oyunda da her yanlış tahminin bir ipucu getirdiği, pes etmeyenin sonunda sayıyı bulduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Rastgele sayıların nerede kullanıldığı anlatılır: random kütüphanesi her çalıştırmada farklı bir sayı üretir. Oyunların her seferinde farklı olması bu sayede sağlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenilenlerin bir oyunda birleştiği açıklanır: Bu oyunda değişken, input, while döngüsü ve if-elif-else birlikte kullanılır. Sayaç değişkeni de oyuncunun kaç denemede bulduğunu tutar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Kura çekimleri, çekilişler ve oyunlardaki rastgele ödüller bilgisayarın ürettiği rastgele sayılarla belirlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "import random satırıyla hazır bir modülün programa eklendiği, random.randint(1, 100) komutunun 1 ile 100 arasında rastgele bir tam sayı ürettiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyun adım adım kurulur. Bu programda 11. haftadaki koşullar, 13. haftadaki while döngüsü ve sayaç birlikte kullanılır (Şekil 16a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "import random                       # rastgele sayı kütüphanesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = random.randint(1, 100)       # 1-100 arası rastgele sayı tutar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "tahmin = 0                          # ilk tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "deneme = 0                          # deneme sayacı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "while tahmin != sayi:               # bulunana kadar tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tahmin = int(input(&quot;Tahmininiz (1-100): &quot;))  # tahmini sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    deneme = deneme + 1             # sayacı 1 artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if tahmin &lt; sayi:               # tahmin küçük mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Daha büyük bir sayı.&quot;)  # ipucu verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif tahmin &gt; sayi:             # tahmin büyük mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Daha küçük bir sayı.&quot;)  # ipucu verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# deneme sayısını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Tebrikler!&quot;, deneme, &quot;denemede buldunuz.&quot;)"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img027.jpg",
+     "cap": "<b>Şekil 16a: </b>Sayı tahmin oyunu. 1: Kod. Döngü tahmin tutulan sayıya eşit olana kadar sürer, deneme değişkeni her turda 1 artar. 2: Çıktı. Bu örnekte tutulan sayı 37&#x27;dir; 50, 25 ve 37 tahminleriyle sayı 3 denemede bulunur."
+    },
+    {
+     "t": "li",
+     "h": "Her seferinde aralığın ortasındaki sayıyı tahmin etmenin en hızlı strateji olduğu, bu yönteme ikili arama denildiği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayı tahmin oyununu yazar ve en az iki kez oynar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kaç denemede bulduğunu not eder ve ikili arama stratejisini deneyerek bu sayıyı azaltmaya çalışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyuna 7 deneme sınırı ekler. Hak biterse tutulan sayıyı gösterip oyunu bitirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Oyun bitince &quot;Tekrar oynamak ister misiniz? (e/h)&quot; sorusunu ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sayıyı en az kaç denemede buldunuz? Hangi strateji en hızlı sonuç verdi? Bu oyunda hangi Python yapılarını birlikte kullandınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sık tekrar edilen kod parçalarını tek bir isim altında toplamayı sağlayan fonksiyonların öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Girinti hatası alan veya döngüyü kuramayan öğrencilerin yanına gidilir. Önce yalnızca tek tahmin alan ve &quot;doğru&quot; ya da &quot;yanlış&quot; diyen bir sürüm yazılır, döngü daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Oyunu hızlı tamamlayan öğrencilere, zorluk seviyesi seçtiren bir sürüm yazma görevi verilir: Kolay seviyede 1-50, zor seviyede 1-500 aralığında sayı tutulur."
+ ]
+}

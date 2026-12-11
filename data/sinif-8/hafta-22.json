@@ -1,0 +1,333 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Kodular: Telefon Sensörleri – İvmeölçer ile Salla-Zar Oyunu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Telefondaki ivmeölçer sensörünün hareketi nasıl algıladığını açıklar.",
+  "AccelerometerSensor bileşeninin Shaking olayıyla rastgele sayı üreten bir oyun geliştirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Telefon yan çevrildiğinde ekranın neden döndüğü veya adımsayar uygulamalarının adımları nasıl saydığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Telefonların içinde hareketi ölçen ivmeölçer adlı bir sensör bulunduğu açıklanır. Bugün telefon sallandığında zar atan bir oyun yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Araştırmacı bireylerin çevresindeki teknolojinin nasıl çalıştığını merak ettiği açıklanır. Her gün kullanılan telefonun içindeki sensörlerin keşfedileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İvmeölçerin ne olduğu anlatılır: İvmeölçer, telefonun içindeki minik bir sensördür. Telefonun hangi yöne ne kadar hızlı hareket ettiğini ve nasıl eğildiğini ölçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörün uygulamada nasıl kullanıldığı açıklanır: Shaking olayı telefon sallandığında çalışır. Sensitivity özelliği sensörün ne kadar hafif bir harekete tepki vereceğini belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon yan çevrilince ekranın dönmesi, adımsayar uygulamalarının adım sayması ve oyunlarda telefonu eğerek araba sürmek ivmeölçer sayesinde olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Designer ekranına Sensors kategorisinden AccelerometerSensor, Media kategorisinden Sound bileşeni ve zarı göstermek için büyük yazılı bir Label_Zar etiketi ile Label_Mesaj etiketi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Shaking olayının telefon sallandığında çalıştığı, Math çekmecesindeki random integer bloğunun Python&#x27;daki random.randint() ile aynı işi yaptığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sallanınca zar atan, telefonu titreştiren ve 6 gelince mesaj veren bloklar kurulur (Şekil 22a):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "initialize global [zar] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (get [global zar v] :: #e65722) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2\nif <(get [global zar v] :: #e65722) [= v] (6) :: #3f51b5> then :: #e6a01e\nset [Label_Mesaj v] . [Text v] to (“ Şanslı atış! ” :: #b32d5e) :: #439843\nelse\nset [Label_Mesaj v] . [Text v] to (“ Tekrar salla ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [zar] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (get [global zar v] :: #e65722) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2\nif <(get [global zar v] :: #e65722) [= v] (6) :: #3f51b5> then :: #e6a01e\nset [Label_Mesaj v] . [Text v] to (“ Şanslı atış! ” :: #b32d5e) :: #439843\nelse\nset [Label_Mesaj v] . [Text v] to (“ Tekrar salla ” :: #b32d5e) :: #439843\nend",
+      "appsim": {
+       "baslik": "Zar Uygulaması",
+       "degiskenler": {
+        "zar": 1
+       },
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label_Zar",
+         "metin": "1"
+        },
+        {
+         "tip": "Label",
+         "ad": "Label_Mesaj",
+         "metin": "Telefonu salla!"
+        },
+        {
+         "tip": "AccelerometerSensor",
+         "ad": "AccelerometerSensor1"
+        },
+        {
+         "tip": "Sound",
+         "ad": "Sound1"
+        }
+       ],
+       "olaylar": {
+        "AccelerometerSensor1.Shaking": [
+         [
+          "var",
+          "zar",
+          [
+           "rnd",
+           1,
+           6
+          ]
+         ],
+         [
+          "set",
+          "Label_Zar",
+          [
+           "get",
+           "zar"
+          ]
+         ],
+         [
+          "titret",
+          300
+         ],
+         [
+          "if",
+          [
+           "=",
+           [
+            "get",
+            "zar"
+           ],
+           6
+          ],
+          [
+           [
+            "set",
+            "Label_Mesaj",
+            "Şanslı atış!"
+           ]
+          ],
+          [
+           [
+            "set",
+            "Label_Mesaj",
+            "Tekrar salla"
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Şekil 22a: </b>Salla-zar blokları. Telefon sallandığında 1 ile 6 arasında rastgele bir sayı üretilir ve etikette gösterilir. Sound1.Vibrate telefonu 300 milisaniye titreştirir. Sayı 6 ise &quot;Şanslı atış!&quot;, değilse &quot;Tekrar salla&quot; yazılır."
+    },
+    {
+     "t": "li",
+     "h": "AccelerometerSensor&#x27;ın Sensitivity özelliği değiştirilerek oyunun ne kadar hafif bir sallamaya tepki verdiği denenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "AccelerometerSensor, Sound ve iki etiket ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Shaking olayında rastgele sayı üretip etikette gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Telefonu titreştiren bloğu ekler ve uygulamayı telefonda test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zar sayısına göre Image bileşeninde zarın resmini gösterir. Bunun için altı zar resmi Media bölümüne yüklenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki zar atan ve toplamı gösteren bir sürüm yapar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "initialize global [zar1] to (1) :: #e65722\ninitialize global [zar2] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar1 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [global zar2 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (join (get [global zar1 v] :: #e65722) (“  +  ” :: #b32d5e) (get [global zar2 v] :: #e65722) (“  =  ” :: #b32d5e) ((get [global zar1 v] :: #e65722) + (get [global zar2 v] :: #e65722) :: #3f51b5) :: #b32d5e) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2",
+      "en": "initialize global [zar1] to (1) :: #e65722\ninitialize global [zar2] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar1 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [global zar2 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (join (get [global zar1 v] :: #e65722) (“  +  ” :: #b32d5e) (get [global zar2 v] :: #e65722) (“  =  ” :: #b32d5e) ((get [global zar1 v] :: #e65722) + (get [global zar2 v] :: #e65722) :: #3f51b5) :: #b32d5e) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2",
+      "appsim": {
+       "baslik": "Zar Uygulaması",
+       "degiskenler": {
+        "zar1": 1,
+        "zar2": 1
+       },
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label_Zar",
+         "metin": "1 + 1 = 2"
+        },
+        {
+         "tip": "AccelerometerSensor",
+         "ad": "AccelerometerSensor1"
+        },
+        {
+         "tip": "Sound",
+         "ad": "Sound1"
+        }
+       ],
+       "olaylar": {
+        "AccelerometerSensor1.Shaking": [
+         [
+          "var",
+          "zar1",
+          [
+           "rnd",
+           1,
+           6
+          ]
+         ],
+         [
+          "var",
+          "zar2",
+          [
+           "rnd",
+           1,
+           6
+          ]
+         ],
+         [
+          "set",
+          "Label_Zar",
+          [
+           "join",
+           [
+            "get",
+            "zar1"
+           ],
+           " + ",
+           [
+            "get",
+            "zar2"
+           ],
+           " = ",
+           [
+            "+",
+            [
+             "get",
+             "zar1"
+            ],
+            [
+             "get",
+             "zar2"
+            ]
+           ]
+          ]
+         ],
+         [
+          "titret",
+          300
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> İki ayrı zar değişkeni rastgele değer alır. Etikette iki zar ve toplamları gösterilir.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: İvmeölçer başka hangi uygulamalarda kullanılıyor olabilir? Sensitivity değeri oyunun oynanışını nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta telefonun kamera ve konum sensörlerinin kullanılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Companion bağlantısında veya sensörün tepki vermemesinde zorlanan öğrencilerin yanına gidilir. Önce zar bir butonla atılır, sensör daha sonra eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel oyunu hızlı tamamlayan öğrencilere, AccelerationChanged olayıyla telefonun eğim yönünü (sağ, sol, düz) ekranda gösteren bir &quot;su terazisi&quot; uygulaması yapma görevi verilir."
+ ]
+}

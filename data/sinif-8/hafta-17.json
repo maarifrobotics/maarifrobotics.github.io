@@ -1,0 +1,195 @@
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Python: Fonksiyonlar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "def ile parametre alan bir fonksiyon tanımlar ve çağırır.",
+  "return ile değer döndüren fonksiyonlar yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada aynı üç satırlık selamlama kodunun farklı isimler için üç kez kopyalandığı bir program gösterilir. Bir değişiklik gerektiğinde kaç yeri düzeltmek gerektiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tekrar eden kodu bir kez yazıp istenildiği kadar kullanmanın yolunun fonksiyon olduğu açıklanır. print(), input() ve len() gibi şimdiye kadar kullanılan komutların da hazır fonksiyonlar olduğu hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Bilinçli bireylerin kaynaklarını israf etmeden kullandığı açıklanır. Fonksiyonların aynı kodu tekrar tekrar yazmayı önleyerek zamanı ve emeği verimli kullanmayı sağladığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fonksiyonun ne olduğu anlatılır: Fonksiyon, bir işi yapan kod parçasına ad vermektir. Bir kez def ile tanımlanır, sonra adı yazılarak istenildiği kadar çağrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Parametre ve return açıklanır: Parametre, fonksiyona dışarıdan verilen bilgidir. return ise fonksiyonun yaptığı hesabın sonucunu geri verir; bu sonuç bir değişkene konabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir oyunda karakterin zıplama hareketi bir kez fonksiyon olarak yazılır. Oyuncu her zıpladığında bu kod yeniden yazılmaz, aynı fonksiyon çağrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyon yazımı gösterilir: def satırı, fonksiyonun adı, parantez içindeki parametreler ve iki nokta. Fonksiyonun gövdesinin girintili yazıldığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Parametre alan bir fonksiyon ile değer döndüren bir fonksiyon yazılır ve çağrılır (Şekil 17a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def selamla(isim):                  # selamla fonksiyonunu tanımlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Merhaba &quot; + isim + &quot;!&quot;)  # gelen ismi selamlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def alan_hesapla(kisa, uzun):       # alan fonksiyonunu tanımlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sonuc = kisa * uzun             # alanı hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return sonuc                    # sonucu geri verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "selamla(&quot;Ayşe&quot;)                     # fonksiyonu Ayşe ile çağırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "selamla(&quot;Mehmet&quot;)                   # fonksiyonu Mehmet ile çağırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "alan = alan_hesapla(4, 6)           # dönen sonucu alan&#x27;a koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Dikdörtgenin alanı:&quot;, alan)  # alanı yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img028.jpg",
+     "cap": "<b>Şekil 17a: </b>Fonksiyon tanımlama ve çağırma. 1: Kod. selamla() ekrana yazı yazar, alan_hesapla() hesapladığı sonucu return ile geri verir. 2: Çıktı. Fonksiyonlar tanımlandıktan sonra çağrıldıkça çalışır."
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyon tanımlandığında hiçbir şey olmadığı, yalnızca çağrıldığında çalıştığı vurgulanır. print ile return arasındaki fark tartışılır: print yalnızca ekrana yazar, return ise sonucu programda kullanılmak üzere geri verir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "selamla() ve alan_hesapla() fonksiyonlarını yazar ve farklı değerlerle çağırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir sayının karesini döndüren kare(sayi) fonksiyonunu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir listeyi parametre olarak alıp ortalamasını döndüren ortalama(liste) fonksiyonunu yazar. 15. haftadaki not listesiyle dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftaki sayı tahmin oyununu oyun() adlı bir fonksiyonun içine taşır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Fonksiyon kullanmak programınızı nasıl kısalttı? print ile return arasındaki farkı bir örnekle anlatır mısınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta listeler, döngüler ve fonksiyonlar birleştirilerek özgün bir oyun veya uygulama geliştirileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Fonksiyonu tanımlayıp çağırmayı unutan öğrencilerin yanına gidilir. Fonksiyon bir &quot;tarif&quot;, çağırmak ise &quot;tarifi uygulamak&quot; benzetmesiyle anlatılır ve tek parametreli bir fonksiyon birlikte yazılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel fonksiyonları hızlı tamamlayan öğrencilere, bir sayının asal olup olmadığını True ya da False olarak döndüren asal_mi(sayi) fonksiyonunu yazma görevi verilir."
+ ]
+}

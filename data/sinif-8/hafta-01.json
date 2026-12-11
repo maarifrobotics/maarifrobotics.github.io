@@ -1,0 +1,136 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Tanışma, Laboratuvar Kuralları ve Yapay Zekâya Giriş",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Muhatabına uygun iletişim dili kullanır."
+ },
+ "kazanim": [
+  "Robotik kodlama dersinin amacını ve dönem boyunca yapılacak çalışmaları genel hatlarıyla açıklar.",
+  "Bilgisayar laboratuvarında uyulması gereken emniyet, düzen ve ortak kullanım kurallarını listeler.",
+  "Yapay zekânın günlük hayattaki yerini ve temel çalışma mantığını örneklerle açıklar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Renkli post-it notları ve kalemler",
+  "Laboratuvar Kuralları Afişi şablonu olarak boş fon kartonu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dersin adı ve yıllık içerik tablosu açılarak derse başlanır. Dönem boyunca kullanılacak Teachable Machine, Byte Kit, Python, Kodular ve SolidWorks for Kids kısaca tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dersin amacının bilgisayarda sadece hazır programları kullanmak değil, yapay zekâ destekli akıllı sistemler tasarlamak ve kodlamak olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin yeni bir ortama girdiğinde muhatabına uygun bir iletişim dili kullandığı açıklanır. Bugün laboratuvar ortamında ilk kez bir araya gelirken birbirine ve teknolojik araçlara karşı kullanılacak dilin, dönem boyunca üretilecek projelerin kalitesini belirleyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Laboratuvar kurallarının neden önemli olduğu anlatılır: Elektronik malzemeler dikkatli kullanılmazsa bozulabilir veya kısa devre yapabilir. Kurallar hem öğrencileri hem malzemeleri korur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekânın ne olduğu açıklanır: Yapay zekâ, bilgisayarların örneklerden öğrenerek tanıma ve tahmin yapabilmesidir. İnsan her kuralı tek tek yazmaz; bilgisayar kuralları örneklerden kendisi çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon kameraları yüzleri tanıyıp odaklanır, harita uygulamaları trafiği tahmin eder. Bunların hepsi yapay zekâ örnekleridir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada sesli asistanlar, öneri sistemleri ve yüz tanıma kilitleri gibi günlük hayattan yapay zekâ örnekleri gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekânın insan gibi düşünmediği, kendisine gösterilen çok sayıda örnekten (veriden) örüntü öğrendiği açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tanışma etkinliğine katılır: adını ve teknolojiyle ilgili merak ettiği bir şeyi tek cümleyle söyler. Sıradaki öğrenci önce bir önceki arkadaşının söylediğini tekrar eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projeksiyonda yansıtılan hatalı bilgisayar kullanımı veya elektrik kablolarına dokunulması gibi hatalı kullanım görsellerine bakarak bir post-it&#x27;e laboratuvar için bir kural yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kuralını yüksek sesle okur ve tahtadaki fon kartonuna yapıştırır. Böylece sınıfın ortak &quot;Laboratuvar Anayasası&quot; afişi oluşur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir post-it&#x27;e yapay zekânın günlük hayatta kullanıldığı bir örnek yazar ve afişin yanına ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Afişteki benzer kuralları gruplayarak her grup için kısa bir başlık önerir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün arkadaşlarınızla ve öğretmeninizle konuşurken dilinizi karşınızdaki kişiye göre nasıl ayarladınız? Yapay zekâ size göre günlük hayatta hangi alanlarda kullanılıyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kendi yapay zekâ modellerinin eğitileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tanışma oyunundaki adımları takip etmekte çekinen veya post-it üzerine düşüncelerini yazmakta zorlanan öğrencilerin yanına gidilir. Kurallar sözlü olarak alınarak fon kartonuna yapıştırmalarına yardımcı olunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Laboratuvar kurallarını çok hızlı analiz eden ve afişe katkı sağlayan öğrencilere, belirlenen kuralları sembolize eden küçük piktogramlar tasarlama ve bu çizimleri afişteki maddelerin yanına ekleme görevi verilir."
+ ]
+}

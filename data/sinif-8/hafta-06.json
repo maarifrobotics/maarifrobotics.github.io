@@ -1,0 +1,318 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "Byte Kit: Ses Tanıma ile Otomatik Kapı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Olası sorunları öngörür."
+ },
+ "kazanim": [
+  "Pinoo Studio&#x27;da &quot;Gerçek Zamanlı Konuşma Tanıma&quot; eklentisini projeye ekler.",
+  "&quot;aç&quot; ve &quot;kapat&quot; sesli komutlarıyla servo motorlu otomatik kapı mekanizmasını kontrol eden bir kod yazar.",
+  "Sesli kontrol sistemlerinde karşılaşılabilecek gürültü ve yanlış algılama gibi olası sorunları öngörür."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Mikrofonlu ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, servo motor modülü. Ek Etkinlik adımı için LED modülü",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki gibi takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır (Şekil 6a)."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "Servo motor modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Ek Etkinlik adımı için LED modülü",
+      "Kapı 2"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "servo",
+       "kapi": 1
+      },
+      {
+       "tip": "led",
+       "kapi": 2,
+       "secimli": "ek"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": null,
+         "ic": [
+          {
+           "t": "eger",
+           "b": null,
+           "kosul": {
+            "yz": "ses",
+            "op": "=",
+            "deger": "aç"
+           },
+           "ise": [
+            {
+             "t": "bilgi",
+             "b": 3
+            },
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 90,
+             "b": 4
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": null,
+           "kosul": {
+            "yz": "ses",
+            "op": "=",
+            "deger": "kapat"
+           },
+           "ise": [
+            {
+             "t": "bilgi",
+             "b": 5
+            },
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 0,
+             "b": 6
+            }
+           ],
+           "degilse": []
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b",
+        "en": "when @greenFlag clicked\nset language to [Turkish v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [aç] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [kapat] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "ses",
+       "tr": "Mikrofona söyle",
+       "en": "Say into the microphone",
+       "sec": [
+        {
+         "v": "aç",
+         "tr": "🎤 \"aç\"",
+         "en": "🎤 \"aç\""
+        },
+        {
+         "v": "kapat",
+         "tr": "🎤 \"kapat\"",
+         "en": "🎤 \"kapat\""
+        }
+       ],
+       "ilk": "",
+       "anlik": true
+      }
+     ]
+    },
+    "cap": "<b>Şekil 6a: Sesle çalışan otomatik kapı bağlantıları. </b>Bağlantılar 5. haftayla aynıdır: servo motor Kapı 1&#x27;e, Ek Etkinlik için LED modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img011.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Işığı aç&quot; veya &quot;Kapıyı kilitle&quot; gibi sesli komutlarla çalışan ev asistanlarının örnekleri gösterilerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, sesli komutla açılıp kapanan bir otomatik kapı sistemi kurmak olduğu duyurulur. Bu hafta kamera yerine mikrofonun kullanılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin bir sistem tasarlarken karşılaşabilecek olası sorunları önceden öngördüğü açıklanır. Bugün mikrofonun ortam gürültüsünden etkilenebileceği veya yanlış algılama yapabileceği düşünülerek sistemin buna göre planlanması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Konuşma tanımanın nasıl çalıştığı anlatılır: Yapay zekâ, mikrofondan gelen sesi dinler ve söylenen sözleri yazıya çevirir. Program bu yazıyı &quot;aç&quot; veya &quot;kapat&quot; gibi beklenen komutlarla karşılaştırarak karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gürültünün etkisi açıklanır: Ortam gürültülüyse veya kelime net söylenmezse yapay zekâ sözü yanlış anlayabilir. Bu yüzden komutlar kısa, birbirinden farklı ve net seçilir; mikrofona yakın konuşulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Sesli asistanlar, &quot;Hey&quot; gibi bir uyandırma kelimesini duyana kadar beklemede kalır ve yalnızca o kelimeyi duyunca dinlemeye başlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır, kart bağlanır ve sol alttaki eklenti düğmesinden &quot;Gerçek Zamanlı Konuşma Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılarak çalıştırılır. Mikrofona &quot;aç&quot; ve &quot;kapat&quot; denerek servo motorun hareketi izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b",
+      "en": "when @greenFlag clicked\nset language to [Turkish v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [aç] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [kapat] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
+     },
+     "cap": "<b>Şekil 6b: Sesli komutla kapı kontrolü.</b> 1: Dil Türkçe seçilir ve dinleme başlatılır. 2: &quot;aç&quot; sözü duyulduğunda çalışan blok. 3: Servo 90 dereceye döner. 4: &quot;kapat&quot; sözü duyulduğunda çalışan blok. 5: Servo 0 dereceye döner."
+    },
+    {
+     "t": "li",
+     "h": "Dil menüsünde Türkçenin &quot;Turkish&quot; adıyla yer aldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;ses tanıma sonucu&quot; bloğunun yanındaki kutucuk işaretlenerek bilgisayarın duyduğu sözün sahnede yazı olarak göründüğü gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Gerçek Zamanlı Konuşma Tanıma&quot; eklentisini ekler ve Şekil 6b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. &quot;aç&quot; ve &quot;kapat&quot; diyerek servo motorun tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Komutları farklı ses tonlarıyla ve sınıf gürültüsünde dener. Algılanmayan veya yanlış algılanan durumları not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üçüncü bir komut ekler: &quot;yarım&quot; sözü duyulduğunda servo 45 dereceye döner.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "[yarım] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (45) Yap :: #e5483b",
+      "en": "when I hear [yarım] :: hat #0fbd8c\nset servo motor port [1 v] angle (45) :: #e5483b"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"yarım\" sözü duyulduğunda servo 45 dereceye döner ve kapı yarı açık kalır.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Kapı açıkken Kapı 2&#x27;deki LED&#x27;in yanmasını, kapalıyken sönmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c",
+      "en": "when I hear [aç] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\n\nwhen I hear [kapat] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> \"aç\" komutunda Kapı 2'deki LED yanar, \"kapat\" komutunda söner.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz sesli komutları doğru algıladı mı? Gürültülü bir ortamda sistem yanlış algılama yapsaydı ne gibi bir önlem alınabilirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta görsel trafik kartlarının tanınmasıyla DC motor kontrolünün yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Komutu algılatmakta zorlanan öğrencilerin yanına gidilir. &quot;ses tanıma sonucu&quot; kutucuğu işaretlenerek bilgisayarın ne duyduğu birlikte izlenir. Mikrofona yakın ve net konuşmaları önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, &quot;ses tanıma sonucu&quot; bloğunu bir &quot;eğer&quot; koşulunda kullanarak kendi belirledikleri yeni bir komutu sisteme ekleme görevi verilir."
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "Byte Kit: Özgün Proje",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+ },
+ "kazanim": [
+  "Nesne tanıma, yüz tanıma, konuşma tanıma, kart tanıma ve el tanıma gibi öğrendiği yapay zekâ eklentilerini hatırlar.",
+  "Çevresinde fark ettiği bir ihtiyaca yönelik özgün bir proje fikri geliştirir.",
+  "Seçtiği eklentiyi ve Byte Kit modüllerini birleştirerek çalışan bir prototip üretir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Kameralı ve mikrofonlu öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı ve LED, buzzer, servo, robot araba, LCD gibi tüm modüller",
+  "Çalışma Kâğıdı 1: Yapay Zekâ Proje Fikir Kartı",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada son yedi haftada kullanılan Nesne Tanıma, Yüz Tanıma, Konuşma Tanıma, Kart Tanıma ve El Tanıma eklentileri kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünden itibaren bu eklentilerden istenilenin seçilerek kendi özgün projesinin tasarlanacağı duyurulur. Çalışma Kâğıdı 1&#x27;deki Yapay Zekâ Proje Fikir Kartı dağıtılarak çevrede fark edilen bir ihtiyacın kısaca yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. Bugün her öğrencinin önce gerçek bir ihtiyaç fark etmesi, sonra bu ihtiyaca yönelik bir çözüm tasarlaması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Özgün proje geliştirmenin adımları anlatılır: Sorun seçilir, yapay zekânın neyi tanıyacağı ve kartın nasıl tepki vereceği belirlenir, kod yazılır ve test edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Test etmenin önemi açıklanır: Proje bir kez çalıştı diye bitmiş sayılmaz. Farklı ışıklarda ve farklı kişilerle denenmeli, hatalar düzeltilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir oyun piyasaya çıkmadan önce yüzlerce kişi tarafından oynanır ve bulunan hatalar düzeltilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada örnek bir proje fikri sunulur: Örneğin evde unutulan ışıkları fark edip uyaran, nesne tanımaya dayalı bir &quot;Enerji Tasarrufu Asistanı&quot;.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu fikrin hangi eklenti ve modüllerle gerçekleştirilebileceği sınıfla birlikte planlanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje Fikir Kartı&#x27;na yazdığı ihtiyaca uygun eklentiyi projeye ekler. Bu eklenti Nesne Tanıma, Yüz Tanıma, Konuşma Tanıma, Kart Tanıma veya El Tanıma olabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardaki kodlardan birini temel alarak koşulu ve LED, buzzer, servo, robot araba veya LCD gibi çıkış modülünü kendi fikrine göre değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Prototipini test eder. Beklenmedik bir sonuçta kodu gözden geçirip düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesine ikinci bir çıkış modülü ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir koşul ekleyerek sistemin iki farklı duruma tepki vermesini sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Çevrenizde fark ettiğiniz ihtiyaç neydi ve bu ihtiyacı hangi eklentiyle çözmeye çalıştınız? Projenizde en çok hangi bölümü tasarlamaktan keyif aldınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta 7. sınıfta başlanan Python çalışmalarına devam edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İhtiyaç veya proje fikri belirlemekte zorlanan öğrencilerin yanına gidilir. Daha önce yapılan örnek projelerden birine küçük bir değişiklik yaparak kendi versiyonunun oluşturulması önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesini hızlı tamamlayan öğrencilere, birden fazla eklentiyi (örneğin hem konuşma hem nesne tanıma) aynı projede birleştiren gelişmiş bir versiyon geliştirme görevi verilir."
+ ]
+}

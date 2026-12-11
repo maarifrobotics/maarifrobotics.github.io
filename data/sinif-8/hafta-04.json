@@ -1,0 +1,296 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Byte Kit: Yüz İfadesiyle LED Açma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "İnsanların duygu durumlarını bilerek hareket eder."
+ },
+ "kazanim": [
+  "Pinoo Studio&#x27;da &quot;Yüz Tanıma&quot; eklentisini projeye ekler.",
+  "Algılanan yüz ifadesine göre LED&#x27;i açıp kapatan koşullu bir kod yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Web kameralı ve Chrome tarayıcılı öğrenci bilgisayarları",
+  "Pinoo Shield adlı Byte Kit kontrol kartı, USB kablosu, LED modülü. Ek Etkinlik adımı için Buzzer modülü",
+  "Pinoo Studio: Pinoo Shield → Dikey Bloklar"
+ ],
+ "araclar": [
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  }
+ ],
+ "baglanti": {
+  "baslik": "Modül Bağlantıları",
+  "bloklar": [
+   {
+    "t": "p",
+    "h": "Modüller aşağıdaki gibi takılır. Kodda seçilen kapı numarası, modülün takıldığı kapıyla aynı olmalıdır (Şekil 4a)."
+   },
+   {
+    "t": "tablo",
+    "satirlar": [
+     [
+      "Sıra",
+      "Parça",
+      "Nereye takılır"
+     ],
+     [
+      "1",
+      "LED modülü",
+      "Kapı 1"
+     ],
+     [
+      "2",
+      "Ek Etkinlik adımı için buzzer modülü",
+      "Kapı 2"
+     ]
+    ]
+   },
+   {
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2,
+       "secimli": "ek"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 2,
+         "ic": [
+          {
+           "t": "bilgi",
+           "b": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "yz": "ifade",
+            "op": "=",
+            "deger": "mutlu",
+            "b": [
+             5
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 1,
+             "b": 6
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 0,
+             "b": 7
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[1 v] yüzünün yüz ifadesi [mutlu v] ? :: #0fbd8c> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+        "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <is face [1 v] expression [happy v]? :: #0fbd8c> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nend"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "ifade",
+       "tr": "Yüz ifadesi",
+       "en": "Facial expression",
+       "sec": [
+        {
+         "v": "mutlu",
+         "tr": "😀 Mutlu",
+         "en": "😀 Happy"
+        },
+        {
+         "v": "üzgün",
+         "tr": "😢 Üzgün",
+         "en": "😢 Sad"
+        },
+        {
+         "v": "şaşırmış",
+         "tr": "😮 Şaşırmış",
+         "en": "😮 Surprised"
+        },
+        {
+         "v": "",
+         "tr": "Hiçbiri",
+         "en": "None"
+        }
+       ],
+       "ilk": ""
+      }
+     ]
+    },
+    "cap": "<b>Şekil 4a: Yüz ifadesiyle LED açma bağlantıları. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlik adımı için buzzer modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src": "gorseller/img009.jpg"
+   }
+  ]
+ },
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada gülen ve üzgün yüz ifadesi görselleri gösterilerek derse başlanır. Bir makinenin insan yüzündeki mutluluk veya üzüntüyü tanıyıp tanıyamayacağı sınıfa sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugünkü hedefin, gülümseyen bir yüz algılandığında yanan, asık bir yüzde sönen bir LED sistemi kurmak olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Merhametli bireylerin insanların duygu durumlarını bilerek hareket ettiği açıklanır. Bugün kurulacak sistemin, bir kişinin duygu durumuna duyarlı tepki vermesinin, insanlara karşı duyarlı olmanın teknolojik bir yansıması olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yüz ifadesi tanımanın nasıl çalıştığı anlatılır: Yapay zekâ yüzdeki ağız, kaş ve göz gibi bölgelerin şekline bakarak kişinin gülümseyip gülümsemediğini tahmin eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu teknolojinin sınırları açıklanır: Bir ifade her zaman bir duyguyu göstermez; insanlar mutluyken de gülümsemeyebilir. Bu yüzden yüz ifadesinden kesin sonuç çıkarmak doğru değildir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı fotoğraf makineleri, kişi gülümsediği anda fotoğrafı otomatik olarak çeker.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Pinoo Studio açılır, kart bağlanır ve sol alttaki eklenti düğmesinden &quot;Yüz Tanıma&quot; eklentisi eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki kod kurulur ve yeşil bayrağa basılarak çalıştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[1 v] yüzünün yüz ifadesi [mutlu v] ? :: #0fbd8c> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <is face [1 v] expression [happy v]? :: #0fbd8c> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Şekil 4b: Yüz ifadesiyle LED kontrolü.</b> 1: Kamera açılır. 2: Görüntü analiz edilir. 3: Koşul: 1. yüzün ifadesi mutlu mu? 4: Mutluysa LED yanar. 5: Değilse LED söner."
+    },
+    {
+     "t": "li",
+     "h": "İfade menüsündeki kızgın, tiksinmiş, korkmuş, nötr, üzgün ve şaşırmış gibi diğer seçenekler gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yüz Tanıma&quot; eklentisini ekler ve Şekil 4b&#x27;deki kodu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yeşil bayrağa basar. Gülümseyip yüzünü asarak LED&#x27;in tepkisini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini &quot;Dosya&quot; menüsünden bilgisayara kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İfade menüsünden &quot;üzgün&quot; seçeneğini seçerek sistemi yeniden dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İkinci bir &quot;eğer&quot; bloğuyla &quot;şaşırmış&quot; ifadesinde Kapı 2&#x27;deki buzzer&#x27;ın kısa bir ses vermesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #0fbd8c\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #0fbd8c\neğer <[1 v] yüzünün yüz ifadesi [mutlu v] ? :: #0fbd8c> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\neğer <[1 v] yüzünün yüz ifadesi [şaşırmış v] ? :: #0fbd8c> ise\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.5) saniye bekle\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+      "en": "when @greenFlag clicked\nturn video [on v] on stage :: #0fbd8c\nforever\nanalyze image from [stage v] :: #0fbd8c\nif <is face [1 v] expression [happy v]? :: #0fbd8c> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nend\nif <is face [1 v] expression [surprised v]? :: #0fbd8c> then\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (0.5) seconds\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> İkinci \"eğer\" bloğu şaşırmış ifadesini kontrol eder. Buzzer yarım saniye öter ve susar.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Sisteminiz yüz ifadenizdeki değişikliğe nasıl tepki verdi? Bir sistemin insan duygularına duyarlı olması neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yüz algılamayla servo motor kontrolünün yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Yüz ifadesi bloğunu bulmakta veya koşula bağlamakta zorlanan öğrencilerin yanına gidilir. Yalnızca &quot;mutlu&quot; ifadesiyle birlikte adım adım kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel sistemi hızlı tamamlayan öğrencilere, &quot;şaşırmış&quot; gibi üçüncü bir duygu durumunu LED&#x27;in yanıp sönme deseniyle (örneğin üç kez hızlıca yanıp sönme) eşleştirme görevi verilir."
+ ]
+}

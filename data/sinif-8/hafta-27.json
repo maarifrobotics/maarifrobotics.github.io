@@ -1,0 +1,176 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Ürün Tasarımı – Kulplu Kupa",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+ },
+ "kazanim": [
+  "Bir ürünün kullanım amacına göre parçalarını ve ölçülerini planlar.",
+  "Split Face, itme ve Bridge araçlarıyla içi boş, kulplu bir kupa modeli tasarlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı",
+  "Gerçek bir kupa (gözlem için)",
+  "Eskiz kâğıdı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa gerçek bir kupa getirilir. Kupanın gövde, iç boşluk, kulp ve taban gibi parçaları ile her parçanın ne işe yaradığı tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarımcıların bir ürünü modellemeden önce kâğıda eskiz çizdiği açıklanır. Öğrencilerden kendi kupalarının eskizini iki dakikada çizmeleri istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Üretken bireylerin ihtiyaçlara yönelik ürünler ürettiği açıklanır. Kupanın hem tutulabilir hem de içine sıvı konabilir olması gerektiği, yani tasarımın kullanım amacına uygun olması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İçi boş nesnelerin nasıl tasarlandığı anlatılır: Kupa gibi nesneler önce dolu bir şekil olarak yapılır, sonra içi oyularak boşaltılır. Duvarın çok ince bırakılmaması, ürünün sağlam olması için önemlidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarımda kullanım amacının önemi açıklanır: Bir ürünün her parçasının bir görevi vardır. Kupanın kulpu sıcak içeceği tutmayı, tabanı devrilmemeyi, iç boşluğu sıvıyı taşımayı sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Seramik ve plastik kupalar üretilmeden önce bilgisayarda tasarlanır; kulpun büyüklüğü bile elin rahat tutabileceği ölçüye göre belirlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Shape It ile yeni proje açılır ve kupa dört adımda modellenir (Şekil 27a):",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Gövde: </b>Shapes panelinden bir Cylinder eklenir. Sarı konik uçlarla yüksekliği çapından biraz fazla olacak şekilde boyutlandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – İç alanı ayırma: </b>Silindirin üst yüzeyine tıklanır ve Split Face seçilir. Kenarda ince bir duvar kalacak şekilde ortada yuvarlak bir alan ayrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – İçini boşaltma: </b>Ayrılan orta alan seçilir ve mavi ok aşağı doğru çekilerek kupanın iç boşluğu oluşturulur. Tabanın delinmemesi için ok tabana kadar indirilmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Kulp: </b>Gövdenin yan yüzeyinde, biri üstte biri altta olmak üzere Split Face ile iki küçük alan ayrılır. CTRL tuşu basılıyken iki alan birlikte seçilir ve Bridge uygulanır. İki alan arasında kavisli bir köprü (kulp) oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.png",
+     "cap": "<b>Şekil 27a: </b>Kupa tasarımının adımları. Silindir eklenir, üst yüzeyde Split Face ile bir alan ayrılır, bu alan mavi okla aşağı itilerek iç boşluk oluşturulur. Yan yüzeyde ayrılan iki küçük alan Bridge ile birleştirilerek kulp yapılır. Görsel adımları anlatmak için hazırlanmış temsili bir çizimdir."
+    },
+    {
+     "t": "li",
+     "h": "Son olarak Style It ekranında Bucket ile kupa boyanır, Draw ile üzerine desen veya isim çizilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kupasının eskizini çizer ve parçalarını işaretler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Cylinder ile gövdeyi oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Split Face ve mavi okla kupanın içini boşaltır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bridge ile kulp ekler ve Style It ile kupasını renklendirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kupasına bir tabak veya kapak tasarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aynı yöntemle bir kalemlik tasarlar ve kupayla aynı renk temasında boyar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Eskiz çizmek modelleme sırasında işinizi nasıl kolaylaştırdı? Kupanızın duvarı çok ince ya da kulpu çok küçük olsaydı gerçek hayatta ne sorun çıkardı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ölçüleri gerçek bir nesneye göre belirlenen bir telefon standının tasarlanacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Bridge adımında zorlanan öğrencilerin yanına gidilir. Kulp yerine gövdenin yanına eklenen küçük bir Torus şekli kullanılarak kupa tamamlatılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel kupayı hızlı tamamlayan öğrencilere, iki kulplu bir şampiyonluk kupası veya ayaklı bir kadeh tasarlama görevi verilir."
+ ]
+}

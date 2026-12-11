@@ -1,0 +1,237 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Kodular: Hızlı Tekrar ve Liste Görünümü (ListView)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "7. sınıfta öğrendiği Designer ve Blocks ekranlarını, olay, değişken ve koşul bloklarını hatırlar.",
+  "Liste değişkeni oluşturur ve ListView bileşeniyle listeyi ekranda gösterir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada 7. sınıfta Kodular ile yapılan sayaç ve karar verme uygulamaları gösterilir. Designer ekranında bileşen yerleştirme, Blocks ekranında when ... Click olayı, değişken ve if bloğu kısa bir soru-cevapla hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Python&#x27;da öğrenilen listelerin Kodular&#x27;da da bulunduğu ve bugün bir &quot;Yapılacaklar Listesi&quot; uygulaması yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Sorumluluk sahibi bireylerin çalışmalarını planlayarak yürüttüğü açıklanır. Yapılacaklar listesinin bu planlamaya yardımcı olan bir araç olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Mobil uygulamada listenin yeri anlatılır: Kodular&#x27;da da Python&#x27;daki gibi listeler vardır. ListView bileşeni, listedeki her elemanı ekranda alt alta bir satır olarak gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Veri ile görünümün farkı açıklanır: Liste değişkeni bilgiyi saklar, ListView ise yalnızca gösterir. Listeye eleman eklendikten sonra ListView&#x27;ın Elements özelliği yeniden ayarlanmazsa ekranda değişiklik görünmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlardaki yapılacaklar, alışveriş listesi ve rehber uygulamaları bilgileri bir listede tutar ve ekranda satır satır gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Designer ekranında bir TextBox, Ekle yazan bir Button (Button_Ekle) ve ListView bileşeni eklenir. ListView&#x27;ın listedeki her elemanı alt alta satır olarak gösterdiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Blocks ekranında Variables çekmecesinden initialize global bloğuyla &quot;gorevler&quot; adlı bir değişken oluşturulur ve Lists çekmecesindeki create empty list bloğu takılarak boş liste yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekle butonuna tıklandığında metin kutusu boş değilse yazının listeye eklendiği, ListView&#x27;ın güncellendiği ve metin kutusunun temizlendiği bloklar kurulur (Şekil 19a). Python&#x27;daki append() komutunun Kodular&#x27;daki karşılığının add items to list bloğu olduğu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "initialize global [gorevler] to (create empty list :: #3a95d8) :: #e65722\n\nwhen [Button_Ekle v] .Click :: hat #e6a01e\nif <([TextBox1 v] . [Text v] :: #7ac043) [≠ v] (“  ” :: #b32d5e) :: #c2185b> then :: #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [TextBox1 v] . [Text v] to (“  ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [gorevler] to (create empty list :: #3a95d8) :: #e65722\n\nwhen [Button_Ekle v] .Click :: hat #e6a01e\nif <([TextBox1 v] . [Text v] :: #7ac043) [≠ v] (“  ” :: #b32d5e) :: #c2185b> then :: #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [TextBox1 v] . [Text v] to (“  ” :: #b32d5e) :: #439843\nend",
+      "appsim": {
+       "baslik": "Görev Listem",
+       "degiskenler": {
+        "gorevler": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Görev yaz"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Ekle",
+         "metin": "Ekle"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        }
+       ],
+       "olaylar": {
+        "Button_Ekle.Click": [
+         [
+          "if",
+          [
+           "!=",
+           [
+            "text",
+            "TextBox1"
+           ],
+           ""
+          ],
+          [
+           [
+            "ekle",
+            "gorevler",
+            [
+             "text",
+             "TextBox1"
+            ]
+           ],
+           [
+            "ogeler",
+            "ListView1",
+            [
+             "get",
+             "gorevler"
+            ]
+           ],
+           [
+            "kutu",
+            "TextBox1",
+            ""
+           ]
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Şekil 19a: </b>Yapılacaklar listesi blokları. &quot;gorevler&quot; boş liste olarak başlar. Button_Ekle tıklandığında metin kutusu boş değilse yazı listeye eklenir, ListView1.Elements listeye eşitlenir ve metin kutusu temizlenir."
+    },
+    {
+     "t": "li",
+     "h": "Uygulama Companion ile telefonda test edilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni bir proje oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Designer ekranına TextBox, Button ve ListView bileşenlerini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Blocks ekranında boş bir liste değişkeni oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ekle butonuna yazıyı listeye ekleyen ve ListView&#x27;ı güncelleyen blokları kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamayı Companion ile test eder ve en az dört görev ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Boş metin kutusuyla Ekle&#x27;ye basıldığında Notifier bileşeniyle &quot;Lütfen bir görev yazın&quot; uyarısı gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "ListView&#x27;ın yazı rengini ve arka planını değiştirerek arayüzü düzenler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Python&#x27;daki liste ile Kodular&#x27;daki liste arasında hangi benzerlikleri gördünüz? Bu uygulamayı kendi günlük planınız için nasıl kullanabilirsiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta listeden eleman seçme, silme ve sayma işlemlerinin yapılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Designer ve Blocks ekranları arasında kaybolan öğrencilerin yanına gidilir. Önce yalnızca listeye ekleme yapan iki bloklu sürüm birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel uygulamayı hızlı tamamlayan öğrencilere, eklenen her görevin başına sıra numarası koyan bir sürüm yapma görevi verilir. join ve length of list blokları ipucu olarak verilir."
+ ]
+}

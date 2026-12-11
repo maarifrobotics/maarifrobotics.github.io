@@ -1,0 +1,450 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Kodular: Liste İşlemleri – Seçme, Silme ve Sayma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Sorumluluklarını zamanında yerine getirir."
+ },
+ "kazanim": [
+  "ListView üzerinde seçilen elemanın sıra numarasına ulaşır.",
+  "Listeden eleman siler, listeyi temizler ve eleman sayısını ekranda gösterir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta yapılan Yapılacaklar Listesi uygulaması açılır. Bir görev tamamlandığında listeden nasıl çıkarılabileceği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün uygulamaya dokunulan görevi silme, kalan görev sayısını gösterme ve listeyi tamamen temizleme özelliklerinin ekleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Sorumluluk sahibi bireylerin görevlerini zamanında yerine getirdiği açıklanır. Tamamlanan görevi listeden silmenin, kalan işleri görmeyi kolaylaştırdığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Listeden seçme ve silme anlatılır: Kullanıcı ListView&#x27;da bir satıra dokunduğunda AfterPicking olayı çalışır. SelectionIndex, dokunulan satırın sıra numarasını verir; bu numarayla eleman listeden silinir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sıra numarasındaki fark açıklanır: Kodular&#x27;da listenin ilk elemanı 1 numaradır, Python&#x27;da ise 0. İki ortam arasında geçiş yaparken bu farka dikkat edilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: E-posta uygulamasında bir iletiyi kaydırarak silmek veya alışveriş sepetinden bir ürünü çıkarmak, listeden eleman silme işlemidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "ListView&#x27;ın AfterPicking olayı tanıtılır: Kullanıcı listeden bir satıra dokunduğunda çalışır. SelectionIndex özelliğinin dokunulan satırın sıra numarasını verdiği açıklanır. Kodular&#x27;da sıra numarasının Python&#x27;dan farklı olarak 1&#x27;den başladığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Designer ekranına Label_Sayi adlı bir etiket ve Temizle yazan ikinci bir buton eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dokunulan görevi silen, kalan görev sayısını yazan ve tüm listeyi temizleyen bloklar kurulur (Şekil 20a):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global gorevler v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [Label_Sayi v] . [Text v] to (join (“ Kalan görev:  ” :: #b32d5e) (length of list list (get [global gorevler v] :: #e65722) :: #3a95d8) :: #b32d5e) :: #439843\n\nwhen [Button_Temizle v] .Click :: hat #e6a01e\nset [global gorevler v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [Label_Sayi v] . [Text v] to (“ Kalan görev: 0 ” :: #b32d5e) :: #439843",
+      "en": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global gorevler v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [Label_Sayi v] . [Text v] to (join (“ Kalan görev:  ” :: #b32d5e) (length of list list (get [global gorevler v] :: #e65722) :: #3a95d8) :: #b32d5e) :: #439843\n\nwhen [Button_Temizle v] .Click :: hat #e6a01e\nset [global gorevler v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [Label_Sayi v] . [Text v] to (“ Kalan görev: 0 ” :: #b32d5e) :: #439843",
+      "appsim": {
+       "baslik": "Görev Listem",
+       "degiskenler": {
+        "gorevler": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Görev yaz"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Ekle",
+         "metin": "Ekle"
+        },
+        {
+         "tip": "Label",
+         "ad": "Label_Sayi",
+         "metin": "Kalan görev: 0"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Temizle",
+         "metin": "Temizle"
+        }
+       ],
+       "olaylar": {
+        "Button_Ekle.Click": [
+         [
+          "if",
+          [
+           "!=",
+           [
+            "text",
+            "TextBox1"
+           ],
+           ""
+          ],
+          [
+           [
+            "ekle",
+            "gorevler",
+            [
+             "text",
+             "TextBox1"
+            ]
+           ],
+           [
+            "ogeler",
+            "ListView1",
+            [
+             "get",
+             "gorevler"
+            ]
+           ],
+           [
+            "kutu",
+            "TextBox1",
+            ""
+           ]
+          ]
+         ]
+        ],
+        "ListView1.AfterPicking": [
+         [
+          "sil",
+          "gorevler",
+          [
+           "sel",
+           "ListView1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "set",
+          "Label_Sayi",
+          [
+           "join",
+           "Kalan görev: ",
+           [
+            "len",
+            [
+             "get",
+             "gorevler"
+            ]
+           ]
+          ]
+         ]
+        ],
+        "Button_Temizle.Click": [
+         [
+          "var",
+          "gorevler",
+          [
+           "list"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "set",
+          "Label_Sayi",
+          "Kalan görev: 0"
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Şekil 20a: </b>Seçme, silme ve sayma blokları. ListView1.AfterPicking olayında SelectionIndex ile seçilen görev remove list item bloğuyla silinir, length of list ile kalan görev sayısı etikete yazılır. Button_Temizle listeyi yeniden boş liste yapar."
+    },
+    {
+     "t": "li",
+     "h": "Uygulama Companion ile test edilir: Önce dört görev eklenir, sonra ikisine dokunularak silindiği ve sayının güncellendiği gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftaki projesini açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Label_Sayi etiketini ve Temizle butonunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dokunulan görevi silen AfterPicking bloklarını kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kalan görev sayısını etikette gösterir ve uygulamayı test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Temizle butonuna basıldığında Notifier ile &quot;Tüm görevler silinsin mi?&quot; sorusunu soran bir onay ekler (ShowChooseDialog).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ekle butonuna basıldığında da görev sayısının güncellenmesini sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "when [Button_Ekle v] .Click :: hat #e6a01e\nif <([TextBox1 v] . [Text v] :: #7ac043) [≠ v] (“  ” :: #b32d5e) :: #c2185b> then :: #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [TextBox1 v] . [Text v] to (“  ” :: #b32d5e) :: #439843\nset [Label_Sayi v] . [Text v] to (join (“ Kalan görev:  ” :: #b32d5e) (length of list list (get [global gorevler v] :: #e65722) :: #3a95d8) :: #b32d5e) :: #439843\nend",
+      "en": "when [Button_Ekle v] .Click :: hat #e6a01e\nif <([TextBox1 v] . [Text v] :: #7ac043) [≠ v] (“  ” :: #b32d5e) :: #c2185b> then :: #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\nset [TextBox1 v] . [Text v] to (“  ” :: #b32d5e) :: #439843\nset [Label_Sayi v] . [Text v] to (join (“ Kalan görev:  ” :: #b32d5e) (length of list list (get [global gorevler v] :: #e65722) :: #3a95d8) :: #b32d5e) :: #439843\nend",
+      "appsim": {
+       "baslik": "Görev Listem",
+       "degiskenler": {
+        "gorevler": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Görev yaz"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Ekle",
+         "metin": "Ekle"
+        },
+        {
+         "tip": "Label",
+         "ad": "Label_Sayi",
+         "metin": "Kalan görev: 0"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Temizle",
+         "metin": "Temizle"
+        }
+       ],
+       "olaylar": {
+        "Button_Ekle.Click": [
+         [
+          "if",
+          [
+           "!=",
+           [
+            "text",
+            "TextBox1"
+           ],
+           ""
+          ],
+          [
+           [
+            "ekle",
+            "gorevler",
+            [
+             "text",
+             "TextBox1"
+            ]
+           ],
+           [
+            "ogeler",
+            "ListView1",
+            [
+             "get",
+             "gorevler"
+            ]
+           ],
+           [
+            "kutu",
+            "TextBox1",
+            ""
+           ],
+           [
+            "set",
+            "Label_Sayi",
+            [
+             "join",
+             "Kalan görev: ",
+             [
+              "len",
+              [
+               "get",
+               "gorevler"
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ],
+        "ListView1.AfterPicking": [
+         [
+          "sil",
+          "gorevler",
+          [
+           "sel",
+           "ListView1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "set",
+          "Label_Sayi",
+          [
+           "join",
+           "Kalan görev: ",
+           [
+            "len",
+            [
+             "get",
+             "gorevler"
+            ]
+           ]
+          ]
+         ]
+        ],
+        "Button_Temizle.Click": [
+         [
+          "var",
+          "gorevler",
+          [
+           "list"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "set",
+          "Label_Sayi",
+          "Kalan görev: 0"
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Ekle butonuna basıldığında da \"Kalan görev\" etiketi listenin uzunluğuyla güncellenir.",
+     "ek": true
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kodular&#x27;da sıra numarası kaçtan başlıyor, Python&#x27;dan farkı ne? Uygulamayı kapatıp açtığınızda görevlerinize ne oldu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta uygulama kapatılsa bile verilerin kaybolmamasını sağlayan TinyDB bileşeninin öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>SelectionIndex ile Selection özelliklerini karıştıran öğrencilerin yanına gidilir. İkisi ayrı etiketlerde gösterilerek farkları birlikte gözlemlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel uygulamayı hızlı tamamlayan öğrencilere, silinen görevleri ayrı bir &quot;Tamamlananlar&quot; listesine taşıyan ikinci bir ListView ekleme görevi verilir."
+ ]
+}

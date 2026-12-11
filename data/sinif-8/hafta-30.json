@@ -1,0 +1,184 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Proje Fuarı: Fikir ve Planlama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Dönem boyunca Pinoo Studio, Python ve Kodular ile yazılım, Byte Kit ile donanım, SolidWorks for Kids ile tasarım alanlarında edindiği birikimi harmanlayarak bir proje fikri belirler.",
+  "Toplumsal fayda odaklı bir problem tanımlar.",
+  "Takımıyla görev dağılımı yaparak proje planını hazırlar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "İlgili platformlar: Teachable Machine, Byte Kit, Python, Kodular, SolidWorks for Kids",
+  "Şema çizimi için A3 boyutunda boş kâğıtlar",
+  "Çalışma Kâğıdı 5: Proje Planlama Formu"
+ ],
+ "araclar": [
+  {
+   "ad": "Google Teachable Machine",
+   "logo": "gorseller/img001.jpg",
+   "aciklama": [
+    "Kod yazmadan, örneklerle görüntü, ses ve poz sınıflandırma modeli eğitilen tarayıcı tabanlı araç.",
+    "<a href=\"https://teachablemachine.withgoogle.com\" target=\"_blank\">https://teachablemachine.withgoogle.com</a>"
+   ]
+  },
+  {
+   "ad": "Pinoo Studio",
+   "logo": "gorseller/img003.jpg",
+   "aciklama": [
+    "Pinoo Shield kartını bloklarla kodlamaya yarayan tarayıcı tabanlı yazılım. Yapay zekâ eklentileri sol alttaki eklenti düğmesinden eklenir.",
+    "<a href=\"https://pinoocode.com\" target=\"_blank\">https://pinoocode.com</a>"
+   ]
+  },
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  },
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  },
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada dönem boyunca öğrenilen Teachable Machine, Byte Kit, Python, Kodular ve SolidWorks for Kids kısaca hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu hafta proje fikrinin belirlenip planlanacağı, gelecek hafta projenin geliştirileceği, 32. haftada ise fuarda sunulacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Girişimci bireylerin sadece kendisi için değil, insanlığın faydası için hayaller kurduğu açıklanır. Bugün her takımın çevrelerindeki veya toplumdaki bir soruna, insanlara fayda sağlayacak bir çözüm hayal ederek başlaması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevremizdeki bir sorundan çıkar. &quot;Okulda, evde veya mahallede insanlar neyle zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıda çizilir; hangi malzemelerin kullanılacağı ve grupta kimin ne yapacağı yazılır. Plan, zamanın boşa gitmesini önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST ve TÜBİTAK yarışmalarında ödül alan birçok öğrenci projesi, öğrencilerin kendi çevrelerinde gördükleri bir sorundan doğmuştur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada görme engelli bireylere yardımcı olacak yapay zekâ destekli bir &quot;Akıllı Baston&quot; veya su israfını önleyen bir &quot;Akıllı Sulama Sistemi&quot; gibi örnek bir proje fikri paylaşılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu örnek fikrin şeması tahtada çizilerek gösterilir: problem, kullanılacak sensörler veya modüller veya yazılım, beklenen çözüm ve gerekli kod mantığı.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önceden belirlenen takımına katılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Takımıyla beyin fırtınası yaparak çözmek istedikleri toplumsal veya çevresel bir problem belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Probleme uygun çözümü tartışır. Teachable Machine, Byte Kit, Python, Kodular ve SolidWorks for Kids arasından hangi platformu kullanacaklarına karar verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "A3 kâğıda projenin şemasını çizer ve Çalışma Kâğıdı 5&#x27;teki Proje Planlama Formu&#x27;nu doldurarak problem tanımını, çözüm önerisini ve görev dağılımını netleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta gerekecek malzeme ve modüllerin listesini çıkarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Planı netleşen takım, ilk kod veya tasarım adımını atarak prototipe başlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Takımınızın seçtiği problem neden önemliydi? Bu problemi çözerken kimlerin hayatını kolaylaştırmayı hayal ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta planlanan projelerin geliştirilip test edileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Problem belirlemekte veya fikir üretmekte zorlanan takımların yanına gidilir. Akıllı uyarı sistemi, hesap makinesi veya mobil uygulama gibi dönem boyunca yapılan örnek projelerden birine küçük bir değişiklik yaparak başlamaları önerilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Fikrini hızlı netleştiren takımlara, projelerinde birden fazla platformu (örneğin hem Byte Kit donanımı hem SolidWorks for Kids ile tasarlanmış özel bir kılıf) bir arada kullanan daha kapsamlı bir proje geliştirme görevi verilir."
+ ]
+}

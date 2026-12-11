@@ -405,6 +405,8 @@ footer b { color: #fff; }
 .ds-dg { color: var(--turuncu); font-weight: 800; }
 .ds-btn { border: 0; border-radius: 999px; padding: 7px 14px; font: 800 14px Nunito, sans-serif; cursor: pointer; background: #e6f6f7; color: #00747b; margin-top: 4px; }
 .ds-btn:hover { background: #cdeef0; }
+.ds-btn.secili { background: #00a6ad; color: #fff; }
+.ds-yz > span { font-weight: 800; margin-right: 4px; }
 .ds-aralik { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 13px; color: #5b6b7f; }
 .ds-aralik input { flex: 1; accent-color: var(--turkuaz); }
 .ds-kod { margin-top: 12px; }
@@ -484,6 +486,16 @@ footer b { color: #fff; }
 .as-buton:active { background: #c8c8c8; }
 .as-etiket { font: 600 16px Roboto, Nunito, sans-serif; color: #111; }
 .as-kutu { border: 0; border-bottom: 2px solid #3f51b5; padding: 6px 2px; font: 15px Roboto, Nunito, sans-serif; width: 100%; outline: none; }
+.as-liste { width: 100%; border-top: 1px solid #e3e3e3; min-height: 40px; }
+.as-oge { padding: 9px 4px; border-bottom: 1px solid #e3e3e3; font: 15px Roboto, Nunito, sans-serif; cursor: pointer; }
+.as-oge:hover { background: #eef1fb; }
+.as-resim { width: 100%; height: 110px; border: 1px dashed #b9c0cc; border-radius: 6px; display: grid; place-items: center; font-size: 40px; opacity: .45; }
+.as-resim.dolu { opacity: 1; font-size: 64px; border-style: solid; }
+.as-gizli, .as-db { font-size: 13px; color: #5b6b7f; margin: 4px 0; }
+.as-gizli span { display: inline-block; background: #eef1fb; border-radius: 6px; padding: 1px 7px; margin: 2px 2px 0 0; }
+.as-dugmeler { display: flex; gap: 8px; flex-wrap: wrap; }
+.as-titre { animation: as-titre .3s linear 1; }
+@keyframes as-titre { 0%,100% { transform: translateX(0); } 20%,60% { transform: translateX(-5px); } 40%,80% { transform: translateX(5px); } }
 /* ---------- PDF görünümü (?yazdir=1) ---------- */
 html.yazdir, html.yazdir body { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: #fff; }
 html.yazdir body > header, html.yazdir body > footer, html.yazdir .yan, html.yazdir .gezinti, html.yazdir .haksiyon, html.yazdir .geri,

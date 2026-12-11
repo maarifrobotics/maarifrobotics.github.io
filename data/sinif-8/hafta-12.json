@@ -1,0 +1,196 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "Python: Mantıksal Operatörler (and, or, not)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Olaylar / durumlar arasında kıyaslama yapar."
+ },
+ "kazanim": [
+  "and, or ve not mantıksal operatörlerinin ne zaman doğru sonuç verdiğini açıklar.",
+  "Birden fazla koşulu tek bir if satırında birleştiren programlar yazar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada &quot;Lunaparktaki hız trenine binmek için hem en az 10 yaşında olmak hem de en az 140 cm boyunda olmak gerekir.&quot; kuralı yazılır. Öğrencilere bu kuralın kaç koşuldan oluştuğu sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta öğrenilen if-elif-else yapısının tek tek koşul kontrol ettiği, bugün ise koşulların birbirine bağlanacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Bilinçli bireylerin durumları kıyaslayarak karar verdiği açıklanır. Bir programın da &quot;iki koşul birlikte mi, yoksa biri yeterli mi?&quot; sorusuna doğru cevap vermesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Mantıksal operatörlerin ne işe yaradığı anlatılır: and (ve) iki koşulun da doğru olmasını ister, or (veya) en az birinin doğru olmasını yeterli bulur, not ise sonucu tersine çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "and ile or arasındaki fark açıklanır: and katıdır; bir koşul bile yanlışsa sonuç yanlış olur. or esnektir; koşullardan biri doğruysa sonuç doğru olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bankamatikten para çekmek için hem kartın hem şifrenin doğru olması gerekir (and). Bir indirime ise öğrenci veya 65 yaş üstü olan herkes katılabilir (or).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tahtada üç operatör basit tablolarla açıklanır: and iki koşul da doğruysa doğrudur, or koşullardan biri doğruysa doğrudur, not bir koşulun tersini verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hız treni kuralı Python koduna dönüştürülür ve canlı olarak çalıştırılır (Şekil 12a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "boy = int(input(&quot;Boyunuz (cm): &quot;))  # boyu sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if yas &gt;= 10 and boy &gt;= 140:        # ikisi de doğru mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Hız trenine binebilirsiniz.&quot;)  # iki koşul da sağlanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif yas &gt;= 10 or boy &gt;= 140:       # en az biri doğru mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Koşullardan yalnızca biri sağlanıyor.&quot;)  # biri sağlanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Bu tren için henüz erken.&quot;)  # hiçbiri sağlanmazsa"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img023.jpg",
+     "cap": "<b>Şekil 12a: </b>and ve or ile hız treni kontrolü. 1: Kod. 3. satırda iki koşul and ile, 5. satırda or ile birleştirilir. 2: Çıktı. 12 yaş ve 135 cm girildiğinde yalnızca yaş koşulu sağlandığı için elif satırı çalışır."
+    },
+    {
+     "t": "li",
+     "h": "Kod 12 ve 145, 9 ve 145, 8 ve 120 değerleriyle tekrar çalıştırılır. Öğrencilerden her seferinde hangi satırın çalışacağını önceden tahmin etmeleri istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "not operatörü kısa bir örnekle gösterilir: yagmur = False iken if not yagmur: satırının &quot;Dışarı çıkabilirsin.&quot; yazdırdığı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hız treni programını yazar ve dört farklı yaş-boy ikilisiyle test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan saat bilgisini alıp saat 9 ile 17 arasındaysa &quot;Kütüphane açık&quot;, değilse &quot;Kütüphane kapalı&quot; yazan bir program yazar. Bunun için and operatörünü kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hafta sonu ya da tatil günü olup olmadığını soran ve or operatörüyle &quot;Bugün okul yok&quot; mesajı veren bir program yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "not operatörünü kullanarak &quot;Ödevini bitirmediysen oyun oynayamazsın.&quot; kuralını koda döker.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: and ile or arasındaki fark nedir? Günlük hayatta iki koşulun birlikte sağlanması gereken bir kural örneği verebilir misiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bir işi koşul doğru olduğu sürece tekrar eden while döngüsünün öğrenileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>and ile or operatörünü karıştıran öğrencilerin yanına gidilir. İki koşul kâğıda yazılıp her biri için &quot;doğru&quot; ya da &quot;yanlış&quot; işaretlenir ve sonuç birlikte bulunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel programları hızlı tamamlayan öğrencilere, bir sinema bileti programı yazma görevi verilir: 12 yaş altı veya 65 yaş üstü indirimli, diğerleri tam bilet öder; hafta içi gündüz seansında herkese ayrıca indirim uygulanır."
+ ]
+}

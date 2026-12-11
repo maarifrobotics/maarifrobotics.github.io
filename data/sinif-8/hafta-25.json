@@ -1,0 +1,190 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Ürün Tasarımı – Kardan Adam Biblo",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "Shape It aracını ve temel şekil ekleme işlemlerini kullanarak küre parçalarından oluşan bir kardan adam figürü tasarlar.",
+  "Split Face, Style It ve Bucket araçlarını kullanarak figürü renklendirir ve yüzey detayları ekler.",
+  "Draw aracını kullanarak figüre yüz ifadesi ve düğme gibi ince detaylar çizer."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada 7. sınıfta öğrenilen SolidWorks for Kids araçları hızlıca hatırlatılır: Shapes ile şekil ekleme, oklarla taşıma, sarı konik uçlarla boyutlandırma, Split Face, görünüm kontrolleri. Ardından masaya konan bir kardan adam biblosu görseli gösterilerek bu ürünün küreler gibi hangi temel şekillerden oluştuğu sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu yıl tasarım çalışmalarının tek tek araç öğrenmek yerine doğrudan ürün tasarlayarak ilerleyeceği duyurulur. Bugünkü ürün, rafa veya masaya konabilecek bir kardan adam biblosudur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. Bugün kardan adamın parçalarının oranlarına, renklerine ve yerleşimine dikkat edilerek göze hoş görünen bir figür üretilmesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Karmaşık nesnelerin basit şekillerden oluştuğu anlatılır: Kardan adam üst üste konmuş kürelerden, burnu bir koniden, şapkası silindirlerden oluşur. Her tasarım önce basit parçalara ayrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oran ve ölçünün önemi açıklanır: Parçaların boyutları birbirine uygun olmalıdır. Gövde başın birkaç katı büyüklükte olursa model dengeli görünür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Animasyon filmlerindeki karakterler de önce basit geometrik şekillerden oluşan taslaklarla tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Shape It seçeneğine tıklanarak yeni proje ekranı açılır. Ekranın alt alanında bulunan butonlar ile araçların nasıl aktif edildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Shapes butonuna tıklanarak açılan pencereden bir Globe şekli eklenir. Üzerine 2 Globe şekli daha eklenerek üç parçalı gövde oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Globe şekilleri, en alttaki en büyük olacak şekilde mavi okun ucundaki sarı konik uç kullanılarak boyutlandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Globe şekilleri, oklar kullanılarak birbirine temas edecek şekilde düzenlenir (Şekil 25a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img040.jpg",
+     "cap": "<b>Şekil 25a: Kardan adamın gövdesi adım adım. </b>Üç Globe eklenir, sarı konik uçlarla büyükten küçüğe boyutlandırılır ve mavi okla birbirine temas edecek şekilde dizilir. Bir şeklin tamamını seçmek için üzerine çift tıklanır. Görseller SolidWorks for Kids programından alınmış ekran görüntüleridir; turuncu halkalar tıklanacak yeri gösterir."
+    },
+    {
+     "t": "li",
+     "h": "Kolları oluşturmak için ortadaki Globe şeklinin sol tarafına bir kez tıklanıp açılan seçeneklerden Split Face seçilir. Ayrılan yüzeyin orta noktası seçilip mavi ok yardımıyla uzatılır. Aynı işlem diğer kol için de uygulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekranın sağ üst köşesindeki noktalardan oluşan kareye tıklanıp açılan ekrandan Style It seçeneğine geçilir. Bucket aracı alınarak kardan adam beyaz renge boyanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Draw aracı alınır, açılan pencereden siyah renk seçilir ve kardan adamın gözleri ile ağzı çizilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Draw aracının boyutu + simgesine basılarak büyütülür ve kardan adamın düğmeleri oluşturulur (Şekil 25b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img041.jpg",
+     "cap": "<b>Şekil 25b: Kollar ve renklendirme adım adım. </b>Kollar Split Face ile ayrılan yüzeyin mavi okla dışarı çekilmesiyle oluşur. Style It ekranında Bucket ile beyaz boya, Draw ile göz, ağız ve düğmeler eklenir. Görseller SolidWorks for Kids programından alınmış ekran görüntüleridir; turuncu halkalar tıklanacak yeri gösterir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "&quot;Shape It&quot; seçeneğiyle yeni proje ekranını açar. &quot;Shapes&quot; butonundan bir Globe şekli ekler, üzerine 2 Globe şekli daha ekleyerek gövde parçalarını oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Globe şekillerini, en alttaki en büyük olacak şekilde boyutlandırır ve oklar yardımıyla birbirine temas edecek şekilde düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Style It&quot; ekranına geçip Bucket aracıyla kardan adamı beyaza boyar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Draw aracıyla siyah rengi seçip kardan adamın gözlerini ve ağzını çizer. Aracın boyutunu büyütüp düğmelerini oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ortadaki Globe şeklinin yan tarafına tıklayıp &quot;Split Face&quot; ile kolları oluşturur. Ayrılan yüzeyin orta noktasını mavi ok yardımıyla uzatır ve aynı işlemi diğer kol için de uygular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kardan adama şapka, atkı gibi ek aksesuarlar tasarlayarak kendi özgün eklemelerini yapar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Globe şekillerini boyutlandırırken ve birleştirirken nelere dikkat ettiniz? Kardan adamınıza hangi özgün eklemeleri yaptınız ve bu eklemeler figürünüzü nasıl farklılaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Remove ve Bridge araçlarının kullanılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Globe şekillerini boyutlandırmakta veya birbirine temas ettirmekte zorlanan öğrencilerin yanına gidilir. Tek bir Globe şekli üzerinde boyutlandırma ve taşıma işlemi birlikte adım adım denenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Temel figürü hızlı tamamlayan öğrencilere, kardan adama şapka, atkı ve düğme gibi birden fazla aksesuar ekleyerek ve renk paletini çeşitlendirerek figürü zenginleştirme görevi verilir."
+ ]
+}

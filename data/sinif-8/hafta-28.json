@@ -1,0 +1,176 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "SolidWorks for Kids: Ürün Tasarımı – Telefon Standı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Amaçlarına yönelik davranışlar sergiler."
+ },
+ "kazanim": [
+  "Gerçek bir nesneyi ölçerek tasarımının ölçülerini belirler.",
+  "Box şekli, Split Face ve itme araçlarıyla telefonu tutan bir stand tasarlar ve tasarımını kullanım açısından değerlendirir."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "SolidWorks for Kids programı",
+  "Cetvel",
+  "Eskiz kâğıdı"
+ ],
+ "araclar": [
+  {
+   "ad": "SOLIDWORKS Apps for Kids",
+   "logo": "gorseller/img039.jpg",
+   "aciklama": [
+    "Çocuklar için tarayıcıda çalışan ücretsiz 3B tasarım uygulamaları. Ücretsiz hesapla giriş yapılır.",
+    "<a href=\"https://www.solidworks.com/product/solidworks-apps-kids\" target=\"_blank\">https://www.solidworks.com/product/solidworks-apps-kids</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrencilere masada video izlerken telefonu nereye dayadıkları sorulur. Kitaba veya kalemliğe dayanan telefonun neden kaydığı tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün bu soruna çözüm olarak bir telefon standı tasarlanacağı duyurulur. İyi bir standın telefonu kaydırmadan tutması, devrilmemesi ve ekranın rahat görüleceği bir eğim vermesi gerektiği tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Bilinçli bireylerin amaçlarına yönelik davranış sergilediği açıklanır. Tasarımın her aşamasında &quot;Bu karar standın amacına hizmet ediyor mu?&quot; sorusunun sorulacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ölçü almanın tasarımdaki yeri anlatılır: Bir nesneyi tutacak ürün tasarlanırken önce o nesnenin ölçüleri alınır. Yuva, nesneden biraz geniş yapılır; buna pay bırakmak denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dengenin önemi açıklanır: Tabanı dar olan bir stand, üzerine telefon konunca öne devrilir. Taban ne kadar geniş ve ağırlık ne kadar aşağıdaysa ürün o kadar dengeli durur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon kılıfları ve araç tutucuları her telefon modelinin milimetrelik ölçülerine göre tasarlanır; birkaç milimetrelik hata telefonun oturmamasına yol açar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cetvelle bir telefonun genişliği ve kalınlığı ölçülür. Stand yuvasının telefon kalınlığından yaklaşık 2 mm geniş olması gerektiği, aksi hâlde telefonun girmeyeceği ya da sallanacağı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada stand dört adımda modellenir (Şekil 28a):",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Taban: </b>Shapes panelinden bir Box eklenir. Sarı konik uçlarla yassı ve geniş bir taban hâline getirilir. Tabanın geniş olması standın devrilmesini önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Yuva alanı: </b>Kutunun üst yüzeyine tıklanır ve Split Face ile ön kenara yakın, ince uzun bir alan ayrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – Yuvayı açma: </b>Ayrılan alan seçilip mavi okla aşağı itilerek telefonun oturacağı oluk açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Deneme: </b>Telefonun yuvaya eğik oturduğu düşünülerek arkada destek gerekip gerekmediğine karar verilir. Gerekiyorsa tabanın arka kısmı Split Face ile ayrılıp yukarı çekilerek bir sırt oluşturulur. Kenarlar Smooth ile yumuşatılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.png",
+     "cap": "<b>Şekil 28a: </b>Telefon standı tasarımının adımları. Box yassılaştırılarak taban yapılır, üst yüzeyde Split Face ile ince bir alan ayrılır ve mavi okla aşağı itilerek yuva açılır. Telefon yuvaya yaklaşık 60–70 derece eğimle oturur. Görsel adımları anlatmak için hazırlanmış temsili bir çizimdir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Telefonun ölçülerini alır ve standının eskizini ölçüleriyle birlikte çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Box ile tabanı oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Split Face ve mavi okla yuvayı açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Style It ile standını renklendirir ve eskizindeki ölçülerle karşılaştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Standına kulaklık kablosu veya şarj kablosu için arka tarafta bir kablo kanalı açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aynı standın tablet için büyütülmüş bir sürümünü tasarlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ölçü almadan tasarım yapsaydınız ne olabilirdi? Standınız tahtaya yazılan üç şartı (kaydırmama, devrilmeme, rahat eğim) karşılıyor mu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrencilerin kendi belirledikleri bir ihtiyaca yönelik ürün tasarlayacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Yuvayı açarken ok yönünü karıştıran öğrencilerin yanına gidilir. Önce yalnızca tabanın ve yuva alanının ayrılması tamamlatılır, itme adımı birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel standı hızlı tamamlayan öğrencilere, açısı değiştirilebilen iki parçalı bir stand veya kalemlik bölmesi de olan bir masa düzenleyici tasarlama görevi verilir."
+ ]
+}

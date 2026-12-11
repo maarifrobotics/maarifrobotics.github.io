@@ -1,0 +1,194 @@
+{
+ "no": 15,
+ "meta": {
+  "Konu": "Python: Listeler",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Yapacaklarını önem sırasına göre planlar."
+ },
+ "kazanim": [
+  "Liste oluşturur, listeye eleman ekler ve elemanlara sıra numarasıyla ulaşır.",
+  "for döngüsüyle listedeki elemanları işleyerek toplam, ortalama ve en büyük değeri hesaplar."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Thonny adlı Python ortamı"
+ ],
+ "araclar": [
+  {
+   "ad": "Thonny",
+   "logo": "gorseller/img021.jpg",
+   "aciklama": [
+    "Yeni başlayanlar için ücretsiz Python geliştirme ortamı. Windows, macOS ve Linux bilgisayarlara kurulur.",
+    "<a href=\"https://thonny.org\" target=\"_blank\">https://thonny.org</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada beş öğrencinin notunu saklamak için beş ayrı değişken tanımlayan bir kod gösterilir: not1, not2, not3, not4 ve not5. Sınıfta otuz öğrenci olsaydı ne olacağı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birden fazla veriyi tek bir değişkende, sırayla saklamanın yolunun liste olduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Sorumluluk sahibi bireylerin yapacaklarını sıraya koyarak planladığı açıklanır. Listelerin de verileri belirli bir sırayla tuttuğu ve günlük yapılacaklar listesi gibi planlama araçlarına benzediği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Listenin ne olduğu anlatılır: Liste, birden fazla bilgiyi köşeli parantez içinde sırayla tek bir değişkende saklar. Böylece 30 öğrencinin notu için 30 ayrı değişken açmak gerekmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sıra numarasının (indeks) 0&#x27;dan başladığı açıklanır: Listenin ilk elemanı notlar[0], ikincisi notlar[1] ile alınır. append() listenin sonuna eleman ekler, len() eleman sayısını verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Müzik uygulamalarındaki çalma listeleri, alışveriş sepetleri ve okulun e-Okul sistemindeki not listeleri bilgisayarda listelerle saklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Liste yazımı gösterilir: köşeli parantez içinde virgülle ayrılmış elemanlar. Elemanların sıra numarasının 0&#x27;dan başladığı, notlar[0] yazınca ilk elemana ulaşıldığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "append() ile listeye eleman ekleme, len() ile eleman sayısını bulma ve max() ile en büyük değeri bulma gösterilir. Geçen hafta öğrenilen for döngüsü bu kez bir listenin elemanlarını sırayla dolaşmak için kullanılır (Şekil 15a):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = [85, 70, 92, 64]           # 4 notluk liste"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar.append(78)                   # listenin sonuna 78 ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Notlar:&quot;, notlar)            # listeyi yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;İlk not:&quot;, notlar[0])        # ilk elemanı (0. sıra) yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Not sayısı:&quot;, len(notlar))   # eleman sayısını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "toplam = 0                          # toplam 0&#x27;dan başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for n in notlar:                    # listedeki her not için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    toplam = toplam + n             # notu toplama ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Ortalama:&quot;, toplam / len(notlar))  # ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;En yüksek:&quot;, max(notlar))    # en büyük notu yazdırır"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img026.jpg",
+     "cap": "<b>Şekil 15a: </b>Liste işlemleri. 1: Kod. append() listeye 78 notunu ekler, for döngüsü her notu sırayla toplama ekler. 2: Çıktı. Liste beş elemanlı olur, ortalama 77,8 ve en yüksek not 92 olarak bulunur."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En sevdiği beş yiyeceği bir listeye yazar ve listenin ilk ve son elemanını ekrana yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Not listesi programını yazar. Listeye kendi belirlediği iki not daha ekleyip ortalamanın nasıl değiştiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyasını kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan input() ile beş sayı alıp bir listeye ekleyen ve en küçük değeri min() ile bulan bir program yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Listede 50&#x27;nin altında kaç not olduğunu sayan bir döngü yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Listeler beş ayrı değişkene göre ne kolaylık sağladı? Listenin ilk elemanının sıra numarası neden 0&#x27;dır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta while döngüsü, koşullar ve rastgele sayı üretimi birleştirilerek bir sayı tahmin oyunu yazılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Sıra numarasını karıştıran öğrencilerin yanına gidilir. Liste kâğıda kutular hâlinde çizilir ve her kutunun altına 0, 1, 2 diye sıra numarası yazılarak birlikte okunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel programı hızlı tamamlayan öğrencilere, notları 85 ve üzeri, 50-84 arası ve 50 altı olmak üzere üç gruba ayıran ve her gruptaki not sayısını yazan bir program yazma görevi verilir."
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Kodular: TinyDB ile Veriyi Kalıcı Saklama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kendisine emanet edilenlere sahip çıkar."
+ },
+ "kazanim": [
+  "Uygulama kapatıldığında değişkenlerdeki verilerin kaybolduğunu fark eder.",
+  "TinyDB bileşeniyle veriyi telefona kaydeder ve uygulama açıldığında geri yükler."
+ ],
+ "materyal": [
+  "Projeksiyon veya akıllı tahta",
+  "Öğrenci bilgisayarları",
+  "Kodular platformu",
+  "Test için Kodular Companion uygulaması yüklü akıllı telefon veya tablet"
+ ],
+ "araclar": [
+  {
+   "ad": "Kodular",
+   "logo": "gorseller/img031.jpg",
+   "aciklama": [
+    "Blok tabanlı mobil uygulama geliştirme platformu. Uygulamalar Kodular Companion ile telefonda test edilir.",
+    "<a href=\"https://www.kodular.io\" target=\"_blank\">https://www.kodular.io</a>"
+   ]
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki uygulamada birkaç görev eklenir, uygulama kapatılıp yeniden açılır. Görevlerin neden kaybolduğu sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişkenlerin yalnızca uygulama açıkken bellekte durduğu, kalıcı saklama için telefonun hafızasına yazmak gerektiği açıklanır. Bugün bunun için TinyDB bileşeninin kullanılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Güvenilir bireylerin kendisine emanet edilenlere sahip çıktığı açıklanır. Bir uygulamanın da kullanıcının girdiği bilgileri kaybetmeden saklaması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Verinin neden kaybolduğu anlatılır: Değişkenler yalnızca uygulama açıkken telefonun geçici belleğinde durur. Uygulama kapanınca bu bellek temizlenir ve bilgiler kaybolur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "TinyDB&#x27;nin nasıl çalıştığı açıklanır: TinyDB, bilgiyi telefonun kalıcı hafızasına bir etiket adıyla kaydeder. StoreValue kaydeder, GetValue aynı etiket adıyla geri okur; etiket adları birebir aynı yazılmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyunların kaldığımız bölümü hatırlaması ve uygulamaların her açılışta şifre sormaması, bilgilerin telefonun hafızasına kaydedilmesi sayesindedir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "TinyDB&#x27;nin Storage kategorisinde bulunan, ekranda görünmeyen bir bileşen olduğu gösterilir. Verilerin bir etiket (tag) adıyla kaydedildiği, aynı etiket adıyla geri okunduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "StoreValue bloğunun veriyi kaydettiği, GetValue bloğunun ise kayıtlı veriyi okuduğu gösterilir. valueIfTagNotThere girişinin, uygulama ilk kez açıldığında henüz kayıt yoksa kullanılacak değeri belirttiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Screen1.Initialize olayında kayıtlı liste geri yüklenir, her eklemede liste yeniden kaydedilir (Şekil 21a):",
+     "lv": 0
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "when [Screen1 v] .Initialize :: hat #e6a01e\nset [global gorevler v] to (call [TinyDB1 v] .GetValue tag (“ liste ” :: #b32d5e) valueIfTagNotThere (create empty list :: #3a95d8) :: #7e57c2) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\n\nwhen [Button_Ekle v] .Click :: hat #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
+      "en": "when [Screen1 v] .Initialize :: hat #e6a01e\nset [global gorevler v] to (call [TinyDB1 v] .GetValue tag (“ liste ” :: #b32d5e) valueIfTagNotThere (create empty list :: #3a95d8) :: #7e57c2) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\n\nwhen [Button_Ekle v] .Click :: hat #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
+      "appsim": {
+       "baslik": "Görev Listem",
+       "degiskenler": {
+        "gorevler": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Görev yaz"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Ekle",
+         "metin": "Ekle"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        },
+        {
+         "tip": "TinyDB",
+         "ad": "TinyDB1"
+        }
+       ],
+       "olaylar": {
+        "Screen1.Initialize": [
+         [
+          "var",
+          "gorevler",
+          [
+           "db",
+           "liste",
+           [
+            "list"
+           ]
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ]
+        ],
+        "Button_Ekle.Click": [
+         [
+          "ekle",
+          "gorevler",
+          [
+           "text",
+           "TextBox1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "kaydet",
+          "liste",
+          [
+           "get",
+           "gorevler"
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Şekil 21a: </b>TinyDB blokları. Screen1.Initialize uygulama açılınca çalışır ve &quot;liste&quot; etiketiyle kaydedilmiş görevleri okur; kayıt yoksa boş liste kullanılır. Button_Ekle her eklemeden sonra listeyi StoreValue ile kaydeder."
+    },
+    {
+     "t": "li",
+     "h": "Uygulama Companion ile test edilir, kapatılıp açıldığında görevlerin yerinde durduğu gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapılacaklar Listesi projesine TinyDB bileşeni ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Screen1.Initialize olayında listeyi GetValue ile geri yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ekleme işleminden sonra listeyi StoreValue ile kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamayı kapatıp açarak verilerin korunduğunu test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Silme ve temizleme işlemlerinden sonra da listeyi kaydederek tüm değişikliklerin kalıcı olmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "sbkod",
+     "spec": {
+      "tip": "scratch",
+      "dil": "kodular",
+      "tr": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global gorevler v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2\n\nwhen [Button_Temizle v] .Click :: hat #e6a01e\nset [global gorevler v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
+      "en": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global gorevler v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2\n\nwhen [Button_Temizle v] .Click :: hat #e6a01e\nset [global gorevler v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
+      "appsim": {
+       "baslik": "Görev Listem",
+       "degiskenler": {
+        "gorevler": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Görev yaz"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Ekle",
+         "metin": "Ekle"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Temizle",
+         "metin": "Temizle"
+        },
+        {
+         "tip": "TinyDB",
+         "ad": "TinyDB1"
+        }
+       ],
+       "olaylar": {
+        "Screen1.Initialize": [
+         [
+          "var",
+          "gorevler",
+          [
+           "db",
+           "liste",
+           [
+            "list"
+           ]
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ]
+        ],
+        "Button_Ekle.Click": [
+         [
+          "ekle",
+          "gorevler",
+          [
+           "text",
+           "TextBox1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "kaydet",
+          "liste",
+          [
+           "get",
+           "gorevler"
+          ]
+         ]
+        ],
+        "ListView1.AfterPicking": [
+         [
+          "sil",
+          "gorevler",
+          [
+           "sel",
+           "ListView1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "kaydet",
+          "liste",
+          [
+           "get",
+           "gorevler"
+          ]
+         ]
+        ],
+        "Button_Temizle.Click": [
+         [
+          "var",
+          "gorevler",
+          [
+           "list"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "gorevler"
+          ]
+         ],
+         [
+          "kaydet",
+          "liste",
+          [
+           "get",
+           "gorevler"
+          ]
+         ]
+        ]
+       }
+      }
+     },
+     "cap": "<b>Ek Etkinlik kodu:</b> Silme ve temizleme olaylarının sonuna \"StoreValue\" bloğu eklenir. Böylece listedeki her değişiklik TinyDB'ye kaydedilir.",
+     "ek": true
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcının adını ilk açılışta sorup TinyDB&#x27;ye kaydeden ve sonraki açılışlarda &quot;Hoş geldin, ...&quot; diyen bir özellik ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Değişken ile TinyDB arasındaki fark nedir? Günlük kullandığınız hangi uygulamalar verilerinizi saklıyor ve bu verilerin korunması neden önemlidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta telefonun ivmeölçer sensörünün kullanılacağı belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Etiket adlarını StoreValue ve GetValue bloklarında farklı yazan öğrencilerin yanına gidilir. İki bloktaki etiket adının birebir aynı olması gerektiği birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Temel uygulamayı hızlı tamamlayan öğrencilere, hem görev listesini hem de tamamlanan görev sayısını iki ayrı etiketle saklayan bir sürüm yapma görevi verilir."
+ ]
+}
