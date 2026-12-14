@@ -1,0 +1,318 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Değişkenler, Veri Tipleri ve Kullanıcıdan Veri Alma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Bulunduğu ortamın gerekliliklerini dikkate alır."
+ },
+ "kazanim": [
+  "Değişken oluşturur ve isimlendirme kurallarına uyar.",
+  "Temel veri tiplerini (int, float, str, bool) ayırt eder.",
+  "input() ile veri alır ve gerektiğinde tip dönüşümü yapar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki programların her çalıştırıldığında aynı sonucu verdiği fark ettirilerek derse başlanır. Oysa gerçek uygulamaların kullanıcıya göre değiştiği belirtilir: aynı uygulama herkese kendi adıyla sesleniyor. Bunun için programın bilgi saklaması ve kullanıcıdan bilgi alması gerektiği sezdirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün değişken oluştururken uyulması gereken kesin kuralları öğrenecekleri belirtilir. Bilinçli bireylerin bulunduğu ortamın gerekliliklerini dikkate alarak davrandığı açıklanır. Her programlama dilinin kendi kuralları olduğu, bu kurallara uyulmadığında programın hiç çalışmayacağı, dolayısıyla kuralı bilmenin bir tercih değil zorunluluk olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Değişkenin bilgisayar belleğindeki yeri anlatılır: Değişken, bellekte bir değerin saklandığı ve bir adla çağrıldığı yerdir. Programın çalışması boyunca değeri değişebildiği için bu ad verilmiştir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Veri tiplerinin neden önemli olduğu açıklanır: Bilgisayar &quot;15&quot; metni ile 15 sayısını farklı saklar. Metinle toplama yapılamaz; bu yüzden kullanıcıdan alınan bilgiyi hesapta kullanmadan önce sayıya çevirmek gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir kayıt formunda doğum tarihi alanına harf yazıldığında form hata verir. Arka planda program, girilen bilginin türünü kontrol etmektedir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişken, &quot;üzerinde etiket olan bir kutu&quot; benzetmesiyle açıklanır. Oluşturma ve kullanma gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "ad = &quot;Mehmet&quot;                       # metin (str) değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = 15                            # tam sayı (int) değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "boy = 1.72  # ondalıklı sayı (float) değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ogrenci_mi = True                   # doğru/yanlış (bool) değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# değişkenleri cümle içinde yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(ad, &quot;adlı öğrenci&quot;, yas, &quot;yaşında.&quot;)"
+    },
+    {
+     "t": "li",
+     "h": "İsimlendirme kuralları tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Boşluk kullanılmaz → dogum_yili ✓ / dogum yili ✗",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayıyla başlanmaz → sinif9 ✓ / 9sinif ✗",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Türkçe karakter kullanılmaması önerilir → ogrenci ✓ / öğrenci. Python 3 bunu kabul eder ve hata vermez. Ancak klavye farkları ve dosya paylaşımında sorun çıkarabildiği için iyi bir alışkanlık olarak kullanılmaz. Bu madde bir kural değil, öneridir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Büyük-küçük harf duyarlıdır → Ad ile ad farklı değişkenlerdir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Anlamlı isim seçilir → x yerine not_ortalamasi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dört temel veri tipi ve type() fonksiyonu tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(&quot;Mehmet&quot;))   # &lt;class &#x27;str&#x27;&gt;   metin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(15))         # &lt;class &#x27;int&#x27;&gt;   tam sayı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(1.72))       # &lt;class &#x27;float&#x27;&gt; ondalıklı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(True))       # &lt;class &#x27;bool&#x27;&gt;  doğru/yanlış"
+    },
+    {
+     "t": "li",
+     "h": "input() fonksiyonu tanıtılır ve kritik nokta vurgulanır: input her zaman str tipinde, yani metin döndürür.",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "ad = input(&quot;Adın nedir? &quot;)          # kullanıcıdan adını alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba &quot; + ad + &quot;!&quot;)  # metinleri birleştirip yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = input(&quot;Yaşın kaç? &quot;)          # yaşı metin olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(type(yas))          # &lt;class &#x27;str&#x27;&gt;  → sayı değil!"
+    },
+    {
+     "t": "li",
+     "h": "Bu yüzden hesap yapmadan önce tip dönüşümü gerektiği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = int(input(&quot;Yaşın kaç? &quot;))     # yaşı alıp sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# 5 yıl sonraki yaşı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;5 yıl sonra&quot;, yas + 5, &quot;yaşında olacaksın.&quot;)"
+    },
+    {
+     "t": "li",
+     "h": "int() kullanılmadan yas + 5 yazılırsa alınan hata birlikte okunur: TypeError: can only concatenate str (not &quot;int&quot;) to str",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi bilgileriyle dört farklı tipte değişken oluşturup type() ile tiplerini yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "9sinif = 9 gibi bir satırla isimlendirme kurallarını bilerek çiğner, hata mesajını görür ve düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan bilgi alan kişiselleştirilmiş bir program yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "ad = input(&quot;Adınız: &quot;)              # adı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# doğum yılını sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dogum_yili = int(input(&quot;Doğum yılınız: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "su_anki_yil = 2026                  # bu yılı tutar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = su_anki_yil - dogum_yili      # yaşı hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba&quot;, ad + &quot;!&quot;)          # kullanıcıyı selamlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Bu yıl&quot;, yas, &quot;yaşına giriyorsunuz.&quot;)  # yaşı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# kalan yılı hesaplayıp yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Emekliliğinize&quot;, 65 - yas, &quot;yıl kaldı.&quot;)"
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayısal işlem gerektiren ikinci bir program yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "ad = input(&quot;Öğrencinin adı: &quot;)      # öğrencinin adını alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# 1. notu ondalıklı sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "not1 = float(input(&quot;1. sınav notu: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# 2. notu ondalıklı sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "not2 = float(input(&quot;2. sınav notu: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# iki notun ortalamasını hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ortalama = (not1 + not2) / 2"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(ad, &quot;adlı öğrencinin ortalaması:&quot;, ortalama)"
+    },
+    {
+     "t": "li",
+     "h": "float() yerine int() kullandığında ondalıklı not girilemediğini deneyerek gözlemler ve iki tipin farkını açıklar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: input() verimizi hangi tipte alıyor, bu neden sorun çıkarıyor? int() ile float() arasında ne fark var? İsimlendirme kurallarından hangisine takıldınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta programın duruma göre farklı kararlar vereceği Operatörler ve Koşullu İfadeler konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Tip dönüşümünü kavramakta zorlanan öğrencilerin yanına gidilir. Yalnızca ad alıp geri yazdıran metin tabanlı basit bir program birlikte yazılır. Sayısal işlem sonraki adımda eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, f-string biçimlendirmesini tanıtıp çıktılarını daha okunaklı hâle getirmeleri istenir:",
+  "# ortalamayı 2 basamakla yazdırır",
+  "print(f&quot;{ad} adlı öğrencinin ortalaması: {ortalama:.2f}&quot;)"
+ ]
+}

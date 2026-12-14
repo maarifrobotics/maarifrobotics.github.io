@@ -1,0 +1,211 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "Arduino'dan Telefona Veri: Işık Sensörü Paneli",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "Arduino&#x27;da okunan sensör değerini Bluetooth üzerinden telefona gönderir.",
+  "Kodular&#x27;da Clock bileşeniyle gelen veriyi düzenli aralıklarla okur ve değere göre arayüzü değiştirir."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+  "Breadboard, jumper kablolar",
+  "LDR ve 10 kilo ohm direnç",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Şimdiye kadar telefonun hep komut gönderdiği, Arduino&#x27;nun ise dinlediği hatırlatılır. Akıllı ev uygulamalarında evdeki sıcaklığın veya ışığın telefondan nasıl görülebildiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "19. haftada LDR ile yapılan ışık ölçümü hatırlatılır. Bugün bu ölçümün telefona gönderileceği ve telefonda bir sensör paneli yapılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Araştırmacı bireylerin neden sonuç ilişkisi kurduğu açıklanır. LDR&#x27;nin üzeri elle kapatıldığında telefondaki değerin neden düştüğü öğrencilere sorularak ölçüm ile sonuç arasındaki bağ kurulur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Verinin ters yönde akışı anlatılır: Bu hafta telefon komut göndermek yerine Arduino&#x27;dan gelen ölçümleri okur ve ekranda gösterir. Böylece haberleşme iki yönlü hâle gelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Satır sonu karakterinin önemi açıklanır: Veri parça parça gelebilir. Her ölçümün sonuna satır sonu konursa telefon bir ölçümün nerede bittiğini anlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Akıllı saatlerin nabız ölçümünü telefona göndermesi ve akıllı tartıların kiloyu telefon uygulamasında göstermesi bu hafta kurulan sistemin aynısıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LDR, 10 kilo ohm dirençle gerilim bölücü olarak A0 pinine bağlanır. HC-05 bağlantısı aynen kalır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arduino kodu yazılır. Her ölçümün sonuna satır sonu karakteri eklenerek telefonun bir ölçümün nerede bittiğini anlaması sağlanır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bluetooth.begin(9600);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int isik = analogRead(A0);        // ışık değerini okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bluetooth.print(isik);            // değeri telefona gönderir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bluetooth.print(&#x27;\\n&#x27;);            // satır sonu ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(500);                       // 500 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Ayarlar: </b>Bluetooth_Client1 seçilir ve Properties bölümünde DelimiterByte değerinin 10 olduğu kontrol edilir. 10, satır sonu karakterinin sayısal kodudur. Palette&#x27;ten bir Clock eklenir ve TimerInterval değeri 250 yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Bloklar: </b>Clock1.Timer olayı saniyede dört kez çalışır. Bağlantı varsa ve okunacak veri geldiyse ReceiveText ile bir ölçüm okunur. numberOfBytes değerine -1 yazılması, satır sonuna kadar okunması anlamına gelir. Değer 300&#x27;ün altındaysa ekran koyulaşır (Şekil 25a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img051.jpg",
+     "cap": "<b>Şekil 25a: </b>Veri alma blokları. Clock1.Timer bağlantı varsa ve bekleyen veri varsa bir ölçüm okur, etikette gösterir. Işık değeri 300&#x27;ün altındaysa &quot;Karanlık&quot; yazar ve ekran rengini koyulaştırır, değilse &quot;Aydınlık&quot; yazar."
+    },
+    {
+     "t": "li",
+     "h": "Gelen değerin her öğrencinin ortamına göre farklı olabileceği, 300 eşiğinin sınıfta ölçülerek belirlenmesi gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LDR devresini HC-05 ile birlikte kurar ve Arduino kodunu yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da DelimiterByte ve Clock ayarlarını yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Clock1.Timer bloklarını kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "LDR&#x27;yi elle kapatıp açarak telefondaki değerin ve ekran renginin değiştiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçülen değeri 0–100 arası bir yüzdeye çevirip ekranda gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Karanlıkta telefonun kısa bir bip sesi çıkarmasını sağlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arduino&#x27;daki delay(500) ile Kodular&#x27;daki TimerInterval 250 arasında nasıl bir ilişki var? Eşik değerini nasıl belirlediniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta telefonun kendi sensörlerinin uzaktan kumanda olarak kullanılacağı Telefon Sensörleriyle Kontrol: Eğme ve Sesli Komut konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Veri gelmeyen öğrencilerin yanına gidilir. Önce Arduino&#x27;nun Serial Monitor&#x27;e değer yazdığı doğrulanır, ardından DelimiterByte ve Clock ayarları birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Hızlı tamamlayan öğrencilere 20. haftadaki DHT11 sensörünü ekleyip &quot;I523&quot; ve &quot;T24&quot; gibi harfli mesajlarla ışık ve sıcaklığı aynı panelde gösterme görevi verilir."
+ ]
+}

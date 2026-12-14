@@ -1,0 +1,346 @@
+{
+ "no": 6,
+ "meta": {
+  "Konu": "Fonksiyonlar ile Modüler Kod Yazma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "def anahtar kelimesiyle fonksiyon tanımlar ve çağırır.",
+  "Parametre ve return kullanarak veri alıp sonuç döndüren fonksiyonlar yazar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada içinde aynı hesabın üç ayrı yerde tekrarlandığı uzun bir kod gösterilerek derse başlanır. Öğrencilere bu hesabın formülünde bir hata bulunduğu söylenir ve düzeltmek için kaç yeri değiştirmeleri gerektiği sorulur. Üç yeri de tek tek düzeltmenin hem zaman aldığı hem de birini atlama riski taşıdığı fark ettirilir. Kodu parçalara bölmenin bir yolu olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün kodlarını rastgele değil, planlı bir düzen içinde yazacakları belirtilir. Sorumluluk sahibi bireylerin çalışmalarını önceden planlayarak, düzenli biçimde gerçekleştirdiği açıklanır. Baştan düzenli kurulan bir yapının sonradan değiştirilmesinin kolay olduğu, dağınık yazılmış bir işin ise her dokunuşta yeni sorun çıkardığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fonksiyonun ne işe yaradığı anlatılır: Fonksiyon, bir işi yapan kod parçasına ad vermektir. Aynı işi her seferinde yeniden yazmak yerine fonksiyon adıyla çağrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Büyük programların nasıl yazıldığı açıklanır: Yazılımcılar büyük bir programı küçük fonksiyonlara böler. Her fonksiyon tek bir işi yapar ve ayrı ayrı test edilebilir. Bir hata çıktığında yalnızca ilgili fonksiyona bakmak yeterli olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir hesap makinesi uygulamasındaki her düğmenin arkasında ayrı bir fonksiyon vardır: toplama, karekök, yüzde gibi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyon kavramı açıklanır: bir işi yapan kod parçasına isim verilir, sonra o iş her gerektiğinde ismiyle çağrılır. Öğrencilerin zaten fonksiyon kullandığı hatırlatılır: print(), len(), input() birer fonksiyondur. Bu hafta kendi fonksiyonlarını yazacaklardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "En basit hâliyle fonksiyon tanımlama gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def selamla():                      # fonksiyon tanımlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Merhaba!&quot;)               # selam yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Programa hoş geldiniz.&quot;)  # karşılama yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "selamla()      # fonksiyonu çağır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "selamla()      # istediğin kadar tekrar çağır"
+    },
+    {
+     "t": "li",
+     "h": "Parametre kavramı tanıtılır. Fonksiyona dışarıdan bilgi gönderilebildiği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def selamla(isim):                  # isim parametresi alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Merhaba&quot;, isim + &quot;!&quot;)    # gelen ismi selamlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "selamla(&quot;Ayşe&quot;)                     # fonksiyonu &quot;Ayşe&quot; ile çağırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "selamla(&quot;Mehmet&quot;)  # fonksiyonu &quot;Mehmet&quot; ile çağırır"
+    },
+    {
+     "t": "li",
+     "h": "return komutu tanıtılır ve print ile farkı özellikle açıklanır. print ekrana yazar ve iş biter; return ise sonucu geri gönderir, o sonuç sonradan kullanılabilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def alan_hesapla(uzunluk, genislik):  # iki parametre alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sonuc = uzunluk * genislik      # alanı hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return sonuc                    # sonucu geri döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "oda1 = alan_hesapla(4, 5)           # dönen değeri değişkene koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "oda2 = alan_hesapla(3, 6)           # ikinci odanın alanı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "toplam = oda1 + oda2                # alanları toplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Toplam alan:&quot;, toplam, &quot;m²&quot;)  # toplam alanı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Karşılaştırma yapılır: return yerine print kullanılsaydı oda1 + oda2 işlemi yapılamayacaktı, çünkü fonksiyon geriye bir değer döndürmemiş olacaktı.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Parametresiz basit bir fonksiyon yazıp birkaç kez çağırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parametre alan bir fonksiyon yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "def kare_al(sayi):                  # sayının karesini bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return sayi * sayi              # sonucu döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(kare_al(7))     # 49"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(kare_al(12))    # 144"
+    },
+    {
+     "t": "li",
+     "h": "Geçen hafta yazdıkları not analiz programını fonksiyonlarla yeniden düzenler:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "def notlari_al(kisi_sayisi):  # notları toplayan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    liste = []                      # boş liste"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # her öğrenci için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    for i in range(kisi_sayisi):"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # notu alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        yeni = float(input(str(i + 1) + &quot;. not: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        liste.append(yeni)          # listeye ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return liste                    # listeyi döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def ortalama_hesapla(liste):        # ortalama bulan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return sum(liste) / len(liste)  # ortalamayı döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def harf_notu(ortalama):  # harf notu bulan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if ortalama &gt;= 85:              # 85 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;A&quot;                  # A döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif ortalama &gt;= 70:            # değilse 70 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;B&quot;                  # B döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif ortalama &gt;= 55:            # değilse 55 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;C&quot;                  # C döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;F&quot;                  # F döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def sonuc_yazdir(liste):  # sonuçları yazdıran fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    ort = ortalama_hesapla(liste)   # ortalamayı hesaplatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Notlar:&quot;, liste)         # notları yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Ortalama:&quot;, round(ort, 2))  # ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # harf notunu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Harf notu:&quot;, harf_notu(ort))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Ana program"
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = int(input(&quot;Kaç not girilecek? &quot;))  # not sayısını sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = notlari_al(sayi)           # notları toplatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "sonuc_yazdir(notlar)                # sonuçları yazdırtır"
+    },
+    {
+     "t": "li",
+     "h": "<b>Not – round():</b> round(ort, 2), sayıyı virgülden sonra 2 basamağa yuvarlar, örneğin 76.666 → 76.67.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ana programın yalnızca üç satıra indiğini fark eder ve her fonksiyonun tek bir işi yaptığını gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Harf notu sınırlarını değiştirmesi istendiğinde yalnızca tek bir fonksiyona dokunması gerektiğini deneyerek görür.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: return ile print arasındaki fark ne? Not sınırlarını değiştirmek için kaç yere dokundunuz? Kodu fonksiyonlara bölmek okunabilirliği nasıl etkiledi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kodla ekranda şekil çizerek programlamanın görsel yüzüyle tanışacakları Turtle ile Görsel Programlama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fonksiyon mantığında zorlanan öğrencilerin yanına gidilir. Yalnızca parametresiz, ekrana sabit bir mesaj yazan bir fonksiyon birlikte yazılıp birkaç kez çağrılarak mantık somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, varsayılan parametre değeri kullanan bir fonksiyon yazmaları istenir. Ayrıca kendi fonksiyonlarını ayrı bir dosyaya kaydedip başka bir programdan import ile çağırmayı deneyebilirler."
+ ]
+}

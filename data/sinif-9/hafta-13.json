@@ -1,0 +1,242 @@
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Proje: Kendi Odamı / Okulumu Tasarlıyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Gerçek ölçülerden yola çıkarak bir mekânı üç boyutlu olarak modeller.",
+  "Grup, bileşen ve malzeme araçlarını tek bir projede birlikte kullanır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp erişimi",
+  "Kareli kâğıt ve kalem",
+  "Sınıf ölçümü için şerit metre"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir iç mimarın çalışma süreci kısaca gösterilerek derse başlanır: önce mekân ölçülür, kâğıda plan çizilir, sonra üç boyutlu modele aktarılır ve müşteriye sunulur. Öğrencilere bu haftanın sonunda aynı süreci kendilerinin uygulayacağı duyurulur. İki seçenek sunulur: kendi odalarını olduğu gibi modellemek veya hayallerindeki bir çalışma alanını tasarlamak.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün yaşadıkları mekânın nasıl olmasını istediklerini hayal edip bunu somut bir tasarıma dönüştürecekleri belirtilir. Girişimci bireylerin kendisi ve çevresi için daha iyi olanı hayal ettiği ve bu hayali gerçekleştirmek için harekete geçtiği açıklanır. Bir mekânı iyileştiren fikrin çoğu zaman orada yaşayan kişiden geldiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tasarım sürecinin adımları anlatılır: Önce ihtiyaç belirlenir, sonra ölçü alınır, kaba bir taslak çizilir ve model adım adım ayrıntılandırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçek kavramı açıklanır: Model gerçek ölçülerle çizilir. Yazdırılırken veya sunulurken ise küçültülür; örneğin 1:50 ölçek, modeldeki 1 cm&#x27;nin gerçekte 50 cm olduğu anlamına gelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Belediyeler yeni bir park veya okul yapmadan önce projenin üç boyutlu modelini halka sunar ve görüş alır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir mekân tasarımının izlediği yol tahtada dört adıma bölünür:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölç: Duvar uzunlukları, tavan yüksekliği, kapı ve pencere konumları.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Planla: Kareli kâğıda üstten görünüş çizilir, eşyaların yeri belirlenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelle: Önce duvarlar, sonra kapı ve pencere boşlukları, en son eşyalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Zenginleştir: Malzeme, renk ve gölge eklenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçü konusunda pratik bir kolaylık paylaşılır: standart bir iç kapı yaklaşık 2 metre yüksekliğinde ve 90 santimetre genişliğindedir, tavan yüksekliği çoğu evde 2,5 ile 3 metre arasındadır. Ölçü alınamayan durumlarda bu değerler referans alınabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir odanın duvarları hızlıca modellenir ve önemli bir teknik gösterilir: dikdörtgen çizilip yukarı çekildikten sonra üst yüzey silinerek odanın içine bakılabilir hâle getirilir. Ayrıca Section Plane aracıyla duvarların kesilerek iç mekânın görülebileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Oda kutusu:</b> R ile zemine odanın ölçüsünde dikdörtgen çizilir, örneğin 5,4, P ile duvar yüksekliği kadar çekilir (2.7). Seçim aracıyla üst yüzeye tıklanır. Yüzey noktalı görünür.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img018.jpg",
+     "cap": "<b>Şekil 13a: Üst yüzeyin seçilmesi</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Tavanı silme:</b> Delete tuşuna basılır. Tavan kalkar ve odanın içi görünür. Daha iyi bakmak için O tuşuyla Orbit aracı seçilir ve model yukarıdan görülecek şekilde çevrilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img019.jpg",
+     "cap": "<b>Şekil 13b: Tavanı silinmiş oda</b>"
+    },
+    {
+     "t": "li",
+     "h": "Eşyalar için iki yol sunulur: basit eşyaları kendileri modelleyebilir, karmaşık olanları 3D Warehouse kütüphanesinden indirebilirler. İndirilen modellerin dosya boyutunu büyüttüğü, bu yüzden az sayıda kullanılması gerektiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – 3D Warehouse ilk açılış:</b> Sağdaki 3D Warehouse paneli açılır. İlk açılışta kullanım şartları sorulur: I agree to the updated Terms of Use kutucuğu işaretlenip Continue&#x27;ya basılır. 18 yaş kutucuğu isteğe bağlıdır ve öğrenciler için boş bırakılır. Çerez sorusunda Tümünü Reddet seçilebilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img020.jpg",
+     "cap": "<b>Şekil 13c: 3D Warehouse kullanım şartları</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Model arama:</b> Arama kutusuna chair, table, sofa veya bed gibi İngilizce bir sözcük yazılır ve büyüteçe basılır. Kartın sağ altındaki indir simgesine tıklanınca model doğrudan sahneye gelir. Live etiketli modeller eklenebilir ama ayarlarını değiştirmek abonelik ister. Ekrana Subscribe penceresi gelirse × ile kapatılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img021.jpg",
+     "cap": "<b>Şekil 13d: 3D Warehouse arama sonuçları</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 5 – Yerleştirme:</b> Model fare imlecine yapışık gelir. Odanın zeminine götürülür, On Face yazısı görününce tıklanır. Taşımak için M, döndürmek için Rotate aracını açan Q tuşu kullanılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img022.jpg",
+     "cap": "<b>Şekil 13e: Modelin zemine bırakılması</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Sonuç:</b> Eşya odaya yerleşmiş olur. Her indirilen model dosyayı büyüttüğü için birkaç eşyayla yetinilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img023.jpg",
+     "cap": "<b>Şekil 13f: Kütüphaneden eklenen sandalye</b>"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kareli kâğıda modelleyecekleri mekânın üstten planını çizer. Duvar uzunluklarını ve kapı-pencere konumlarını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "SketchUp&#x27;ta zemini gerçek ölçüsünde çizip duvarları yukarı çeker.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üst yüzeyi silerek odanın içini görünür hâle getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapı ve pencere boşluklarını, kılavuz çizgi yardımıyla doğru yüksekliğe yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu – Boşluk açma:</b> Bu yöntemle çizilen duvarlar tek yüzeydir, kalınlıkları yoktur. Boşluk için T ile kılavuz çizgiler çekilir. Kapı için zeminden 2 m, pencere için 0.9 m ve 2.1 m yüksekliğe çizgi çekilir. R ile duvarın üzerine boşluk çizilir, seçim aracıyla bu yeni yüzeye tıklanıp Delete&#x27;e basılır. Kalın duvar istenirse duvarlar çekilmeden önce zemin üzerinde Offset aracını açan F tuşuyla 0.2 m içeriye ikinci bir çizgi çizilir ve yalnızca iki çizgi arasındaki şerit P ile yukarı çekilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az üç eşyayı modeller veya kütüphaneden ekler. Her birini grup veya bileşen yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sandalye ve dolap kapağı gibi tekrar eden eşyaları bileşen olarak kopyalar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zemine, duvara ve eşyalara malzeme uygular. Renk uyumuna dikkat eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gölgeleri açıp uygun bir saat seçerek mekânı doğal ışıkla görselleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci modelini akıllı tahtaya yansıtarak kısaca tanıtır. Ders şu sorularla değerlendirilir: Planınızı kâğıda çizmek modelleme sırasında işinize yaradı mı? Hangi eşyayı kendiniz modellediniz, hangisini kütüphaneden aldınız? Ölçüleriniz gerçekçi mi, insan figürüyle karşılaştırdınız mı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta modellerin ekrandan çıkıp gerçek nesnelere dönüşmesini sağlayan Üç Boyutlu Yazdırmaya Hazırlık ve Model Dışa Aktarma konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Mekân modellemekte zorlanan öğrencilerin yanına gidilir. Oda yerine masa ve üzerindeki birkaç nesne gibi tek bir eşya modellenerek proje ölçeği küçültülür.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, Scenes paneliyle mekânın farklı açılardan görünümlerini kaydedip aralarında geçiş yapan kısa bir sunum hazırlamaları istenir. Ayrıca aynı odanın iki farklı yerleşim alternatifini modelleyip karşılaştırabilirler."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Programlamaya ve Python'a Giriş: Ortam Kurulumu ve İlk Kod",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Programlama dilinin ne işe yaradığını ve Python&#x27;ın kullanım alanlarını açıklar.",
+  "Python geliştirme ortamını kullanarak ekrana çıktı veren ilk programını yazar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny ya da IDLE yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada mesajlaşma, video platformu, oyun ve harita gibi öğrencilerin günlük hayatta kullandığı uygulamalar gösterilerek derse başlanır. Hepsinin ortak noktasının birinin yazdığı kod olduğu belirtilir. Python&#x27;ın nerelerde kullanıldığı örneklerle paylaşılır: yapay zekâ, veri analizi, web siteleri, oyun geliştirme ve bilimsel hesaplama. Bu yıl Python, üç boyutlu tasarım, Arduino ve mobil uygulama olmak üzere dört farklı alanda üretim yapacakları duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün yeni bir dille ve yeni bir programla tanışacakları belirtilir. Araştırmacı bireylerin yeni bir araçla karşılaştığında çekinmek yerine ona merakla yaklaştığı, deneyerek öğrendiği açıklanır. Programlamada hata yapmanın bir kayıp değil, öğrenmenin en hızlı yolu olduğu, bilgisayarın hiçbir yanlış denemeden zarar görmeyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Programlamanın ne olduğu anlatılır: Bilgisayar kendi başına karar veremez; yalnızca ona verilen komutları sırayla ve harfi harfine uygular. Programlama, bir işi bu komutlara bölerek bilgisayara yaptırmaktır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Python&#x27;ın neden başlangıç dili olarak seçildiği açıklanır: Python&#x27;ın yazımı İngilizceye yakın ve kısadır, bu yüzden kolay okunur. Aynı zamanda yapay zekâ, veri bilimi ve web gibi alanlarda gerçek işlerde kullanılan bir dildir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: YouTube, Instagram ve Spotify gibi hizmetlerin arka planındaki sistemlerin bir bölümü Python ile yazılmıştır. NASA da bilimsel hesaplamalarında Python kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programlama dilinin ne olduğu açıklanır: bilgisayar yalnızca 0 ve 1 anlar. Programlama dili ise insanın anlayabildiği komutları bilgisayarın anlayacağı dile çeviren bir köprüdür. Python&#x27;ın bu köprüler arasında insana en yakın olanlardan biri olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny arayüzü tanıtılır: Üstte programın yazıldığı kod alanı, altta sonuçların göründüğü kabuk, yani shell ve F5 kısayolu da olan Çalıştır düğmesi bulunur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada ilk program birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba Dünya!&quot;)             # ekrana yazı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Ben Python öğreniyorum.&quot;)    # ikinci satırı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "print() fonksiyonunun görevi açıklanır: tırnak içine yazılan metni ekrana yazdırır. Tırnak kullanılmazsa Python&#x27;ın onu bir komut sanıp hata vereceği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata yapmak öğretilir. Kasıtlı olarak tırnak kapatılmadan çalıştırılır ve çıkan hata mesajı birlikte okunur:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "SyntaxError: unterminated string literal"
+    },
+    {
+     "t": "li",
+     "h": "Hata mesajının bir azar değil, yol gösterici bir not olduğu, hangi satırda ne olduğunu söylediği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Matematiksel işlem ve yorum satırı gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Bu bir yorum satırıdır, Python bunu okumaz"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(15 + 27)        # işlem sonucunu yazar: 42"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;15 + 27&quot;)      # metin olarak yazar: 15 + 27"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Thonny&#x27;yi açıp arayüzün bölümlerini tanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendini tanıtan üç satırlık bir program yazıp çalıştırır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Kendimi tanıtıyorum"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Merhaba! Benim adım Elif.&quot;)  # adını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# yaşını ve sınıfını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;15 yaşındayım ve 9-A sınıfındayım.&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Bu yıl programlama öğreneceğim.&quot;)  # hedefini yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Tırnaklı ve tırnaksız yazımın farkını deneyerek gözlemler:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;8 * 7&quot;)     # 8 * 7"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(8 * 7)       # 56"
+    },
+    {
+     "t": "li",
+     "h": "Programını hafta1_tanitim.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu – Kaydetme:</b> Thonny&#x27;de Türkçe arayüzde Dosya → Kaydet, İngilizce arayüzde File → Save seçilir veya Ctrl + S tuşlarına basılır. Açılan pencerede klasör seçilip dosya adı yazılır. Kaydedilmemiş bir program ilk kez çalıştırılırken Thonny de kaydetme penceresini açar. Dosya adında Türkçe karakter ve boşluk kullanılmaz.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Python&#x27;ı hesap makinesi gibi kullanarak dört işlem yapar. Ayrıca üs alan ** ve kalanı bulan % operatörlerini dener:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(2 ** 10)     # 1024"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(17 % 5)      # 2"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(100 / 3)     # 33.333333333333336"
+    },
+    {
+     "t": "li",
+     "h": "Kodunu bilerek bozar (tırnağı silmek, parantezi kapatmamak, print yerine prin yazmak) ve her hata mesajını okuyup ne söylediğini not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Tırnak kullanıp kullanmamak sonucu nasıl değiştirdi? Hangi hata mesajıyla karşılaştınız, size ne söyledi? Yorum satırı programın çalışmasını etkiledi mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta programın bilgiyi saklamasını ve kullanıcıyla konuşmasını sağlayan Değişkenler, Veri Tipleri ve Kullanıcıdan Veri Alma konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ortamı kullanmakta zorlanan öğrencilerin yanına gidilir. Tek bir print() satırı birlikte yazılıp çalıştırılarak başarı deneyimi sağlanır. Kaydetme adımı birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, print() içinde alt satıra geçiren \\n ve sekme bırakan \\t kaçış karakterlerini kullanarak ekrana düzenli bir kartvizit tasarlamaları veya yıldız karakterleriyle bir desen oluşturmaları istenir."
+ ]
+}

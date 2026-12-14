@@ -1,0 +1,734 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Proje: Otomatik Sistem",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Verilen görevlerden daha fazlasını yapmaya gayret eder."
+ },
+ "kazanim": [
+  "Sensör, karar yapısı ve çıkış birimlerini tek bir sistemde birleştirir.",
+  "Ölçülen değere göre otomatik tepki veren bir sistem tasarlar ve test eder."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "Breadboard ve jumper kablolar",
+  "Projeye göre LDR, DHT11 veya ultrasonik sensör",
+  "LED, buzzer, servo motor",
+  "Dirençler, buton",
+  "Proje planlama kâğıdı, maket için karton (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada Arduino modülünde öğrenilenler üç sütunda özetlenerek derse başlanır: algılama tarafında LDR, DHT11 ve ultrasonik sensör. Karar tarafında koşullu yapılar. Eyleme geçme tarafında LED, buzzer ve servo. Öğrencilere bunların tek bir kutuda toplanması hâlinde ne çıkacağı sorulur. Bu hafta gerçek bir ürün ortaya koyacakları duyurulur ve iki proje seçeneği sunulur: akıllı kutu veya otomatik gece lambası sistemi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün tek bir sensörle yetinmeyip öğrendiklerini bir araya getiren kapsamlı bir sistem kuracakları belirtilir. Üretken bireylerin kendisinden beklenenin ötesine geçip ürününü daha eksiksiz hâle getirmek için ekstra çaba gösterdiği açıklanır. Bir sistemi değerli kılanın parça sayısı değil, parçaların birlikte uyumlu çalışması olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Otomatik sistemin ne olduğu anlatılır: Otomatik sistem, insan müdahalesi olmadan ortamı ölçer, karar verir ve harekete geçer. Bu üç adım (algıla, karar ver, uygula) bütün akıllı cihazlarda vardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodu fonksiyonlara bölmenin faydası açıklanır: Sensör okuma ve karar verme ayrı fonksiyonlara konunca kod kolay okunur. Yeni bir sensör eklemek için yalnızca ilgili fonksiyonu değiştirmek yeterli olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hareket algılayınca açılan otomatik kapılar, karanlıkta yanan sokak lambaları ve sıcaklığa göre çalışan klimalar bu hafta kurulan sistemlerin büyük ölçekli örnekleridir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki proje seçeneğinin karar tabloları birlikte çıkarılır. Sistem tasarımının girdi, karar ve çıktı yapısıyla planlandığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "p",
+     "h": "Akıllı kutu için:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Koşul",
+       "Tepki"
+      ],
+      [
+       "El yaklaştı, mesafe küçük",
+       "Servo kapağı açar"
+      ],
+      [
+       "El uzaklaştı",
+       "Servo kapağı kapatır"
+      ],
+      [
+       "Kapak açıkken",
+       "Yeşil LED yanar"
+      ],
+      [
+       "Ortam karanlık",
+       "İç aydınlatma yanar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "h": "Otomatik gece lambası için:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Koşul",
+       "Tepki"
+      ],
+      [
+       "Ortam karanlık",
+       "Lamba yanar"
+      ],
+      [
+       "Ortam çok karanlık",
+       "Lamba daha parlak yanar (PWM)"
+      ],
+      [
+       "Sıcaklık eşiği aştı",
+       "Uyarı sesi verir"
+      ],
+      [
+       "Butona basıldı",
+       "Sistem manuel moda geçer"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kodun fonksiyonlara bölünmesi gösterilir. Python modülünde öğrenilen fonksiyon mantığının burada da geçerli olduğu, kodu okunabilir tuttuğu belirtilir. Arduino&#x27;da setup() ve loop() her zaman bulunmak zorundadır. Birden fazla fonksiyonun kullanacağı değişkenler, örneğin ölçülen mesafe, fonksiyonların dışında, en üstte tanımlanır. Bir fonksiyonun içinde tanımlanan değişkeni diğer fonksiyon göremez:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// Tüm fonksiyonların kullanacağı değişkenler en üstte"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int isik = 0;                       // ışık değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float mesafe = 0;                   // mesafe değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // pinMode ayarları burada"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void sensorleriOku() {              // sensörleri okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // tüm sensör okumaları burada; sonuçlar yukarıdaki değişkenlere yazılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kararVer() {                   // tepki veren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // koşullar ve tepkiler burada"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sensorleriOku();                  // sensörleri okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kararVer();                       // karar verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(200);                       // 200 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Bir çalışma yöntemi vurgulanır: hepsini birden kurup sonra test etmek yerine bir sensör bağlanır, test edilir, çalıştığından emin olunur, sonra diğeri eklenir. Böylece bir sorun çıktığında nereden geldiği bellidir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki projeden birini seçip planlama kâğıdına karar tablosunu kendi eşik değerleriyle doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanacağı sensörleri ve çıkış birimlerini listeler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Devresini parça parça kurar. Her parçayı ekledikten sonra test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu fonksiyonlara bölerek yazar ve her fonksiyonu ayrı ayrı dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Örnek 1 – Otomatik gece lambası:</b> Bağlantılar önceki haftalardakiyle aynıdır: 19. haftadaki gibi LDR ve 10 kΩ direnç A0&#x27;a, 18. haftadaki gibi lamba LED&#x27;i 220 Ω dirençle 9 numaralı pine, 20. haftadaki gibi DHT11 4 numaralı pine, 16. haftadaki gibi buzzer 7 numaralı pine, 17. haftadaki gibi buton pull-down direnciyle 2 numaralı pine bağlanır. Eşik değerleri 19. haftadaki ölçümlere göre değiştirilir. Butona her basışta manuel mod açılır veya kapanır. Koddaki 1 - manuel ifadesi 0&#x27;ı 1&#x27;e, 1&#x27;i 0&#x27;a çevirir.",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;DHT.h&gt;                    // DHT kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "DHT dht(4, DHT11);                  // DHT11 sensörü 4. pinde"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ldrPin = A0;                    // A0 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int lambaPin = 9;                   // 9 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int buzzer = 7;                     // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int butonPin = 2;                   // 2 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int karanlikEsik = 400;             // karanlık sınırı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int cokKaranlikEsik = 200;          // çok karanlık sınırı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float sicaklikEsik = 30;            // alarm sıcaklığı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int isik = 0;                       // ışık değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float sicaklik = 0;                 // son sıcaklık"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int manuel = 0;                     // 1 ise lamba elle açık"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int oncekiButon = LOW;              // butonun önceki durumu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "unsigned long sonOkuma = 0;         // son DHT okuma zamanı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(lambaPin, OUTPUT);        // lambaPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(buzzer, OUTPUT);          // buzzer pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(butonPin, INPUT);         // butonPin pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  dht.begin();                      // sensörü başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void sensorleriOku() {              // sensörleri okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  isik = analogRead(ldrPin);        // ışığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (millis() - sonOkuma &gt; 2000) {  // 2 saniye geçti mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    float t = dht.readTemperature();  // sıcaklığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (!isnan(t)) {                // okuma başarılı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      sicaklik = t;                 // değeri saklar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sonOkuma = millis();            // zamanı günceller"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int buton = digitalRead(butonPin);  // butonu okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // butona yeni mi basıldı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (buton == HIGH &amp;&amp; oncekiButon == LOW) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    manuel = 1 - manuel;            // elle modu açar/kapatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  oncekiButon = buton;              // durumu hatırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kararVer() {                   // tepki veren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (manuel == 1) {                // elle mod açık mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    analogWrite(lambaPin, 255);     // tam parlak"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (isik &lt; cokKaranlikEsik) {  // çok karanlık mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    analogWrite(lambaPin, 255);     // tam parlak"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (isik &lt; karanlikEsik) {  // karanlık mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    analogWrite(lambaPin, 80);      // loş yakar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    analogWrite(lambaPin, 0);       // söndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (sicaklik &gt; sicaklikEsik) {    // eşik aşıldı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tone(buzzer, 1000);             // 1000 Hz ses çıkarır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    noTone(buzzer);                 // sesi durdurur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sensorleriOku();                  // sensörleri okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kararVer();                       // karar verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(isik);               // isik değerini yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;,&quot;);                // araya virgül koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // sicaklik değerini yazar, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(sicaklik);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(200);                       // 200 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "<b>Örnek 2 – Akıllı kutu:</b> 21. haftadaki gibi HC-SR04&#x27;ün Trig ucu 6, Echo ucu 7, servo 9 numaralı pine bağlanır. Kapak açıkken yanan yeşil LED 8, iç aydınlatma LED&#x27;i 10 numaralı pine, LDR A0&#x27;a bağlanır. LED&#x27;lerin her biri 220 Ω dirençle bağlanır. El 15 santimetreden yakına gelince kapak 90 dereceye açılır.",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo kapak;                        // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int trigPin = 6;                    // 6 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int echoPin = 7;                    // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int yesilLed = 8;                   // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int icLed = 10;                     // 10 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ldrPin = A0;                    // A0 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int karanlikEsik = 400;             // karanlık sınırı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float mesafe = 0;                   // mesafe değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int isik = 0;                       // ışık değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kapak.attach(9);                  // servo 9. pine bağlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(trigPin, OUTPUT);         // trigPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(echoPin, INPUT);          // echoPin pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(yesilLed, OUTPUT);        // yesilLed pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(icLed, OUTPUT);           // icLed pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kapak.write(0);                   // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void sensorleriOku() {              // sensörleri okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);       // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, HIGH);      // trigPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);       // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  long sure = pulseIn(echoPin, HIGH);  // yankı süresini ölçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  mesafe = sure * 0.0343 / 2;       // süreyi cm&#x27;ye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  isik = analogRead(ldrPin);        // ışığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kararVer() {                   // tepki veren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mesafe &gt; 0 &amp;&amp; mesafe &lt; 15) {  // el 15 cm&#x27;den yakın mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kapak.write(90);                // servoyu 90 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(yesilLed, HIGH);   // yesilLed pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kapak.write(0);                 // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(yesilLed, LOW);    // yesilLed pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (isik &lt; karanlikEsik) {        // karanlık mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(icLed, HIGH);      // icLed pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(icLed, LOW);       // icLed pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sensorleriOku();                  // sensörleri okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kararVer();                       // karar verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(mesafe);  // mesafe değerini yazar, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(200);                       // 200 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Işığı kapatmak, elini yaklaştırmak veya nefes vermek gibi yollarla sensörleri elle etkileyerek karar tablosundaki her satırı tek tek doğrular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eşik değerlerini gerçek ortama göre ayarlar. Sistemin sınırda titrememesi için gerekirse açma ve kapama eşiklerini birbirinden farklı belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kartondan basit bir maket yapıp sensörleri anlamlı noktalara yerleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Her grup sistemini kısaca gösterir ve bir senaryoyu canlandırır. Ders şu sorularla değerlendirilir: Sisteminiz karar tablosundaki bütün durumları doğru yönetti mi? Kodu fonksiyonlara bölmek işinizi nasıl kolaylaştırdı? Sisteminizi gerçek hayatta kullansanız neyi eksik bulurdunuz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta 8. sınıfta öğrenilen Kodular bilgisiyle bu devrenin telefondan kablosuz kontrol edileceği Bluetooth ile Arduino&#x27;ya Bağlanma konusuna geçileceği belirtilerek Arduino modülü tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Birden fazla sensörü birleştirmekte zorlanan öğrencilerin yanına gidilir. Tek sensör ve tek çıkışla sınırlı, iki durumlu sade bir sistem birlikte kurularak proje tamamlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, sistemlerine butonla geçilen bir manuel mod eklemeleri veya eşik değerlerini potansiyometreyle ayarlanabilir hâle getirerek sistemi farklı ortamlara uyarlanabilir kılmaları istenir."
+ ]
+}

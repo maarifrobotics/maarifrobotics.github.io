@@ -506,7 +506,10 @@ html.yazdir .hhero { padding: 26px 0 30px; border-radius: 14px; overflow: hidden
 html.yazdir .hhero .kap { padding: 0 28px; }
 html.yazdir figure, html.yazdir .iki2 > .dkart, html.yazdir tr, html.yazdir .kodpencere, html.yazdir .bag, html.yazdir .erdemkart,
 html.yazdir li, html.yazdir .ckart, html.yazdir .fkart, html.yazdir .platform { break-inside: avoid; }
+html.yazdir li:has(.kodpencere) { break-inside: auto; }
 html.yazdir .asama > header, html.yazdir .asama h3 { break-after: avoid; }
 html.yazdir h2, html.yazdir h3, html.yazdir .asama > header { break-after: avoid; }
 html.yazdir figure img { max-height: 520px; width: auto; max-width: 100%; margin: 0 auto; display: block; }
 html.yazdir .sbalan, html.yazdir .kodalan { background: #fbfcfe; }
+.tkaydir { overflow-x: auto; margin: 10px 0; }
+.kodcikti canvas.kaplumbaga { display: block; margin: 8px 0; border: 1px solid #d5dbe6; border-radius: 8px; background: #fff; }

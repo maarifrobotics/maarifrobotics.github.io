@@ -1,0 +1,260 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Bluetooth ile Kaydırıcı Kontrolü: LED Parlaklığı ve Servo Açısı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Teknolojik araçları amacına uygun kullanır."
+ },
+ "kazanim": [
+  "Kodular&#x27;da Slider bileşeniyle 0–255 ve 0–180 aralığında değer üretir.",
+  "Harf ve sayıdan oluşan bir komutu Bluetooth ile gönderir; Arduino&#x27;da parseInt() ile çözerek PWM ve servo kontrolü yapar."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+  "Breadboard, jumper kablolar",
+  "LED ve 220 ohm direnç, servo motor",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta A ve K harfleriyle LED&#x27;in yalnızca açılıp kapatıldığı hatırlatılır. Bir lambanın kısılması veya bir kapının yarıya kadar açılması için ne gerektiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "18. haftada potansiyometreyle yapılan PWM parlaklık ayarı ve 21. haftadaki servo kontrolü hatırlatılır. Bugün potansiyometrenin yerini telefondaki bir kaydırıcının alacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Bilinçli bireylerin teknolojik araçları amacına uygun kullandığı açıklanır. Her işe uygun kontrol aracının seçilmesi gerektiği vurgulanır: açma-kapama için buton, kademeli ayar için kaydırıcı.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Komutun sayıyla birlikte gönderilmesi anlatılır: Telefon yalnızca &quot;aç/kapat&quot; değil, &quot;L150&quot; gibi bir harf ve sayı da gönderebilir. Harf neyin ayarlanacağını, sayı ise ne kadar ayarlanacağını söyler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kaydırıcının neden kullanıcı dostu olduğu açıklanır: Kullanıcı sayıyı yazmak yerine parmağıyla kaydırır. Uygulama kaydırıcının konumunu sayıya çevirip Arduino&#x27;ya gönderir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Akıllı ampullerin parlaklık ayarı ve telefonla yönetilen klimaların sıcaklık ayarı bu hafta yapılan uygulamayla aynı mantıkta çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Komut biçimi tahtaya yazılır: Telefon &quot;L150&quot; gönderirse LED parlaklığı 150 olur, &quot;S90&quot; gönderirse servo 90 dereceye döner. Her komutun sonuna satır sonu eklenir. İlk harf işi, sayı ise değeri belirtir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre geçen haftaki HC-05 bağlantısı korunarak kurulur. LED 6 numaralı PWM pinine, servonun sinyal kablosu 10 numaralı pine bağlanır. Servo kütüphanesi 9 ve 10 numaralı pinlerde PWM&#x27;i kapattığı için LED&#x27;in 6 numaralı pine takıldığı açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arduino kodu akıllı tahtada yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo servo;                        // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ledPin = 6;                     // 6 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(ledPin, OUTPUT);          // ledPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servo.attach(10);                 // servo 10. pine bağlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bluetooth.begin(9600);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bluetooth.setTimeout(50);         // sayı bekleme süresi 50 ms"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (bluetooth.available() &gt; 0) {  // telefondan veri geldi mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    char komut = bluetooth.read();  // komut harfini okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    int deger = bluetooth.parseInt();  // arkasındaki sayıyı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (komut == &#x27;L&#x27;) {             // L: LED parlaklığı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      analogWrite(ledPin, deger);   // LED parlaklığını ayarlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (komut == &#x27;S&#x27;) {      // S: servo açısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      servo.write(deger);           // servoyu bu açıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "parseInt() komutunun gelen karakterlerden bir tam sayı okuduğu, setTimeout(50) ile sayının bitmesini en fazla 50 milisaniye beklediği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Arayüz: </b>Geçen haftaki projenin kopyası açılır (Projects → Save project as). Ekrana iki Slider eklenir. Slider_Led için MinValue 0, MaxValue 255; Slider_Servo için MinValue 0, MaxValue 180 yapılır. Her kaydırıcının altına değeri gösterecek bir Label eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Bloklar: </b>Slider&#x27;ın PositionChanged olayı kaydırıcı her hareket ettiğinde çalışır. round bloğu ondalıklı konumu tam sayıya çevirir. join bloğu harfi, sayıyı ve satır sonunu birleştirip tek komut yapar (Şekil 24a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img050.jpg",
+     "cap": "<b>Şekil 24a: </b>Kaydırıcı blokları. Slider_Led hareket edince değer etikete yazılır ve bağlantı varsa &quot;L&quot; + değer + satır sonu gönderilir. Slider_Servo aynı yapıyla &quot;S&quot; komutunu gönderir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;i 6, servoyu 10 numaralı pine ekleyerek devreyi kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino kodunu yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da iki kaydırıcı ve iki etiket ekler, PositionChanged bloklarını kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kaydırıcılarla LED parlaklığını ve servo açısını kablosuz olarak ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Servo açısını 0, 90 ve 180 dereceye tek dokunuşla getiren üç hazır ayar butonu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino&#x27;nun aldığı her komutu Serial Monitor&#x27;e yazdırarak hangi değerlerin geldiğini gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Harf ve sayıyı neden birlikte gönderdik? Kaydırıcıyı çok hızlı oynattığınızda ne gözlemlediniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta verinin ters yönde, Arduino&#x27;dan telefona gönderileceği Arduino&#x27;dan Telefona Veri: Işık Sensörü Paneli konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Servo ve LED&#x27;i aynı anda bağlamakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca LED parlaklığı için tek kaydırıcılı sürüm tamamlatılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Hızlı tamamlayan öğrencilere RGB LED bağlayıp R, G ve B harfleriyle üç kaydırıcıdan renk karıştıran bir uygulama yapma görevi verilir."
+ ]
+}

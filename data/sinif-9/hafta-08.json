@@ -1,0 +1,536 @@
+{
+ "no": 8,
+ "meta": {
+  "Konu": "Proje: Python ile Mini Uygulama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Öğrendiği Python yapılarını tek bir uygulamada birleştirir.",
+  "Projesini planlayarak adım adım geliştirir ve test eder."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam",
+  "Proje planlama kâğıdı (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada yedi haftada öğrenilenler listelenerek derse başlanır: değişkenler, koşullar, döngüler, listeler, fonksiyonlar ve görsel çıktı. Bu hafta bunların hepsinin ilk kez tek bir üründe birleşeceği duyurulur. Öğrencilere üç proje seçeneği sunulur ve istedikleri birini seçebilecekleri belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün bir saat içinde bitirebilecekleri, kendilerine uygun bir hedef seçecekleri belirtilir. Girişimci bireylerin bir fikri hayata geçirirken ulaşılabilir ve net bir hedef belirlediği açıklanır. Çok büyük tutulan bir hedefin yarım kalacağı, doğru ölçülen bir hedefin ise tamamlanıp güven kazandıracağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir yazılım projesinin nasıl planlandığı anlatılır: Önce programın ne yapacağı yazılır, sonra iş parçalara bölünür. Her parça ayrı bir fonksiyon olarak yazılır ve çalıştığı görülünce bir sonrakine geçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Menü yapısının neden yaygın olduğu açıklanır: Kullanıcıya seçenekler sunup seçimine göre farklı işler yapan menü yapısı, en basit uygulamalardan karmaşık sistemlere kadar her yerde kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bankamatiklerin menüsü (para çekme, bakiye sorgulama, para yatırma) bu hafta yazılan menülü programla aynı mantıkta çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç proje seçeneği ve her birinin hangi konuları kullandığı tabloya çıkarılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Proje",
+       "İçerik",
+       "Kullanılan konular"
+      ],
+      [
+       "Hesap Aracı",
+       "Menülü hesap makinesi veya not takip programı",
+       "Fonksiyon, koşul, döngü, liste"
+      ],
+      [
+       "Metin Oyunu",
+       "Seçimlere göre dallanan macera oyunu",
+       "Koşul, döngü, liste, fonksiyon"
+      ],
+      [
+       "Bilgi Yarışması",
+       "Soru soran ve puan tutan quiz uygulaması",
+       "Liste, döngü, koşul, fonksiyon"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada menü yapısının iskeleti birlikte kurulur. Bu yapının üç projede de kullanılabileceği belirtilir. Henüz yazılmamış fonksiyonlar pass komutuyla boş olarak tanımlanır. Pass, &quot;bu fonksiyonun içi şimdilik boş&quot; demektir. Bu boş tanımlar yazılmazsa menüde seçim yapıldığında NameError hatası alınır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def menu_goster():                  # menüyü yazdıran fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;\\n===== ANA MENÜ =====&quot;)  # boş satır ve başlık"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;1 - Yeni kayıt ekle&quot;)    # seçenek 1"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;2 - Kayıtları listele&quot;)  # seçenek 2"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;3 - İstatistikleri göster&quot;)  # seçenek 3"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;4 - Çıkış&quot;)              # seçenek 4"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def kayit_ekle(kayitlar):           # kayıt ekleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pass   # içi sonra doldurulacak"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def kayitlari_listele(kayitlar):  # kayıtları listeleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pass                            # şimdilik boş"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def istatistik_goster(kayitlar):    # istatistik fonksiyonu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pass                            # şimdilik boş"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def main():                         # ana program"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kayitlar = []                   # boş kayıt listesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    devam = True                    # program çalışıyor"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    while devam:                    # çıkış seçilene kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        menu_goster()               # menüyü gösterir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        secim = input(&quot;Seçiminiz: &quot;)  # seçimi alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        if secim == &quot;1&quot;:            # seçim 1 mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            kayit_ekle(kayitlar)    # kayıt ekletir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        elif secim == &quot;2&quot;:          # seçim 2 mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            kayitlari_listele(kayitlar)  # kayıtları listeletir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        elif secim == &quot;3&quot;:          # seçim 3 mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            istatistik_goster(kayitlar)  # istatistikleri gösterir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        elif secim == &quot;4&quot;:          # seçim 4 mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            # veda mesajı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            print(&quot;Programdan çıkılıyor. Görüşürüz!&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            devam = False           # döngüyü bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            # hatalı seçim uyarısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            print(&quot;Geçersiz seçim, tekrar deneyin.&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "main()                              # programı başlatır"
+    },
+    {
+     "t": "li",
+     "h": "Projeyi geliştirmenin altın kuralı vurgulanır: hepsini birden yazıp sonra test etmek yerine, bir fonksiyonu yaz, çalıştır, doğru çalıştığından emin ol, sonra diğerine geç.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç seçenekten birini belirleyip planlama kâğıdına projesinin adını, ne yaptığını ve hangi fonksiyonlardan oluşacağını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Menü iskeletini kurup çalıştırır. Henüz içi boş fonksiyonlarla menünün gezilebildiğini doğrular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyonları tek tek doldurur ve her birini yazdıktan sonra test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Örnek – Not takip programı için menü iskeletinin doldurulmuş hâli:</b> Aşağıdaki üç fonksiyon, yukarıdaki iskeletteki pass satırlarının yerine yazılır. menu_goster ve main aynı kalır. Her kayıt [ad, not] biçiminde iki elemanlı bir listedir ve kayitlar bu küçük listelerin listesidir: kayitlar[i][0] i&#x27;nci kaydın adını, kayitlar[i][1] notunu verir.",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "def kayit_ekle(kayitlar):           # kayıt ekleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    ad = input(&quot;Öğrencinin adı: &quot;)  # öğrencinin adını alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    puan = float(input(&quot;Notu: &quot;))   # notu alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kayitlar.append([ad, puan])     # ad ve notu listeye ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(ad, &quot;eklendi.&quot;)           # onay yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def kayitlari_listele(kayitlar):    # kayıtları listeleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if len(kayitlar) == 0:          # liste boş mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Henüz kayıt yok.&quot;)   # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        for i in range(len(kayitlar)):  # her kayıt için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            # sıra, ad ve notu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            print(i + 1, &quot;-&quot;, kayitlar[i][0], &quot;:&quot;, kayitlar[i][1])"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def istatistik_goster(kayitlar):    # istatistik fonksiyonu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if len(kayitlar) == 0:          # liste boş mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Önce kayıt ekleyin.&quot;)  # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        notlar = []                 # boş not listesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        for kayit in kayitlar:      # her kaydı sırayla alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            notlar.append(kayit[1])  # kaydın notunu listeye ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # kayıt sayısını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Kayıt sayısı:&quot;, len(notlar))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Ortalama:&quot;, round(sum(notlar) / len(notlar), 2))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;En yüksek:&quot;, max(notlar))  # en büyük notu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;En düşük:&quot;, min(notlar))  # en küçük notu yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Örnek bir bilgi yarışması uygulaması:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "sorular = [                         # soru listesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;Python&#x27;da liste hangi parantezle yazılır? (a) [] (b) {} (c) ()&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;Bir listenin ilk elemanının indeksi kaçtır? (a) 1 (b) 0 (c) -1&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;Ekrana yazı yazdıran fonksiyon hangisidir? (a) input (b) write (c) print&quot;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "]"
+    },
+    {
+     "t": "kodsatir",
+     "h": "cevaplar = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]          # doğru cevaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def yarismayi_baslat():             # soruları soran fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    puan = 0                        # puan sıfırdan başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    for i in range(len(sorular)):  # her soru için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # soruyu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;\\nSoru&quot;, i + 1, &quot;:&quot;, sorular[i])"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # cevabı küçük harfle alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        cevap = input(&quot;Cevabınız: &quot;).lower()"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        if cevap == cevaplar[i]:    # cevap doğru mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            print(&quot;Doğru!&quot;)         # doğru mesajı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            puan = puan + 1         # puanı artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            # doğru cevabı gösterir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "            print(&quot;Yanlış. Doğru cevap:&quot;, cevaplar[i])"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return puan                     # puanı döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def sonuc_ver(puan, toplam):  # sonucu yazdıran fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;\\n===== SONUÇ =====&quot;)    # başlık yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Puanınız:&quot;, puan, &quot;/&quot;, toplam)  # puanı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yuzde = (puan / toplam) * 100   # yüzdeyi hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if yuzde &gt;= 80:                 # %80 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Harika bir sonuç!&quot;)  # tebrik yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif yuzde &gt;= 50:               # %50 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # teşvik yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Fena değil, biraz daha çalışmalısın.&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Tekrar denemelisin.&quot;)  # öneri yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "puan = yarismayi_baslat()           # yarışmayı başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "sonuc_ver(puan, len(sorular))       # sonucu gösterir"
+    },
+    {
+     "t": "li",
+     "h": "<b>Not:</b> .lower() girilen cevabı küçük harfe çevirir. Böylece öğrenci A yazsa da a olarak kabul edilir. Metnin içindeki \\n ise yeni satır demektir. Yazıdan önce bir boş satır bırakır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programını baştan sona çalıştırıp hatalı senaryoları da dener: geçersiz menü seçimi, boş giriş, beklenmedik cevap.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesine bir özellik daha ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci projesini kısaca çalıştırarak gösterir. Ders şu sorularla değerlendirilir: Projenizde hangi konuları kullandınız? Hangi bölümü yazarken en çok zorlandınız? Bir fonksiyonu yazıp hemen test etmek işinize yaradı mı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kodun yerini çizimin alacağı ve üç boyutlu düşünmeye geçileceği Üç Boyutlu Tasarıma Giriş ve SketchUp Arayüzü konusuna geçileceği belirtilerek Python modülü tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Projeye başlamakta zorlanan öğrencilerin yanına gidilir. Menü iskeleti birlikte kurulup yalnızca tek bir menü seçeneğinin çalıştığı sade bir sürümle projeyi tamamlamaları sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, verileri programı kapatınca kaybolmayacak şekilde open, write ve read komutlarıyla bir dosyaya kaydetmeyi araştırmaları ve projelerine eklemeleri istenir."
+ ]
+}

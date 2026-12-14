@@ -1,0 +1,187 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Final Projesi: Geliştirme Atölyesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "İlkeli",
+  "Davranış Göstergesi": "Başladığı işi bitirmede sebat eder."
+ },
+ "kazanim": [
+  "Planladığı projeyi adım adım geliştirir ve test eder.",
+  "Karşılaştığı sorunu sistemli biçimde arayarak çözer."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrencilerin projelerine göre Arduino, sensörler, breadboard",
+  "Android telefon veya tablet",
+  "SketchUp, Kodular ve Arduino IDE erişimi",
+  "Otuzuncu haftada hazırlanan planlama formu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta hazırlanan planlar hatırlatılarak derse başlanır. Bu haftanın tamamen üretime ayrıldığı duyurulur. Öğrencilere önemli bir uyarı yapılır: ilk denemede eksiksiz çalışan proje neredeyse yoktur. Bir şeyin çalışmaması başarısızlık değil, sürecin normal bir parçasıdır. Asıl beceri, çalışmadığında ne yapılacağını bilmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün büyük ihtimalle sorunlarla karşılaşacakları ve bunları çözmeleri gerekeceği belirtilir. İlkeli bireylerin başladığı işi yarıda bırakmayıp, zorlansa da bitirmekte sebat ettiği açıklanır. Bir hatayla karşılaşınca pes etmekle sorunu adım adım aramak arasındaki farkın bir karakter meselesi olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototip geliştirmenin adımları anlatılır: Sistem parça parça kurulur ve her parça ayrı ayrı test edilir. Bütün parçalar çalıştıktan sonra birleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata ayıklamanın yöntemi açıklanır: Sistem çalışmadığında rastgele değişiklik yapmak yerine sırayla kontrol edilir: kablolar, kod, seri ekrandaki değerler ve uygulamanın bağlantısı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı seri üretime almadan önce onlarca prototip üretir ve her birini farklı koşullarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sistemli sorun arama yöntemi tahtaya çıkarılır. Rastgele deneme yerine sırayla kontrol edilmesi gereken adımlar belirlenir:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra",
+       "Kontrol",
+       "Nasıl"
+      ],
+      [
+       "1",
+       "Besleme var mı",
+       "Kart üzerindeki ışıklar kontrol edilir"
+      ],
+      [
+       "2",
+       "Bağlantılar doğru mu",
+       "Şemayla karşılaştırılır"
+      ],
+      [
+       "3",
+       "Sensör veri veriyor mu",
+       "Seri ekrana ham değer yazdırılır"
+      ],
+      [
+       "4",
+       "Hesap doğru mu",
+       "Ara değerler yazdırılır"
+      ],
+      [
+       "5",
+       "Koşula giriyor mu",
+       "Koşulun içine mesaj konur"
+      ],
+      [
+       "6",
+       "Çıkış çalışıyor mu",
+       "Çıkış tek başına test edilir"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Yıl boyunca en sık yapılan hatalar alan alan hatırlatılır. Python&#x27;da girinti hatası ve tip dönüşümü unutmak, Arduino&#x27;da noktalı virgül eksikliği ve GND bağlantısı unutmak, Kodular&#x27;da bağlantı kurulmadan komut göndermek ve liste indeksini yanlış saymak.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Altın kural vurgulanır: her şeyi birden kurup sonra test etmek yerine, bir parçayı kur, test et, çalıştığından emin ol, sonra diğerini ekle.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planındaki ilk parçayı kurar ve tek başına test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çalıştığını doğruladıktan sonra ikinci parçayı ekler ve tekrar test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu fonksiyonlara veya bloklara bölerek yazar, her bölümü ayrı ayrı dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir sorunla karşılaştığında altı adımı sırayla uygular ve hangi adımda takıldığını not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çözemediği bir noktada önce arkadaşına, sonra öğretmene danışır. Çözümü kendisi uygulamaya çalışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini baştan sona test edip planlama formundaki hedeflerin karşılanıp karşılanmadığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunum için kısa bir tanıtım kartı hazırlar: projenin adı, çözdüğü sorun, kullanılan alanlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün hangi sorunla karşılaştınız ve nasıl çözdünüz? Sorunu bulmanız ne kadar sürdü, hangi adım işe yaradı? Projeniz sunuma hazır mı, eksik kalan ne var?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta projelerin sergileneceği ve tanıtılacağı Teknoloji Fuarı: Proje Sunumları konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Projesi çalışmayan ve moral kaybeden öğrencilerin yanında öğretmen durur. Sorun birlikte, altı adım sırasıyla aranır ve öğrencinin kendi bulması için yönlendirici sorular sorulur. Gerekirse proje kapsamı sadeleştirilerek tamamlanabilir hâle getirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Projesi erken biten öğrencilere iki seçenek sunulur: projelerine bir özellik daha eklemek veya zorlanan bir arkadaşına akran mentorluğu yaparak çözümü söylemeden soru sorarak yol göstermek."
+ ]
+}

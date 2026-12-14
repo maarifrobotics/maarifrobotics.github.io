@@ -1,0 +1,521 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Sensörlerle Algılama: Işık (LDR) ve Mesafe (HC-SR04)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "LDR ile ortam ışığını ölçerek eşik değeri belirler.",
+  "Ultrasonik sensörle mesafe ölçen bir devre kurar."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "Breadboard ve jumper kablolar",
+  "LDR, 10 kilo ohm direnç",
+  "HC-SR04 ultrasonik sensör",
+  "LED, buzzer, 220 ohm direnç",
+  "Cetvel, ışığı kesmek için karton"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sokak lambalarının akşam olunca kendiliğinden yanması ve araçların park sensörlerinin engele yaklaşınca uyarı vermesi örnek verilerek derse başlanır. Bu sistemlerde kimsenin düğmeye basmadığı, cihazların ortamı kendilerinin algıladığı belirtilir. Geçen hafta kontrolün insanın elinde olduğu, bu hafta kontrolün ortama devredileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün bir mesafeyi doğrudan değil, birkaç adımlık bir hesapla bulacakları belirtilir. Araştırmacı bireylerin bir problemi çözerken rastgele davranmayıp belirli basamakları sırayla izlediği açıklanır. Sinyal gönder, süreyi ölç, formülü uygula ve sonucu doğrula adımlarının bir problem çözme yöntemi olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sensörün ne olduğu anlatılır: Sensör ışık, uzaklık, sıcaklık gibi fiziksel bir büyüklüğü Arduino&#x27;nun okuyabileceği bir elektrik sinyaline çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ultrasonik sensörün çalışma ilkesi açıklanır: Sensör insan kulağının duyamayacağı bir ses gönderir ve yankının dönme süresini ölçer. Ses havada saniyede yaklaşık 343 metre yol aldığı için bu süreden uzaklık hesaplanır. Yarasalar ve yunuslar da yönlerini aynı yöntemle bulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Arabaların park sensörleri ultrasonik sensörle, sokak lambaları ve telefonların otomatik parlaklık ayarı ışık sensörüyle çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LDR tanıtılır: ışığa duyarlı bir dirençtir, aydınlıkta direnci düşer, karanlıkta yükselir. Arduino direnç okuyamadığı için geçen haftaki potansiyometrede olduğu gibi gerilim bölücü kurulması gerektiği belirtilir. Beş volttan LDR üzerinden A0&#x27;a, oradan da 10 kilo ohm direnç üzerinden GND&#x27;ye gidilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kalibrasyon kavramı vurgulanır: eşik değeri kitaptan alınmaz, ortamda ölçülerek belirlenir. Bu yüzden önce yalnızca ölçüm kodu yazılır ve sınıfın aydınlık ile karanlık değerleri not edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ultrasonik sensörün çalışma mantığı adım adım açıklanır: Trig pinine kısa bir sinyal gönderilir, sensör insan kulağının duyamayacağı bir ses dalgası yayar, dalga engele çarpıp döner, Echo pini bu süre boyunca yüksek kalır. Süre ölçülerek mesafe hesaplanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Formül birlikte çıkarılır. Sesin havadaki hızı yaklaşık saniyede 343 metre, yani mikrosaniyede 0,0343 santimetredir. Ölçülen sürenin gidiş dönüş süresi olduğu, mesafenin ise tek yön olduğu için ikiye bölündüğü vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img036.jpg",
+     "cap": "<b>Şekil 19a: LDR, HC-SR04, LED ve buzzer bağlantılarının devre şeması. </b>Şemalar okunaklı olsun diye her parça ayrı çizilmiştir. Hepsi aynı Arduino kartına bağlanır. Birden fazla parça 5V veya GND&#x27;ye bağlanacaksa breadboard&#x27;un kenarındaki kırmızı + şerit bir kez Arduino&#x27;nun 5V pinine, mavi − şerit bir kez GND pinine bağlanır. Parçalar bu şeritlere takılır. Kablo renkleri: kırmızı 5V, siyah GND, diğer renkler sinyal."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img037.jpg",
+     "cap": "<b>Şekil 19b: Breadboard üzerinde kurulum. </b>Önce LDR ve 10 kΩ direnç kurulup ölçüm yapılır. Sonra LED, HC-SR04 ve buzzer sırayla eklenir. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir."
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. Kablo (kırmızı)",
+       "Arduino 5V → breadboard alt + (kırmızı) şerit, 1. sütun"
+      ],
+      [
+       "3. LDR",
+       "bir bacak → g2, diğer bacak → g4"
+      ],
+      [
+       "4. 10 kΩ direnç",
+       "bir ucu → h4, diğer ucu → h7"
+      ],
+      [
+       "5. HC-SR04 sensörü",
+       "VCC → f10, Trig → f11, Echo → f12, GND → f13"
+      ],
+      [
+       "6. 220 Ω direnç",
+       "bir ucu → h16, diğer ucu → h19"
+      ],
+      [
+       "7. LED (kırmızı)",
+       "uzun bacak (+) → g19, kısa bacak (−) → g20"
+      ],
+      [
+       "8. Buzzer",
+       "+ bacak → g23, − bacak → g26"
+      ],
+      [
+       "9. Kablo (kırmızı)",
+       "breadboard j2 → breadboard alt + (kırmızı) şerit, 2. sütun"
+      ],
+      [
+       "10. Kablo (siyah)",
+       "breadboard j7 → breadboard alt − (mavi) şerit, 7. sütun"
+      ],
+      [
+       "11. Kablo (kırmızı)",
+       "breadboard j10 → breadboard alt + (kırmızı) şerit, 10. sütun"
+      ],
+      [
+       "12. Kablo (siyah)",
+       "breadboard j13 → breadboard alt − (mavi) şerit, 13. sütun"
+      ],
+      [
+       "13. Kablo (siyah)",
+       "breadboard j20 → breadboard alt − (mavi) şerit, 20. sütun"
+      ],
+      [
+       "14. Kablo (siyah)",
+       "breadboard j26 → breadboard alt − (mavi) şerit, 26. sütun"
+      ],
+      [
+       "15. Kablo (yeşil)",
+       "Arduino A0 → breadboard j4"
+      ],
+      [
+       "16. Kablo (pembe)",
+       "Arduino ~9 → breadboard j11"
+      ],
+      [
+       "17. Kablo (sarı)",
+       "Arduino ~10 → breadboard j12"
+      ],
+      [
+       "18. Kablo (mavi)",
+       "Arduino 8 → breadboard j16"
+      ],
+      [
+       "19. Kablo (turuncu)",
+       "Arduino 7 → breadboard j23"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada kod birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "int trigPin = 9;                    // 9 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int echoPin = 10;                   // 10 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ldrPin = A0;                    // A0 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "long sure;                          // yankı süresi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float mesafe;                       // mesafe (cm)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(trigPin, OUTPUT);         // trigPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(echoPin, INPUT);          // echoPin pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);       // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, HIGH);      // trigPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);       // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sure = pulseIn(echoPin, HIGH);  // yankının dönme süresini ölçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  mesafe = (sure * 0.0343) / 2;     // süreyi cm&#x27;ye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int isik = analogRead(ldrPin);    // ışık değerini okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;Mesafe: &quot;);         // seri ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(mesafe);             // mesafe değerini yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot; cm   Isik: &quot;);     // seri ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(isik);  // isik değerini yazar, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(300);                       // 300 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LDR&#x27;yi gerilim bölücü olarak kurup ölçüm kodunu yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sınıf aydınlıkken ve sensörü kartonla kapatınca okunan değerleri not eder, ikisinin ortasını alarak kendi eşik değerini belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Karanlıkta otomatik yanan gece lambası kodunu yazar. LED 220 ohm dirençle 8 numaralı pine bağlanır. Esik değişkenine bir önceki adımda bulunan değer yazılır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ldrPin = A0;                    // A0 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ledPin = 8;                     // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int esik = 500;  // kendi ölçtüğünüz değerle değiştirin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {  // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(ledPin, OUTPUT);  // ledPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (analogRead(ldrPin) &lt; esik) {  // ortam karanlık mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(ledPin, HIGH);  // ledPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(ledPin, LOW);  // ledPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Ultrasonik sensörü bağlayıp mesafe ölçümünü seri ekrandan izler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sensörden tam yirmi santimetre uzağa bir kitap koyup cetvelle ölçtüğü değerle sensörün okuduğunu karşılaştırarak doğrulama yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sensörü yumuşak bir yüzeye yönelttiğinde ölçümün bozulduğunu gözlemler ve sesin emildiğini fark eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Mesafe azaldıkça hızlanan bir park sensörü uyarısı yazar. Buzzer 7 numaralı pine bağlanır, ultrasonik sensör bağlantısı aynı kalır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "int trigPin = 9;                    // 9 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int echoPin = 10;                   // 10 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int buzzer = 7;                     // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "long sure;                          // yankı süresi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float mesafe;                       // mesafe (cm)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {  // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(trigPin, OUTPUT);  // trigPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(echoPin, INPUT);  // echoPin pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(buzzer, OUTPUT);  // buzzer pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);  // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, HIGH);  // trigPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);  // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yankının dönme süresini ölçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sure = pulseIn(echoPin, HIGH);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  mesafe = (sure * 0.0343) / 2;     // süreyi cm&#x27;ye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mesafe &lt; 10) {                // 10 cm&#x27;den yakın mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // hızlı bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tone(buzzer, 1000); delay(80); noTone(buzzer); delay(80);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (mesafe &lt; 30) {         // 30 cm&#x27;den yakın mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // yavaş bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tone(buzzer, 800); delay(150); noTone(buzzer); delay(400);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    noTone(buzzer);                 // sesi durdurur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Eşik değeriniz arkadaşınızınkiyle aynı çıktı mı, neden? Mesafe formülünde neden ikiye böldük? Sensörün ölçtüğü değer cetvelle uyuştu mu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta hem sıcaklık hem nem ölçen bir sensörle çalışılacağı ve verilerin izleneceği Sıcaklık-Nem Sensörü ve Seri Port ile Veri İzleme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İki sensörü birlikte kurmakta zorlanan öğrencilerin yanına gidilir. Yalnızca LDR ile çalışılıp gece lambası tamamlanır, ultrasonik sensör gösterim olarak izletilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, iki sensörü birleştirerek yalnızca karanlıkta ve biri yaklaştığında yanan bir merdiven otomatiği tasarlamaları istenir."
+ ]
+}

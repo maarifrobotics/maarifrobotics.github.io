@@ -1,0 +1,192 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Final Projesi: Fikir, Tasarım ve Planlama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Yıl boyunca öğrendiği alanlardan en az ikisini birleştiren özgün bir proje fikri geliştirir.",
+  "Projesinin planını, tasarımını ve iş bölümünü hazırlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Proje planlama formu, kareli kâğıt (haftanın sonunda yer alır)",
+  "Atölyedeki malzemelerin sergilendiği bir masa",
+  "SketchUp, Kodular ve Arduino IDE erişimi"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada yılın dört modülü ve her birinde üretilenler özetlenerek derse başlanır. Öğrencilere şimdiye kadar bütün projelerin konusunun verildiği, bu üç haftada ise problemi de kendilerinin seçeceği duyurulur. Tek koşulun, projenin bu dört alandan en az ikisini birleştirmesi olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün kendileri ve çevreleri için faydalı olacak bir ürün hayal edecekleri belirtilir. Girişimci bireylerin kendisinin ve insanlığın faydası için hayaller kurduğu, bu hayalleri gerçeğe dönüştürmek için harekete geçtiği açıklanır. En değerli projelerin çoğu zaman bir teknolojiden değil, fark edilen bir ihtiyaçtan doğduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevredeki bir sorundan çıkar. &quot;Okulda, evde veya mahallede ne zorluk yaşanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıt üzerinde tasarlanır: hangi sensör, hangi çıkış, hangi uygulama ekranı kullanılacağı ve kimin ne yapacağı yazılır. Plan, sürenin verimli kullanılmasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST ve TÜBİTAK proje yarışmalarında ödül alan birçok öğrenci projesi, öğrencilerin kendi çevrelerinde gördükleri bir sorundan doğmuştur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje fikri bulmanın yolu olarak ihtiyaç analizi tanıtılır. Üç soru tahtaya yazılır: Çevremde kimi zorlayan bir durum var? Bu kişi neye ihtiyaç duyuyor? Bu ihtiyaç ölçülebilir veya kontrol edilebilir bir şeye bağlı mı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Alan birleştirme örnekleri tabloda paylaşılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Proje",
+       "Hangi alanlar",
+       "Ne yapar"
+      ],
+      [
+       "Akıllı ilaç kutusu",
+       "Arduino, SketchUp, Kodular",
+       "Saati telefon tutar, çünkü Arduino'nun kendi saati yoktur. Kodular'daki Clock bileşeni ilaç saati gelince Bluetooth ile Arduino'ya komut gönderir, kutu ışık ve sesle uyarır. Kutu SketchUp'ta tasarlanıp basılır."
+      ],
+      [
+       "Bitki bakım asistanı",
+       "Arduino, Kodular",
+       "Toprak nemini ölçer ve değeri Bluetooth ile telefona gönderir. Bunun için toprak nem sensörü gerekir ve malzeme listesine eklenmelidir."
+      ],
+      [
+       "Engelli dostu kapı",
+       "Arduino, SketchUp",
+       "Yaklaşanı algılar, servo ile kapıyı açar"
+      ],
+      [
+       "Veri toplayan hava istasyonu",
+       "Arduino, Python",
+       "Ölçüm yapar, veriler Python ile analiz edilip grafiğe dökülür"
+      ],
+      [
+       "Sınıf yoklama uygulaması",
+       "Kodular, SketchUp",
+       "Kare kod ile yoklama alır, listeyi TinyDB ile saklar. Sınıf kapısına asılacak kare kod standı SketchUp'ta tasarlanıp basılır"
+      ],
+      [
+       "Ödev takip uygulaması",
+       "Kodular",
+       "Ödevleri kaydeder, hatırlatma verir"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kapsam uyarısı yapılır: proje iki ders saatinde bitirilebilecek büyüklükte olmalıdır. En fazla iki sensör, bir iki çıkış birimi ve sade bir arayüz önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlama formunun bölümleri gösterilir: projenin adı, çözdüğü sorun, kullanıcısı, kullanılacak alanlar, malzeme listesi, adım listesi ve ilk yapılacak iş.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç soruyu kullanarak çevresinden gerçek bir ihtiyaç belirler ve tek cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Planlama formunu doldurur, hangi iki alanı birleştireceğine karar verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesinin taslağını çizer. Arduino kullanacaksa devre şemasını, mobil uygulama yapacaksa arayüz taslağını, SketchUp kullanacaksa model çizimini kâğıda aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Malzeme masasına giderek ihtiyaç duyduğu parçaların mevcut olup olmadığını kontrol eder, eksik varsa alternatif üretir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projeyi tamamlanabilir adımlara böler ve otuz birinci haftada ilk hangi parçayı kuracağını işaretler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Grup çalışması yapacaksa iş bölümünü yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesinin en temel parçasını kurmaya başlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci fikrini tek cümleyle sınıfa aktarır ve kısa geri bildirim alır. Ders şu sorularla değerlendirilir: Projeniz kimin işine yarayacak? Hangi iki alanı birleştiriyorsunuz? Fikriniz iki derste bitirilebilecek büyüklükte mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta planların gerçek ürüne dönüştürüleceği Final Projesi: Geliştirme Atölyesi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan öğrencilerin yanına gidilir. Yıl içindeki projelerden biri temel alınarak küçük ölçekli bir hedef birlikte belirlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, projelerinde üç alanı birden birleştiren daha kapsamlı bir plan yapmaları ve karşılaşabilecekleri olası sorunları önceden listelemeleri istenir."
+ ]
+}

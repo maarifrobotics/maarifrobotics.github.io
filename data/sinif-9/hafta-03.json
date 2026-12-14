@@ -1,0 +1,336 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Operatörler ve Koşullu İfadeler (if – elif – else)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Karar alırken seçenekleri değerlendirir."
+ },
+ "kazanim": [
+  "Karşılaştırma ve mantıksal operatörleri kullanır.",
+  "if, elif ve else yapılarıyla duruma göre farklı işlem yapan program yazar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Şimdiye kadar yazılan programların hep aynı yolu izlediği fark ettirilerek derse başlanır: yukarıdan aşağıya, her satır sırayla. Öğrencilere günlük hayattan örnek verilir: &quot;Yağmur yağıyorsa şemsiye al, yağmıyorsa alma.&quot; Bir programın da duruma göre farklı davranabilmesi gerektiği sezdirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün programlarına karar verme yeteneği kazandıracakları belirtilir. Bilinçli bireylerin karar verirken önündeki seçenekleri tek tek değerlendirip duruma en uygun olanı seçtiği açıklanır. Koşullu yapının da tam olarak bunu yaptığı, seçenekleri sırayla değerlendirip uygun olanı uyguladığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayarın nasıl karar verdiği anlatılır: Program bir koşulu kontrol eder; koşul doğruysa bir işi, yanlışsa başka bir işi yapar. Bütün akıllı sistemlerin kararları bu basit doğru-yanlış kontrollerinden oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mantıksal operatörlerin günlük dildeki karşılığı açıklanır: and &quot;ve&quot;, or &quot;veya&quot;, not &quot;değil&quot; anlamına gelir. &quot;Yaşı 18&#x27;den büyük ve ehliyeti var&quot; cümlesi koda neredeyse aynen çevrilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Okul sınav sistemleri ortalamaya göre öğrencinin geçip geçmediğine, e-ticaret siteleri sepet tutarına göre kargonun ücretsiz olup olmadığına koşullarla karar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karşılaştırma operatörleri tabloya çıkarılır ve = ile == farkı özellikle vurgulanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Operatör",
+       "Anlamı",
+       "Örnek"
+      ],
+      [
+       "==",
+       "Eşit mi?",
+       "yas == 18"
+      ],
+      [
+       "!=",
+       "Eşit değil mi?",
+       "sifre != \"1234\""
+      ],
+      [
+       "> <",
+       "Büyük mü, küçük mü?",
+       "not1 > 50"
+      ],
+      [
+       ">= <=",
+       "Büyük/küçük eşit mi?",
+       "yas >= 18"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "<b>Kritik ayrım:</b> = atama yapar, yani değer verir. == ise soru sorar, yani karşılaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mantıksal operatörler tanıtılır: and için ikisinin de doğru olması gerekir, or için en az birinin doğru olması yeterlidir, not ise ifadenin tersini alır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Python&#x27;da koşul bloğunun girinti ile belirlendiği vurgulanır — süslü parantez yoktur, boşluk anlamlıdır. Akıllı tahtada kod birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ortalamayı sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "not_ort = float(input(&quot;Not ortalamanız: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if not_ort &gt;= 85:                   # 85 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Notunuz: A - Mükemmel!&quot;)  # A notunu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif not_ort &gt;= 70:                 # değilse 70 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Notunuz: B - Çok iyi.&quot;)  # B notunu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif not_ort &gt;= 55:                 # değilse 55 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Notunuz: C - Geçer.&quot;)    # C notunu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Notunuz: F - Maalesef kaldınız.&quot;)  # F notunu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Program bitti.&quot;)  # koşuldan sonra her zaman çalışır"
+    },
+    {
+     "t": "li",
+     "h": "elif zincirinin yukarıdan aşağıya değerlendirildiği ve ilk sağlanan koşulda durduğu vurgulanır. Sıralama bozulursa, örneğin &gt;= 55 en üste konursa, 95 alan bir öğrencinin de &quot;C&quot; alacağı canlı olarak gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "and kullanımı örneklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# cevabı metin olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ehliyet = input(&quot;Ehliyetiniz var mı? (evet/hayir): &quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if yas &gt;= 18 and ehliyet == &quot;evet&quot;:  # iki koşul da doğru mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Araç kullanabilirsiniz.&quot;)  # izin mesajını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif yas &gt;= 18 and ehliyet == &quot;hayir&quot;:  # yaş uygun, ehliyet yok mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # uyarıyı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Yaşınız uygun ama ehliyet almanız gerekiyor.&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Yaşınız henüz uygun değil.&quot;)  # ret mesajını yazdırır"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Not değerlendirme programını yazıp farklı notlarla test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Girintiyi bilerek bozar, çıkan IndentationError hatasını okur ve düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tek sayı-çift sayı bulan program yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = int(input(&quot;Bir sayı girin: &quot;))  # sayıyı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if sayi % 2 == 0:  # 2&#x27;ye bölümünden kalan 0 mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(sayi, &quot;çift sayıdır.&quot;)    # çift olduğunu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(sayi, &quot;tek sayıdır.&quot;)     # tek olduğunu yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Mantıksal operatör kullanan bir program yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "# sıcaklığı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "sicaklik = float(input(&quot;Hava sıcaklığı (°C): &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# yağmur cevabını alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yagmur = input(&quot;Yağmur yağıyor mu? (evet/hayir): &quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# soğuk ve yağmurlu mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if sicaklik &lt; 10 and yagmur == &quot;evet&quot;:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Mont ve şemsiye al.&quot;)    # iki öneriyi yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif sicaklik &lt; 10:                 # yalnızca soğuk mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Mont al.&quot;)               # mont önerir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif yagmur == &quot;evet&quot;:              # yalnızca yağmurlu mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Şemsiye al.&quot;)            # şemsiye önerir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Rahatça çıkabilirsin.&quot;)  # hiçbiri değilse"
+    },
+    {
+     "t": "li",
+     "h": "Üç sayıdan en büyüğünü bulan bir program yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: = ile == arasındaki fark ne? elif sıralamasını değiştirseydik ne olurdu? Girintiyi bozduğunuzda Python ne dedi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta aynı işi defalarca yazmadan yapmayı sağlayan Döngüler: for ve while konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Girinti veya koşul kurmakta zorlanan öğrencilerin yanına gidilir. Şifrenin doğru olup olmadığını kontrol eden tek bir if-else yapısı birlikte yazılarak mantık somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, nested if adı verilen iç içe koşul yapısını kullanarak çok adımlı bir karar programı yazmaları istenir. Örneğin önce kullanıcı adını, doğruysa şifreyi kontrol eden basit bir giriş sistemi yazılabilir."
+ ]
+}

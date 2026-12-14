@@ -1,0 +1,1993 @@
+{
+ "sinif": 9,
+ "baslik": "Robotik Kodlama Dersi",
+ "alt": "Python ile Programlama • 3D Tasarım • Arduino • Mobil Uygulama Geliştirme",
+ "etiketler": [
+  {
+   "ad": "Python",
+   "renk": "#3776AB"
+  },
+  {
+   "ad": "Proje",
+   "renk": "#B5478A"
+  },
+  {
+   "ad": "SketchUp",
+   "renk": "#C1272D"
+  },
+  {
+   "ad": "Arduino",
+   "renk": "#00878F"
+  },
+  {
+   "ad": "Kodular",
+   "renk": "#0E7490"
+  }
+ ],
+ "dosyalar": {
+  "plan": {
+   "dosya": "9_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
+   "mb": 9.2,
+   "sayfa": 149,
+   "gorsel": "onizleme/kapak.jpg",
+   "en": {
+    "dosya": "Grade_9_Weekly_Lesson_Plans.pdf",
+    "mb": 19.5,
+    "sayfa": 145,
+    "gorsel": "onizleme/en/kapak.jpg"
+   }
+  },
+  "ck": {
+   "dosya": "9_Sinif_Calisma_Kagitlari.pdf",
+   "mb": 0.9,
+   "adet": 5,
+   "gorsel": "onizleme/ck01.jpg",
+   "en": {
+    "dosya": "Grade_9_Worksheets.pdf",
+    "mb": 0.9,
+    "adet": 5,
+    "gorsel": "onizleme/en/ck01.jpg"
+   }
+  },
+  "yillik": {
+   "dosya": "9_Sinif_Yillik_Plan.pdf",
+   "mb": 0.1,
+   "gorsel": "onizleme/yillik.jpg",
+   "en": {
+    "dosya": "Grade_9_Annual_Plan.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/yillik.jpg"
+   }
+  },
+  "zip": {
+   "dosya": "9_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
+   "mb": 28.7
+  }
+ },
+ "haftalar": [
+  {
+   "no": 1,
+   "konu": "Programlamaya ve Python'a Giriş: Ortam Kurulumu ve İlk Kod",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Programlama dilinin ne işe yaradığını ve Python'ın kullanım alanlarını açıklar.",
+    "Python geliştirme ortamını kullanarak ekrana çıktı veren ilk programını yazar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny ya da IDLE yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_01.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_01.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_01.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 2,
+   "konu": "Değişkenler, Veri Tipleri ve Kullanıcıdan Veri Alma",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Bulunduğu ortamın gerekliliklerini dikkate alır.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Değişken oluşturur ve isimlendirme kurallarına uyar.",
+    "Temel veri tiplerini (int, float, str, bool) ayırt eder.",
+    "input() ile veri alır ve gerektiğinde tip dönüşümü yapar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_02.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_02.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_02.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 3,
+   "konu": "Operatörler ve Koşullu İfadeler (if – elif – else)",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Karar alırken seçenekleri değerlendirir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Karşılaştırma ve mantıksal operatörleri kullanır.",
+    "if, elif ve else yapılarıyla duruma göre farklı işlem yapan program yazar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_03.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_03.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_03.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 4,
+   "konu": "Döngüler: for ve while",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde yenilikçi yöntemlerden istifade eder.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "for döngüsüyle belirli sayıda tekrar eden işlemler yapar.",
+    "while döngüsüyle bir koşul sağlanana kadar tekrar eden programlar yazar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_04.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_04.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_04.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 5,
+   "konu": "Listeler ve Veri Yönetimi",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Kaynaklarını israf etmeden verimli kullanır.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Liste oluşturur, listeye eleman ekler ve listeden eleman çıkarır.",
+    "İndeks ve döngü kullanarak liste elemanlarına erişir ve işlem yapar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_05.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_05.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_05.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 6,
+   "konu": "Fonksiyonlar ile Modüler Kod Yazma",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "def anahtar kelimesiyle fonksiyon tanımlar ve çağırır.",
+    "Parametre ve return kullanarak veri alıp sonuç döndüren fonksiyonlar yazar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_06.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_06.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_06.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 7,
+   "konu": "Turtle ile Görsel Programlama: Kodla Şekil Çizmek",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Turtle kütüphanesiyle temel geometrik şekiller çizer.",
+    "Döngü ve fonksiyon kullanarak tekrar eden desenler oluşturur."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_07.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_07.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_07.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 8,
+   "konu": "Proje: Python ile Mini Uygulama",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Fikirlerini gerçekleştirmek için uygun hedef belirler.",
+   "etiketler": [
+    "Python",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Öğrendiği Python yapılarını tek bir uygulamada birleştirir.",
+    "Projesini planlayarak adım adım geliştirir ve test eder."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam",
+    "Proje planlama kâğıdı (haftanın sonunda yer alır)"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_08.pdf",
+   "mb": 0.3,
+   "sayfa": 6,
+   "ck": [
+    1
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_08.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_08.pdf",
+     "mb": 0.5,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 9,
+   "konu": "Üç Boyutlu Tasarıma Giriş ve SketchUp Arayüzü",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "SketchUp"
+   ],
+   "kazanimlar": [
+    "Üç boyutlu tasarımın kullanım alanlarını ve eksen mantığını açıklar.",
+    "SketchUp arayüzünde Orbit, Pan ve Zoom gibi kamera araçlarını kullanarak modele farklı açılardan bakar."
+   ],
+   "materyaller": [
+    "Tercihen fare bağlı öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Web üzerinden SketchUp Free veya SketchUp for Schools erişimi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_09.pdf",
+   "mb": 0.6,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_09.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_09.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 10,
+   "konu": "Temel Çizim Araçları: Çizgi ve Şekil",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Fikirlerini üretime dönüştürür.",
+   "etiketler": [
+    "SketchUp"
+   ],
+   "kazanimlar": [
+    "Çizgi, dikdörtgen, daire ve yay araçlarıyla iki boyutlu yüzeyler oluşturur.",
+    "Push/Pull aracıyla yüzeyleri üç boyutlu cisimlere dönüştürür."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "SketchUp erişimi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_10.pdf",
+   "mb": 0.5,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_10.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_10.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 11,
+   "konu": "Ölçülendirme ve Hassas Modelleme",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Planlarını gerçekleştirme konusunda titiz davranır.",
+   "etiketler": [
+    "SketchUp"
+   ],
+   "kazanimlar": [
+    "Ölçü kutusuna değer girerek tam ölçülü çizim yapar.",
+    "Tape Measure aracıyla ölçü alır ve kılavuz çizgiler oluşturur."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "SketchUp erişimi",
+    "Gerçek ölçüm için şerit metre veya cetvel",
+    "Ölçü kayıt kâğıdı (haftanın sonunda yer alır)"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_11.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [
+    2
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_11.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_11.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 12,
+   "konu": "Gruplar, Bileşenler, Malzeme ve Doku",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "etiketler": [
+    "SketchUp"
+   ],
+   "kazanimlar": [
+    "Grup ve bileşen oluşturarak modelinin parçalarını birbirinden bağımsız hâle getirir.",
+    "Malzeme, doku ve gölge kullanarak modelini gerçekçi biçimde görselleştirir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "SketchUp erişimi",
+    "Geçen haftadan devam eden modeller"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_12.pdf",
+   "mb": 0.8,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_12.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_12.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 13,
+   "konu": "Proje: Kendi Odamı / Okulumu Tasarlıyorum",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Kendisi ve insanlığın faydası için hayaller kurar.",
+   "etiketler": [
+    "SketchUp",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Gerçek ölçülerden yola çıkarak bir mekânı üç boyutlu olarak modeller.",
+    "Grup, bileşen ve malzeme araçlarını tek bir projede birlikte kullanır."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "SketchUp erişimi",
+    "Kareli kâğıt ve kalem",
+    "Sınıf ölçümü için şerit metre"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_13.pdf",
+   "mb": 0.8,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_13.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_13.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 14,
+   "konu": "Üç Boyutlu Yazdırmaya Hazırlık ve Model Dışa Aktarma",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Teknolojik araçları amacına uygun kullanır.",
+   "etiketler": [
+    "SketchUp"
+   ],
+   "kazanimlar": [
+    "Bir modelin üç boyutlu yazdırılabilir olması için gereken koşulları açıklar.",
+    "Modelini STL formatında dışa aktarır ve dilimleme programında inceler."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "SketchUp erişimi",
+    "Ultimaker Cura veya benzeri dilimleme programı",
+    "Varsa üç boyutlu yazıcı ve örnek baskı çıktıları"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_14.pdf",
+   "mb": 0.2,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_14.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_14.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 15,
+   "konu": "Arduino ile Tanışma: Kart, Pinler ve IDE",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Öğrendikleri arasında bağlantı kurar.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Arduino kartının bölümlerini ve pin türlerini tanır.",
+    "Python ile Arduino C arasındaki sözdizimi farklarını ayırt eder ve ilk kodunu karta yükler."
+   ],
+   "materyaller": [
+    "Her gruba bir set olmak üzere Arduino UNO kartı ve USB kablosu",
+    "Arduino IDE yüklü bilgisayarlar",
+    "Projeksiyon veya akıllı tahta"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_15.pdf",
+   "mb": 0.6,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_15.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_15.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 16,
+   "konu": "Dijital Çıkış: LED ve Buzzer Kontrolü",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Fikirlerini üretime dönüştürür.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Breadboard üzerinde LED devresi kurup Arduino ile kontrol eder.",
+    "Buzzer kullanarak sesli uyarı üreten bir sistem yazar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "Kırmızı, sarı ve yeşil LED, 220 ohm dirençler",
+    "Pasif buzzer",
+    "Arduino IDE yüklü bilgisayarlar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_16.pdf",
+   "mb": 0.4,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_16.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_16.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 17,
+   "konu": "Dijital Giriş: Buton ve Koşullu Yapılar",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Karar alırken seçenekleri değerlendirir.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "digitalRead ile buton durumunu okur.",
+    "if-else yapısıyla butona göre devreyi kontrol eder."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "2 adet buton, 2 adet LED, buzzer",
+    "220 ohm dirençler, 10 kilo ohm dirençler",
+    "Arduino IDE yüklü bilgisayarlar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_17.pdf",
+   "mb": 0.4,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_17.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_17.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 18,
+   "konu": "Analog Dünya: PWM ve Potansiyometre",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Durum ve olayları farklı yönlerden ele alır.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Analog ve dijital sinyal farkını açıklar.",
+    "analogWrite ve analogRead komutlarını kullanarak kademeli kontrol yapar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "LED, 220 ohm direnç",
+    "10 kilo ohm potansiyometre",
+    "Arduino IDE yüklü bilgisayarlar"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_18.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_18.pdf",
+     "mb": 0.7,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_18.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 19,
+   "konu": "Sensörlerle Algılama: Işık (LDR) ve Mesafe (HC-SR04)",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Problem çözme basamaklarını bilir.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "LDR ile ortam ışığını ölçerek eşik değeri belirler.",
+    "Ultrasonik sensörle mesafe ölçen bir devre kurar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "LDR, 10 kilo ohm direnç",
+    "HC-SR04 ultrasonik sensör",
+    "LED, buzzer, 220 ohm direnç",
+    "Cetvel, ışığı kesmek için karton"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_19.pdf",
+   "mb": 0.5,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_19.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_19.pdf",
+     "mb": 0.9,
+     "sayfa": 7
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 20,
+   "konu": "Sıcaklık-Nem Sensörü ve Seri Port ile Veri İzleme",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Kütüphane kurarak DHT11 sensöründen sıcaklık ve nem verisi okur.",
+    "Seri Port Ekranı ve Seri Çizici ile veriyi izler, kaydeder ve yorumlar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "DHT11 sıcaklık ve nem sensörü, 10 kilo ohm direnç",
+    "Referans için oda termometresi",
+    "Arduino IDE yüklü bilgisayarlar, internet erişimi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_20.pdf",
+   "mb": 0.6,
+   "sayfa": 7,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_20.pdf",
+     "mb": 1.1,
+     "sayfa": 7
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_20.pdf",
+     "mb": 1.1,
+     "sayfa": 7
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 21,
+   "konu": "Servo Motor ile Hareket Kontrolü",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Amaçlarına yönelik davranışlar sergiler.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Servo motorun açı kontrolü mantığını açıklar.",
+    "Sensör verisine göre servoyu belirlenen açılara döndüren bir sistem kurar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "SG90 servo motor",
+    "Potansiyometre, HC-SR04 ultrasonik sensör",
+    "Bariyer kolu için karton ve çubuk",
+    "Birden fazla servo kullanılacaksa harici güç kaynağı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_21.pdf",
+   "mb": 0.5,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_21.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_21.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 22,
+   "konu": "Proje: Otomatik Sistem",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Verilen görevlerden daha fazlasını yapmaya gayret eder.",
+   "etiketler": [
+    "Arduino",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Sensör, karar yapısı ve çıkış birimlerini tek bir sistemde birleştirir.",
+    "Ölçülen değere göre otomatik tepki veren bir sistem tasarlar ve test eder."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "Breadboard ve jumper kablolar",
+    "Projeye göre LDR, DHT11 veya ultrasonik sensör",
+    "LED, buzzer, servo motor",
+    "Dirençler, buton",
+    "Proje planlama kâğıdı, maket için karton (haftanın sonunda yer alır)"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_22.pdf",
+   "mb": 0.3,
+   "sayfa": 8,
+   "ck": [
+    3
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_22.pdf",
+     "mb": 0.7,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_22.pdf",
+     "mb": 0.7,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 23,
+   "konu": "Bluetooth ile Arduino'ya Bağlanma",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Verilen görevlerden daha fazlasını yapmaya gayret eder.",
+   "etiketler": [
+    "Kodular",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "HC-05 modülünü Arduino'ya bağlayarak kablosuz haberleşme kurar.",
+    "Kodular uygulamasından gönderdiği komutlarla devreyi kontrol eder."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "HC-05 Bluetooth modülü",
+    "Breadboard, jumper kablolar",
+    "LED, buzzer, servo motor, dirençler",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı",
+    "Direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_23.pdf",
+   "mb": 0.7,
+   "sayfa": 7,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_23.pdf",
+     "mb": 1.1,
+     "sayfa": 7
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_23.pdf",
+     "mb": 1.1,
+     "sayfa": 7
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 24,
+   "konu": "Bluetooth ile Kaydırıcı Kontrolü: LED Parlaklığı ve Servo Açısı",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Teknolojik araçları amacına uygun kullanır.",
+   "etiketler": [
+    "Kodular",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Kodular'da Slider bileşeniyle 0–255 ve 0–180 aralığında değer üretir.",
+    "Harf ve sayıdan oluşan bir komutu Bluetooth ile gönderir; Arduino'da parseInt() ile çözerek PWM ve servo kontrolü yapar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+    "Breadboard, jumper kablolar",
+    "LED ve 220 ohm direnç, servo motor",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_24.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_24.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_24.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 25,
+   "konu": "Arduino'dan Telefona Veri: Işık Sensörü Paneli",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "etiketler": [
+    "Kodular",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Arduino'da okunan sensör değerini Bluetooth üzerinden telefona gönderir.",
+    "Kodular'da Clock bileşeniyle gelen veriyi düzenli aralıklarla okur ve değere göre arayüzü değiştirir."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+    "Breadboard, jumper kablolar",
+    "LDR ve 10 kilo ohm direnç",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_25.pdf",
+   "mb": 0.3,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_25.pdf",
+     "mb": 0.5,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_25.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 26,
+   "konu": "Telefon Sensörleriyle Kontrol: Eğme ve Sesli Komut",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Yenilikçi fikirler üretir.",
+   "etiketler": [
+    "Kodular",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Telefonun ivmeölçer verisini servo açısına dönüştürerek eğme hareketiyle kontrol sağlar.",
+    "SpeechRecognizer bileşeniyle sesli komutları algılayıp Bluetooth komutuna çevirir."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+    "Breadboard, jumper kablolar",
+    "LED ve 220 ohm direnç, servo motor",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_26.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_26.pdf",
+     "mb": 0.6,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_26.pdf",
+     "mb": 0.6,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 27,
+   "konu": "Veri Kaydı ve Analizi: Sensör Günlüğü",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
+   "etiketler": [
+    "Kodular",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Bluetooth ile gelen ölçümleri belirli aralıklarla bir listeye kaydeder ve TinyDB ile saklar.",
+    "Kaydedilen ölçümlerin ortalamasını döngüyle hesaplayarak veriyi yorumlar."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+    "Breadboard, jumper kablolar",
+    "LDR ve 10 kilo ohm direnç",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_27.pdf",
+   "mb": 0.3,
+   "sayfa": 2,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_27.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_27.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 28,
+   "konu": "Kullanıcı Deneyimi: Hata Durumları ve Çok Ekranlı Kontrol Paneli",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "İnsanların duygu durumlarını bilerek hareket eder.",
+   "etiketler": [
+    "Kodular",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Okunabilirlik, renk anlamı, büyük dokunma alanı ve durum göstergesi gibi arayüz tasarım ilkelerini uygular.",
+    "Bağlantı koptuğunda kullanıcıyı uyaran blokları ve ikinci bir ayarlar ekranını uygulamasına ekler."
+   ],
+   "materyaller": [
+    "Arduino UNO ve USB kablosu",
+    "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+    "Breadboard, jumper kablolar",
+    "Önceki haftalarda kurulan devreler",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_28.pdf",
+   "mb": 0.2,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_28.pdf",
+     "mb": 0.5,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_28.pdf",
+     "mb": 0.5,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 29,
+   "konu": "Proje: Telefonla Kontrol Edilen Sistem ve APK Çıkarma",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerini zarifçe paylaşır.",
+   "etiketler": [
+    "Kodular",
+    "Arduino",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Mobil uygulama ile Arduino devresini birleştiren tam bir sistem kurar.",
+    "Uygulamasını APK olarak dışa aktarıp telefona kurar."
+   ],
+   "materyaller": [
+    "Arduino UNO, HC-05 Bluetooth modülü",
+    "Breadboard, jumper kablolar, dirençler",
+    "LED, buzzer, servo motor, sensörler",
+    "Android telefon veya tablet",
+    "Kodular Creator hesabı",
+    "Proje planlama kâğıdı (haftanın sonunda yer alır)"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_29.pdf",
+   "mb": 0.8,
+   "sayfa": 6,
+   "ck": [
+    4
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_29.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_29.pdf",
+     "mb": 0.9,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 30,
+   "konu": "Final Projesi: Fikir, Tasarım ve Planlama",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Kendisi ve insanlığın faydası için hayaller kurar.",
+   "etiketler": [
+    "Kodular",
+    "Arduino",
+    "SketchUp",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Yıl boyunca öğrendiği alanlardan en az ikisini birleştiren özgün bir proje fikri geliştirir.",
+    "Projesinin planını, tasarımını ve iş bölümünü hazırlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları ve internet erişimi",
+    "Projeksiyon veya akıllı tahta",
+    "Proje planlama formu, kareli kâğıt (haftanın sonunda yer alır)",
+    "Atölyedeki malzemelerin sergilendiği bir masa",
+    "SketchUp, Kodular ve Arduino IDE erişimi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_30.pdf",
+   "mb": 0.2,
+   "sayfa": 4,
+   "ck": [
+    5
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_30.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_30.pdf",
+     "mb": 0.3,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 31,
+   "konu": "Final Projesi: Geliştirme Atölyesi",
+   "sure": "40 Dakika",
+   "erdem": "İlkeli",
+   "gosterge": "Başladığı işi bitirmede sebat eder.",
+   "etiketler": [
+    "Kodular",
+    "Arduino",
+    "SketchUp",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Planladığı projeyi adım adım geliştirir ve test eder.",
+    "Karşılaştığı sorunu sistemli biçimde arayarak çözer."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrencilerin projelerine göre Arduino, sensörler, breadboard",
+    "Android telefon veya tablet",
+    "SketchUp, Kodular ve Arduino IDE erişimi",
+    "Otuzuncu haftada hazırlanan planlama formu"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_31.pdf",
+   "mb": 0.1,
+   "sayfa": 2,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_31.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_31.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 32,
+   "konu": "Teknoloji Fuarı: Proje Sunumları",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Görüşlerini ikna edici bir dille ifade eder.",
+   "etiketler": [
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Projesinin amacını, çalışma prensibini ve geliştirme sürecini sunar.",
+    "Arkadaşlarının projelerine yapıcı geri bildirim verir."
+   ],
+   "materyaller": [
+    "Öğrencilerin tamamlanmış projeleri",
+    "Tanıtım kartları, devre şemaları ve tasarım çıktıları",
+    "Stant düzeni için masalar",
+    "Android telefon veya tablet",
+    "Projeksiyon veya akıllı tahta",
+    "Varsa davetliler: veliler, diğer sınıflar, okul yönetimi"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_32.pdf",
+   "mb": 0.1,
+   "sayfa": 2,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_32.pdf",
+     "mb": 0.3,
+     "sayfa": 2
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_32.pdf",
+     "mb": 0.2,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  }
+ ],
+ "calisma_kagitlari": [
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_01.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck01.jpg",
+    "gorsel_buyuk": "onizleme/en/ck01_b.jpg"
+   },
+   "no": 1,
+   "baslik": "Python mini proje planlama kâğıdı",
+   "hafta": 8,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_01.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck01.jpg",
+   "gorsel_buyuk": "onizleme/ck01_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_02.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck02.jpg",
+    "gorsel_buyuk": "onizleme/en/ck02_b.jpg"
+   },
+   "no": 2,
+   "baslik": "Ölçü kayıt kâğıdı",
+   "hafta": 11,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_02.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck02.jpg",
+   "gorsel_buyuk": "onizleme/ck02_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_03.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck03.jpg",
+    "gorsel_buyuk": "onizleme/en/ck03_b.jpg"
+   },
+   "no": 3,
+   "baslik": "Otomatik sistem planlama kâğıdı",
+   "hafta": 22,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_03.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck03.jpg",
+   "gorsel_buyuk": "onizleme/ck03_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_04.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck04.jpg",
+    "gorsel_buyuk": "onizleme/en/ck04_b.jpg"
+   },
+   "no": 4,
+   "baslik": "Telefonla kontrol planlama kâğıdı",
+   "hafta": 29,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_04.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck04.jpg",
+   "gorsel_buyuk": "onizleme/ck04_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_05.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck05.jpg",
+    "gorsel_buyuk": "onizleme/en/ck05_b.jpg"
+   },
+   "no": 5,
+   "baslik": "Final projesi planlama formu",
+   "hafta": 30,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_05.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck05.jpg",
+   "gorsel_buyuk": "onizleme/ck05_b.jpg"
+  }
+ ]
+}

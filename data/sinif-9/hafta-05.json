@@ -1,0 +1,326 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Listeler ve Veri Yönetimi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Kaynaklarını israf etmeden verimli kullanır."
+ },
+ "kazanim": [
+  "Liste oluşturur, listeye eleman ekler ve listeden eleman çıkarır.",
+  "İndeks ve döngü kullanarak liste elemanlarına erişir ve işlem yapar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir sınıftaki otuz öğrencinin notunu saklamak için otuz ayrı değişken tanımlanmış bir kod gösterilerek derse başlanır: not1, not2, not3 diye uzayıp giden bir liste. Öğrencilere bu otuz notun ortalamasının nasıl alınacağı sorulur ve otuz değişkeni tek tek toplamanın ne kadar zahmetli olacağı fark ettirilir. Aynı türden verileri tek bir isim altında toplamanın bir yolu olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün otuz ayrı kutu yerine tek bir düzenli raf kullanacakları belirtilir. Bilinçli bireylerin zamanını ve emeğini israf etmeden kaynaklarını verimli kullandığı açıklanır. Dağınık saklanan bilginin hem yer kapladığı hem de ulaşılmasını zorlaştırdığı, düzenli saklamanın ise hem yerden hem emekten tasarruf sağladığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Listenin ne işe yaradığı anlatılır: Otuz öğrencinin notunu otuz ayrı değişkende tutmak yerine hepsi tek bir listede saklanır. Liste, aynı türden çok sayıda bilgiyi düzenli tutmanın en basit yoludur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İndeksin neden sıfırdan başladığı açıklanır: İndeks, elemanın listenin başından ne kadar uzakta olduğunu gösterir. İlk eleman başlangıçta durduğu için uzaklığı sıfırdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Müzik uygulamalarındaki çalma listeleri, alışveriş sepetleri ve telefon rehberi, programların içinde liste olarak tutulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Liste kavramı tanıtılır ve oluşturma biçimi gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = [85, 70, 92, 64, 78]       # beş notluk liste"
+    },
+    {
+     "t": "kodsatir",
+     "h": "isimler = [&quot;Ali&quot;, &quot;Ayşe&quot;, &quot;Mehmet&quot;]  # metin listesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "karisik = [&quot;Zeynep&quot;, 16, 1.65, True]  # farklı tiplerden liste"
+    },
+    {
+     "t": "li",
+     "h": "İndeks mantığı açıklanır. Python&#x27;da saymanın sıfırdan başladığı ve negatif indeksin sondan saydığı gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(notlar[0])     # 85  → ilk eleman"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(notlar[2])     # 92  → üçüncü eleman"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(notlar[-1])    # 78  → son eleman"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(len(notlar))   # 5   → eleman sayısı"
+    },
+    {
+     "t": "li",
+     "h": "Sık kullanılan liste işlemleri tabloya çıkarılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "İşlem",
+       "Komut",
+       "Ne yapar"
+      ],
+      [
+       "Ekleme",
+       "notlar.append(90)",
+       "Sona ekler"
+      ],
+      [
+       "Araya ekleme",
+       "notlar.insert(1, 55)",
+       "Belirtilen indekse ekler"
+      ],
+      [
+       "Silme",
+       "notlar.remove(64)",
+       "Değeri siler"
+      ],
+      [
+       "İndeksle silme",
+       "notlar.pop(0)",
+       "Sıradaki elemanı siler"
+      ],
+      [
+       "Sıralama",
+       "notlar.sort()",
+       "Küçükten büyüğe dizer"
+      ],
+      [
+       "Ters çevirme",
+       "notlar.reverse()",
+       "Sırayı tersine çevirir"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Listenin döngüyle gezilmesi gösterilir ve iki yöntem karşılaştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Doğrudan elemanları gezme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for not_degeri in notlar:  # listedeki her notu sırayla alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(not_degeri)               # notu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# İndeksle gezme (sıra numarası gerekiyorsa)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(len(notlar)):        # her indeks için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(i + 1, &quot;. not:&quot;, notlar[i])  # sıra numarasıyla yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Hazır fonksiyonlar tanıtılır: sum(notlar), max(notlar), min(notlar).",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi seçtikleri beş elemanlı bir liste oluşturur ve indeksle elemanlarına erişir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Listeye eleman ekleyip çıkararak listenin nasıl değiştiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Not analiz programını yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = []  # boş not listesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# öğrenci sayısını sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kisi_sayisi = int(input(&quot;Kaç öğrenci var? &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(kisi_sayisi):  # her öğrenci için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # öğrencinin notunu sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yeni_not = float(input(str(i + 1) + &quot;. öğrencinin notu: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    notlar.append(yeni_not)         # notu listeye ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Girilen notlar:&quot;, notlar)    # listeyi yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Ortalama:&quot;, sum(notlar) / len(notlar))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;En yüksek:&quot;, max(notlar))    # en büyük notu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;En düşük:&quot;, min(notlar))     # en küçük notu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar.sort()  # listeyi küçükten büyüğe sıralar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Sıralanmış hâli:&quot;, notlar)   # sıralı listeyi yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "<b>Not – str():</b> Yukarıdaki kodda str(i + 1), sayıyı metne çevirir. 2. haftada görüldüğü gibi metin ile sayı + işaretiyle birleştirilemez. Bu yüzden önce str() ile metne çevrilir. int() ve float()&#x27;un tersini yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programa geçenleri sayan bir bölüm ekler:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "gecen = 0                           # geçen sayacı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for n in notlar:                    # her notu sırayla alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if n &gt;= 50:                     # not 50 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        gecen = gecen + 1           # sayacı bir artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Geçen öğrenci sayısı:&quot;, gecen)  # geçenleri yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# kalanları yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Kalan öğrenci sayısı:&quot;, len(notlar) - gecen)"
+    },
+    {
+     "t": "li",
+     "h": "Var olmayan bir indekse erişmeyi deneyerek IndexError hatasını görür ve nedenini açıklar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Beş elemanlı bir listenin son elemanının indeksi kaçtır, neden? Aynı işi otuz ayrı değişkenle yapsaydınız kaç satır kod gerekirdi? Listeyi sıraladıktan sonra indeksler değişti mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kodun tekrar eden bölümlerini tek isim altında toplamayı sağlayan Fonksiyonlar ile Modüler Kod Yazma konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İndeks mantığında zorlanan öğrencilerin yanına gidilir. Üç elemanlı kısa bir liste üzerinde her indeks tek tek yazdırılarak sıfırdan başlama kuralı somutlaştırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, isimler ve notlar için iki paralel liste kullanarak en yüksek notu alan öğrencinin adını bulan bir program yazmaları istenir. Ayrıca dictionary adı verilen sözlük yapısını araştırıp bunun neden daha uygun bir çözüm olduğunu değerlendirebilirler."
+ ]
+}

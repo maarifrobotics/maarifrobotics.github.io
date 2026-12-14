@@ -1,0 +1,197 @@
+{
+ "no": 11,
+ "meta": {
+  "Konu": "Ölçülendirme ve Hassas Modelleme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Planlarını gerçekleştirme konusunda titiz davranır."
+ },
+ "kazanim": [
+  "Ölçü kutusuna değer girerek tam ölçülü çizim yapar.",
+  "Tape Measure aracıyla ölçü alır ve kılavuz çizgiler oluşturur."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp erişimi",
+  "Gerçek ölçüm için şerit metre veya cetvel",
+  "Ölçü kayıt kâğıdı (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta yapılan ev modellerinin göz kararı çizildiği fark ettirilerek derse başlanır. Öğrencilere kapısı iki metre yüksekliğinde ama duvarı bir buçuk metre olan bir ev gösterilir. Model ekranda düzgün görünse de gerçekte inşa edilemeyeceği belirtilir. Bir tasarımın gerçeğe dönüşebilmesi için ölçülerinin doğru olması gerektiği vurgulanır. Bu hafta modellerinin gerçek dünyaya uyacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün göz kararıyla değil, ölçerek çalışacakları belirtilir. Sorumluluk sahibi bireylerin planlarını gerçekleştirirken titiz davrandığı, ayrıntıyı atlamadığı açıklanır. Birkaç santimetrelik bir hatanın kâğıt üzerinde önemsiz görünse de üretimde parçaların birbirine oturmamasına yol açacağı, bu yüzden titizliğin bir tercih değil meslek gereği olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ölçünün tasarımdaki önemi anlatılır: Gerçekte üretilecek bir nesne milimetresi milimetresine doğru çizilmelidir. Ölçüsüz bir model güzel görünse bile üretildiğinde parçalar birbirine uymaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hassas modellemenin nasıl yapıldığı açıklanır: SketchUp&#x27;ta çizim yaparken klavyeden uzunluk yazılarak tam ölçü verilebilir. Mezura aracıyla da yardımcı çizgiler çekilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mutfak dolabı yaptıran biri, ölçülerin birkaç santimetre yanlış alınması yüzünden dolabın yerine sığmadığını görebilir. Bu yüzden ustalar önce ölçü alıp çizim yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İngilizce adı Value Control Box olan Ölçü Kutusu tanıtılır. Sağ altta yer alan bu kutunun çizim sırasında sürekli aktif olduğu belirtilir. Çalışma mantığı gösterilir: fareyle yön belirlenir, sonra klavyeden ölçü yazılıp Enter&#x27;a basılır. Fareyle tam ölçü yakalamaya çalışmanın gereksiz olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanım örnekleri akıllı tahtada denenir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dikdörtgen için: R tuşuna bas, bir köşeye tıkla, yönü göster, 4;3 yaz ve Enter&#x27;a bas. İngilizce bölge ayarlı bilgisayarlarda 4,3 yazılır. Dört metreye üç metrelik bir dikdörtgen oluşur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Push/Pull için: P tuşuna bas, yüzeye tıkla, yukarı doğru hareket ettir, 2,5 yaz ve Enter&#x27;a bas. İngilizce bölge ayarlı bilgisayarlarda 2.5 yazılır. Duvar iki buçuk metre yükselir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çizgi için: L tuşuna bas, başlangıca tıkla, yönü göster, 1,2 yaz ve Enter&#x27;a bas. Not: SketchUp, bilgisayarın bölge ayarını kullanır. Türkçe ayarlı bilgisayarlarda ondalık ayırıcı virgül (2,5), iki ölçü arasındaki ayırıcı noktalı virgüldür (4;3). İngilizce ayarlı bilgisayarlarda ise ondalık için nokta (2.5), ölçü ayırıcı olarak virgül (4,3) kullanılır. Değer kabul edilmezse önce bu ayar kontrol edilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçünün, işlem tamamlandıktan hemen sonra bile yazılabildiği ve modelin buna göre düzeltileceği gösterilir. Bu, yanlış çekilen bir duvarı silmeden düzeltmeyi sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tape Measure (T) aracının iki işlevi tanıtılır: mevcut bir mesafeyi ölçmek ve kılavuz çizgi oluşturmak. Bir kenardan belirli uzaklıkta kılavuz çizgi çekip pencereyi tam o noktaya yerleştirmenin yolu gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Ölçme ve kılavuz çizgi:</b> T tuşuna basılır. Fare bir kenarın üzerine getirildiğinde o kenarın uzunluğu yazılır, örneğin On Edge 2.00 m. Bir kenara tıklanıp fare yana çekilir ve 0.5 yazılıp Enter&#x27;a basılırsa kenara 0,5 m uzaklıkta kesikli bir kılavuz çizgi oluşur.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img011.jpg",
+     "cap": "<b>Şekil 11a: Şerit metre ile ölçü ve kılavuz çizgi</b>"
+    },
+    {
+     "t": "li",
+     "h": "Birim ayarının sağdaki Model Info paneli → Length Units → Format yolundan değiştirildiği belirtilir ve çalışmanın metre üzerinden yapılacağı kararlaştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Birim ayarı:</b> Sağdaki panellerden Model Info açılır, Length Units başlığına tıklanır ve Format listesinden birim seçilir. Bu hafta Meter, 14. haftada Millimeter kullanılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img012.jpg",
+     "cap": "<b>Şekil 11b: Model Info → Length Units → Format</b>"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şerit metre veya cetvelle sınıflarındaki sıra, dolap, kapı veya pencere gibi bir nesnenin gerçek ölçülerini alıp kâğıda not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "SketchUp&#x27;ta bu nesneyi ölçü kutusunu kullanarak tam ölçüsünde modeller.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelini bitirdikten sonra Tape Measure ile kendi çizimini ölçerek doğru olup olmadığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçüsü tutmayan bir kenar bulursa, ölçü kutusuna doğru değeri yazarak düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu – Sonradan düzeltme:</b> Ölçü kutusuna yazmak yalnızca işlem biter bitmez işe yarar. Daha sonra fark edilen bir hata için P ile ilgili yüzeye tıklanır ve aradaki fark kadar, örneğin 0.05, çekilir veya itilir. Ya da Ctrl + Z ile geri alınıp yeniden çizilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sağdaki Display paneli → Delete all guides yoluyla kılavuz çizgileri temizler ve modelini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kılavuz çizgi kullanarak nesnenin üzerine simetrik bir detay yerleştirir, örneğin dolabın iki kapağını eşit bölmek veya kapı kolunu doğru yüksekliğe koymak.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelinin yanına, dokuzuncu haftada tanıtılan insan figürünü referans alarak ölçeğin gerçekçi olup olmadığını kontrol eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ölçtüğünüz nesnenin gerçek ölçüleriyle modeliniz uyuştu mu? Ölçü kutusunu kullanmak fareyle uğraşmaktan neden daha hızlı? Kılavuz çizgi hangi işinizi kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta modellerin düzenli tutulmasını ve gerçekçi görünmesini sağlayan Gruplar, Bileşenler, Malzeme ve Doku konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ölçü kutusunu kullanmakta zorlanan öğrencilerin yanına gidilir. Yalnızca dikdörtgen çizip ölçü yazma adımı birlikte defalarca denenerek alışkanlık kazandırılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, sınıfın tamamının ölçüsünü alıp planını ölçekli biçimde modellemeleri veya Dimension aracıyla modellerinin üzerine teknik çizimlerdeki gibi ölçü okları eklemeleri istenir."
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "no": 32,
+ "meta": {
+  "Konu": "Teknoloji Fuarı: Proje Sunumları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Görüşlerini ikna edici bir dille ifade eder."
+ },
+ "kazanim": [
+  "Projesinin amacını, çalışma prensibini ve geliştirme sürecini sunar.",
+  "Arkadaşlarının projelerine yapıcı geri bildirim verir."
+ ],
+ "materyal": [
+  "Öğrencilerin tamamlanmış projeleri",
+  "Tanıtım kartları, devre şemaları ve tasarım çıktıları",
+  "Stant düzeni için masalar",
+  "Android telefon veya tablet",
+  "Projeksiyon veya akıllı tahta",
+  "Varsa davetliler: veliler, diğer sınıflar, okul yönetimi"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıf bir fuar düzenine getirilir. Her projeye bir masa ve tanıtım kartı ayrılır. Bugünün bir yıl boyunca verilen emeğin sergileneceği gün olduğu duyurularak derse başlanır. Öğrencilerin artık birer geliştirici olarak standlarının başında duracakları belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün ürettikleri projeyi ziyaretçilere anlatıp neden değerli olduğuna ikna edecekleri belirtilir. Girişimci bireylerin fikrini ve ürününü karşısındakinin ilgisini çekecek biçimde açık ve etkileyici bir dille ifade ettiği açıklanır. Teknik olarak iyi bir projenin bile, anlatılamadığında hak ettiği karşılığı bulamadığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir projeyi sunmanın önemi anlatılır: İyi bir proje kadar onu anlaşılır biçimde anlatmak da önemlidir. Dinleyici önce problemin ne olduğunu, sonra çözümün nasıl çalıştığını merak eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Canlı gösterimde dikkat edilecekler açıklanır: Gösterimden önce sistem mutlaka denenmeli, piller ve kablolar kontrol edilmelidir. Bir şey ters giderse sorunu açıkça söylemek ve nedenini anlatmak, projenin anlaşıldığını gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Teknoloji şirketleri yeni ürünlerini tanıtım etkinliklerinde kısa ve net sunumlarla tanıtır. TEKNOFEST gibi festivallerde öğrenciler de projelerini stantlarda anlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etkili bir stant sunumunun yapısı belirlenir. Teknik detayla değil, sorunla başlamanın çok daha etkili olduğu vurgulanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sorun: Hangi ihtiyacı fark ettiniz.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çözüm: Projeniz bu ihtiyacı nasıl karşılıyor.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çalışma prensibi: Hangi alanları birleştirdiniz, sistem nasıl çalışıyor.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gösterim: Proje canlı çalıştırılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Süreç: En çok nerede zorlandınız, nasıl çözdünüz.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Beşinci maddenin önemi ayrıca vurgulanır: karşılaşılan zorluğu dürüstçe paylaşmak sunumu zayıflatmaz, aksine güvenilir kılar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fuar akışı belirlenir: öğrenciler dönüşümlü olarak standında kalır ve diğer standları gezer. Gezerken her projeye bir beğeni ve bir soru yöneltecekleri açıklanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Standını kurar: projesini, varsa tasarım çıktısını ve tanıtım kartını düzenli biçimde yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ziyaretçilere beş adımlık tanıtımını yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini canlı çalıştırarak gösterir. Mobil uygulaması varsa ziyaretçinin denemesine izin verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hangi alanları birleştirdiğini ve bunların nasıl haberleştiğini anlatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gelen soruları yanıtlar. Bilmediği bir soruda dürüstçe araştırması gerektiğini söyler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sırası geldiğinde diğer standları gezer ve her projeye beğendiği bir yönü söyleyip bir soru sorar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yıl şu sorularla değerlendirilir: Projenizi anlatırken kendinizi nasıl hissettiniz? Ziyaretçilerin en çok ilgisini çeken özelliğiniz hangisiydi? Yıl boyunca öğrendiğiniz dört alandan hangisi size en yakın geldi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yıl boyunca kat edilen yol hatırlatılarak atölye tamamlanır: ekrana ilk yazıyı yazmakla başlayan, üç boyutlu modeller tasarlayan, devre kurup sensörle ölçüm yapan ve kendi mobil uygulamasını telefonuna kuran sınıfın. Yıl sonunda bu alanları birleştirerek kendi ürününü ortaya koyar hâle geldiği vurgulanır. Bir sonraki yıl bu temelin üzerine daha ileri sistemler kurulacağı belirtilerek yıl kutlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Ziyaretçilerle konuşmakta çekingen davranan öğrencilerin yanında öğretmen durur. Sunuma tek bir cümleyle başlaması desteklenir veya bir arkadaşıyla ortak stant kurması sağlanır. Projesi tam çalışmayan öğrencinin de süreci ve öğrendiklerini anlatarak sunum yapması sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Sunumu rahat tamamlayan öğrencilerden, ziyaretçilerin geri bildirimlerini not alıp fuar sonunda projelerinin nasıl geliştirilebileceğine dair kısa bir değerlendirme sunmaları veya projelerini okulun diğer sınıflarına tanıtacak kısa bir tanıtım videosu planlamaları istenir."
+ ]
+}

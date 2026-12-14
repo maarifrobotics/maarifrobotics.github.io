@@ -1,0 +1,256 @@
+{
+ "no": 12,
+ "meta": {
+  "Konu": "Gruplar, Bileşenler, Malzeme ve Doku",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "Grup ve bileşen oluşturarak modelinin parçalarını birbirinden bağımsız hâle getirir.",
+  "Malzeme, doku ve gölge kullanarak modelini gerçekçi biçimde görselleştirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp erişimi",
+  "Geçen haftadan devam eden modeller"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir sorun canlandırılarak derse başlanır: bir masa modelinin ayağı taşınmak istenir, ancak masayı taşıyınca zemin de birlikte hareket eder veya nesneler birbirine yapışır. Bu duruma yapışkan geometri dendiği ve SketchUp&#x27;ta birbirine değen her yüzeyin varsayılan olarak birleştiği belirtilir. Öğrencilere bunun çözümünün ne olabileceği sorulur ve parçaları birbirinden ayırmanın bir yolu olduğu duyurulur. Ardından derse ikinci bir hedef eklenir: modeller artık gri kutular olmaktan çıkıp gerçekçi görünecektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün modellerini hem düzenli hem de göze hoş görünen bir hâle getirecekleri belirtilir. Üretken bireylerin ortaya koyduğu üründe estetiği gözettiği, malzeme, renk ve ışık uyumuna dikkat ettiği açıklanır. Doğru seçilmiş bir malzemenin, aynı modeli bambaşka bir izlenime dönüştürdüğü vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Grup ve bileşenin farkı anlatılır: Grup, parçaları bir arada tutar. Bileşen ise bir parçanın kopyalarını birbirine bağlar; birinde yapılan değişiklik bütün kopyalara yansır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Malzeme ve dokunun neden kullanıldığı açıklanır: Renk ve doku eklemek modeli gerçeğe yaklaştırır. Böylece müşteri veya izleyici ürünün bitmiş hâlini daha kolay hayal eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir okul modelinde yüz pencere bileşen olarak çizilirse, pencere tasarımı değiştiğinde yüzünün birden değişmesi için tek bir pencereyi düzenlemek yeterli olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapışkan geometri sorunu canlı olarak gösterilir: gruplanmamış iki kutu üst üste konur ve biri taşındığında diğerinin bozulduğu izletilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Grup oluşturma yöntemi gösterilir: Nesne üç kez tıklanarak bağlı tüm geometrisiyle seçilir, sağ tık yapılır ve Make Group seçilir. Gruplanan nesnenin artık bağımsız hareket ettiği doğrulanır. Gruba çift tıklanarak içine girilebildiği, boş alana tıklanarak çıkılabildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Grup yapma:</b> Seçim aracıyla nesneye üç kez hızlıca tıklanır. Bağlı tüm yüzeyler mavi olur. Sağ tıklanıp Make Group seçilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img013.jpg",
+     "cap": "<b>Şekil 12a: Sağ tık menüsünde Make Group</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Entity Info:</b> Grup seçiliyken sağdaki Entity Info paneli açılır. Burada grubun Group veya Solid Group olarak türü ve kapalıysa hacmi görünür. 14. haftada bu bilgi kullanılacaktır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img014.jpg",
+     "cap": "<b>Şekil 12b: Entity Info panelinde Solid Group</b>"
+    },
+    {
+     "t": "li",
+     "h": "Grup ile İngilizce adı component olan bileşen arasındaki fark açıklanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "",
+       "Grup",
+       "Bileşen"
+      ],
+      [
+       "Kopyalar",
+       "Bağımsızdır",
+       "Birbirine bağlıdır"
+      ],
+      [
+       "Birini değiştirince",
+       "Yalnızca o değişir",
+       "Hepsi birden değişir"
+      ],
+      [
+       "Ne zaman kullanılır",
+       "Tekil parçalar",
+       "Tekrar eden parçalar"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Bileşenin gücü örneklenir: bir binada yirmi aynı pencere varsa bileşen yapılır. Sonradan pencere tasarımı değiştirilmek istendiğinde tek bir tanesi düzenlenir ve yirmisi birden güncellenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Bileşen yapma:</b> Nesne üç kez tıklanarak seçilir, sağ tıklanıp Make Component... seçilir. Açılan pencerede Definition Name kutusuna bir ad yazılıp Create&#x27;e basılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg",
+     "cap": "<b>Şekil 12c: Create Component penceresi</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Kopyalama:</b> Bileşen seçiliyken Move aracı için M tuşuna basılır, nesneye tıklanır ve Ctrl tuşuna bir kez basılır. İmlecin yanında + işareti çıkar ve alttaki yardım satırında Ctrl = Copy yazar. Fare istenen yöne götürülüp tıklanınca kopya oluşur. Hemen ardından 3x yazılıp Enter&#x27;a basılırsa aynı aralıkla toplam üç kopya dizilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Bileşenin içine girme:</b> Kopyalardan birine çift tıklanır. Çevresinde kesikli bir kutu belirir ve yapılan değişiklik bütün kopyalara uygulanır. Çıkmak için boş bir alana tıklanır. Gruplar da aynı şekilde çift tıklanarak düzenlenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Paint Bucket adlı malzeme aracı tanıtılır. Bu aracın kısayolu B tuşudur. Malzeme kütüphanesindeki kategoriler gösterilir: ahşap, tuğla, cam, metal, çim, kiremit. Bir yüzeye malzeme uygulanırken tıklanan yerin önemi belirtilir: grup dışındayken tıklanırsa tüm gruba, grubun içine girildiğinde tıklanırsa yalnızca o yüzeye uygulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – Malzeme:</b> Sağdaki Materials paneli açılır, ortadaki kütüphane sekmesine geçilir. Brick, Wood, Glass gibi bir kategori açılıp bir malzemeye tıklanır. Boya kovası aracı kendiliğinden seçilir. Ardından modele tıklanır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img016.jpg",
+     "cap": "<b>Şekil 12d: Materials paneli ve tuğla uygulanmış grup</b>"
+    },
+    {
+     "t": "li",
+     "h": "Shadows paneliyle gölge ayarları gösterilir: Gölgenin açılması, tarih ve saat kaydırıcılarının modelin görünümünü nasıl değiştirdiği canlı denenir. Gölgenin, modele derinlik ve gerçeklik kattığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Gölge:</b> Sağdaki Shadows paneli açılır ve en üstteki Shadows anahtarı açılır. Time kaydırıcısı saati, Date kaydırıcısı tarihi değiştirir. Gölgeler bilgisayarı yavaşlatabilir. İşiniz bitince anahtar kapatılabilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img017.jpg",
+     "cap": "<b>Şekil 12e: Shadows paneli</b>"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardan kalan modelini açar veya basit bir masa modeli yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu – Model açma:</b> Sol üstteki ☰ ana menüden Open seçilir. Kaydedilen modeller SketchUp klasöründe listelenir. Ana sayfadaki son dosyalar listesinden de açılabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelinin tabla, ayak ve gövde gibi her parçasını ayrı ayrı gruplar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir grubu taşıyarak diğer parçaların bozulmadığını doğrular. Gruplama yapmadan aynı işlemi denediğinde çıkan sorunu karşılaştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Masa ayağı, sandalye veya pencere gibi tekrar eden bir parçayı bileşen yapar ve üç kopyasını oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kopyalardan birine girip değişiklik yapar ve diğerlerinin de değiştiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Paint Bucket ile modeline malzeme uygular: zemine çim veya parke, duvara tuğla, pencereye cam, çatıya kiremit.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gölgeleri açıp saat kaydırıcısını hareket ettirerek modelinin farklı zamanlarda nasıl göründüğünü inceler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En uyumlu bulduğu malzeme ve ışık ayarını seçerek modelini kaydeder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler modellerini birbirine gösterir ve birkaç örnek akıllı tahtaya yansıtılır. Ders şu sorularla değerlendirilir: Gruplamadan çalışsaydınız hangi sorunla karşılaşırdınız? Bileşen kullanmak size ne kazandırdı? Malzeme seçerken neye dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta öğrenilen tüm araçların birleştirileceği ve kendi mekânlarını tasarlayacakları Proje: Kendi Odamı / Okulumu Tasarlıyorum konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Grup içine girip çıkmakta karışıklık yaşayan öğrencilerin yanına gidilir. Yalnızca iki parçalı basit bir model üzerinde gruplama birlikte yapılır ve malzeme tek yüzeye uygulanarak ilerlenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, kendi doku görselini, örneğin bir fotoğraf, modele malzeme olarak yüklemeleri ve Position Texture aracıyla dokuyu yüzeye doğru oturtmaları istenir. Ayrıca Scenes paneliyle farklı kamera açılarını kaydedip modellerinin kısa bir sunumunu hazırlayabilirler."
+ ]
+}

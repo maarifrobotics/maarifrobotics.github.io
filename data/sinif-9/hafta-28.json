@@ -1,0 +1,153 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Kullanıcı Deneyimi: Hata Durumları ve Çok Ekranlı Kontrol Paneli",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "İnsanların duygu durumlarını bilerek hareket eder."
+ },
+ "kazanim": [
+  "Okunabilirlik, renk anlamı, büyük dokunma alanı ve durum göstergesi gibi arayüz tasarım ilkelerini uygular.",
+  "Bağlantı koptuğunda kullanıcıyı uyaran blokları ve ikinci bir ayarlar ekranını uygulamasına ekler."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+  "Breadboard, jumper kablolar",
+  "Önceki haftalarda kurulan devreler",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir uygulama çalışmadığında ve neden çalışmadığını söylemediğinde nasıl hissettikleri sorulur. Cevaplar tahtaya yazılır: sinirlenme, şaşırma, uygulamayı silme.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bugün şimdiye kadar yapılan Bluetooth uygulamasının, kullanan kişiyi düşünerek yeniden düzenleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Merhametli bireylerin insanların duygu durumlarını bilerek hareket ettiği açıklanır. İyi bir uygulamanın, kullanıcının şaşıracağı veya üzüleceği anları önceden düşünüp ona yol gösterdiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kullanıcı deneyiminin ne olduğu anlatılır: Kullanıcı deneyimi, bir uygulamayı kullanırken kişinin ne kadar kolay, hızlı ve hatasız iş yapabildiğidir. İyi bir uygulama kullanıcıya ne yapacağını düşündürmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata durumlarının neden önemli olduğu açıklanır: Bağlantı koptuğunda veya yanlış bir şey yapıldığında uygulama çökmemeli, kullanıcıya ne olduğunu anlaşılır bir dille söylemelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: İnternet bağlantısı kesildiğinde &quot;Bağlantı yok, tekrar deneniyor&quot; diyen uygulamalar ile hiçbir şey söylemeden donan uygulamalar arasındaki fark kullanıcı deneyimidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dört tasarım ilkesi tahtaya yazılır ve örneklerle tartışılır: Yazılar okunaklı ve zıt renkte olmalı. Butonlar parmakla rahat dokunulacak büyüklükte olmalı. Renkler anlamlı kullanılmalı; yeşil hazır, kırmızı sorun demektir. Kullanıcı sistemin durumunu her an görebilmeli.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı koptuğunda Bluetooth komutlarının hata verdiği, bu hataların Screen1.ErrorOccurred olayıyla yakalanabileceği gösterilir. Notifier bileşeniyle kullanıcıya anlaşılır bir uyarı gösterilir. Clock_Kontrol her saniye bağlantıyı denetleyip kopmuşsa durum etiketini kırmızı yapar ve kontrol butonlarını kapatır (Şekil 28a).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ayarlar için ikinci bir ekran eklenir: Designer ekranının üstündeki Add Screen düğmesiyle Ayarlar adında bir ekran oluşturulur. open another screen bloğuyla bu ekrana geçilir, Ayarlar ekranındaki Geri butonunda close screen bloğuyla ana ekrana dönülür.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img055.jpg",
+     "cap": "<b>Şekil 28a: </b>Hata ve ekran blokları. Screen1.ErrorOccurred bir hata olduğunda Notifier ile uyarı gösterir. Clock_Kontrol bağlantı yoksa durumu kırmızı &quot;Bağlı değil&quot; yapar ve butonları devre dışı bırakır. Button_Ayarlar Ayarlar ekranını açar."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi uygulamasını dört ilkeye göre inceler ve en az iki iyileştirme yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Notifier ve ErrorOccurred bloklarını ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Clock_Kontrol ile bağlantı durumunu sürekli denetler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "HC-05&#x27;in güç kablosunu çıkararak uygulamanın kullanıcıyı doğru uyardığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ayarlar ekranı ekleyip servo için en küçük ve en büyük açıyı burada seçtirir; değeri TinyDB ile ana ekrana aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir arkadaşına uygulamayı hiçbir açıklama yapmadan kullandırıp nerede zorlandığını not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Arkadaşınız uygulamanızı kullanırken nerede zorlandı? Hangi küçük değişiklik kullanıcı deneyimini en çok iyileştirdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tüm bu parçaların birleştirilip uygulamanın telefona kurulacağı Proje: Telefonla Kontrol Edilen Sistem ve APK Çıkarma konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Çok ekranlı yapıda zorlanan öğrencilerin yanına gidilir. Bu öğrencilerden yalnızca durum etiketi ve Notifier uyarısını eklemeleri beklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Hızlı tamamlayan öğrencilere bağlantı kopunca son bağlanılan cihaza otomatik olarak yeniden bağlanmayı deneyen bir özellik ekleme görevi verilir. Son cihaz adresi TinyDB&#x27;de saklanır."
+ ]
+}

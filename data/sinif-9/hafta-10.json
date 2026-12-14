@@ -1,0 +1,305 @@
+{
+ "no": 10,
+ "meta": {
+  "Konu": "Temel Çizim Araçları: Çizgi ve Şekil",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Çizgi, dikdörtgen, daire ve yay araçlarıyla iki boyutlu yüzeyler oluşturur.",
+  "Push/Pull aracıyla yüzeyleri üç boyutlu cisimlere dönüştürür."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp erişimi"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta yapılan basit kutu hatırlatılarak derse başlanır. SketchUp&#x27;ın temel çalışma mantığının tek bir cümleyle özetlenebileceği belirtilir: önce düz bir yüzey çiz, sonra onu yukarı çek. Karmaşık görünen bütün modellerin bu basit adımın tekrarıyla oluştuğu duyurulur. Akıllı tahtada bir ev modeli gösterilip hangi parçaların hangi yüzeyden çekildiği birlikte tahmin edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün kafalarındaki bir şekli ekranda gerçek bir modele dönüştürecekleri belirtilir. Üretken bireylerin bir fikri hayal etmekle bırakmayıp onu somut bir ürüne çevirdiği açıklanır. Zihindeki bir tasarımın ancak çizildiğinde başkalarına anlatılabilir hâle geldiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Teknik çizimin temeli anlatılır: Her üç boyutlu model, çizgi ve yüzeylerden oluşur. Kapalı bir şekil çizildiğinde program onu otomatik olarak yüzeye çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İt/Çek aracının önemi açıklanır: SketchUp&#x27;ın en çok kullanılan aracı olan İt/Çek, iki boyutlu bir yüzeyi yukarı çekerek üç boyutlu bir cisme dönüştürür. Mimari modellerin çoğu bu araçla başlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir binanın kat planı önce iki boyutlu çizilir. Duvarlar daha sonra yukarı çekilerek üç boyutlu bina modeli oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Temel çizim araçları kısayollarıyla birlikte tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Araç",
+       "Kısayol",
+       "İşlevi"
+      ],
+      [
+       "Line (Çizgi)",
+       "L",
+       "Kenar çizer, kapalı şekil yüzey oluşturur"
+      ],
+      [
+       "Rectangle (Dikdörtgen)",
+       "R",
+       "Dörtgen yüzey çizer"
+      ],
+      [
+       "Circle (Daire)",
+       "C",
+       "Daire çizer"
+      ],
+      [
+       "Arc (Yay)",
+       "A",
+       "Eğri çizer"
+      ],
+      [
+       "Eraser (Silgi)",
+       "E",
+       "Kenar siler"
+      ],
+      [
+       "Push/Pull (İt/Çek)",
+       "P",
+       "Yüzeyi üç boyuta taşır"
+      ],
+      [
+       "Move (Taşı)",
+       "M",
+       "Nesneyi hareket ettirir"
+      ],
+      [
+       "Offset (Öteleme)",
+       "F",
+       "Yüzeyi içe veya dışa kopyalar"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kritik bir kural vurgulanır: SketchUp&#x27;ta yüzey ancak kapalı bir şekil oluştuğunda meydana gelir. Çizgilerin uç uca birleşmediği bir şekil yüzey oluşturmaz, dolayısıyla Push/Pull ile çekilemez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Inference adlı kavrama sistemi tanıtılır. SketchUp çizim yaparken önemli noktaları renkli işaretlerle gösterir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeşil nokta: endpoint, yani uç nokta",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Açık mavi nokta: midpoint, yani orta nokta",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kırmızı nokta: kenar üzerinde bir nokta",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eksen renginde kesikli çizgi: o eksene paralel çizim yapılıyor",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu işaretlerin doğru çizimin anahtarı olduğu, onlara dikkat edildiğinde çizimin kendiliğinden hizalandığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada basit bir ev modeli birlikte yapılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Rectangle ile zemine dikdörtgen çizilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Push/Pull ile yukarı çekilerek duvarlar oluşturulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Line aracıyla üst yüzeyde, karşılıklı iki kısa kenarın açık mavi noktayla gösterilen orta noktaları birleştirilerek tek bir çizgi çekilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Move (M) aracıyla bu çizgiye tıklanıp mavi eksen boyunca yukarı taşınır. Üst yüzey kendiliğinden iki eğimli çatı yüzeyine dönüşür. İstenirse taşıma yüksekliği ölçü kutusuna yazılır, örneğin 1,5.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ön yüzeye Rectangle ile kapı ve pencere çizilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapı yüzeyi Push/Pull ile içeri itilerek girinti oluşturulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Çatı çizgisi:</b> L tuşuna basılır. Fare üst yüzeyin kısa kenarının ortasına getirildiğinde açık mavi nokta ve Midpoint yazısı görünür. Tıklanır. Karşı kısa kenarın ortasına da aynı şekilde tıklanır ve Esc&#x27;ye basılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img007.jpg",
+     "cap": "<b>Şekil 10a: Orta noktaları birleştiren çizgi</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Çatıyı yükseltme:</b> Boşluk tuşuyla seçim aracına geçilip çizgiye tıklanır. M tuşuna basılır, çizgiye tıklanıp fare yukarı götürülür. On Blue Axis yazısı görününce 1.5 yazılıp Enter&#x27;a basılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img008.jpg",
+     "cap": "<b>Şekil 10b: Çizginin mavi eksen boyunca taşınması</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – Kapı ve pencere:</b> Kapı için R tuşuna basılır, ön duvarın alt kenarına On Edge yazısı görününce tıklanıp yukarı çekilir ve 0.9,2 yazılıp Enter&#x27;a basılır. Pencere yan duvara 1,1 ölçüsüyle çizilir. Kapı yüzeyi P ile duvarın içine doğru 0.1 itilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img009.jpg",
+     "cap": "<b>Şekil 10c: Kapı ve penceresi olan ev</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Diğer araçlar:</b> Daire çizen Circle, yay çizen Arc, öteleme yapan Offset ve Zoom Extents gibi araçlar, sol çubuğun en altındaki ··· düğmesiyle açılan panelde bulunur. Panelde Pro yazan veya soluk görünen araçlar ücretsiz hesapta kullanılamaz.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img010.jpg",
+     "cap": "<b>Şekil 10d: ··· düğmesiyle açılan araç paneli</b>"
+    },
+    {
+     "t": "li",
+     "h": "Push/Pull çift tıklandığında bir önceki işlemi tekrarladığı gösterilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dikdörtgen, daire ve çizgi araçlarını deneyerek yüzey oluşturmayı öğrenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapanmayan bir şekil çizip yüzey oluşmadığını gözlemler. Eksik kenarı tamamlayıp yüzeyin belirdiğini görür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtadaki ev modelini adım adım kendisi yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Push/Pull ile hem dışarı çekmeyi hem içeri itmeyi dener. Bir yüzeyi cismin karşı yüzeyine kadar iterek delik açmayı keşfeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu – Delik açma:</b> Yüzeyin üzerine R ile dikdörtgen veya C ile daire çizilir, P ile bu şekle tıklanıp cismin içine doğru itilir. Fare karşı yüzeye değip On Face yazısı göründüğünde tıklanırsa iki yüzey arasında delik açılır. Daire aracı C tuşuyla ya da ··· panelinden seçilir (Şekil 10d).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Offset aracıyla bir yüzeyin içine küçük bir kopya oluşturup pencere çerçevesi yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Silgi ile fazla kenarları temizler ve bir kenar silindiğinde ona bağlı yüzeyin de kaybolduğunu gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Evine baca veya merdiven gibi bir detay ekleyerek modelini kişiselleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Yüzey oluşmadığı bir durumla karşılaştınız mı, sebebi neydi? Çatının orta noktasını nasıl buldunuz? Push/Pull ile içeri itmek ne işe yaradı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta modellerin göz kararı değil, gerçek ölçülerle çizileceği Ölçülendirme ve Hassas Modelleme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Çatı gibi eğik yüzeyleri çizmekte zorlanan öğrencilerin yanına gidilir. Yalnızca düz çatılı basit bir kutu ev yapılarak çizme ve çekme adımlarından oluşan temel iş akışı pekiştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, Follow Me aracını keşfederek bir profili bir yol boyunca süpürtmeleri ve böylece bardak veya vazo gibi silindirik ya da kavisli bir nesne modellemeleri istenir. Bu araç SketchUp Free&#x27;de ··· menüsünde Pro Follow Me adıyla durur ve ücretsiz hesapta kullanılamayabilir."
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "Turtle ile Görsel Programlama: Kodla Şekil Çizmek",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "Turtle kütüphanesiyle temel geometrik şekiller çizer.",
+  "Döngü ve fonksiyon kullanarak tekrar eden desenler oluşturur."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Altı hafta boyunca yazılan programların çıktısının hep metin olduğu fark ettirilerek derse başlanır. Bu hafta kodun ilk kez görsel bir şeye dönüşeceği duyurulur. Akıllı tahtada Turtle ile çizilmiş renkli geometrik desenlerden birkaç örnek gösterilerek merak uyandırılır. Ekranda hareket eden bir kaplumbağanın arkasında iz bıraktığı ve bu izin çizim oluşturduğu anlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün yalnızca çalışan değil, aynı zamanda göze hoş görünen bir çıktı üretecekleri belirtilir. Üretken bireylerin ortaya koyduğu üründe estetiği gözettiği, renk uyumuna, oranlara ve düzene dikkat ettiği açıklanır. Aynı kodun rastgele renklerle karmaşa, uyumlu renklerle ise bir desen üretebileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayar grafiğinin temel mantığı anlatılır: Ekrandaki her çizim, bir noktanın belirli bir yöne belirli bir uzunlukta hareket ettirilmesiyle oluşur. Turtle bu mantığı bir kaplumbağanın hareketi olarak gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Turtle&#x27;ın kökeni açıklanır: Turtle, 1960&#x27;larda çocuklara programlamayı öğretmek için geliştirilen Logo dilinden gelir. O zamanlar komutlarla yerde gerçekten hareket eden robot kaplumbağalar kullanılırdı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Lazer kesim ve CNC makineleri, kesici ucu &quot;şu kadar ilerle, şu açıyla dön&quot; gibi komutlarla hareket ettirir. Bu, Turtle ile yapılan çizimin endüstrideki karşılığıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Turtle kütüphanesi ve temel komutları tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "import turtle                       # turtle kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga = turtle.Turtle()  # çizim yapan kaplumbağayı oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.forward(100)    # 100 birim ileri git"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.right(90)       # 90 derece sağa dön"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.left(45)        # 45 derece sola dön"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.penup()         # kalemi kaldır (iz bırakmaz)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.pendown()       # kalemi indir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.color(&quot;blue&quot;)   # renk değiştir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.pensize(3)      # kalın çizgi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.speed(0)        # en hızlı çizim"
+    },
+    {
+     "t": "kodsatir",
+     "h": "turtle.done()                       # pencereyi açık tutar"
+    },
+    {
+     "t": "li",
+     "h": "İki önemli uyarı yapılır: (1) Program dosyası turtle.py adıyla kaydedilmemelidir. Bu adla kaydedilirse Python kendi dosyanızı Turtle kütüphanesi sanır ve program AttributeError hatası verir, örneğin hafta7_turtle.py gibi bir ad kullanılır. (2) turtle.done() her zaman programın en son satırıdır. Ondan sonra yazılan komutlar çalışmaz. Aşağıdaki örnekler denenirken yeni satırlar turtle.done() satırının üstüne yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kare çizimi önce uzun yoldan yazılır, sonra döngüyle sadeleştirilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Uzun yol"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ileri gider, sağa döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ileri gider, sağa döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ileri gider, sağa döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# ileri gider, sağa döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Döngüyle"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(4):                  # 4 kez tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kaplumbaga.forward(100)         # 100 birim ileri gider"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kaplumbaga.right(90)            # 90 derece sağa döner"
+    },
+    {
+     "t": "li",
+     "h": "Çokgen kuralı birlikte çıkarılır: bir çokgenin dış açılarının toplamı 360 derecedir, dolayısıyla n kenarlı bir çokgende her dönüş 360/n olur. Bu kuralla tek bir fonksiyonun tüm çokgenleri çizebileceği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def cokgen_ciz(kenar_sayisi, uzunluk):  # çokgen çizen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    aci = 360 / kenar_sayisi        # dönüş açısını hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    for i in range(kenar_sayisi):  # kenar sayısı kadar tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        kaplumbaga.forward(uzunluk)  # kenar kadar ileri gider"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        kaplumbaga.right(aci)       # açı kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "cokgen_ciz(3, 100)    # üçgen"
+    },
+    {
+     "t": "kodsatir",
+     "h": "cokgen_ciz(6, 80)     # altıgen"
+    },
+    {
+     "t": "kodsatir",
+     "h": "cokgen_ciz(360, 1)    # neredeyse daire"
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftaki fonksiyon bilgisinin burada doğrudan işe yaradığı fark ettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kaplumbağayı hareket ettiren temel komutları deneyerek arayüze alışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Döngüyle kare ve üçgen çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çokgen fonksiyonunu yazıp farklı kenar sayılarıyla dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Döndürülen çokgenlerden rozet biçiminde bir desen oluşturur:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "import turtle  # turtle kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# çizim yapan kaplumbağayı oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga = turtle.Turtle()"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kaplumbaga.speed(0)                 # en hızlı çizim"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ekran = turtle.Screen()             # çizim penceresini alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ekran.bgcolor(&quot;black&quot;)              # arka planı siyah yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# altı renk"
+    },
+    {
+     "t": "kodsatir",
+     "h": "renkler = [&quot;red&quot;, &quot;orange&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;blue&quot;, &quot;purple&quot;]"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def kare_ciz(uzunluk):              # kare çizen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    for i in range(4):              # 4 kez tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        kaplumbaga.forward(uzunluk)  # kenar kadar ileri gider"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        kaplumbaga.right(90)        # 90 derece sağa döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(36):                 # 36 kez tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kaplumbaga.color(renkler[i % 6])  # sıradaki rengi seçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kare_ciz(120)                   # bir kare çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kaplumbaga.right(10)            # 10 derece döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "turtle.done()                       # pencereyi açık tutar"
+    },
+    {
+     "t": "li",
+     "h": "<b>Not:</b> turtle.Screen() çizim penceresinin kendisidir. bgcolor(&quot;black&quot;) arka planı siyah yapar. renkler[i % 6] ifadesinde 1. haftada öğrenilen kalan operatörü % sayesinde i büyüdükçe 0, 1, 2, 3, 4, 5, 0, 1... sırası tekrar eder ve altı renk sırayla kullanılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Renk listesini, tekrar sayısını ve dönüş açısını değiştirerek kendi desenini tasarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arka plan rengi ile çizgi renkleri arasında uyumlu bir palet seçmeye özen gösterir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler ekranlarını birbirine gösterir ve birkaç desen akıllı tahtaya yansıtılır. Ders şu sorularla değerlendirilir: Dönüş açısını değiştirmek desenin şeklini nasıl etkiledi? Fonksiyon kullanmak çizimi nasıl kolaylaştırdı? Renk seçiminde neye dikkat ettiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Python modülünde öğrenilen her şeyin tek bir uygulamada birleştirileceği Proje: Python ile Mini Uygulama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Komutları birleştirmekte zorlanan öğrencilerin yanına gidilir. Yalnızca dört komutla bir kare çizilerek başlanır. Döngü sonraki adımda eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, random kütüphanesiyle rastgele renk ve konum kullanan bir desen üretmeleri ya da onkey ile klavyeden kontrol edilen bir çizim programı yazmaları istenir."
+ ]
+}

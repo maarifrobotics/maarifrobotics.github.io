@@ -1,0 +1,278 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Proje: Telefonla Kontrol Edilen Sistem ve APK Çıkarma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerini zarifçe paylaşır."
+ },
+ "kazanim": [
+  "Mobil uygulama ile Arduino devresini birleştiren tam bir sistem kurar.",
+  "Uygulamasını APK olarak dışa aktarıp telefona kurar."
+ ],
+ "materyal": [
+  "Arduino UNO, HC-05 Bluetooth modülü",
+  "Breadboard, jumper kablolar, dirençler",
+  "LED, buzzer, servo motor, sensörler",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı",
+  "Proje planlama kâğıdı (haftanın sonunda yer alır)"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Son altı haftada kurulan Bluetooth sistemlerinin çalıştığı ama henüz bir ürün olmadığı fark ettirilerek derse başlanır. Uygulamanın Companion ile bilgisayara bağlı biçimde test edildiği ve henüz kimsenin telefonuna kurulamadığı belirtilir. Bu hafta sistemin gerçek bir ürüne dönüşeceği ve uygulamanın kendi telefonlarına kurulacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün ürettikleri sistemi başkalarına gösterilebilir, kullanılabilir bir hâle getirecekleri belirtilir. Üretken bireylerin ortaya koyduğu ürünü özenle tamamlayıp derli toplu biçimde paylaştığı açıklanır. Çalışan bir sistemin değerinin, ancak başkasının eline verilebildiğinde ortaya çıktığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir uygulamanın ürün hâline gelmesi anlatılır: Tasarım ortamında çalışan uygulama, APK dosyası olarak dışa aktarıldığında başka telefonlara kurulabilir ve gerçek bir ürün gibi kullanılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ürünleşmede dikkat edilecekler açıklanır: Ürünün adı, simgesi, bağlantı durumunu gösteren ekranı ve hata mesajları kullanıcıya güven verir. Geliştiricinin bildiği gizli adımlar kullanıcıdan beklenmemelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonla kontrol edilen akıllı prizler ve robot süpürgeler, donanım ile mobil uygulamanın birlikte satıldığı ürünlerdir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir sistemin ürün sayılabilmesi için gerekenler tahtaya çıkarılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı durumu kullanıcıya gösterilmeli, kullanıcı bağlı olup olmadığını bilmeli.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı kurulmadan komut gönderilmesi engellenmeli.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arayüz anlaşılır olmalı, butonlar ne yaptığını söylemeli.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Devre dağınık olmamalı, kablolar düzenli olmalı.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulama telefona kurulabilir olmalı.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "APK çıkarma yolu gösterilir: Kodular&#x27;da üst menüdeki Export → Android App (.apk) ile APK indirilir. Uygulama adı ve simgesi sağ üstteki dişli simgesiyle açılan Project settings penceresinin General bölümünden ayarlanır. Version Code ve Version Name adlı sürüm bilgileri aynı penceredeki Publishing bölümünden ayarlanır. Bilinmeyen kaynaklardan kuruluma izin verilmesi gerektiği ve bunun neden istendiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Uygulama adı ve simgesi:</b> Sağ üstteki dişli simgesine tıklanır. Açılan Project settings penceresinde General bölümünde App Name, örneğin Akıllı Lamba, yazılır, Icon kısmından 512x512 boyutunda bir png yüklenir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img056.jpg",
+     "cap": "<b>Şekil 29a: Project settings → General</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Sürüm bilgisi:</b> Aynı pencerede Publishing bölümüne geçilir. Version Code her yeni sürümde 1 artırılır. Version Name ise kullanıcının göreceği, 1.0 veya 1.1 gibi sürüm adıdır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img057.jpg",
+     "cap": "<b>Şekil 29b: Project settings → Publishing</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – APK indirme:</b> Üst menüde Export → Android App (.apk) seçilir. Derleme bitince dosya indirilir veya ekranda çıkan kare kod telefonla okutularak doğrudan telefona indirilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img058.jpg",
+     "cap": "<b>Şekil 29c: Export menüsü</b>"
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada arayüzün ürün hâline getirilmesi gösterilir: bağlantı durumunu gösteren bir etiket eklenir, bağlıyken yeşil bağlı değilken kırmızı renk verilir, kontrol butonları bağlantı yokken devre dışı bırakılır.",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "when List_Picker1.AfterPicking"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if call Bluetooth_Client1.Connect address List_Picker1.Selection"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  then"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Label_Durum.Text to &quot;Bağlı&quot;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Label_Durum.TextColor to green"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Button_Ac.Enabled to true"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Button_Kapat.Enabled to true"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Label_Durum.Text to &quot;Bağlanamadı&quot;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    set Label_Durum.TextColor to red"
+    },
+    {
+     "t": "li",
+     "h": "Connect bir olay değil, bağlantıyı deneyip sonucu doğru ya da yanlış olarak döndüren bir call, yani komut bloğudur. Bu yüzden durum güncellemesi, cihaz seçildikten hemen sonra çalışan AfterPicking olayının içine yazılır. Uygulama ilk açıldığında butonların kapalı başlaması için Designer&#x27;da Button_Ac, Button_Kapat ve Button_Ses&#x27;in Enabled kutucuğu işaretsiz bırakılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Bağlantı durumu:</b> AfterPicking içindeki if bloğu dişli menüsüyle else alacak şekilde genişletilir. then kısmına yeşil yazı ve butonları açan bloklar, else kısmına kırmızı yazı konur. Renkler Colors çekmecesinden alınır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img059.jpg",
+     "cap": "<b>Şekil 29d: Bağlantı durumunu gösteren bloklar</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 5 – Butonları kapalı başlatma:</b> Designer ekranında Button_Ac, Button_Kapat ve Button_Ses sırayla seçilir ve Properties bölümündeki Enabled kutucuğunun işareti kaldırılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img060.jpg",
+     "cap": "<b>Şekil 29e: Enabled kutucuğu</b>"
+    },
+    {
+     "t": "li",
+     "h": "Bu küçük eklemenin kullanıcı deneyimini nasıl değiştirdiği vurgulanır: kullanıcı artık neden çalışmadığını tahmin etmek zorunda kalmaz.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlama kâğıdına sisteminin ne yaptığını ve hangi komutları kullandığını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino devresini düzenli biçimde yeniden kurar, kabloları renk düzenine göre toplar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodular uygulamasının arayüzünü yirmi sekizinci haftada öğrenilen tasarım ilkelerine göre düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı durumu göstergesini ekler ve bağlantı yokken butonları devre dışı bırakır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulama adını, simgesini ve sürüm bilgisini ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "APK dosyasını indirip telefonuna kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bilgisayardan bağımsız olarak sistemi test eder: uygulamayı telefondan açar, cihaza bağlanır ve devreyi kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Beklenmedik durumları dener: bağlantı kopunca ne oluyor, uygulama kapanıp açılınca ne oluyor. Karşılaştığı sorunları not edip çözer.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler sistemlerini birbirine gösterir. Ders şu sorularla değerlendirilir: Uygulamanızı kendi telefonunuza kurmak nasıl bir his verdi? Bağlantı durumu göstergesi eklemek kullanıcı için ne değiştirdi? Sisteminizi hiç görmemiş biri kullanabilir mi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yılın dört alanından en az ikisini birleştirecekleri kendi özgün projelerini planlayacakları Final Projesi: Fikir, Tasarım ve Planlama konusuna geçileceği belirtilerek mobil modül tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> APK kurulumunda veya arayüz düzenlemesinde zorlanan öğrencilerin yanına gidilir. Yalnızca iki butonlu sade bir sürüm tamamlanıp telefona kurulması sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, uygulamalarına sensör verisini telefonda gösteren bir bölüm eklemeleri veya kontrol komutlarını sesli komutla verecek biçimde geliştirmeleri istenir."
+ ]
+}

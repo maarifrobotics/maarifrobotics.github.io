@@ -1,0 +1,153 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Veri Kaydı ve Analizi: Sensör Günlüğü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Elde ettiği bilgileri sorgular."
+ },
+ "kazanim": [
+  "Bluetooth ile gelen ölçümleri belirli aralıklarla bir listeye kaydeder ve TinyDB ile saklar.",
+  "Kaydedilen ölçümlerin ortalamasını döngüyle hesaplayarak veriyi yorumlar."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+  "Breadboard, jumper kablolar",
+  "LDR ve 10 kilo ohm direnç",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "25. haftada yapılan ışık panelinin yalnızca anlık değeri gösterdiği hatırlatılır. Sınıfın ışığının ders boyunca nasıl değiştiğini öğrenmek için ne gerektiği sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bilim insanlarının ölçümleri kaydederek incelediği, bugün telefonun bir veri kaydedici olarak kullanılacağı duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Araştırmacı bireylerin elde ettiği bilgileri sorguladığı açıklanır. Tek bir ölçüme bakarak karar vermek yerine çok sayıda ölçümü karşılaştırmanın daha güvenilir sonuç verdiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Veri kaydının neden yapıldığı anlatılır: Anlık ölçüm yalnızca o anı gösterir. Ölçümler zamanla kaydedildiğinde gün içindeki değişim, ortalama ve en yüksek değer görülebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kaydedilen verinin analiz edilmesi açıklanır: Kayıtlar listeye veya dosyaya yazılır, sonra ortalama ve en büyük-en küçük gibi değerler hesaplanır. Bu, 9. sınıfın başında Python&#x27;da yapılan liste işlemlerinin aynısıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hava istasyonları, akıllı saatlerin adım ve uyku kayıtları, elektrik sayaçlarının tüketim geçmişi sensör günlüğüne örnektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "25. haftadaki devre ve Arduino kodu kullanılır. Uygulamaya ikinci bir Clock (Clock_Kayit, TimerInterval 5000), bir ListView, TinyDB ve Analiz Et butonu eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Clock_Kayit her beş saniyede bir son ölçümü olcumler listesine ekler, listeyi ekranda gösterir ve TinyDB&#x27;ye kaydeder. Analiz butonu for each döngüsüyle ölçümleri toplayıp ortalamayı hesaplar (Şekil 27a). 8. sınıfta ve Python haftalarında öğrenilen liste ve döngü mantığının burada birleştiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img054.jpg",
+     "cap": "<b>Şekil 27a: </b>Sensör günlüğü blokları. Clock_Kayit her 5 saniyede bir son ışık değerini listeye ekler, ListView&#x27;da gösterir ve TinyDB&#x27;ye kaydeder. Button_Analiz bir yerel toplam değişkeniyle bütün ölçümleri toplar ve ortalamayı etikete yazar."
+    },
+    {
+     "t": "li",
+     "h": "Ders sırasında ışıklar birkaç dakika kapatılıp açılarak listede bu değişimin nasıl göründüğü incelenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "25. haftadaki uygulamayı açıp Clock_Kayit, ListView, TinyDB ve Analiz butonunu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçümleri listeye kaydeden blokları kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ortalamayı hesaplayan blokları kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az 10 ölçüm toplayıp ortalamayı yorumlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Listedeki en yüksek ve en düşük değeri de bulup ekranda gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kayıtları silen bir Temizle butonu ekler ve TinyDB&#x27;deki kaydı da sıfırlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Ortalama tek bir ölçüme göre bize ne söylüyor? Ölçüm aralığı 5 yerine 60 saniye olsaydı hangi değişimleri kaçırırdık?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta uygulamaların daha anlaşılır ve hatalara dayanıklı hâle getirileceği Kullanıcı Deneyimi: Hata Durumları ve Çok Ekranlı Kontrol Paneli konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Döngü bloklarını kurmakta zorlanan öğrencilerin yanına gidilir. Önce yalnızca ölçüm sayısını length of list ile gösteren sürüm tamamlatılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Hızlı tamamlayan öğrencilere her ölçümün yanına Clock1.Now ile saatini ekleyip &quot;10:42 – 523&quot; biçiminde gösteren bir günlük yapma görevi verilir."
+ ]
+}

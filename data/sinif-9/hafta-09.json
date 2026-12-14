@@ -1,0 +1,260 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "Üç Boyutlu Tasarıma Giriş ve SketchUp Arayüzü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
+ },
+ "kazanim": [
+  "Üç boyutlu tasarımın kullanım alanlarını ve eksen mantığını açıklar.",
+  "SketchUp arayüzünde Orbit, Pan ve Zoom gibi kamera araçlarını kullanarak modele farklı açılardan bakar."
+ ],
+ "materyal": [
+  "Tercihen fare bağlı öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Web üzerinden SketchUp Free veya SketchUp for Schools erişimi"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada üç boyutlu tasarımın kullanıldığı alanlardan örnekler gösterilerek derse başlanır: mimarlık projeleri, iç mekân tasarımları, oyun karakterleri, animasyon filmleri, üç boyutlu yazıcı çıktıları ve endüstriyel ürün tasarımı. Sekiz hafta boyunca ekrana metin yazdıkları, bu haftadan itibaren ekranda nesneler inşa edecekleri duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün tamamen yeni bir programla tanışacakları belirtilir. Araştırmacı bireylerin yeni bir araçla karşılaştığında çekinmek yerine ona merakla yaklaştığı, düğmelerine dokunarak keşfettiği açıklanır. Bir tasarım programını öğrenmenin yolunun kılavuz okumaktan çok denemekten geçtiği, yanlış bir tıklamanın geri alma tuşuyla düzeltilebileceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Üç boyutlu tasarımın ne olduğu anlatılır: Kâğıt üzerindeki çizimler yalnızca en ve boy içerir. Üç boyutlu tasarımda derinlik de eklenir; nesne her yönden döndürülerek incelenebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SketchUp&#x27;ın nerelerde kullanıldığı açıklanır: SketchUp, mimarlar, iç mimarlar ve ürün tasarımcıları tarafından fikirleri hızlıca modellemek için kullanılan kolay bir üç boyutlu çizim programıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mobilya mağazalarının sitelerinde bir dolabın odaya nasıl yerleşeceğini gösteren çizimler ve mimarların müşterilerine sunduğu ev modelleri üç boyutlu tasarım programlarıyla hazırlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç boyutlu ortamın mantığı açıklanır. Kâğıt üzerinde en ve boy olmak üzere iki eksen varken, üç boyutlu ortamda bir eksen daha bulunur: yükseklik. SketchUp&#x27;ta bu eksenlerin renklerle ayrıldığı gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Eksen",
+       "Renk",
+       "Yön"
+      ],
+      [
+       "X",
+       "Kırmızı",
+       "Sağ-sol"
+      ],
+      [
+       "Y",
+       "Yeşil",
+       "İleri-geri"
+      ],
+      [
+       "Z",
+       "Mavi",
+       "Yukarı-aşağı"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Ekranda başlangıçta duran insan figürünün bir süs olmadığı, ölçek referansı olduğu belirtilir: tasarlanan nesnenin gerçek hayatta ne kadar büyük olacağını anlamaya yarar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kamera araçları tanıtılır ve akıllı tahtada canlı denenir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Orbit (O): Modelin etrafında döner. Farenin orta tuşu basılı tutularak da yapılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Pan (H): Görüntüyü kaydırır. Shift + orta tuş.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Zoom (Z): Yakınlaştırır, uzaklaştırır. Fare tekerleği.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Zoom Extents: Modelin tamamını ekrana sığdırır. Kaybolunduğunda kurtarıcı komuttur. SketchUp Free&#x27;de Ctrl + Shift + E kısayoluyla veya araç çubuğundaki ··· menüsünden açılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kamera araçlarının modeli değiştirmediği, yalnızca bakış açısını değiştirdiği vurgulanır. Bir nesneyi elinize alıp çevirmekle, nesneyi olduğu yerde bırakıp etrafında dolaşmak arasındaki fark örneklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arayüzün bölümleri gösterilir: soldaki araç çubuğu, sağdaki paneller ve sağ altta yer alan Ölçü Kutusu. Araç çubuğunun en altındaki ··· düğmesi diğer araçları açar. Ölçü Kutusunda ekranda Measurements yazar. Bir araç seçildiğinde bu ad Dimensions, Distance veya Length olarak değişir. Ölçü kutusunun sonraki haftalarda çok işe yarayacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Yeni model:</b> app.sketchup.com adresinde hesapla giriş yapılır. Create new düğmesinin yanındaki oka tıklanır ve listenin en altındaki Decimal - Meters seçilir. Ekranın üstünde ekran kartı veya yavaşlık uyarısı çıkarsa Do Not Show Again ya da × ile kapatılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img001.jpg",
+     "cap": "<b>Şekil 9a: Metre birimli şablonun seçilmesi</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Arayüzün bölümleri:</b> Araçlar solda dikey bir çubuktadır. En alttaki ··· düğmesi daire, yay, ofset gibi diğer araçları açar. Sağdaki Entity Info, Materials, Shadows, Model Info gibi paneller adlarına tıklanınca açılır. Ölçü kutusu sağ alttadır. Sol üstteki ☰ ana menüdür. Save düğmesi de oradadır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 9b: SketchUp Free arayüzü</b>"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SketchUp&#x27;ı açıp hesabıyla giriş yapar ve boş bir şablon seçer: Create new düğmesinin yanındaki oka tıklanır ve listenin en altındaki Decimal - Meters seçilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Orbit, Pan ve Zoom araçlarını sırayla deneyerek sahnede rahatça dolaşmayı öğrenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelin içinde kaybolduğunda Zoom Extents ile geri dönmeyi dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dikdörtgen aracıyla zemine bir dikdörtgen çizer, ardından Push/Pull ile yukarı çekerek ilk kutusunu oluşturur. Bu aşamada ölçü verilmesi beklenmez, amaç iki boyutlu bir yüzeyin üç boyutlu bir cisme dönüşmesini görmektir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 – Dikdörtgen:</b> R tuşuna basılır veya soldaki dikdörtgen simgesine tıklanır. Zeminde bir noktaya tıklanır, fare çapraz yönde çekilir. İstenirse 4,3 yazılıp Enter&#x27;a basılır. Bilgisayarın bölge ayarına göre 4;3 yazmak gerekebilir. Bu konu 11. haftada ayrıntılı anlatılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img003.jpg",
+     "cap": "<b>Şekil 9c: Dikdörtgen çizimi</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 4 – Push/Pull ile kutu:</b> P tuşuna basılır, dikdörtgenin yüzeyine tıklanır, fare yukarı çekilir ve ikinci kez tıklanır. Ölçü vermek için çekerken 2.5 yazılıp Enter&#x27;a basılır. Türkçe ayarlı bilgisayarda 2,5 yazılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img004.jpg",
+     "cap": "<b>Şekil 9d: Push/Pull ile oluşan kutu</b>"
+    },
+    {
+     "t": "li",
+     "h": "Modelini kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 6 – Kaydetme:</b> Sol üstteki Save düğmesine basılır. İlk kayıtta klasör olarak SketchUp seçilir, alttaki Name kutusuna Türkçe karakter kullanmadan bir ad yazılıp Save here&#x27;a basılır. No Internet Connection veya Unable to Reach Trimble Connect uyarısı çıkarsa Okay&#x27;e basılır: model tarayıcıda saklanır, bağlantı gelince kendisi eşitlenir. Bu durumda sekme kapatılmamalıdır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img005.jpg",
+     "cap": "<b>Şekil 9f: Kaydetme penceresi</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kutusunun etrafında dönerek üstten, yandan ve alttan nasıl göründüğünü inceler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Standart görünümleri dener: Top adlı üstten, Front adlı önden ve Iso adlı serbest görünüm arasında geçiş yapar. Nasıl yapılacağı aşağıdaki 5. adımda anlatılmıştır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 5 – Standart görünümler:</b> Sol üstteki büyüteç simgesine tıklanır, arama kutusuna Top yazılır ve Top View seçilir. Aynı yolla Front View ve Isometric View açılır. Kaybolunduğunda Ctrl + Shift + E kısayoluyla çalışan Zoom Extents modeli ekrana sığdırır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img006.jpg",
+     "cap": "<b>Şekil 9e: Arama kutusundan görünüm seçme</b>"
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Orbit ile Pan arasındaki fark ne? Kutunuza alttan baktığınızda ne gördünüz? Mavi eksen neyi temsil ediyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta SketchUp&#x27;ın temel çalışma mantığını oluşturan çizim araçlarının öğrenileceği Temel Çizim Araçları: Çizgi ve Şekil konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kamera kontrolünde zorlanan öğrencilerin yanına gidilir. Yalnızca Orbit ve Zoom araçlarıyla çalışılır. Fare tekerleği kullanımı birlikte denenerek alışması sağlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, 3D Warehouse kütüphanesini keşfetmeleri ve oradan indirdikleri hazır bir modeli sahneye ekleyerek incelemeleri istenir."
+ ]
+}

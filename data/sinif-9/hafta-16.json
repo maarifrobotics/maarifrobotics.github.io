@@ -1,0 +1,467 @@
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Dijital Çıkış: LED ve Buzzer Kontrolü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Fikirlerini üretime dönüştürür."
+ },
+ "kazanim": [
+  "Breadboard üzerinde LED devresi kurup Arduino ile kontrol eder.",
+  "Buzzer kullanarak sesli uyarı üreten bir sistem yazar."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "Breadboard ve jumper kablolar",
+  "Kırmızı, sarı ve yeşil LED, 220 ohm dirençler",
+  "Pasif buzzer",
+  "Arduino IDE yüklü bilgisayarlar"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta yakılan ledin karta lehimli olduğu, yani kendi kurdukları bir devre olmadığı hatırlatılarak derse başlanır. Bu hafta ilk kez kendi devrelerini kuracakları ve kodla kontrol edecekleri duyurulur. Kodun ekrandan çıkıp ışığa ve sese dönüşeceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün yazdıkları kodun ilk kez fiziksel bir sonuç üreteceği belirtilir. Üretken bireylerin bir fikri yalnızca düşünmekle kalmayıp onu somut ve işleyen bir ürüne dönüştürdüğü açıklanır. Ekranda çalışan bir programın ancak dış dünyada bir iş yaptığında gerçek bir ürüne dönüştüğü vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Dijital çıkışın ne demek olduğu anlatılır: Dijital pin yalnızca iki durumdan birinde olur: açık (HIGH, 5 volt) veya kapalı (LOW, 0 volt). LED yakmak ve söndürmek bu iki durumla yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Direncin neden gerekli olduğu açıklanır: LED fazla akımda yanar ve bozulur. Seri bağlanan direnç akımı sınırlar ve LED&#x27;i korur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Trafik ışıkları, cihazlardaki açık-kapalı ışıkları ve fırınların sesli uyarıları dijital çıkışla kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Breadboard&#x27;un iç yapısı gösterilir: Kenardaki güç hatları yatay olarak boydan boya bağlıdır, ortadaki delikler ise beşerli gruplar hâlinde dikey olarak bağlıdır. Bazı büyük breadboard&#x27;larda kenardaki güç hatları ortadan ikiye bölünmüştür. Bu durum kırmızı ve mavi çizgideki boşluktan anlaşılır. Böyle bir breadboard&#x27;da iki yarı kısa bir kabloyla birleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;in kutuplu bir eleman olduğu belirtilir: uzun bacak artı uçtur, kısa bacak eksi uçtur. Ters bağlanırsa yanmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Direncin neden zorunlu olduğu açıklanır. Arduino&#x27;nun pini 5 volt verir, LED&#x27;in güvenli çalışma akımı ise yaklaşık 20 miliamperdir. Direnç konulmazsa akım güvenli sınırın çok üzerine çıkar. Hem LED hem de Arduino&#x27;nun pini zarar görebilir. 220 ohmluk dirençle akım yaklaşık 14 miliamper civarında kalır. Bu yüzden 220 ohmluk direnç kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre bağlantısı tarif edilir: Arduino&#x27;nun 8 numaralı pininden direnç üzerinden LED&#x27;in uzun bacağına gidilir, LED&#x27;in kısa bacağı GND&#x27;ye bağlanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img030.jpg",
+     "cap": "<b>Şekil 16a: LED ve buzzer bağlantılarının devre şeması. </b>Şemalar okunaklı olsun diye her parça ayrı çizilmiştir. Hepsi aynı Arduino kartına bağlanır. Birden fazla parça 5V veya GND&#x27;ye bağlanacaksa breadboard&#x27;un kenarındaki kırmızı + şerit bir kez Arduino&#x27;nun 5V pinine, mavi − şerit bir kez GND pinine bağlanır. Parçalar bu şeritlere takılır. Kablo renkleri: kırmızı 5V, siyah GND, diğer renkler sinyal."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img031.jpg",
+     "cap": "<b>Şekil 16b: Breadboard üzerinde kurulum. </b>İlk adımda yalnızca 8 numaralı pindeki direnç ve LED kurulur. Kayan ışık adımında 9 ve 10 numaralı pinlerdeki LED&#x27;ler, melodi adımında buzzer eklenir. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir."
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. 220 Ω direnç",
+       "bir ucu → h3, diğer ucu → h6"
+      ],
+      [
+       "3. LED (sarı)",
+       "uzun bacak (+) → g6, kısa bacak (−) → g7"
+      ],
+      [
+       "4. 220 Ω direnç",
+       "bir ucu → h10, diğer ucu → h13"
+      ],
+      [
+       "5. LED (yeşil)",
+       "uzun bacak (+) → g13, kısa bacak (−) → g14"
+      ],
+      [
+       "6. 220 Ω direnç",
+       "bir ucu → h17, diğer ucu → h20"
+      ],
+      [
+       "7. LED (kırmızı)",
+       "uzun bacak (+) → g20, kısa bacak (−) → g21"
+      ],
+      [
+       "8. Buzzer",
+       "+ bacak → g24, − bacak → g27"
+      ],
+      [
+       "9. Kablo (siyah)",
+       "breadboard j7 → breadboard alt − (mavi) şerit, 7. sütun"
+      ],
+      [
+       "10. Kablo (siyah)",
+       "breadboard j14 → breadboard alt − (mavi) şerit, 14. sütun"
+      ],
+      [
+       "11. Kablo (siyah)",
+       "breadboard j21 → breadboard alt − (mavi) şerit, 21. sütun"
+      ],
+      [
+       "12. Kablo (siyah)",
+       "breadboard j27 → breadboard alt − (mavi) şerit, 27. sütun"
+      ],
+      [
+       "13. Kablo (sarı)",
+       "Arduino ~10 → breadboard j3"
+      ],
+      [
+       "14. Kablo (yeşil)",
+       "Arduino ~9 → breadboard j10"
+      ],
+      [
+       "15. Kablo (mavi)",
+       "Arduino 8 → breadboard j17"
+      ],
+      [
+       "16. Kablo (turuncu)",
+       "Arduino 7 → breadboard j24"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Üç komut tanıtılır ve akıllı tahtada kod yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ledPin = 8;                     // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(ledPin, OUTPUT);          // ledPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(ledPin, HIGH);       // ledPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(500);                       // 500 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(ledPin, LOW);        // ledPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(500);                       // 500 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Pin numarasının en başta bir değişkene atanmasının faydası belirtilir: devrede pin değişirse yalnızca tek bir satır güncellenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buzzer tanıtılır. Pasif buzzer&#x27;ın frekans verilerek çalıştığı, bu sayede farklı notalar üretebildiği açıklanır. Frekansın saniyedeki titreşim sayısı olduğu, sayı büyüdükçe sesin inceldiği belirtilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "int buzzer = 7;                     // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// do re mi fa sol frekansları"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int notalar[] = {262, 294, 330, 349, 392};"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(buzzer, OUTPUT);          // buzzer pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (int i = 0; i &lt; 5; i++) {     // beş nota için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tone(buzzer, notalar[i]);       // sıradaki notayı çalar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    delay(400);                     // 400 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  noTone(buzzer);                   // sesi durdurur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(1000);                      // 1 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Python&#x27;daki liste yapısının Arduino&#x27;da dizi olarak karşılık bulduğu ve döngü mantığının aynı kaldığı fark ettirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Breadboard&#x27;da LED devresini kurup 8 numaralı pine bağlar ve temel kodu yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "LED&#x27;i ters çevirerek yanmadığını gözlemler ve kutupluluğu doğrular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Buzzer&#x27;ı 7 numaralı pine bağlayıp melodi kodunu dener. Frekans değerlerini değiştirerek sesin nasıl değiştiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devreye ikinci ve üçüncü LED&#x27;i kendi dirençleriyle ekleyerek üçlü bir dizi oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Diziyi ve döngüyü kullanarak kayan ışık efekti yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ledler[] = {8, 9, 10};          // LED pinleri dizisi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {  // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (int i = 0; i &lt; 3; i++) {     // üç LED için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pinMode(ledler[i], OUTPUT);     // LED pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (int i = 0; i &lt; 3; i++) {     // üç LED için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // ledler[i] pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(ledler[i], HIGH);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    delay(200);                     // 200 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // ledler[i] pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(ledler[i], LOW);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Işık ve sesi birleştirerek basit bir uyarı sistemi yazar. Kırmızı LED 8, buzzer 7 numaralı pine bağlanır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "int kirmizi = 8;                    // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int buzzer = 7;                     // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {  // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(kirmizi, OUTPUT);  // kirmizi pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(buzzer, OUTPUT);  // buzzer pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(kirmizi, HIGH);  // kirmizi pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tone(buzzer, 880);                // 880 Hz ses çıkarır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(300);                       // 300 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(kirmizi, LOW);  // kirmizi pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tone(buzzer, 440);                // 440 Hz ses çıkarır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(300);                       // 300 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kendi siren ritmini tasarlayarak frekansları ve süreleri kişiselleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Gruplar tasarladıkları siren seslerini kısaca dinletir. Ders şu sorularla değerlendirilir: Direnci koymasaydık ne olurdu? LED&#x27;i ters taktığınızda neden yanmadı? Python&#x27;daki liste ile buradaki dizi arasında ne fark gördünüz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta devrenin ilk kez dış dünyadan girdi alacağı Dijital Giriş: Buton ve Koşullu Yapılar konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Devreyi kurmakta zorlanan öğrencilerin yanına gidilir. Breadboard&#x27;un bağlantı sıraları tek tek gösterilip tek ledli devre birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, bildikleri bir şarkının ilk cümlesini nota dizisi ve süre dizisi kullanarak çaldırmaları istenir. Ayrıca üç ledi trafik lambası mantığında sıralı çalıştıran bir kod yazabilirler."
+ ]
+}

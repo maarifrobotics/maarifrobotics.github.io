@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261211g";
+const SURUM = "?v=20261211h";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -302,20 +302,23 @@ async function haftaSayfasi() {
     const bosluk = h.match(/^\s*/)[0];
     let s = bosluk + c(h.trim());
     const ham = cozHtml(s);
-    const m = s.match(/(^|\s)(#\s.*)$/);
+    const m = s.match(/(^|\s)(#\s.*)$/) || s.match(/(^|\s|;|\{|\))(\/\/.*)$/);
     if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
     return [s, ham];
   };
   let kodNo = 0, sbSpecler = [], simSpecler = [];
   const kodPencere = (satirlar, hamlar) => {
     const kod = hamlar.join("\n");
-    const python = !hamlar.some((l) => /^\s*(when|set|initialize)\s/.test(l));
+    const arduino = hamlar.some((l) => /\b(void\s+(setup|loop)|pinMode|digitalWrite|digitalRead|analogWrite|analogRead|Serial\.|delay\(|#include)\b|^\s*(int|float|long|const|bool|String|byte)\s+\w+.*;/.test(l));
+    const kodular = !arduino && hamlar.some((l) => /^\s*(when|set|initialize|call)\s/.test(l));
+    const ciktiMi = hamlar.every((l) => /^\s*(\w+(Error|Exception)\b|Traceback|File ")/.test(l));
+    const python = !arduino && !kodular && !ciktiMi;
     kodNo++;
-    const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${python ? "py" : "txt"}`;
-    return `<div class="kodpencere" data-python="${python ? 1 : 0}" data-dosya="${dosya}" data-kod="${esc(kod)}">
-      <div class="kodbar"><span class="kodetiket">${python ? "🐍 Python" : "🧩 Kodular"}</span>
+    const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${python ? "py" : arduino ? "ino" : "txt"}`;
+    return `<div class="kodpencere${arduino ? " arduino" : ""}" data-python="${python ? 1 : 0}" data-dosya="${dosya}" data-kod="${esc(kod)}">
+      <div class="kodbar"><span class="kodetiket">${python ? "🐍 Python" : arduino ? "♾️ Arduino" : ciktiMi ? "⚠️ " + t("cikti") : "🧩 Kodular"}</span>
         <span class="kodbtn">${python ? `<button class="kb-calistir">▶ ${t("calistir")}</button>` : ""}
-        ${python ? `<button class="kb-indir">⬇ ${t("indir_kod")}</button>` : ""}
+        ${python || arduino ? `<button class="kb-indir">⬇ ${t("indir_kod")}</button>` : ""}
         <button class="kb-kopyala">⧉ ${t("kopyala")}</button></span></div>
       <pre class="kodblok"><code>${satirlar.join("\n")}</code></pre>
       <div class="kodcikti" hidden></div></div>`;
@@ -346,6 +349,7 @@ async function haftaSayfasi() {
         else if (b.t === "widget") o += `<figure class="simalan"><div class="widget" data-tip="${b.tip}" data-i="${simSpecler.push(b.spec || {}) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div>${YAZDIR ? "" : `<div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.spec.appsim ? `<div class="appsim" data-i="${sbSpecler.length - 1}"></div>` : ""}`}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "img") o += `<figure><img src="${kok + b.src}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "tablo") o += `<div class="tkaydir"><table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
         else o += `<p>${c(b.h)}</p>`;
       }
     }

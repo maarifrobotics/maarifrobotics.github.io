@@ -1,0 +1,448 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Servo Motor ile Hareket Kontrolü",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Amaçlarına yönelik davranışlar sergiler."
+ },
+ "kazanim": [
+  "Servo motorun açı kontrolü mantığını açıklar.",
+  "Sensör verisine göre servoyu belirlenen açılara döndüren bir sistem kurar."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "Breadboard ve jumper kablolar",
+  "SG90 servo motor",
+  "Potansiyometre, HC-SR04 ultrasonik sensör",
+  "Bariyer kolu için karton ve çubuk",
+  "Birden fazla servo kullanılacaksa harici güç kaynağı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Şimdiye kadar kurulan sistemlerin hepsinin haber verdiği ama hiçbirinin bir şey yapmadığı fark ettirilerek derse başlanır. Işık yanıyor, buzzer ötüyor, ekranda değer görünüyor. Ancak hiçbir nesne yerinden kımıldamıyor. Öğrencilere sistemin uyarmak yerine doğrudan harekete geçmesi hâlinde nelerin mümkün olacağı sorulur. Bu hafta devreye ilk hareketli elemanın ekleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün rastgele dönen değil, belirlenen açıya tam olarak giden bir motoru kontrol edecekleri belirtilir. Bilinçli bireylerin davranışlarını ulaşmak istedikleri amaca göre düzenlediği, nereye varacağını bilerek hareket ettiği açıklanır. Servo motorun diğer motorlardan farkının tam olarak bu olduğu, hedeflenen konuma gidip orada durduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Servo motorun normal motordan farkı anlatılır: Normal motor sürekli döner. Servo motor ise istenen açıya gider ve orada durur. İçindeki küçük devre, motorun hangi açıda olduğunu sürekli kontrol eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Açı kontrolünün nasıl yapıldığı açıklanır: Arduino servoya belirli uzunlukta sinyaller gönderir. Sinyalin uzunluğu servonun döneceği açıyı belirler; Servo kütüphanesi bu hesabı bizim yerimize yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otopark bariyerleri, uzaktan kumandalı uçakların kanat kapakçıkları ve robot kolların eklemleri servo motorlarla hareket eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Servo motorun farkı açıklanır. Normal bir motor sürekli döner ve nerede olduğunu bilmez. Servo ise içinde bir konum sensörü ve kontrol devresi barındırır, söylenen açıya gider ve orada kalmak için kendini sürekli düzeltir. Çalışma aralığının sıfır ile yüz seksen derece arasında olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç kablosu tanıtılır: kahverengi veya siyah kablo GND&#x27;ye, kırmızı kablo beş volta, turuncu veya sarı kablo ise sinyal pinine bağlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir uyarı paylaşılır: servo motor hareket ederken yüksek akım çeker. Tek servo Arduino&#x27;nun beş volt pininden beslenebilir ancak iki veya daha fazla servo kullanılacaksa harici güç kaynağı gerekir. Harici besleme kullanıldığında GND hatlarının ortaklanması gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.jpg",
+     "cap": "<b>Şekil 21a: Servo, potansiyometre ve HC-SR04 bağlantılarının devre şeması. </b>Şemalar okunaklı olsun diye her parça ayrı çizilmiştir. Hepsi aynı Arduino kartına bağlanır. Birden fazla parça 5V veya GND&#x27;ye bağlanacaksa breadboard&#x27;un kenarındaki kırmızı + şerit bir kez Arduino&#x27;nun 5V pinine, mavi − şerit bir kez GND pinine bağlanır. Parçalar bu şeritlere takılır. Kablo renkleri: kırmızı 5V, siyah GND, diğer renkler sinyal."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.jpg",
+     "cap": "<b>Şekil 21b: Breadboard üzerinde kurulum. </b>Servonun üç kablosu doğrudan Arduino&#x27;ya ve breadboard şeritlerine bağlanır. Kablo ucu yetişmezse erkek-erkek jumper kabloyla uzatılır. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir."
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. Kablo (kırmızı)",
+       "Arduino 5V → breadboard alt + (kırmızı) şerit, 1. sütun"
+      ],
+      [
+       "3. Potansiyometre",
+       "sol bacak → i3, orta bacak → i5, sağ bacak → i7"
+      ],
+      [
+       "4. HC-SR04 sensörü",
+       "VCC → f13, Trig → f14, Echo → f15, GND → f16"
+      ],
+      [
+       "5. Kablo (kırmızı)",
+       "breadboard j3 → breadboard alt + (kırmızı) şerit, 3. sütun"
+      ],
+      [
+       "6. Kablo (siyah)",
+       "breadboard j7 → breadboard alt − (mavi) şerit, 7. sütun"
+      ],
+      [
+       "7. Kablo (kırmızı)",
+       "breadboard j13 → breadboard alt + (kırmızı) şerit, 13. sütun"
+      ],
+      [
+       "8. Kablo (siyah)",
+       "breadboard j16 → breadboard alt − (mavi) şerit, 16. sütun"
+      ],
+      [
+       "9. Kablo (yeşil)",
+       "Arduino A0 → breadboard j5"
+      ],
+      [
+       "10. Kablo (sarı)",
+       "Arduino ~6 → breadboard j14"
+      ],
+      [
+       "11. Kablo (turkuaz)",
+       "Arduino 7 → breadboard j15"
+      ],
+      [
+       "12. Kablo (turuncu)",
+       "servo turuncu kablo → Arduino ~9"
+      ],
+      [
+       "13. Kablo (kırmızı)",
+       "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 28. sütun"
+      ],
+      [
+       "14. Kablo (kahverengi)",
+       "servo kahverengi kablo → breadboard alt − (mavi) şerit, 29. sütun"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Servo kütüphanesi tanıtılır ve akıllı tahtada kod yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo servom;                       // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.attach(9);                 // servo 9. pine bağlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.write(0);                  // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(1000);                      // 1 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.write(90);                 // servoyu 90 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(1000);                      // 1 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.write(180);                // servoyu 180 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(1000);                      // 1 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Yumuşak hareket için kademeli dönüş gösterilir ve bekleme süresinin hız kontrolü anlamına geldiği belirtilir (bu döngü loop() içine, servom.write satırlarının yerine yazılır):",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "for (int aci = 0; aci &lt;= 180; aci++) {  // 0&#x27;dan 180&#x27;e birer derece"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.write(aci);                // servoyu bu açıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(15);                        // 15 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Servoyu bağlayıp temel kodu yükler ve üç açı arasında hareket ettiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kademeli dönüş kodunu deneyip bekleme süresini değiştirerek hız farkını fark eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Servoyu elle çevirmeye çalışıp direndiğini görür, konumunu koruma özelliğini bizzat hisseder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Potansiyometreyle servo açısını kontrol eden kodu yazar. On sekizinci haftada öğrenilen map fonksiyonunun burada da işe yaradığını görür:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo servom;                       // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {  // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.attach(9);                 // servo 9. pine bağlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // pot değerini açıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int aci = map(analogRead(A0), 0, 1023, 0, 180);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.write(aci);  // servoyu bu açıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(20);                        // 20 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ultrasonik sensörü ekleyerek otomatik bariyer sistemi kurar. Servo 9 numaralı pini kullandığı için sensörün Trig ucu 6, Echo ucu 7 numaralı pine bağlanır. Böylece 19. haftadaki bağlantı değiştirilmiş olur:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo servom;                       // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int trigPin = 6;                    // 6 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int echoPin = 7;                    // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "long sure;                          // yankı süresi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float mesafe;                       // mesafe (cm)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {  // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  servom.attach(9);                 // servo 9. pine bağlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(trigPin, OUTPUT);  // trigPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(echoPin, INPUT);  // echoPin pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);  // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, HIGH);  // trigPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(trigPin, LOW);  // trigPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yankının dönme süresini ölçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sure = pulseIn(echoPin, HIGH);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  mesafe = (sure * 0.0343) / 2;     // süreyi cm&#x27;ye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mesafe &lt; 20) {                // 20 cm&#x27;den yakın mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    servom.write(90);  // servoyu 90 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    servom.write(0);  // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(100);                       // 100 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Servo koluna karton bir çubuk takarak hareketi görünür hâle getirir ve sistemi test eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Servo ile normal motor arasındaki temel fark ne? İki servoyu Arduino&#x27;dan beslersek ne olur? Kademeli dönüşle ani dönüş arasında hangisi daha gerçekçi görünüyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Arduino modülünde öğrenilen tüm parçaların tek bir sistemde birleştirileceği Proje: Otomatik Sistem konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kütüphane veya bağlantıda zorlanan öğrencilerin yanına gidilir. Yalnızca iki açı arasında gidip gelen en basit kod birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, ultrasonik sensörü servo üzerine monte edip tarama yapan bir radar kurmaları istenir. Servo dönerken her açıda mesafe ölçülüp seri ekrana açı ve mesafe çifti yazdırılır."
+ ]
+}

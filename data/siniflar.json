@@ -92,7 +92,17 @@
   },
   {
    "sinif": 9,
-   "aktif": false
+   "aktif": true,
+   "hafta": 32,
+   "ck": 5,
+   "etiketler": [
+    "Python",
+    "Proje",
+    "SketchUp",
+    "Arduino",
+    "Kodular"
+   ],
+   "alt": "Python ile Programlama • 3D Tasarım • Arduino • Mobil Uygulama Geliştirme"
   },
   {
    "sinif": 10,

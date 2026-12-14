@@ -1,0 +1,441 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Bluetooth ile Arduino'ya Bağlanma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Verilen görevlerden daha fazlasını yapmaya gayret eder."
+ },
+ "kazanim": [
+  "HC-05 modülünü Arduino&#x27;ya bağlayarak kablosuz haberleşme kurar.",
+  "Kodular uygulamasından gönderdiği komutlarla devreyi kontrol eder."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "HC-05 Bluetooth modülü",
+  "Breadboard, jumper kablolar",
+  "LED, buzzer, servo motor, dirençler",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı",
+  "Direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yılın başından beri öğrenilen alanlar tahtada hatırlatılarak derse başlanır: Python ile programlama mantığı, SketchUp ile tasarım, Arduino ile devre kontrolü. Ardından 8. sınıfta Kodular ile yapılan yapılacaklar listesi, salla-zar ve kamera uygulamaları hatırlatılır: Designer ekranında bileşen yerleştirme, Blocks ekranında olaylar, değişkenler, listeler ve Companion ile test. Kodular Creator hesabına giriş yapılıp Companion uygulamasının telefonda hazır olduğu kontrol edilir. Bu haftanın yılın en özel derslerinden biri olduğu duyurulur: kendi yazdıkları uygulamayla, kendi kurdukları devreyi, kablosuz olarak kontrol edecekler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün tek bir alanla yetinmeyip öğrendikleri her şeyi bir araya getiren bir sistem kuracakları belirtilir. Üretken bireylerin kendisinden beklenenin ötesine geçip parçaları birleştirerek daha kapsamlı bir bütün ürettiği açıklanır. Ayrı ayrı çalışan parçaları birbiriyle konuşturmanın, tek başına her birinden daha değerli bir iş olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kablosuz haberleşmenin nasıl çalıştığı anlatılır: Bluetooth, kısa mesafede radyo dalgalarıyla veri gönderen bir teknolojidir. HC-05 modülü, Arduino&#x27;ya bu yeteneği kazandırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eşleştirmenin neden gerektiği açıklanır: Telefon çevredeki birçok Bluetooth cihazını görür. Eşleştirme ve şifre, telefonun yalnızca doğru cihaza bağlanmasını ve başkalarının araya girmemesini sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Kablosuz kulaklıklar, akıllı saatler, araç multimedya sistemleri ve akıllı ampuller telefonla Bluetooth üzerinden haberleşir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Seri haberleşme mantığı açıklanır. Yirminci haftada Arduino ile bilgisayar arasında USB üzerinden kurulan iletişimin aynısının burada kablosuz yapıldığı belirtilir. Telefon bir karakter gönderir, Arduino bu karakteri okur ve karşılığında bir iş yapar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "HC-05 modülünün bağlantısı gösterilir. Kritik bir uyarı yapılır: modülün RX pini üç buçuk volt ile çalışır, Arduino ise beş volt gönderir. Bu yüzden RX hattına direnç bölücü konulmalıdır, aksi hâlde modül zarar görebilir. Direnç bölücünün bağlanışı: Arduino&#x27;nun 3 numaralı pininden 1 kilo ohm direnç üzerinden HC-05&#x27;in RX bacağına gidilir. HC-05&#x27;in RX bacağı ayrıca 2 kilo ohm direnç üzerinden GND&#x27;ye bağlanır. Böylece 5 voltluk sinyal yaklaşık 3,3 volta düşer. HC-05&#x27;in TX bacağı doğrudan 2 numaralı pine bağlanabilir.",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "HC-05",
+       "Arduino"
+      ],
+      [
+       "VCC",
+       "5V"
+      ],
+      [
+       "GND",
+       "GND"
+      ],
+      [
+       "TX",
+       "Pin 2, yazılım seri RX"
+      ],
+      [
+       "RX",
+       "Pin 3, direnç bölücü üzerinden"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Donanım seri portunun kod yüklerken kullanıldığı, bu yüzden Bluetooth için yazılım seri kütüphanesinin tercih edildiği açıklanır. Modül 2 ve 3 numaralı pinlere bağlandığı için kod yüklerken kabloları çıkarmaya gerek yoktur. Bu işlem yalnızca modül 0 ve 1 numaralı pinlere bağlansaydı gerekirdi.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img046.jpg",
+     "cap": "<b>Şekil 23a: HC-05, LED ve buzzer bağlantılarının devre şeması. </b>Şemalar okunaklı olsun diye her parça ayrı çizilmiştir. Hepsi aynı Arduino kartına bağlanır. Birden fazla parça 5V veya GND&#x27;ye bağlanacaksa breadboard&#x27;un kenarındaki kırmızı + şerit bir kez Arduino&#x27;nun 5V pinine, mavi − şerit bir kez GND pinine bağlanır. Parçalar bu şeritlere takılır. Kablo renkleri: kırmızı 5V, siyah GND, diğer renkler sinyal."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img047.jpg",
+     "cap": "<b>Şekil 23b: Breadboard üzerinde kurulum. </b>HC-05 modüllerinde bacak sırası üreticiye göre değişebilir. Kablolar modülün üzerindeki VCC, GND, TXD ve RXD yazılarına bakılarak takılır. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir."
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. Kablo (kırmızı)",
+       "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"
+      ],
+      [
+       "3. 220 Ω direnç",
+       "bir ucu → h2, diğer ucu → h5"
+      ],
+      [
+       "4. LED (kırmızı)",
+       "uzun bacak (+) → g5, kısa bacak (−) → g6"
+      ],
+      [
+       "5. Buzzer",
+       "+ bacak → g8, − bacak → g11"
+      ],
+      [
+       "6. HC-05 modülü",
+       "EN → f14, VCC → f15, GND → f16, TXD → f17, RXD → f18, STATE → f19"
+      ],
+      [
+       "7. 1 kΩ direnç",
+       "bir ucu → h18, diğer ucu → h22"
+      ],
+      [
+       "8. 2 kΩ direnç",
+       "bir ucu → j18, diğer ucu → alt − (mavi) şerit, 18. sütun (direnç dikey durur. Gövdesi + şeridin üzerinden geçer ama oraya takılmaz)"
+      ],
+      [
+       "9. Kablo (siyah)",
+       "breadboard j6 → breadboard alt − (mavi) şerit, 6. sütun"
+      ],
+      [
+       "10. Kablo (siyah)",
+       "breadboard j11 → breadboard alt − (mavi) şerit, 11. sütun"
+      ],
+      [
+       "11. Kablo (kırmızı)",
+       "breadboard j15 → breadboard alt + (kırmızı) şerit, 15. sütun"
+      ],
+      [
+       "12. Kablo (siyah)",
+       "breadboard j16 → breadboard alt − (mavi) şerit, 16. sütun"
+      ],
+      [
+       "13. Kablo (mavi)",
+       "Arduino 8 → breadboard j2"
+      ],
+      [
+       "14. Kablo (turuncu)",
+       "Arduino 7 → breadboard j8"
+      ],
+      [
+       "15. Kablo (yeşil)",
+       "Arduino 2 → breadboard j17"
+      ],
+      [
+       "16. Kablo (mor)",
+       "Arduino ~3 → breadboard j22"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Arduino tarafındaki kod akıllı tahtada yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ledPin = 8;                     // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int buzzer = 7;                     // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "char gelenVeri;                     // gelen harf"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(ledPin, OUTPUT);          // ledPin pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(buzzer, OUTPUT);          // buzzer pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bluetooth.begin(9600);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (bluetooth.available() &gt; 0) {  // telefondan veri geldi mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    gelenVeri = bluetooth.read();   // gelen harfi okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    Serial.println(gelenVeri);  // gelen harfi seri ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (gelenVeri == &#x27;A&#x27;) {         // A: lambayı aç"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      digitalWrite(ledPin, HIGH);   // ledPin pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // telefona yazı gönderir, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      bluetooth.println(&quot;Lamba acildi&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (gelenVeri == &#x27;K&#x27;) {  // K: lambayı kapat"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      digitalWrite(ledPin, LOW);    // ledPin pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // telefona yazı gönderir, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      bluetooth.println(&quot;Lamba kapandi&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (gelenVeri == &#x27;S&#x27;) {  // S: ses çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      tone(buzzer, 1000);           // 1000 Hz ses çıkarır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      delay(300);                   // 300 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      noTone(buzzer);               // sesi durdurur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kodular tarafındaki yapı gösterilir: BluetoothClient bileşeni eklenir, ListPicker ile eşleşmiş cihazlar listelenir, seçilen cihaza bağlanılır ve butonlarla karakter gönderilir. Android 12 ve üzeri telefonlarda uygulamanın Bluetooth için Yakındaki cihazlar iznine ihtiyacı vardır. İzin verilmezse eşleşmiş cihaz listesi boş gelir. Bunun için Screen1.Initialize olayına call Screen1.Ask For Permission bloğu eklenir ve permission Name ucuna Permission çekmecesinden BluetoothConnect seçilen blok takılır ya da izin telefonun Ayarlar → Uygulamalar bölümünden elle verilir. HC-05 klasik Bluetooth kullandığı için iPhone&#x27;larla çalışmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 – Arayüz:</b> Ekrana Bağlı değil yazan bir Label, Cihaz seç yazan bir List Picker ve bir Horizontal Arrangement içinde Aç, Kapat ve Ses yazan üç Button eklenir. Palette&#x27;te Bluetooth aranıp Bluetooth Client eklenir. Bileşen adları Components listesinin altındaki Rename düğmesiyle Label_Durum, Button_Ac, Button_Kapat, Button_Ses yapılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img048.jpg",
+     "cap": "<b>Şekil 23c: Bluetooth kontrol arayüzü</b>"
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 – Bloklar:</b> BeforePicking ile eşleşmiş cihazlar listelenir. AfterPicking içinde Connect bloğu if&#x27;in koşuluna takılır. Üç buton A, K ve S harflerini gönderir. Screen1.Initialize içinde Bluetooth izni istenir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 23d: Bluetooth kontrol blokları</b>"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "HC-05 modülünü direnç bölücüyle birlikte doğru şekilde bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino kodunu karta yükler. Bu sırada HC-05 bağlı kalabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Telefonun Bluetooth ayarlarından modülle eşleşir. Varsayılan şifrenin genellikle dört sıfır veya bir iki üç dört olduğu belirtilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da yeni proje açıp BluetoothClient bileşenini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "ListPicker ile eşleşmiş cihazları listeleyen ve seçilene bağlanan blokları kurar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when List_Picker1.BeforePicking: set List_Picker1.Elements to Bluetooth_Client1.Addresses And Names",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "when List_Picker1.AfterPicking: if call Bluetooth_Client1.Connect address List_Picker1.Selection then set Label_Durum.Text to &quot;Bağlı&quot;. Connect bloğu doğru veya yanlış sonucunu döndürdüğü için tek başına bırakılamaz. Control çekmecesindeki if bloğunun koşul ucuna takılır.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Aç ve kapat butonlarına karakter gönderen blokları ekler: call Bluetooth_Client1.Send Text text &quot;A&quot;",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamayı telefona kurup devreyi kablosuz kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bağlantı kurulmadan komut gönderilmesini engelleyen bir koşul ekler ve bağlantı durumunu ekranda gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu:</b> Her butonun Click olayındaki Send Text bloğu bir if bloğunun içine alınır. Koşul olarak Bluetooth_Client1 çekmecesindeki Bluetooth_Client1.Is Connected bloğu takılır. else kısmına set Label_Durum.Text to &quot;Önce cihaz seçin&quot; konur. Bağlantı durumunu yeşil ve kırmızı renkle göstermek 29. haftada ayrıntılı yapılır (Şekil 29d).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Servo motoru da kontrol edecek ek komutlar tanımlar veya Arduino&#x27;dan gelen yanıtı uygulamada gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu – Arduino&#x27;dan yanıt okuma:</b> Palette&#x27;ten Clock eklenir ve Timer Interval değeri 500 yapılır. when Clock1.Timer olayına bir if konur: Koşul olarak Math çekmecesindeki karşılaştırma bloğuyla call Bluetooth_Client1.Bytes Available To Receive &gt; 0 kurulur. Bytes Available To Receive, Kodular&#x27;da mor renkli bir call bloğudur. then kısmına set Label_Durum.Text to call Bluetooth_Client1.Receive Text bloğu konur ve number Of Bytes ucuna yine call Bluetooth_Client1.Bytes Available To Receive takılır. Arduino kodundaki bluetooth.println satırlarının yazdığı Lamba acildi gibi mesajlar ekranda görünür.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Gruplar sistemlerini çalıştırarak gösterir. Ders şu sorularla değerlendirilir: RX pinine neden direnç bölücü koyduk? Kod yüklerken hangi sorunla karşılaştınız? Bu sistemde yılın hangi modülleri bir araya geldi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta telefondan yalnızca harf değil sayı da gönderilerek LED parlaklığı ve servo açısının kaydırıcıyla ayarlanacağı Bluetooth ile Kaydırıcı Kontrolü: LED Parlaklığı ve Servo Açısı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bağlantı veya eşleşmede zorlanan öğrencilerin yanına gidilir. Yalnızca tek bir LED&#x27;i açıp kapatan iki butonlu en basit sistem birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, Arduino&#x27;dan telefona veri göndermeleri istenir. Sıcaklık sensöründen okunan değer Bluetooth üzerinden gönderilip uygulama ekranında anlık olarak gösterilir. Böylece iletişimin çift yönlü olduğu deneyimlenir."
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Döngüler: for ve while",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "for döngüsüyle belirli sayıda tekrar eden işlemler yapar.",
+  "while döngüsüyle bir koşul sağlanana kadar tekrar eden programlar yazar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada 1&#x27;den 100&#x27;e kadar sayıları yazdıran kodun döngüsüz hâli gösterilerek derse başlanır: yüz satırlık bir print() yığını. Öğrencilere &quot;Bu 1000&#x27;e kadar olsaydı ne yapardık?&quot; sorusu yöneltilir. Tekrar eden işler için çok daha kısa bir yol olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün aynı işi yüz kez yazmak yerine tek bir yapıyla halledecekleri belirtilir. Üretken bireylerin bir ürün ortaya koyarken alışılmış yolu tekrarlamak yerine daha verimli ve yenilikçi yöntemlerden yararlandığı açıklanır. Doğru yöntemin aynı işi hem daha kısa hem de değiştirilmesi kolay biçimde yaptığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Döngülerin neden kullanıldığı anlatılır: Bilgisayarın en güçlü yanı aynı işi yorulmadan ve hatasız binlerce kez tekrarlayabilmesidir. Döngü, aynı satırları tekrar tekrar yazmadan bu tekrarı yaptırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "for ile while arasındaki fark açıklanır: Kaç kez tekrar edileceği biliniyorsa for, bir koşul gerçekleşene kadar tekrar edilecekse while kullanılır. while döngüsünde koşul hiç değişmezse program sonsuza kadar döner.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Banka kartının şifresi üç kez yanlış girilince kart bloke olur. Bu, deneme hakkını sayan bir döngünün günlük hayattaki karşılığıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki döngü türü ve kullanım alanları karşılaştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "",
+       "for",
+       "while"
+      ],
+      [
+       "Ne zaman",
+       "Tekrar sayısı belliyse",
+       "Koşul sağlanana kadar"
+      ],
+      [
+       "Örnek",
+       "10 kez yazdır",
+       "Doğru şifre girilene kadar sor"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "<b>for ve range()</b> tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(5):        # 0, 1, 2, 3, 4"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Tekrar&quot;, i)              # tur numarasını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(1, 11):    # 1&#x27;den 10&#x27;a"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(i)                        # sayacı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(10, 0, -1): # 10&#x27;dan 1&#x27;e geriye"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(i)                        # sayacı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "range(baslangic, bitis, adim) yapısında bitiş değerinin dâhil olmadığı özellikle vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çarpım tablosu örneği yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = int(input(&quot;Hangi sayının çarpım tablosu? &quot;))  # sayıyı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(1, 11):              # 1&#x27;den 10&#x27;a kadar tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(sayi, &quot;x&quot;, i, &quot;=&quot;, sayi * i)  # çarpım satırını yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "<b>while</b> tanıtılır ve sonsuz döngü riski gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "sifre = &quot;&quot;                          # başta şifre boş"
+    },
+    {
+     "t": "kodsatir",
+     "h": "while sifre != &quot;1234&quot;:              # şifre doğru olana kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sifre = input(&quot;Şifreyi girin: &quot;)  # şifreyi sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if sifre != &quot;1234&quot;:             # şifre yanlış mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Yanlış şifre, tekrar deneyin.&quot;)  # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Giriş başarılı!&quot;)            # başarı mesajını yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "<b>Kritik uyarı:</b> while döngüsünde koşulu değiştiren bir satır yoksa program sonsuza kadar döner. Sonsuz döngüye girildiğinde <b>Ctrl+C</b> tuşlarıyla veya Thonny&#x27;nin üst kısmındaki kırmızı Durdur düğmesiyle durdurulabileceği gösterilir. Bu düğme İngilizce arayüzde Stop adıyla görünür. Öğretmen aşağıdaki kodla kasıtlı olarak sonsuz döngü çalıştırıp durdurarak bunu deneyimletir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "while True:                         # hiç bitmeyen döngü"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Durdur beni!&quot;)  # durmadan yazdırır (Ctrl+C ile durur)"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çarpım tablosu programını yazıp farklı sayılarla dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "1&#x27;den 100&#x27;e kadar olan sayıların toplamını hesaplayan programı yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "toplam = 0                          # toplam sıfırdan başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(1, 101):  # 1&#x27;den 100&#x27;e kadar tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    toplam = toplam + i             # sayıyı toplama ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;1&#x27;den 100&#x27;e kadar toplam:&quot;, toplam)   # 5050"
+    },
+    {
+     "t": "li",
+     "h": "Şifre programını yazıp yanlış ve doğru şifrelerle test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Deneme hakkı sınırlı bir sürüm yazarak while döngüsünü break komutuyla birlikte kullanır:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "dogru_sifre = &quot;gizli&quot;               # doğru şifre"
+    },
+    {
+     "t": "kodsatir",
+     "h": "hak = 3                             # deneme hakkı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "while hak &gt; 0:                      # hak bitene kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sifre = input(&quot;Şifreyi girin: &quot;)  # şifreyi sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if sifre == dogru_sifre:        # şifre doğru mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Giriş başarılı!&quot;)    # başarı mesajını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        break                       # döngüden hemen çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        hak = hak - 1               # bir hak eksiltir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # kalan hakkı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Yanlış! Kalan hakkınız:&quot;, hak)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if hak == 0:                        # hak bitti mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Erişim engellendi.&quot;)     # engel mesajını yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "break komutunun döngüyü anında sonlandırdığını gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayı tahmin oyunu yazar:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "import random  # random kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# 1-100 arası rastgele sayı tutar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "gizli = random.randint(1, 100)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "tahmin = 0                          # ilk tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "deneme = 0                          # deneme sayacı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "while tahmin != gizli:              # bulunana kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # tahmini alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tahmin = int(input(&quot;1-100 arası bir sayı tahmin edin: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    deneme = deneme + 1             # deneme sayısını artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if tahmin &gt; gizli:              # tahmin büyük mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Daha küçük bir sayı deneyin.&quot;)  # ipucu verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif tahmin &lt; gizli:            # tahmin küçük mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Daha büyük bir sayı deneyin.&quot;)  # ipucu verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# sonucu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Tebrikler! Sayıyı&quot;, deneme, &quot;denemede buldunuz.&quot;)"
+    },
+    {
+     "t": "li",
+     "h": "<b>Not – random:</b> import random satırı rastgele sayı üreten hazır bir kütüphaneyi programa ekler. random.randint(1, 100), iki uç da dahil olmak üzere 1 ile 100 arasında rastgele bir tam sayı verir. Öğrencilerin bu iki satırı ezberlemesi gerekmez. Kütüphane mantığı 7. haftada turtle ile ayrıca anlatılır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hangi problemde for, hangisinde while kullandınız ve neden? Sayı tahmin oyununu en az kaç denemede bitirdiniz, bir stratejiniz var mıydı? break olmasaydı şifre programı nasıl davranırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta birden fazla veriyi tek bir isim altında saklamayı sağlayan Listeler ve Veri Yönetimi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Döngü mantığında zorlanan öğrencilerin yanına gidilir. Yalnızca for i in range(5) ile ekrana beş satır yazdıran en basit örnek birlikte kurulup üzerine gidilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, iç içe for döngüsü kullanarak yıldızlardan bir üçgen deseni çizdirmeleri veya sayı tahmin oyununda ikili arama stratejisinin neden en fazla 7 denemede sonuç verdiğini araştırmaları istenir."
+ ]
+}

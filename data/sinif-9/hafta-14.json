@@ -1,0 +1,252 @@
+{
+ "no": 14,
+ "meta": {
+  "Konu": "Üç Boyutlu Yazdırmaya Hazırlık ve Model Dışa Aktarma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Teknolojik araçları amacına uygun kullanır."
+ },
+ "kazanim": [
+  "Bir modelin üç boyutlu yazdırılabilir olması için gereken koşulları açıklar.",
+  "Modelini STL formatında dışa aktarır ve dilimleme programında inceler."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp erişimi",
+  "Ultimaker Cura veya benzeri dilimleme programı",
+  "Varsa üç boyutlu yazıcı ve örnek baskı çıktıları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Varsa üç boyutlu yazıcıyla basılmış birkaç nesne sınıfta elden ele gezdirilerek derse başlanır. Yazıcının çalışma mantığı açıklanır: eriyen filament ince katmanlar hâlinde üst üste yığılır ve nesne aşağıdan yukarıya doğru inşa edilir. Öğrencilere ekranda güzel görünen her modelin basılamadığı belirtilir ve bu haftanın konusunun modeli baskıya hazır hâle getirmek olduğu duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün bir üretim teknolojisini kurallarına uygun biçimde kullanmayı öğrenecekleri belirtilir. Bilinçli bireylerin teknolojik araçları rastgele değil, gereklerine ve amacına uygun biçimde kullandığı açıklanır. Kurallarına uyulmadan gönderilen bir baskının saatlerce süren bir malzeme ve zaman kaybına yol açacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Üç boyutlu yazıcının nasıl çalıştığı anlatılır: Yazıcı, eritilmiş plastiği ince katmanlar hâlinde üst üste dökerek nesneyi aşağıdan yukarıya doğru üretir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Model dışa aktarmanın neden gerektiği açıklanır: Yazıcı SketchUp dosyasını doğrudan okuyamaz. Model STL biçiminde dışa aktarılır, dilimleme programı da onu katmanlara ve yazıcı komutlarına çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hastanelerde ameliyattan önce hastanın kemik modeli, fabrikalarda yedek parçalar, dişçilerde diş plakları üç boyutlu yazıcılarla üretilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Basılabilir bir modelin taşıması gereken koşullar tahtaya çıkarılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Koşul",
+       "Ne demek",
+       "Neden gerekli"
+      ],
+      [
+       "Katı olmalı",
+       "Model içi dolu, kapalı bir hacim olmalı",
+       "Yazıcı içi boş kabuğu anlamaz"
+      ],
+      [
+       "Delik olmamalı",
+       "Kaçak kenar, açık yüzey bulunmamalı",
+       "Su sızdırmayan bir kap gibi kapalı olmalı"
+      ],
+      [
+       "Duvar kalınlığı yeterli olmalı",
+       "En az 1,5 – 2 mm",
+       "İnce duvarlar basılamaz veya kırılır"
+      ],
+      [
+       "Ölçek doğru olmalı",
+       "Milimetre cinsinden gerçek boyut",
+       "Yanlış ölçek çok büyük veya minik baskı verir"
+      ],
+      [
+       "Aşırı çıkıntı olmamalı",
+       "Dikeyle 45 dereceden fazla açı yapan çıkıntılar destek ister",
+       "Havada başlayan katman düşer"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "SketchUp&#x27;ta bir modelin katı olup olmadığının nasıl kontrol edileceği gösterilir: model gruplandıktan sonra Entity Info panelinde Solid Group yazıyorsa model kapalıdır. Yazmıyorsa bir yerde açık kenar vardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Kontrol:</b> Model gruplanıp seçilir ve Entity Info paneline bakılır. Üstte Solid Group ve altında hacmi gösteren Volume yazıyorsa model basılmaya uygundur. Bu görünüm Şekil 12b&#x27;de verilmiştir. Birimi milimetreye çevirmek için Şekil 11b&#x27;deki listeden Millimeter seçilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçek konusundaki en sık hata açıklanır: SketchUp&#x27;ta metre ile çalışılırken model olduğu gibi aktarılırsa dilimleme programı bunu milimetre sanar ve nesne binlerce kat küçük veya büyük görünür. Bu yüzden basılacak modellerin milimetre biriminde ve gerçek boyutunda tasarlanması gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dışa aktarma yolu gösterilir: SketchUp Free&#x27;de sol üstteki ☰ simgeli ana menüden Download → STL seçilir. STL formatının, modelin yüzeylerini üçgenlerden oluşan bir ağ olarak sakladığı ve renk ile malzeme bilgisi taşımadığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım – STL indirme:</b> Sol üstteki ☰ ana menüye tıklanır, Download üzerine gelinir ve STL seçilir. Export menüsünde STL bulunmaz. Doğru yer Download menüsüdür.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img024.jpg",
+     "cap": "<b>Şekil 14a: Ana menü → Download → STL</b>"
+    },
+    {
+     "t": "li",
+     "h": "Cura adlı dilimleme programı akıllı tahtada açılır ve üç temel ayar tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Katman yüksekliği: İnce katman kaliteli ama yavaş, kalın katman hızlı ama kaba baskı verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Doluluk oranı: İç dolgu yüzdesi. Yüzde 15-20 çoğu parça için yeterlidir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Destek: Havada kalan bölümler için geçici dayanak üretir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dilimleme sonrası programın verdiği tahmini süre ve malzeme miktarı gösterilir. Küçük bir değişikliğin süreyi nasıl etkilediği canlı denenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir proje açıp birim ayarını milimetreye çevirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu:</b> En kolay yol, yeni model açarken Create new yanındaki oktan Decimal - Millimeters şablonunu seçmektir (Şekil 9a). Açık bir modelde ise Model Info → Length Units → Format: Millimeter yapılır (Şekil 11b).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino projeleri için kullanılabilecek küçük bir kutu tasarlar. Arduino UNO kartı yaklaşık 68,6 mm × 53,4 mm boyutundadır. İç ölçüler her yönde birkaç milimetre pay bırakılarak belirlenir. Önce dış ölçüler belirlenir, iç boşluk oluşturmak için Offset ve Push/Pull kullanılır, duvar kalınlığı en az 2 mm bırakılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Örnek kutu adımları:</b> 1) R ile 80;65 mm dikdörtgen çizilir. İngilizce ayarda 80,65 yazılır. 2) P ile 30 mm yukarı çekilir. 3) Offset aracını açan F ile üst yüzeye tıklanır, fare içeri çekilip 2 yazılır ve Enter&#x27;a basılır. Üstte 2 mm genişliğinde bir çerçeve oluşur. 4) P ile ortadaki iç yüzeye tıklanıp aşağı doğru 28 yazılır. Tabanda 2 mm et kalır ve kutunun içi boşalır. 5) Kutu üç kez tıklanıp sağ tıkla Make Group yapılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kutunun bir yüzüne kablo çıkışı için delik açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu:</b> Grubun içine çift tıklanarak girilir. Yan yüzeye C ile daire çizilir ve 8 mm çaplı bir delik için yarıçap olarak 4 yazılır. P ile daireye tıklanıp duvar kalınlığı kadar, yani 2 birim içeri itilir. Daire yüzeyi kaybolur ve delik açılır. Gruptan çıkmak için boş alana tıklanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelini gruplayıp Entity Info panelinden katı olup olmadığını kontrol eder. Katı değilse açık kenarı bulup kapatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İpucu:</b> Entity Info&#x27;da Solid Group yazmıyorsa modelde eksik bir yüzey vardır. Grubun içine girilip model çevrilir. Eksik yüzeyin kenarlarından biri üzerine L ile uç uca bir çizgi çizilince SketchUp yüzeyi yeniden oluşturur. Fazladan kalmış iç çizgiler E tuşuyla açılan Silgi aracıyla silinir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelini STL olarak dışa aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dilimleme programında dosyayı açıp modelin tabla üzerinde doğru boyutta göründüğünü doğrular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Katman yüksekliği ve doluluk oranını değiştirerek tahmini baskı süresinin nasıl değiştiğini not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yazıcı varsa öğretmen gözetiminde bir örnek baskı başlatılır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Modeliniz katı çıktı mı, çıkmadıysa sorunu nerede buldunuz? Doluluk oranını artırdığınızda süre nasıl değişti? Tasarladığınız kutu Arduino kartına gerçekten sığar mı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kodun ilk kez fiziksel bir devreyi kontrol edeceği Arduino ile Tanışma: Kart, Pinler ve IDE konusuna geçileceği belirtilerek SketchUp modülü tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> İçi boş kutu modellemekte zorlanan öğrencilerin yanına gidilir. Offset ve Push/Pull adımları birlikte uygulanır. Delik açma aşaması istenirse atlanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, kutularına geçmeli bir kapak tasarlamaları ve iki parçanın birbirine oturması için gereken yaklaşık 0,3 mm&#x27;lik tolerans payını hesaba katmaları istenir."
+ ]
+}

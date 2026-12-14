@@ -1,0 +1,163 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Telefon Sensörleriyle Kontrol: Eğme ve Sesli Komut",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Yenilikçi fikirler üretir."
+ },
+ "kazanim": [
+  "Telefonun ivmeölçer verisini servo açısına dönüştürerek eğme hareketiyle kontrol sağlar.",
+  "SpeechRecognizer bileşeniyle sesli komutları algılayıp Bluetooth komutuna çevirir."
+ ],
+ "materyal": [
+  "Arduino UNO ve USB kablosu",
+  "HC-05 Bluetooth modülü ve direnç bölücü için 1 kilo ohm ve 2 kilo ohm dirençler",
+  "Breadboard, jumper kablolar",
+  "LED ve 220 ohm direnç, servo motor",
+  "Android telefon veya tablet",
+  "Kodular Creator hesabı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Oyun kollarında eğerek yönlendirme ve akıllı asistanlarda sesli komutların nasıl çalıştığı sorulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "8. sınıftaki salla-zar oyununda kullanılan ivmeölçer hatırlatılır. Bugün aynı sensörün ve mikrofonun bir uzaktan kumandaya dönüşeceği duyurulur. Arduino tarafında 24. haftadaki kod hiç değiştirilmeden kullanılacaktır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı: </b>Girişimci bireylerin yenilikçi fikirler ürettiği açıklanır. Aynı devreyi buton, kaydırıcı, eğme ve ses gibi farklı yollarla kontrol etmenin, kullanıcılara yeni seçenekler sunduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Telefonun içindeki sensörler anlatılır: Akıllı telefonlarda ivmeölçer, jiroskop, pusula, mikrofon ve ışık sensörü vardır. Bu sensörler telefonun nasıl tutulduğunu ve çevresindeki ortamı algılar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eğme ve ses ile kontrolün neden yararlı olduğu açıklanır: Ekrana dokunmak her zaman mümkün değildir. Telefonu eğmek veya sesle komut vermek, özellikle hareket kısıtlılığı olan kişiler için daha erişilebilir bir yoldur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon yan çevrilince ekranın dönmesi ve yarış oyunlarında telefonu eğerek araba sürmek ivmeölçer sayesinde olur. Sesli asistanlar da mikrofondan gelen sesi komuta çevirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İvmeölçerin AccelerationChanged olayının xAccel, yAccel ve zAccel değerlerini verdiği gösterilir. Telefon sağa sola eğildiğinde xAccel değerinin yaklaşık -10 ile 10 arasında değiştiği bir etikette canlı izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu değerin 0–180 derecelik servo açısına çevrilmesi tahtada hesaplanır: 90 + xAccel × 9. Telefon düzken açı 90, tam sağa ya da sola eğikken 0 veya 180 olur (Şekil 26a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img052.jpg",
+     "cap": "<b>Şekil 26a: </b>Eğme ile servo kontrolü. xAccel değeri 9 ile çarpılıp 90 eklenerek açıya çevrilir, yuvarlanır ve &quot;S&quot; komutuyla gönderilir."
+    },
+    {
+     "t": "li",
+     "h": "Sesli komut için Media kategorisinden SpeechRecognizer ve bir mikrofon butonu eklenir. GetText çağrıldığında telefonun dinlemeye başladığı, söylenen cümlenin AfterGettingText olayındaki result değerine geldiği açıklanır. contains bloğuyla cümlede &quot;aç&quot; veya &quot;kapat&quot; kelimesinin geçip geçmediği kontrol edilir (Şekil 26b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img053.jpg",
+     "cap": "<b>Şekil 26b: </b>Sesli komut blokları. Mikrofon butonu dinlemeyi başlatır. Söylenen cümlede &quot;aç&quot; geçiyorsa LED tam parlaklıkta yanar, &quot;kapat&quot; geçiyorsa söner, ikisi de yoksa &quot;Komut anlaşılamadı&quot; yazılır."
+    },
+    {
+     "t": "li",
+     "h": "Sesli komut için telefonun internete bağlı olması gerekebileceği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik: </b>Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "24. haftadaki devreyi ve Arduino kodunu kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasına AccelerometerSensor ekler ve eğme ile servo kontrolünü kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "SpeechRecognizer ve mikrofon butonu ekleyerek &quot;aç&quot; ve &quot;kapat&quot; komutlarını çalıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Her iki kontrol yöntemini telefonda test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik: </b>Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hesaplanan açıyı 0 ile 180 arasında sınırlayan bir koşul ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Servo sürekli titriyorsa açıyı yalnızca önceki değerden 5 dereceden fazla değiştiğinde gönderen bir koşul ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hangi kontrol yöntemi hangi durumda daha kullanışlı? Sesli komut sisteminiz hangi cümlelerde yanıldı, neden?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta telefona gelen sensör verilerinin kaydedilip incelendiği Veri Kaydı ve Analizi: Sensör Günlüğü konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin: </b>Açı hesabında zorlanan öğrencilerin yanına gidilir. Önce xAccel 3&#x27;ten büyükse &quot;S180&quot;, -3&#x27;ten küçükse &quot;S0&quot;, değilse &quot;S90&quot; gönderen üç durumlu basit bir koşul kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin: </b>Hızlı tamamlayan öğrencilere sesli komutla &quot;yarım&quot; denildiğinde LED&#x27;i yarı parlaklıkta yakan ve &quot;kapıyı aç&quot; denildiğinde servoyu 90 dereceye getiren bir komut sözlüğü oluşturma görevi verilir."
+ ]
+}
