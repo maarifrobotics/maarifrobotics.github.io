@@ -300,10 +300,17 @@ builtins.input = _girdi
           return;
         }
         const once = alan.childNodes.length;
-        const kaplumbaga = /\bturtle\b/.test(kod);
+        // Parça kodlarda (import ve Turtle() satırı önceki kutudaysa) kaplumbağa nesnesi kendiliğinden tanımlanır
+        const tanimsiz = new Set();
+        for (const m of kod.matchAll(/\b([A-Za-z_]\w*)\.(forward|fd|backward|bk|back|right|rt|left|lt|penup|pu|pendown|pd|goto|setheading|circle|dot|color|pencolor|fillcolor|begin_fill|end_fill|pensize|speed|hideturtle)\(/g)) {
+          const ad = m[1];
+          if (ad !== "turtle" && !new RegExp("(^|\\n)\\s*" + ad + "\\s*=|\\b(as|for)\\s+" + ad + "\\b|def\\s+\\w+\\([^)]*\\b" + ad + "\\b").test(kod)) tanimsiz.add(ad);
+        }
+        const kaplumbaga = /\bturtle\b/.test(kod) || tanimsiz.size > 0;
+        const onEk = tanimsiz.size ? "import turtle\n" + [...tanimsiz].map((ad) => ad + " = turtle.Turtle()\n").join("") : "";
         try {
           if (kaplumbaga) await py.runPythonAsync("import turtle as _t\n_t._sifirla()");
-          await py.runPythonAsync(kod);
+          await py.runPythonAsync(onEk + kod);
         } catch (err) {
           const satirlar = String(err.message || err).trim().split("\n");
           yaz(satirlar[satirlar.length - 1], "hata");
