@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261211i";
+const SURUM = "?v=20261211j";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -438,6 +438,7 @@ async function haftaSayfasi() {
         const sp = simSpecler[+k.dataset.i];
         if (k.dataset.tip === "makey" && typeof MakeySim !== "undefined") MakeySim.kur(k, sp, dil);
         if (k.dataset.tip === "mbkesif" && typeof MicrobitSim !== "undefined") MicrobitSim.kesif(k, dil);
+        if (k.dataset.tip === "arduinokesif" && typeof ArduinoSim !== "undefined") ArduinoSim.kesif(k, dil);
       } catch (e) { console.error(e); }
     });
     if (typeof MicrobitSim !== "undefined") document.querySelectorAll(".mbsim").forEach((k) => {
@@ -449,6 +450,7 @@ async function haftaSayfasi() {
     });
     if (typeof KodBloklari !== "undefined") KodBloklari.bagla(document.getElementById("hicerik"));
     if (typeof PythonCalistir !== "undefined") PythonCalistir.bagla(document.getElementById("hicerik"), t);
+    if (typeof ArduinoSim !== "undefined") { ArduinoSim.hepsiniDurdur(); ArduinoSim.bagla(document.getElementById("hicerik"), dil); }
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);
