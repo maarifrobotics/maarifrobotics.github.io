@@ -655,3 +655,11 @@ html.yazdir .sbalan, html.yazdir .kodalan { background: #fbfcfe; }
 .bb-svg .bb-damla path { animation: bb-damla 0.9s infinite; }
 @keyframes bb-damla { from { transform: translateY(-6px); } to { transform: translateY(6px); } }
 @keyframes bb-don { to { transform: rotate(360deg); } }
+.kodcikti .py-grafik { display: block; max-width: 100%; margin: 8px 0; background: #fff; border-radius: 6px; }
+.kodcikti .py-veri { font: 600 13px/1.4 var(--font, sans-serif); background: #eef6ff; color: #134; border-radius: 6px; padding: 6px 10px; margin: 4px 0 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; white-space: normal; }
+.kodcikti .py-yukle { cursor: pointer; background: #fff; border: 1px solid #9cc3e8; border-radius: 5px; padding: 2px 8px; }
+.ars-seri-gir { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; background: #15212d; padding: 6px 8px; }
+.ars-seri-gir .ars-hizli { display: flex; flex-wrap: wrap; gap: 4px; width: 100%; }
+.ars-seri-gir .ars-hizli button, .ars-seri-gir .ars-seri-gonder { font: 800 12px Nunito, sans-serif; border: 0; border-radius: 6px; padding: 4px 10px; background: #2f6fdb; color: #fff; cursor: pointer; }
+.ars-seri-gir .ars-hizli button { background: #24415e; min-width: 34px; }
+.ars-seri-gir input { flex: 1; min-width: 120px; font: 600 13px Consolas, Menlo, monospace; padding: 5px 8px; border-radius: 6px; border: 1px solid #3b5468; background: #0f1720; color: #d8f3dc; }

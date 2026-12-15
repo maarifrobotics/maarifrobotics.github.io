@@ -134,7 +134,17 @@
   },
   {
    "sinif": 12,
-   "aktif": false
+   "aktif": true,
+   "hafta": 32,
+   "ck": 9,
+   "etiketler": [
+    "Python",
+    "Arduino",
+    "Proje",
+    "Yapay Zekâ",
+    "Web"
+   ],
+   "alt": "Veri Analizi • Makine Öğrenmesi • Yapay Zekâ Uygulamaları • Akıllı Ürün Tasarımı"
   }
  ]
 }

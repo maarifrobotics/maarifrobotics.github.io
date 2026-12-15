@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261215a";
+const SURUM = "?v=20261215b";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -25,7 +25,7 @@ const METIN = {
     ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
     dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
     bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
-    calistir: "Çalıştır", indir_kod: "İndir", kopyala: "Kopyala", kopyalandi: "Kopyalandı!", py_yukleniyor: "Python hazırlanıyor… İlk seferde birkaç saniye sürebilir.", calisiyor: "Çalışıyor…", cikti: "Çıktı", cikti_yok: "(Program ekrana bir şey yazdırmadı.)", hata_isim: "İpucu: Bu kod, yukarıdaki bir kod penceresinde tanımlanan değişkenleri kullanıyor. Önce o pencereyi çalıştırın.", py_hata: "Python yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.",
+    calistir: "Çalıştır", indir_kod: "İndir", kopyala: "Kopyala", kopyalandi: "Kopyalandı!", py_yukleniyor: "Python hazırlanıyor… İlk seferde birkaç saniye sürebilir.", calisiyor: "Çalışıyor…", cikti: "Çıktı", cikti_yok: "(Program ekrana bir şey yazdırmadı.)", hata_isim: "İpucu: Bu kod, yukarıdaki bir kod penceresinde tanımlanan değişkenleri kullanıyor. Önce o pencereyi çalıştırın.", py_hata: "Python yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.", py_paket: "📦 Kütüphaneler yükleniyor (pandas, matplotlib, scikit-learn)… İlk seferde biraz sürebilir.", py_ornek: "Örnek veri dosyası kullanılıyor: {d}", py_kendi: "Kendi dosyanı yükle", py_onkod: "ℹ️ Bu kod, daha önceki kodlarda hazırlanan veriyi ve modeli kullanıyor; o kısım önce otomatik olarak çalıştırıldı.", py_dosya_yok: "İpucu: Kodun okuduğu dosya bulunamadı. Dosyayı kodla aynı klasöre koyun (Colab'da sol paneldeki Dosyalar bölümüne yükleyin).",
     ders: "Robotik Kodlama Dersi", baglanti: "Modül Bağlantıları", kod_not: "Blokların üzerine gelin veya dokunun: ne işe yaradığını görün.", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
     incele: "Haftayı İncele", uygulanis: "Etkinliğin Uygulanışı", farklilastirma: "Farklılaştırma",
     onceki: "Önceki hafta", sonraki: "Sonraki hafta", bolumler: "Bu sayfada", kullanilan: "Kullanılan Platform",
@@ -52,7 +52,7 @@ const METIN = {
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
     dk: "min", dil_uyari: "", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
-    calistir: "Run", indir_kod: "Download", kopyala: "Copy", kopyalandi: "Copied!", py_yukleniyor: "Preparing Python… The first time may take a few seconds.", calisiyor: "Running…", cikti: "Output", cikti_yok: "(The program did not print anything.)", hata_isim: "Tip: This code uses variables defined in a code window above. Run that window first.", py_hata: "Python could not be loaded. Check your internet connection and try again.",
+    calistir: "Run", indir_kod: "Download", kopyala: "Copy", kopyalandi: "Copied!", py_yukleniyor: "Preparing Python… The first time may take a few seconds.", calisiyor: "Running…", cikti: "Output", cikti_yok: "(The program did not print anything.)", hata_isim: "Tip: This code uses variables defined in a code window above. Run that window first.", py_hata: "Python could not be loaded. Check your internet connection and try again.", py_paket: "📦 Loading libraries (pandas, matplotlib, scikit-learn)… The first time may take a while.", py_ornek: "Using a sample data file: {d}", py_kendi: "Upload your own file", py_onkod: "ℹ️ This code uses the data and model prepared in earlier code; that part was run automatically first.", py_dosya_yok: "Tip: The file the code reads was not found. Put the file in the same folder as the code (in Colab, upload it in the Files section of the left panel).",
     ders: "Robotics & Coding", baglanti: "Module Connections", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
     incele: "View Week", uygulanis: "Lesson Flow", farklilastirma: "Differentiation",
     onceki: "Previous week", sonraki: "Next week", bolumler: "On this page", kullanilan: "Platform Used",
@@ -314,25 +314,27 @@ async function haftaSayfasi() {
     if (L.some((l) => /^\s*<(!DOCTYPE|!--|html|head|body|div|p|h\d|ul|ol|li|button|script|meta|link|section|header|main|footer|form|input|label|canvas|img|a|span|table|style|nav|article|title)\b/i.test(l))) return "html";
     if (/\b(void\s+(setup|loop)|pinMode|#include|Serial\.)/.test(t)) return null;
     if (/\b(createCanvas|createCapture|loadImage|mousePressed|ml5\.|loadPixels|background\(|noStroke\(|filter\(\s*[A-Z]|image\(\w+,|function\s+(setup|draw|preload)\s*\()/.test(t)) return "p5";
-    if (/(\b(let|var)\s+\w+|\bconst\s+[A-Za-z_]\w*\s*=|\bfunction\s*\w*\s*\(|document\.|console\.log|addEventListener|=>|\bawait\s|\.(textContent|innerHTML|style|classList)\b)/.test(t) && !/^\s*(def|import|from|print\(|#\s)/m.test(t)) return "js";
+    if (/(\b(let|var)\s+\w+|\bconst\s+[A-Za-z_]\w*\s*=|\bfunction\s*\w*\s*\(|document\.|console\.log|addEventListener|=>|\bawait\s|\.(textContent|innerHTML|style|classList)\b)/.test(t) && !/^\s*(def\s|import\s+(?![{*])[\w.]+\s*($|as\s|,)|from\s+[\w.]+\s+import|print\(|#\s)/m.test(t)) return "js";
     if (/\{/.test(t) && /[\w-]+\s*:\s*[^;{]+;/.test(t) && !/[=]|\bfunction\b/.test(t)) return "css";
     if (L.some((l) => /^\s*[@.#:\w\[\]*>,\s-]+\{\s*(\/\*.*\*\/)?\s*$/.test(l)) && L.some((l) => /^\s*[\w-]+\s*:\s*[^;]+;/.test(l))) return "css";
     if (L.every((l) => /^\s*(\/\*.*\*\/|[\w-]+\s*:\s*[^;]+;\s*(\/\*.*\*\/)?|)\s*$/.test(l))) return "css";
     return null;
   };
-  const kodPencere = (satirlar, hamlar) => {
+  const kodPencere = (satirlar, hamlar, onKod) => {
     const kod = hamlar.join("\n");
     const web = kodDili(hamlar);
     const arduino = !web && hamlar.some((l) => /\b(void\s+(setup|loop)|pinMode|digitalWrite|digitalRead|analogWrite|analogRead|Serial\.|delay\(|#include)\b|^\s*(const\s+)?(int|float|long|bool|String|byte|char|unsigned)\s+\w+.*;/.test(l));
     const kodular = !web && !arduino && hamlar.some((l) => /^\s*(when|set|initialize|call)\s/.test(l));
     const ciktiMi = !web && hamlar.every((l) => /^\s*(\w+(Error|Exception)\b|Traceback|File ")/.test(l));
     const python = !web && !arduino && !kodular && !ciktiMi;
+    // seri port / donanım isteyen Python kodu tarayıcıda çalışmaz
+    const pyCalisir = python && !/^\s*import\s+serial\b|serial\.Serial\(/m.test(kod);
     kodNo++;
     const UZ = { html: "html", css: "css", js: "js", p5: "js", json: "json" }, ETK = { html: "🌐 HTML", css: "🎨 CSS", js: "📜 JavaScript", p5: "🖌️ p5.js", json: "{ } JSON" };
     const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${web ? UZ[web] : python ? "py" : arduino ? "ino" : "txt"}`;
-    return `<div class="kodpencere${arduino ? " arduino" : ""}${web ? " web" : ""}" data-python="${python ? 1 : 0}"${web ? ` data-dil="${web}"` : ""} data-dosya="${dosya}" data-kod="${esc(kod)}">
+    return `<div class="kodpencere${arduino ? " arduino" : ""}${web ? " web" : ""}" data-python="${python ? 1 : 0}"${web ? ` data-dil="${web}"` : ""}${onKod ? ` data-onkod="${esc(onKod)}"` : ""} data-dosya="${dosya}" data-kod="${esc(kod)}">
       <div class="kodbar"><span class="kodetiket">${web ? ETK[web] : python ? "🐍 Python" : arduino ? "♾️ Arduino" : ciktiMi ? "⚠️ " + t("cikti") : "🧩 Kodular"}</span>
-        <span class="kodbtn">${python ? `<button class="kb-calistir">▶ ${t("calistir")}</button>` : ""}
+        <span class="kodbtn">${pyCalisir ? `<button class="kb-calistir">▶ ${t("calistir")}</button>` : ""}
         ${python || arduino || web ? `<button class="kb-indir">⬇ ${t("indir_kod")}</button>` : ""}
         <button class="kb-kopyala">⧉ ${t("kopyala")}</button></span></div>
       <pre class="kodblok"><code>${satirlar.join("\n")}</code></pre>
@@ -353,11 +355,12 @@ async function haftaSayfasi() {
       parcalar.push([ks.slice(bas), kh.slice(bas)]);
       return parcalar;
     };
-    const kapat = () => { if (ks) { for (const [a, b] of bol(ks, kh)) o += kodPencere(a, b); ks = kh = null; } };
+    let ko = null;
+    const kapat = () => { if (ks) { for (const [a, b] of bol(ks, kh)) { o += kodPencere(a, b, ko); ko = null; } ks = kh = null; } };
     for (const b of bl) {
       if (b.t === "kodsatir") {
         if (ul) { o += "</ul>"; ul = false; }
-        if (!ks) { ks = []; kh = []; }
+        if (!ks) { ks = []; kh = []; ko = b.onkod || null; }
         const [s, ham] = kodSatir(b.h);
         ks.push(s); kh.push(ham);
         continue;

@@ -257,6 +257,68 @@ builtins.input = _girdi
     kare();
   }
 
+  // Veri bilimi desteği: paketler, örnek CSV dosyaları, matplotlib grafikleri
+  const VERI = (window.SITE_KOK || "") + "assets/veri/";
+  const OTO_IMPORT = [
+    [/\bpd\./, "import pandas as pd"], [/\bnp\./, "import numpy as np"], [/\bplt\./, "import matplotlib.pyplot as plt"],
+    [/\bLinearRegression\b/, "from sklearn.linear_model import LinearRegression"],
+    [/\btrain_test_split\b/, "from sklearn.model_selection import train_test_split"],
+    [/\bmean_absolute_error\b/, "from sklearn.metrics import mean_absolute_error"],
+    [/\baccuracy_score\b/, "from sklearn.metrics import accuracy_score"],
+    [/\b(DecisionTreeClassifier|export_text)\b/, "from sklearn.tree import DecisionTreeClassifier, export_text"],
+  ];
+  const GRAFIK_PY = `
+import matplotlib
+matplotlib.use("agg")
+import matplotlib.pyplot as plt, io as _io, base64 as _b64, js as _js
+def _goster(*a, **k):
+    for _n in plt.get_fignums():
+        _f = plt.figure(_n); _b = _io.BytesIO()
+        _f.savefig(_b, format="png", dpi=90, bbox_inches="tight")
+        _js._pyGrafik(_b64.b64encode(_b.getvalue()).decode())
+    plt.close("all")
+plt.show = _goster
+`;
+  let grafikHazir = false;
+  window._pyGrafik = (b64) => {
+    if (!cikti) return;
+    const im = document.createElement("img"); im.className = "py-grafik"; im.src = "data:image/png;base64," + b64; im.alt = "";
+    cikti.appendChild(im);
+  };
+  function veriBilimi(kod) { return /^\s*(import|from)\s+(pandas|numpy|matplotlib|sklearn|scipy)\b/m.test(kod) || OTO_IMPORT.some(([r]) => r.test(kod)); }
+  function otoImport(kod) {
+    // kodda kullanılan ama içe aktarılmamış bilinen kütüphane adları
+    return OTO_IMPORT.filter(([r, imp]) => {
+      if (!r.test(kod)) return false;
+      const ad = imp.split(/[\s,]+/).pop();
+      return !new RegExp("^\\s*(import|from)\\b[^\\n]*\\b" + ad + "\\b", "m").test(kod) && !new RegExp("^\\s*" + ad + "\\s*=", "m").test(kod);
+    }).map(([, imp]) => imp);
+  }
+  async function csvHazirla(py, kod, alan, t, yeniden) {
+    const adlar = [...new Set([...kod.matchAll(/["']([\w.-]+\.csv)["']/g)].map((m) => m[1]))];
+    for (const ad of adlar) {
+      if (new RegExp("open\\(\\s*[\"']" + ad.replace(/\./g, "\\.") + "[\"']\\s*,\\s*[\"']w").test(kod)) continue; // kod bu dosyayı kendisi yazıyor
+      let var_ = false;
+      try { py.FS.stat(ad); var_ = true; } catch (e) {}
+      if (!var_) {
+        try {
+          const r = await fetch(VERI + (new URLSearchParams(location.search).get("s") || "0") + "/" + ad);
+          if (r.ok) { py.FS.writeFile(ad, new Uint8Array(await r.arrayBuffer())); var_ = "ornek"; }
+        } catch (e) {}
+      }
+      if (var_ === "ornek" || (var_ && py._ornekler && py._ornekler.has(ad))) {
+        (py._ornekler || (py._ornekler = new Set())).add(ad);
+        const not = document.createElement("div"); not.className = "py-veri";
+        not.innerHTML = `📄 <span>${t("py_ornek").replace("{d}", ad)}</span> <label class="py-yukle">📂 ${t("py_kendi")}<input type="file" accept=".csv,text/csv" hidden></label>`;
+        not.querySelector("input").addEventListener("change", async (e) => {
+          const f = e.target.files[0]; if (!f) return;
+          py.FS.writeFile(ad, new Uint8Array(await f.arrayBuffer())); py._ornekler.delete(ad); yeniden();
+        });
+        alan.insertBefore(not, alan.children[1] || null);
+      }
+    }
+  }
+
   function bagla(kok, t) {
     kok.querySelectorAll(".kodpencere").forEach((p) => {
       const kod = p.dataset.kod;
@@ -307,18 +369,36 @@ builtins.input = _girdi
           if (ad !== "turtle" && !new RegExp("(^|\\n)\\s*" + ad + "\\s*=|\\b(as|for)\\s+" + ad + "\\b|def\\s+\\w+\\([^)]*\\b" + ad + "\\b").test(kod)) tanimsiz.add(ad);
         }
         const kaplumbaga = /\bturtle\b/.test(kod) || tanimsiz.size > 0;
-        const onEk = tanimsiz.size ? "import turtle\n" + [...tanimsiz].map((ad) => ad + " = turtle.Turtle()\n").join("") : "";
+        const onKod = p.dataset.onkod || "";
+        const vb = veriBilimi(kod + "\n" + onKod);
+        const onEk = (tanimsiz.size ? "import turtle\n" + [...tanimsiz].map((ad) => ad + " = turtle.Turtle()\n").join("") : "") + (vb ? otoImport(kod).map((x) => x + "\n").join("") : "");
         try {
+          if (vb) {
+            const bilgi = document.createElement("span"); bilgi.className = "bilgi"; bilgi.textContent = t("py_paket") + "\n"; alan.appendChild(bilgi);
+            await py.loadPackagesFromImports(onKod + "\n" + onEk + kod + (/\bplt\b|matplotlib/.test(kod + onKod) ? "\nimport matplotlib" : ""));
+            bilgi.remove();
+            if (/\bplt\b|matplotlib/.test(kod + onKod) && !grafikHazir) { await py.runPythonAsync(GRAFIK_PY); grafikHazir = true; }
+            await csvHazirla(py, onKod + "\n" + kod, alan, t, () => calistir.click());
+            if (onKod) {
+              const sus = cikti; cikti = null;
+              try { await py.runPythonAsync(onKod); } catch (e) {} finally { cikti = sus; }
+              yaz(t("py_onkod"), "bilgi");
+            }
+          }
           if (kaplumbaga) await py.runPythonAsync("import turtle as _t\n_t._sifirla()");
-          await py.runPythonAsync(onEk + kod);
+          const sonuc = await py.runPythonAsync(onEk + kod);
+          if (vb && sonuc !== undefined && sonuc !== null) { yaz(String(sonuc)); if (sonuc.destroy) sonuc.destroy(); }
+          if (vb && grafikHazir) await py.runPythonAsync("_goster()");
         } catch (err) {
           const satirlar = String(err.message || err).trim().split("\n");
           yaz(satirlar[satirlar.length - 1], "hata");
           if (/NameError/.test(err.message)) yaz(t("hata_isim"), "ipucu");
+          if (/FileNotFoundError/.test(err.message)) yaz(t("py_dosya_yok"), "ipucu");
+          if (vb && grafikHazir) { try { await py.runPythonAsync("_goster()"); } catch (e) {} }
         }
         if (kaplumbaga) {
           try { kaplumbagaCiz(alan, py.runPython("import turtle as _t, json\njson.dumps(_t._komutlar)")); } catch (e) { yaz(String(e), "hata"); }
-        } else if (alan.childNodes.length === once) yaz(t("cikti_yok"), "bilgi");
+        } else if (alan.childNodes.length === once && !alan.querySelector(".py-grafik")) yaz(t("cikti_yok"), "bilgi");
         calistir.disabled = false; calistir.innerHTML = eski;
       });
     });

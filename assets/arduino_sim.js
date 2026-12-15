@@ -35,7 +35,7 @@ const ArduinoSim = (() => {
       led: "LED", buzzer: "Buzzer", buton: "Buton", basili: "👆 Basılı tut", pot: "Potansiyometre", ldr: "Işık sensörü (LDR)", analog: "Analog giriş",
       karanlik: "🌙 karanlık", aydinlik: "☀️ aydınlık", mesafe: "Ultrasonik mesafe sensörü (HC-SR04)", cm: "cm", dht: "Sıcaklık-nem sensörü (DHT11)",
       sicaklik: "Sıcaklık", nem: "Nem", servo: "Servo motor", aci: "açı", pin: "pin", tel: "Telefon (Bluetooth)", gonder: "Gönder",
-      gelen: "Arduino'dan gelen", bekliyor: "henüz veri yok", sessiz: "sessiz", ldrL: "L ledi (pin 13)",
+      gelen: "Arduino'dan gelen", seriYer: "Arduino'ya gönderilecek harf veya komut (ör. S90)", bekliyor: "henüz veri yok", sessiz: "sessiz", ldrL: "L ledi (pin 13)",
       parcaNot: "Bu kod bir parçadır; önceki koddaki tanımlarla birlikte çalışır.", ipucu_sim: "Kodu değiştirmek için indirip Arduino IDE'de açın. Simülasyon, kodu gerçek bir kart olmadan denemenizi sağlar.",
       parcaYok: "Kod çalışınca kullandığı parçalar burada görünür.",
       toprak: "Toprak nemi sensörü", yagmur: "Yağmur sensörü", gaz: "Gaz-duman sensörü (MQ-2)", kumanda: "IR kumanda", kumanda_not: "Bir tuşa basın.", gonderilen: "Gönderilen tuş kodu", rfid: "RFID okuyucu (RC522)", kart: "Kart", yabanci: "Kayıtsız kart",
@@ -71,7 +71,7 @@ const ArduinoSim = (() => {
       led: "LED", buzzer: "Buzzer", buton: "Button", basili: "👆 Press and hold", pot: "Potentiometer", ldr: "Light sensor (LDR)", analog: "Analog input",
       karanlik: "🌙 dark", aydinlik: "☀️ bright", mesafe: "Ultrasonic distance sensor (HC-SR04)", cm: "cm", dht: "Temperature-humidity sensor (DHT11)",
       sicaklik: "Temperature", nem: "Humidity", servo: "Servo motor", aci: "angle", pin: "pin", tel: "Phone (Bluetooth)", gonder: "Send",
-      gelen: "Received from Arduino", bekliyor: "no data yet", sessiz: "silent", ldrL: "L LED (pin 13)",
+      gelen: "Received from Arduino", seriYer: "Letter or command to send to the Arduino (e.g. S90)", bekliyor: "no data yet", sessiz: "silent", ldrL: "L LED (pin 13)",
       parcaNot: "This code is a fragment; it works together with the definitions in the earlier code.", ipucu_sim: "To change the code, download it and open it in the Arduino IDE. The simulator lets you try the code without a real board.",
       parcaYok: "The parts the code uses appear here when it runs.",
       toprak: "Soil moisture sensor", yagmur: "Rain sensor", gaz: "Gas-smoke sensor (MQ-2)", kumanda: "IR remote", kumanda_not: "Press a key.", gonderilen: "Key code sent", rfid: "RFID reader (RC522)", kart: "Card", yabanci: "Unregistered card",
@@ -506,10 +506,30 @@ const ArduinoSim = (() => {
         <label class="ars-ses"><input type="checkbox" checked> 🔊 ${T.ses}</label><span class="ars-durum">${T.hazir}</span></div>
       <div class="ars-govde${sahne ? " ars-bb" : ""}"><div class="ars-kart">${sahne ? sahneSVG(sahne, T) : kartSVG(T, false)}</div><div class="ars-parcalar"><div class="ars-bos">${T.parcaYok}</div></div></div>
       ${sahne ? `<div class="ars-ipucu-bb">${bbIpucu(sahne, T)}</div>` : ""}
-      <div class="ars-seri" hidden><div class="ars-seri-bas"><span>🖥️ ${T.seri}</span><span class="ars-baud">9600 ${T.baud}</span><button type="button" class="ars-temizle">${T.temizle}</button></div><pre></pre></div>`;
+      <div class="ars-seri" hidden><div class="ars-seri-bas"><span>🖥️ ${T.seri}</span><span class="ars-baud">9600 ${T.baud}</span><button type="button" class="ars-temizle">${T.temizle}</button></div><pre></pre><div class="ars-seri-gir" hidden><div class="ars-hizli"></div><input type="text" placeholder="${T.seriYer}" spellcheck="false"><button type="button" class="ars-seri-gonder">${T.gonder}</button></div></div>`;
     const svg = kap.querySelector("svg"), parcalar = kap.querySelector(".ars-parcalar"), durum = kap.querySelector(".ars-durum");
     const seriKutu = kap.querySelector(".ars-seri"), seriPre = seriKutu.querySelector("pre"), sesKutu = kap.querySelector(".ars-ses input");
     seriKutu.querySelector(".ars-temizle").onclick = () => { seriPre.textContent = ""; };
+    // Seri Port Ekranı'ndan Arduino'ya veri gönderme (Serial.read / parseInt kullanan kodlar için)
+    const seriGir = seriKutu.querySelector(".ars-seri-gir"), seriInp = seriGir.querySelector("input");
+    function seriGonder(t) {
+      if (!t) return;
+      st.seri.push(...t); seriPre.textContent += "» " + t + "\n"; seriPre.scrollTop = seriPre.scrollHeight;
+      ledYak(svg, "ak-RX", 1); setTimeout(() => ledYak(svg, "ak-RX", 0), 80);
+    }
+    seriGir.querySelector(".ars-seri-gonder").onclick = () => { seriGonder(seriInp.value); seriInp.value = ""; };
+    seriInp.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); seriGonder(seriInp.value); seriInp.value = ""; } });
+    function seriGirHazirla() {
+      const k = (C && C.kullanim) || "";
+      if (!/Serial\.(read|available|parseInt)\s*\(/.test(k)) return;
+      if (!seriGir.hidden) return;
+      seriGir.hidden = false;
+      const harfler = [...new Set([...k.matchAll(/==\s*'(.)'/g)].map((m) => m[1]))];
+      const sayili = /Serial\.parseInt/.test(k);
+      const dugmeler = harfler.flatMap((h) => (sayili && new RegExp("'" + h + "'[^;]*\\n?[^;]*parseInt|read\\(\\)\\s*==\\s*'" + h + "'").test(k) ? [h + "30", h + "90", h + "150"] : [h]));
+      seriGir.querySelector(".ars-hizli").innerHTML = dugmeler.map((d) => `<button type="button">${d}</button>`).join("");
+      seriGir.querySelectorAll(".ars-hizli button").forEach((b) => (b.onclick = () => seriGonder(b.textContent)));
+    }
     if (typeof KodBloklari !== "undefined") KodBloklari.bagla(kap.querySelector(".ars-kart"));
     let C;
     try { C = cevir(hamKod); } catch (e) { durum.textContent = T.hata + e.message; return; }
@@ -517,7 +537,7 @@ const ArduinoSim = (() => {
     const pinYazi = (no) => (no >= 14 ? "A" + (no - 14) : String(no));
     let calisiyor = false, nesil = 0, bas = 0;
     let st;
-    const sifir = () => ({ mod: {}, cikis: {}, pwm: {}, ton: {}, giris: {}, kart: {}, servo: {}, bt: { gelen: [], btn: null }, analog: {}, mesafe: 100, sic: 24, nem: 45, ir: [], rfid: null });
+    const sifir = () => ({ mod: {}, cikis: {}, pwm: {}, ton: {}, giris: {}, kart: {}, servo: {}, bt: { gelen: [], btn: null }, seri: [], analog: {}, mesafe: 100, sic: 24, nem: 45, ir: [], rfid: null });
     st = sifir();
     function parcaEkle(anahtar, html, kur) {
       if (kap.querySelector(`[data-parca="${anahtar}"]`)) return kap.querySelector(`[data-parca="${anahtar}"]`);
@@ -663,7 +683,8 @@ const ArduinoSim = (() => {
     }
     function analogKart(no) {
       const a = (ad(no) + " " + (C.kullanim.match(new RegExp(String.raw`(\w+)\s*=\s*analogRead\(\s*(?:${(C.pinAdlari[no] || []).concat(pinYazi(no)).join("|")})\s*\)`)) || [""])[0]).toLowerCase();
-      const ldr = /ldr|isik|ışık|light/.test(a) || (/ldr/i.test(C.kullanim) && !/pot/i.test(a));
+      const sahneTur = sahne && (sahne.ogeler || []).find((o) => o.pin === no && (o.tur === "ldr" || o.tur === "pot"));
+      const ldr = sahneTur ? sahneTur.tur === "ldr" : /ldr|isik|ışık|light/.test(a) || (/ldr/i.test(C.kullanim) && !/pot/i.test(a));
       const pot = !ldr && (/pot/.test(a) || /servo|map\(analogRead/i.test(C.kullanim) || true);
       if (!(no in st.analog)) st.analog[no] = ldr ? 600 : /gaz|gas|mq|duman/.test(a) ? 150 : /yagmur|yağmur|rain/.test(a) ? 900 : 512;
       const ozel = /nem|soil|toprak/.test(a) ? "💧 " + T.toprak : /yagmur|yağmur|rain/.test(a) ? "🌧️ " + T.yagmur : /gaz|gas|mq|duman/.test(a) ? "💨 " + T.gaz : null;
@@ -837,7 +858,18 @@ const ArduinoSim = (() => {
         },
         print: yazici(btYaz, false), println: yazici(btYaz, true), write: yazici(btYaz, false),
       };
-      const Serial = { begin() { seriKutu.hidden = false; }, print: yazici(seriYaz, false), println: yazici(seriYaz, true), write: yazici(seriYaz, false), available() { return 0; }, read() { return -1; } };
+      const Serial = { begin() { seriKutu.hidden = false; seriGirHazirla(); }, print: yazici(seriYaz, false), println: yazici(seriYaz, true), write: yazici(seriYaz, false),
+        available() { canli(); return st.seri.length; }, read() { return st.seri.length ? st.seri.shift() : -1; }, setTimeout() {},
+        async parseInt() {
+          const t0 = Date.now(); let s = "", basladi = false;
+          while (Date.now() - t0 < 1000) {
+            canli();
+            if (!st.seri.length) { if (basladi) break; await bekle(10); continue; }
+            const c = st.seri[0];
+            if (/[0-9]/.test(c) || (c === "-" && !basladi)) { s += st.seri.shift(); basladi = true; } else if (basladi) break; else st.seri.shift();
+          }
+          return s ? parseInt(s, 10) : 0;
+        } };
       return {
         HIGH: 1, LOW: 0, INPUT: 0, OUTPUT: 1, INPUT_PULLUP: 2, LED_BUILTIN: 13, A0: 14, A1: 15, A2: 16, A3: 17, A4: 18, A5: 19, DHT11: 11, DHT22: 22, true: true, false: false,
         pinMode(p, m) { p = pinCoz(p); st.mod[p] = m; },
@@ -865,7 +897,7 @@ const ArduinoSim = (() => {
     const ADLAR = ["HIGH", "LOW", "INPUT", "OUTPUT", "INPUT_PULLUP", "LED_BUILTIN", "A0", "A1", "A2", "A3", "A4", "A5", "DHT11", "DHT22", "pinMode", "digitalWrite", "analogWrite", "digitalRead", "analogRead", "tone", "noTone", "__tetik", "pulseIn", "delay", "delayMicroseconds", "millis", "micros", "map", "constrain", "abs", "min", "max", "sqrt", "pow", "random", "__i", "__f", "randomSeed", "__nefes", "__Servo", "__DHT", "__bt", "Serial", "__LCD", "__RFID", "__Stepper", "IrReceiver", "SPI", "Wire", "HEX", "DEC", "BIN", "OCT", "IRDATA_FLAGS_IS_REPEAT", "ENABLE_LED_FEEDBACK", "DISABLE_LED_FEEDBACK", "String"];
     async function calistir() {
       durdur(); const benim = ++nesil; calisiyor = true; bas = Date.now();
-      st = sifir(); parcalar.innerHTML = `<div class="ars-bos">${T.parcaYok}</div>`; seriPre.textContent = ""; seriKutu.hidden = true;
+      st = sifir(); parcalar.innerHTML = `<div class="ars-bos">${T.parcaYok}</div>`; seriPre.textContent = ""; seriKutu.hidden = true; seriGir.hidden = true;
       svg.querySelectorAll(".yuksek").forEach((x) => { x.classList.remove("yuksek"); x.style.opacity = ""; });
       ["ak-L", "ak-TX", "ak-RX"].forEach((k) => ledYak(svg, k, 0)); ledYak(svg, "ak-ON", 1);
       durum.textContent = "⏳ " + T.calisiyor; kap.classList.add("ars-calisiyor");

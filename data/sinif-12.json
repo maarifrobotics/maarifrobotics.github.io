@@ -1,0 +1,2257 @@
+{
+ "sinif": 12,
+ "baslik": "Robotik Kodlama Dersi",
+ "alt": "Veri Analizi • Makine Öğrenmesi • Yapay Zekâ Uygulamaları • Akıllı Ürün Tasarımı",
+ "etiketler": [
+  {
+   "ad": "Python",
+   "renk": "#3776AB"
+  },
+  {
+   "ad": "Arduino",
+   "renk": "#00878F"
+  },
+  {
+   "ad": "Proje",
+   "renk": "#B5478A"
+  },
+  {
+   "ad": "Yapay Zekâ",
+   "renk": "#D6336C"
+  },
+  {
+   "ad": "Web",
+   "renk": "#E44D26"
+  }
+ ],
+ "dosyalar": {
+  "plan": {
+   "dosya": "12_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
+   "mb": 7.2,
+   "sayfa": 165,
+   "gorsel": "onizleme/kapak.jpg",
+   "en": {
+    "dosya": "Grade_12_Weekly_Lesson_Plans.pdf",
+    "mb": 18.6,
+    "sayfa": 155,
+    "gorsel": "onizleme/en/kapak.jpg"
+   }
+  },
+  "ck": {
+   "dosya": "12_Sinif_Calisma_Kagitlari.pdf",
+   "mb": 1.4,
+   "adet": 9,
+   "gorsel": "onizleme/ck01.jpg",
+   "en": {
+    "dosya": "Grade_12_Worksheets.pdf",
+    "mb": 1.4,
+    "adet": 9,
+    "gorsel": "onizleme/en/ck01.jpg"
+   }
+  },
+  "yillik": {
+   "dosya": "12_Sinif_Yillik_Plan.pdf",
+   "mb": 0.1,
+   "gorsel": "onizleme/yillik.jpg",
+   "en": {
+    "dosya": "Grade_12_Annual_Plan.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/yillik.jpg"
+   }
+  },
+  "zip": {
+   "dosya": "12_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
+   "mb": 25.5
+  }
+ },
+ "haftalar": [
+  {
+   "no": 1,
+   "konu": "Python Hızlı Tekrarı ve Veri Bilimine Giriş",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Öğrendikleri arasında bağlantı kurar.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Değişken, koşul ve döngü yapılarını hatırlayarak çalışan bir program yazar.",
+    "Kendi kodundaki hatayı hata mesajını okuyarak bulur ve düzeltir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Python ve Thonny yüklü ortam",
+    "Ders Öncesi Hazırlık",
+    "Bilgisayarlarda Python ve Thonny'nin kurulu ve çalışır olduğu derse girmeden önce en az bir makinede test edilmelidir.",
+    "Yedek plan: Thonny açılmazsa veya kurulum sorunu çıkarsa ders tarayıcı üzerinden Google Colab ile yürütülebilir. Colab'ın açıldığı önceden kontrol edilmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_01.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [
+    1
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_01.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_01.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 2,
+   "konu": "pandas ile Tablo Hâlindeki Veri",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Pandas kütüphanesiyle bir CSV dosyasını tablo olarak açar ve içeriğini inceler.",
+    "Sütun seçme, filtreleme ve temel istatistik işlemleriyle veriyi sorgular."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi veya Pandas kurulu Python ortamı",
+    "Örnek CSV veri seti",
+    "Ders Öncesi Hazırlık",
+    "Bu ders için Google Colab kullanılması önerilir. Pandas orada hazır kuruludur ve kurulum sorunu çıkmaz. Öğrencilerin Google hesabı olduğu önceden kontrol edilmelidir.",
+    "Örnek veri seti en az elli satır ve dört beş sütun içermelidir. Öğrencilerin ilgisini çekecek bir konu seçilmelidir: hava durumu kayıtları, spor istatistikleri veya sınıf anketi verisi gibi.",
+    "Veri seti öğrencilerin erişebileceği bir bağlantıya konulmalı veya Colab'a yüklenecek biçimde hazırlanmalıdır.",
+    "Öğretmen, dersteki bütün kod satırlarını Colab'da bir kez çalıştırmalıdır. Özellikle veri yükleme adımı test edilmelidir.",
+    "Yedek plan: internet sorunu olursa yerel Python ile devam edilir, ancak Pandas kurulu değilse ders birinci haftada hatırlanan elle okuma yöntemiyle sürdürülür."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_02.pdf",
+   "mb": 0.2,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_02.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_02.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 3,
+   "konu": "Veri Temizleme",
+   "sure": "40 Dakika",
+   "erdem": "İlkeli",
+   "gosterge": "Hedefleri doğrultusunda davranışlarını düzenler.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "İyi bir veri setinin taşıması gereken özellikleri açıklar.",
+    "Bir veri setindeki eksik, hatalı ve dengesiz kayıtları tespit ederek düzeltir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Bilinçli olarak bozulmuş örnek veri seti",
+    "Ders Öncesi Hazırlık",
+    "Bu dersin merkezinde bozuk bir veri seti vardır. Öğretmen bu dosyayı önceden hazırlamalıdır. İçinde şunlar bulunmalıdır: birkaç boş hücre, aynı kaydın iki kez yazılmış hâli, birim tutarsızlığı, mantıksız bir değer ve dengesiz sınıf dağılımı.",
+    "Dosya öğrencilere önceden dağıtılmalı veya Colab'a yüklenebilecek biçimde hazır olmalıdır.",
+    "Öğretmen temizleme adımlarını bir kez kendisi çalıştırmalıdır. Özellikle eksik veri silme ve doldurma komutlarının çıktısı görülmelidir.",
+    "Geçen hafta Pandas öğrenildiği için öğrencilerin o defterlerine erişebildiği kontrol edilmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_03.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_03.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_03.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 4,
+   "konu": "Veriyi Grafiğe Dökmek",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Veriyi çizgi, sütun ve dağılım grafiğine dönüştürür.",
+    "Grafik türünü veriye uygun biçimde seçer ve grafiği okunabilir hâle getirir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "İkinci ve üçüncü haftalardan devam eden veri seti",
+    "Ders Öncesi Hazırlık",
+    "Bir önceki haftanın Colab defteri kullanılabilir. Öğrencilerin defterlerini kaydettiği kontrol edilmelidir; kaydetmeyenler için veri setinin yedeği hazır bulundurulmalıdır.",
+    "Grafiklerde Türkçe karakter sorunu çıkabilir. Öğretmen bunu önceden test etmeli, sorun varsa etiketlerde Türkçe karakter kullanılmayabileceği öğrencilere baştan söylenmelidir.",
+    "İyi ve kötü grafik örnekleri derse gelmeden önce hazırlanıp gösterime konulmalıdır. Bu karşılaştırma dersin en etkili bölümüdür.",
+    "Öğretmen, üç grafik türünü de bir kez çalıştırıp çıktıları görmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_04.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_04.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_04.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 5,
+   "konu": "Arduino ile Sensör Verisi Toplama",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
+   "etiketler": [
+    "Arduino",
+    "Python"
+   ],
+   "kazanimlar": [
+    "Arduino ile okuduğu sensör değerlerini seri port üzerinden bilgisayara gönderir.",
+    "Python ile seri porttan gelen ölçümleri zaman bilgisiyle birlikte CSV dosyasına kaydeder."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "DHT11 sıcaklık ve nem sensörü, LDR ve 10 kilo ohm direnç",
+    "Python ve Thonny, pyserial kütüphanesi",
+    "Ders Öncesi Hazırlık",
+    "Bilgisayarlarda pyserial kütüphanesinin kurulu olduğu kontrol edilmelidir. Thonny'de Araçlar → Paketleri Yönet menüsünden pyserial aranıp kurulabilir.",
+    "Arduino IDE'de DHT kütüphanesinin yüklü olduğu kontrol edilmelidir.",
+    "Öğretmen, Arduino'nun hangi bağlantı noktasına (COM3, COM4 gibi) bağlandığının nasıl bulunacağını önceden denemelidir. Arduino IDE'de Araçlar → Port menüsünde görünür.",
+    "Colab bilgisayarın USB bağlantı noktalarına erişemez. Bu yüzden veri Thonny ile toplanır, oluşan CSV dosyası sonra Colab'a yüklenir.",
+    "Yedek plan: Sensör sorunu yaşanırsa öğretmenin önceden topladığı örnek bir ölçüm dosyası dağıtılır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_05.pdf",
+   "mb": 0.6,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_05.pdf",
+     "mb": 1.0,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_05.pdf",
+     "mb": 1.0,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 6,
+   "konu": "Proje: Okulumuzun Verisi",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Çevresindeki ihtiyaçları fark eder.",
+   "etiketler": [
+    "Python",
+    "Arduino",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Belirlediği bir soruya yanıt aramak için kendi verisini toplar ve düzenler.",
+    "Topladığı veriyi analiz edip grafikle sunarak bir sonuca ulaşır."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Veri toplama formu veya kâğıt",
+    "Google Forms erişimi",
+    "Beşinci haftada Arduino ile toplanan ölçüm dosyası (olcumler.csv)",
+    "Ders Öncesi Hazırlık",
+    "Bu ders bir proje dersidir, anlatım azdır. Öğretmenin rolü sınıfta dolaşıp yönlendirmektir.",
+    "Sınıf anketi yapılacaksa Google Forms şablonu önceden hazırlanmalı, formun yanıtlarının CSV olarak nasıl indirileceği test edilmelidir.",
+    "Veri toplama için zaman kısıtlı olduğundan, öğrencilerin sınıf içinde on dakikada toplayabileceği konular önerilmelidir. Uzun süreli gözlem gerektiren konular bu derse uygun değildir.",
+    "Beşinci haftada toplanan sensör ölçümlerinin ve geçen haftaların Colab defterlerinin erişilebilir olduğu kontrol edilmelidir.",
+    "Yedek plan: veri toplama sorun çıkarırsa hazır bir veri seti kullanılabilir, ancak öğrencinin kendi verisini toplaması tercih edilir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_06.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_06.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_06.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 7,
+   "konu": "Kural mı, Öğrenme mi? Yapay Zekâ Hatırlatması",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Makine öğrenmesinin üç temel bileşenini açıklar.",
+    "Bir sistemin kurala dayalı mı yoksa öğrenen bir sistem mi olduğunu ayırt eder."
+   ],
+   "materyaller": [
+    "Projeksiyon veya akıllı tahta",
+    "Bilgisayarsız etkinlik için kart veya kâğıt",
+    "Öğrenci bilgisayarları",
+    "Örnek görseller (kedi ve köpek fotoğrafları)",
+    "Ders Öncesi Hazırlık",
+    "Bilgisayarsız etkinlik için kartlar hazırlanmalıdır. Her kartın üzerinde birkaç özellik ve bir sonuç bulunmalıdır. Örnek: boy, kilo, tüy uzunluğu bilgileri ve hayvan türü.",
+    "En az yirmi kart hazırlanmalı, bunların beş tanesi test için ayrı tutulmalıdır.",
+    "Öğretmen etkinliği bir kez kendisi denemelidir. Kartlardaki değerler arasında gerçekten bir örüntü bulunduğundan emin olunmalıdır; rastgele değerler etkinliği anlamsızlaştırır.",
+    "Test kartlarından biri bilinçli olarak zor bir örnek olmalıdır. Öğrencilerin de yanılması, modelin neden yanıldığını anlatmayı kolaylaştırır.",
+    "Yedek plan: kart hazırlanamazsa etkinlik tahtada tablo çizilerek yapılabilir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_07.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_07.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_07.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 8,
+   "konu": "Google Colab ile Tarayıcıda Python",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Teknolojik araçları amacına uygun kullanır.",
+   "etiketler": [
+    "Python"
+   ],
+   "kazanimlar": [
+    "Colab defterinin hücre yapısını kullanarak kod ve açıklama yazar.",
+    "Hazır kütüphaneleri çağırarak kurulum gerektirmeyen bir çalışma ortamı kurar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Google hesabı",
+    "Örnek veri dosyası",
+    "Ders Öncesi Hazırlık",
+    "Öğrencilerin Google hesabı olduğu ve okul ağından Colab'a erişebildiği kontrol edilmelidir. Hesabı olmayan öğrenciler için önceden çözüm üretilmelidir.",
+    "İkinci ve dördüncü haftalarda Colab kullanılmıştı. Öğrencilerin o defterlere erişebildiği kontrol edilmelidir; erişemeyenler yeni defter açacaktır.",
+    "Örnek veri dosyası öğrencilerin indirebileceği bir bağlantıya konulmalıdır.",
+    "Öğretmen, dosya yükleme adımını test etmelidir. Colab oturumu kapandığında yüklenen dosyaların silindiği bilinmelidir; bu, öğrencilerin en çok şaşırdığı durumdur.",
+    "Bir örnek defter hazırlanıp öğrencilerle paylaşılabilir hâle getirilmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_08.pdf",
+   "mb": 0.2,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_08.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_08.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 9,
+   "konu": "Hazır Kodu Okumak ve Değiştirmek",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Problem çözme basamaklarını bilir.",
+   "etiketler": [
+    "Python",
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Kendisinin yazmadığı bir kodu bölümlerine ayırarak ne yaptığını açıklar.",
+    "Koddaki değerleri değiştirerek sonucun nasıl etkilendiğini gözlemler."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Öğretmenin hazırladığı örnek defter",
+    "Kod okuma çalışma kâğıdı (haftanın sonunda yer alır)",
+    "Ders Öncesi Hazırlık",
+    "Örnek defter önceden hazırlanıp öğrencilerle paylaşılmalıdır. Defterde yorum satırları bulunmalı ancak her satır açıklanmamalıdır; öğrencinin çıkarım yapması beklenir.",
+    "Defterin kopyasını almaları gerektiği öğrencilere söylenmelidir. Aksi hâlde paylaşılan defteri değiştiremezler.",
+    "Kodda değiştirilebilecek en az beş parametre bulunmalıdır: grafik rengi, veri sayısı, eşik değeri, döngü sayısı ve başlık metni.",
+    "Kodun içine bilinçli olarak bir hata yerleştirilmiş ikinci bir hücre hazırlanmalıdır. Öğrenciler bu hatayı bulacaktır.",
+    "Öğretmen kodu satır satır kendisi okumalı, hangi satırın açıklanmasının zor olacağını önceden görmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_09.pdf",
+   "mb": 0.5,
+   "sayfa": 6,
+   "ck": [
+    2
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_09.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_09.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 10,
+   "konu": "İlk Tahmin Modeli (scikit-learn)",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Yeniliklere ve fırsatlara cesaretle yaklaşır.",
+   "etiketler": [
+    "Python",
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Hazır bir kütüphane kullanarak veriden öğrenen basit bir model kurar.",
+    "Modeli kullanarak yeni bir değer için tahmin üretir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Örnek veri seti",
+    "Öğretmenin hazırladığı model defteri",
+    "Ders Öncesi Hazırlık",
+    "Veri seti iki sütunlu ve aralarında görünür bir ilişki bulunan bir yapıda olmalıdır. Çalışma saati ve not, boy ve kilo, reklam bütçesi ve satış gibi. İlişki net olmazsa öğrenci modelin ne yaptığını göremez.",
+    "Veri en az yirmi beş satır içermelidir. Az veriyle grafik anlamsız görünür.",
+    "Öğretmen model defterini baştan sona çalıştırmalı ve tahmin sonuçlarını görmelidir.",
+    "Kodda tahmin edilecek değerin kolayca değiştirilebilmesi sağlanmalıdır.",
+    "Dördüncü haftada dağılım grafiği öğrenilmişti. O defterin hatırlanması dersin girişini kolaylaştırır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_10.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_10.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_10.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 11,
+   "konu": "Model Doğru mu Tahmin Ediyor?",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Olaylar/durumlar arasında kıyaslama yapar.",
+   "etiketler": [
+    "Python",
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Veriyi eğitim ve test olarak ayırarak modeli dürüst biçimde sınar.",
+    "Tahmin ile gerçek değeri karşılaştırarak modelin hata payını yorumlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Onuncu haftadan devam eden defter",
+    "Karşılaştırma çizelgesi",
+    "Ders Öncesi Hazırlık",
+    "Öğrencilerin onuncu haftadaki defterlerine erişebildiği kontrol edilmelidir. Erişemeyenler için defter yeniden paylaşılmalıdır.",
+    "Veri setinin en az yirmi beş satır olması gerekir. Daha az veride eğitim test ayrımı anlamsız kalır.",
+    "Öğretmen, ayrım yapılmadan ve yapıldıktan sonra hata değerlerini karşılaştırmalıdır. Aradaki farkın görülür olması dersin çekirdeğidir.",
+    "Rastgele ayrım her çalıştırmada farklı sonuç verir. Bunun normal olduğu ve sabitlenmesi için bir değer kullanılabileceği bilinmelidir.",
+    "Yedinci haftadaki kart etkinliğinde test kartlarının ayrı tutulduğu hatırlanmalıdır. Bu bağlantı dersin girişini kolaylaştırır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_11.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_11.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_11.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 12,
+   "konu": "Kural Yerine Model: Karar Veren Sistem",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Öğrendikleri arasında bağlantı kurar.",
+   "etiketler": [
+    "Python",
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Kurala dayalı sistem ile öğrenen sistem arasındaki farkı somut bir örnek üzerinden açıklar.",
+    "Bir problemin hangi yaklaşımla çözülmesi gerektiğine karar verir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Örnek karar verisi",
+    "Karşılaştırma çalışma kâğıdı (haftanın sonunda yer alır)",
+    "Ders Öncesi Hazırlık",
+    "Karar verisi önceden hazırlanmalıdır. Bu veride birkaç girdi sütunu ve bir karar sütunu bulunmalıdır. Örnek: sıcaklık, nem, saat bilgisi ve fanın çalışıp çalışmadığı.",
+    "Veri, tek bir eşikle çözülemeyecek biçimde tasarlanmalıdır. Örneğin nem yüksekken düşük sıcaklıkta da fan çalışıyor olmalıdır. Kural yazmanın yetersiz kaldığı ancak böyle görülür.",
+    "Veri en az otuz satır olmalı ve kararlar tutarlı bir mantık taşımalıdır.",
+    "Öğretmen hem kural yazarak hem model kurarak aynı veriyi çözmeli, iki yöntemin başarısını karşılaştırmalıdır.",
+    "Geçen yılın Arduino derslerinde eşik değeriyle karar veren kodlar yazılmıştı. Bu derse bağlanacağı için o kodlardan bir örnek hazır tutulmalıdır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_12.pdf",
+   "mb": 0.4,
+   "sayfa": 6,
+   "ck": [
+    3
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_12.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_12.pdf",
+     "mb": 0.7,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 13,
+   "konu": "Proje: Kendi Sensör Verimle Tahmin Modeli",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Fikirlerini üretime dönüştürür.",
+   "etiketler": [
+    "Python",
+    "Arduino",
+    "Yapay Zekâ",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Kendi belirlediği bir soru için veri hazırlayıp tahmin modeli kurar.",
+    "Modelini test ederek başarısını ölçer ve sonucu yorumlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Google Colab erişimi",
+    "Hazır veri seti seçenekleri",
+    "Proje planlama kâğıdı",
+    "Ders Öncesi Hazırlık",
+    "Öğrencilerin seçebileceği en az dört hazır veri seti önceden hazırlanıp paylaşılmalıdır. Her biri iki veya üç sütunlu, aralarında görünür ilişki bulunan ve en az otuz satırlık veriler olmalıdır.",
+    "Beşinci haftada öğrenciler Arduino ile kendi sensör verilerini toplamıştı. O verilerin saklanıp saklanmadığı sorulmalı, saklayanların kendi verisiyle çalışmasına izin verilmelidir.",
+    "Onuncu ve on birinci haftaların defterleri şablon olarak paylaşılmalıdır. Öğrenciler sıfırdan kod yazmayacak, bu şablonu kendi verilerine uyarlayacaktır.",
+    "Planlama kâğıdında şu bölümler bulunmalıdır: sorulan soru, girdi sütunu, çıktı sütunu, beklenen ilişki, ölçülen hata, yorum.",
+    "Öğretmen bir veri setiyle projeyi baştan sona yapmalı ve sürenin yettiğinden emin olmalıdır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_13.pdf",
+   "mb": 0.4,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_13.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_13.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 14,
+   "konu": "Teachable Machine Hızlı Tekrar ve Modeli Dışa Aktarma",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Amaçlarına yönelik davranışlar sergiler.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Eğitilen bir modeli dosya olarak dışa aktarır.",
+    "Dışa aktarılan modelin farklı ortamlarda nasıl kullanıldığını açıklar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Teachable Machine erişimi",
+    "Google Colab erişimi",
+    "Sınıflandırılacak nesneler (kalem, kitap gibi)",
+    "Ders Öncesi Hazırlık",
+    "Teachable Machine 6. ve 8. sınıfta kullanıldığı için arayüz yeniden anlatılmaz. Ders başında iki veya üç sınıflı basit bir görüntü modeli on dakikada eğitilecektir; öğretmen örnek nesneleri hazır bulundurmalıdır.",
+    "Teachable Machine dışa aktarma seçenekleri önceden incelenmelidir. Hangi biçimin hangi ortama uygun olduğu bilinmelidir.",
+    "Model paylaşım bağlantısının nasıl alındığı test edilmelidir. Bu bağlantı sonraki iki haftada kullanılacaktır.",
+    "İndirilen model dosyalarının nereye kaydedileceği belirlenmelidir. Öğrencilerin dosyaları kaybetmemesi için tek bir klasör kuralı konulmalıdır.",
+    "Öğretmen, dışa aktarılan bir modeli farklı bir bilgisayarda açıp çalıştırmalıdır. Bu deneyim sınıfta anlatılacak asıl noktadır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_14.pdf",
+   "mb": 0.3,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_14.pdf",
+     "mb": 0.5,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_14.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 15,
+   "konu": "Görüntü Modelini Tarayıcıda Çalıştırmak: Akıllı Kamera",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Web"
+   ],
+   "kazanimlar": [
+    "Eğittiği görüntü modelini kullanarak sürekli çalışan bir kamera sistemi kurar.",
+    "Tanıma sonucuna göre tepki veren bir uygulama tasarlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "On dördüncü haftadan kalan model bağlantıları",
+    "Öğretmenin hazırladığı örnek sayfa kodu",
+    "Sınıflandırılacak nesneler",
+    "Ders Öncesi Hazırlık",
+    "Örnek sayfa kodu önceden hazırlanmalıdır. Bu kod, Teachable Machine model bağlantısını kullanarak kameradan sürekli tahmin yapan ve sonuca göre tepki veren bir yapı olmalıdır.",
+    "Kod, öğrencilerin yalnızca birkaç yerini değiştireceği biçimde düzenlenmelidir: model bağlantısı, sınıf adları ve tepki metinleri.",
+    "Kodun çalıştığı ortam önceden test edilmelidir. Tarayıcı tabanlı bir düzenleyici kullanılacaksa erişimi kontrol edilmelidir.",
+    "Öğretmen, kendi modeliyle sistemi baştan sona çalıştırmalıdır. Kamera izni, model yükleme süresi ve tahmin hızı görülmelidir.",
+    "Öğrencilerin modelleri iki veya üç sınıflı olmalıdır. Daha fazla sınıf hem kod hem süre açısından zorlaştırır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_15.pdf",
+   "mb": 0.2,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_15.pdf",
+     "mb": 0.6,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_15.pdf",
+     "mb": 0.6,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 16,
+   "konu": "Tarayıcıdan Arduino'ya Komut Göndermek (Web Serial)",
+   "sure": "40 Dakika",
+   "erdem": "Bilinçli",
+   "gosterge": "Teknolojik araçları amacına uygun kullanır.",
+   "etiketler": [
+    "Arduino",
+    "Web"
+   ],
+   "kazanimlar": [
+    "Web Serial ile bir web sayfasından Arduino'ya komut gönderir.",
+    "Görüntü modelinin kararını Arduino'daki LED ve buzzer gibi fiziksel bir tepkiye dönüştürür."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı)",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "Kırmızı ve yeşil LED, 220 ohm direnç, buzzer",
+    "Chrome veya Edge tarayıcısı (Web Serial desteği için)",
+    "Geçen haftaki akıllı kamera sayfası",
+    "Ders Öncesi Hazırlık",
+    "Web Serial yalnızca Chrome ve Edge'in bilgisayar sürümlerinde çalışır. Öğretmen derse girmeden önce örnek sayfayla bir Arduino'ya bağlanmayı denemelidir.",
+    "Sayfa, bilgisayara kaydedilen bir .html dosyası olarak açılmalıdır. Bazı çevrim içi kod düzenleyiciler seri port iznini engeller.",
+    "Arduino IDE'nin Seri Port Ekranı açıksa tarayıcı porta bağlanamaz. Öğrencilere ders başında bu uyarı yapılmalıdır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_16.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_16.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_16.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 17,
+   "konu": "Proje: Nesne Tanıyıp Ayıran Mini Bant",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Arduino",
+    "Web",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Görüntü modeli, Web Serial ve servo motoru birleştirerek nesneleri sınıfına göre ayıran bir sistem kurar.",
+    "Kararın kararlı olması için birkaç tahmini birlikte değerlendiren bir yöntem uygular."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı)",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "Servo motor",
+    "Karton, bant, makas (eğimli rampa ve iki toplama kutusu için)",
+    "Ayrılacak nesneler: plastik şişe kapağı, kâğıt top gibi",
+    "Chrome veya Edge tarayıcısı (Web Serial desteği için)",
+    "Ders Öncesi Hazırlık",
+    "Bant yerine eğimli bir karton rampa yeterlidir. Nesne rampanın üstünde kameranın önünde bekletilir, servo koluna yapıştırılan kartondan kapakçık nesneyi sağ veya sol kutuya yönlendirir.",
+    "Kamera rampaya sabit açıyla bakmalıdır. Model aynı ışık ve arka planla eğitilmelidir.",
+    "Öğrenciler modeli bu dersin başında 14. haftadaki yöntemle yeniden eğitecektir: plastik, kağıt ve boş olmak üzere üç sınıf."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_17.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_17.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_17.pdf",
+     "mb": 0.8,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 18,
+   "konu": "El ve Yüz Takibi (MediaPipe)",
+   "sure": "40 Dakika",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Web"
+   ],
+   "kazanimlar": [
+    "Bir el takip modelinin eldeki 21 noktanın konumunu nasıl verdiğini açıklar.",
+    "Nokta koordinatlarını kullanarak açık parmak sayısını bulan bir kural yazar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Chrome veya Edge tarayıcısı (Web Serial desteği için)",
+    "Öğretmenin hazırladığı MediaPipe örnek sayfası",
+    "Ders Öncesi Hazırlık",
+    "Örnek sayfa, MediaPipe'ın tarayıcı kütüphanesini (tasks-vision) internetten yükler ve kameradaki elin noktalarını ekranda çizer. Öğretmen sayfayı önceden test etmelidir.",
+    "Bu modelin Teachable Machine'den farklı olarak hazır eğitilmiş geldiği, öğrencilerin model eğitmeyeceği, yalnızca çıktısını kullanacağı belirtilmelidir.",
+    "Görüntü bilgisayarın içinde işlenir, internete gönderilmez. Bu bilgi mahremiyet açısından öğrencilerle paylaşılmalıdır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_18.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_18.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_18.pdf",
+     "mb": 0.7,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 19,
+   "konu": "El Hareketiyle Robot Kontrolü",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Yeniliklere ve fırsatlara cesaretle yaklaşır.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Arduino",
+    "Web"
+   ],
+   "kazanimlar": [
+    "Elin ekrandaki konumunu servo açısına dönüştürerek bir robot kolunu el hareketiyle kontrol eder.",
+    "Parmak sayısını farklı komutlara eşleyen bir kontrol tablosu tasarlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı)",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "Servo motor veya iki servolu basit robot kol",
+    "Chrome veya Edge tarayıcısı (Web Serial desteği için)",
+    "Geçen haftaki el takip sayfası",
+    "Ders Öncesi Hazırlık",
+    "Robot kol yoksa servo koluna yapıştırılan karton bir ibre yeterlidir.",
+    "Servo açısının çok sık gönderilmesi titremeye yol açar. Örnek kodda gönderim aralığı 200 milisaniye olarak ayarlanmalıdır.",
+    "Geçen haftaki sayfanın her öğrencide çalıştığı kontrol edilmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_19.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_19.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_19.pdf",
+     "mb": 0.8,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 20,
+   "konu": "Ses ve Konuşma Tanıma",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "İhtiyaç sahiplerine yardım eder.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Web"
+   ],
+   "kazanimlar": [
+    "Sesin sayısal veriye nasıl dönüştüğünü açıklar.",
+    "Konuşma tanıma ve metin okuma araçlarını kullanarak bir erişilebilirlik çözümü tasarlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (mikrofonlu)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Konuşma tanıma ve metin okuma araçları",
+    "Kulaklık (varsa)",
+    "Ders Öncesi Hazırlık",
+    "Mikrofonların çalıştığı ve tarayıcı izinlerinin verildiği test edilmelidir.",
+    "Sınıfın tamamının aynı anda konuşması kaosa yol açar. Gruplar hâlinde sırayla çalışma planı yapılmalı veya kulaklık temin edilmelidir.",
+    "Kullanılacak konuşma tanıma aracı Türkçe destekliyor olmalıdır. Öğretmen bunu önceden denemelidir.",
+    "Metin okuma aracı da test edilmeli, Türkçe telaffuzun nasıl olduğu görülmelidir.",
+    "Erişilebilirlik konusu için birkaç gerçek örnek hazırlanmalıdır: görme engelli bireylerin ekran okuyucu kullanımı, işitme engelli bireyler için otomatik altyazı.",
+    "Öğretmen, konuşma tanımanın hangi durumlarda yanıldığını önceden denemelidir: hızlı konuşma, ağız farklılığı, arka plan gürültüsü, teknik terimler."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_20.pdf",
+   "mb": 0.2,
+   "sayfa": 5,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_20.pdf",
+     "mb": 0.5,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_20.pdf",
+     "mb": 0.5,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 21,
+   "konu": "Proje: Sesle Kontrol Edilen Akıllı Ev Maketi",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "İnsanların ihtiyaçlarına duyarlıdır.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Arduino",
+    "Web",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Tarayıcının konuşma tanıma özelliğiyle söylenen cümleyi metne çevirip komuta dönüştürür.",
+    "Sesli komutlarla bir ev maketindeki ışık, kapı ve alarmı Arduino üzerinden kontrol eder."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (mikrofonlu)",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "LED, servo motor, buzzer",
+    "Karton ev maketi",
+    "Chrome veya Edge tarayıcısı (Web Serial desteği için)",
+    "İnternet erişimi",
+    "Ders Öncesi Hazırlık",
+    "Chrome'un konuşma tanıma özelliği (webkitSpeechRecognition) sesi işlemek için internete gönderir. Bu durum öğrencilerle açıkça paylaşılmalı ve 26. haftadaki etik denetimde yeniden ele alınacağı belirtilmelidir.",
+    "Sınıfta herkes aynı anda konuşursa tanıma bozulur. Gruplar sırayla test yapmalı veya kulaklıklı mikrofon kullanmalıdır.",
+    "Karton maketler bir hafta önceden hazırlatılabilir veya ders içinde basit bir kutu kullanılabilir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_21.pdf",
+   "mb": 0.5,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_21.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_21.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 22,
+   "konu": "Üretken Yapay Zekâ ve Prompt Yazma",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Duygu ve düşüncelerini anlaşılır bir şekilde ifade eder.",
+   "etiketler": [
+    "Yapay Zekâ"
+   ],
+   "kazanimlar": [
+    "Üretken yapay zekânın sınıflandırma modellerinden farkını açıklar.",
+    "İyi bir komutun bileşenlerini kullanarak istediği sonuca ulaşan istekler yazar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Bir üretken yapay zekâ aracı",
+    "Komut karşılaştırma çalışma kâğıdı (haftanın sonunda yer alır)",
+    "Ders Öncesi Hazırlık",
+    "Okulda hangi üretken yapay zekâ aracının kullanılabileceği önceden netleştirilmelidir. Yaş sınırı, hesap gerekliliği ve okul ağı erişimi kontrol edilmelidir.",
+    "Öğrenci hesabı gerekmeyen veya öğretmen hesabı üzerinden tek ekrandan yürütülebilecek bir plan hazırlanmalıdır.",
+    "Aynı konu için zayıf ve güçlü iki komut örneği önceden hazırlanıp çıktıları alınmalıdır. Bu karşılaştırma dersin en etkili bölümüdür.",
+    "Yanlış bilgi üretme durumu için bir örnek hazırlanmalıdır. Aracın emin bir dille yanlış bir bilgi verdiği bir soru bulunmalı ve ekran görüntüsü alınmalıdır.",
+    "Öğrencilere kişisel bilgi, ad soyad, adres veya fotoğraf girmemeleri gerektiği ders başında hatırlatılmalıdır."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_22.pdf",
+   "mb": 0.2,
+   "sayfa": 5,
+   "ck": [
+    4
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_22.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_22.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 23,
+   "konu": "Yapay Zekâ ile Kod Yazmak ve Hata Ayıklamak",
+   "sure": "40 Dakika",
+   "erdem": "İlkeli",
+   "gosterge": "Başladığı işi bitirmede sebat eder.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Yapay zekâ aracından aldığı kodu okuyup ne yaptığını açıklar ve test eder.",
+    "Yapay zekâ tarafından üretilen koddaki hataları bularak düzeltir ve kaynağını belirtir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Üretken yapay zekâ aracı",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "Önceki haftalarda yazılan sayfa ve kodlar",
+    "Ders Öncesi Hazırlık",
+    "Öğretmen, bir yapay zekâ aracından bilinçli olarak eksik tarif edilmiş bir istekle kod almalı ve bu koddaki hataları önceden bulmalıdır. Örneğin pin numarası belirtilmeden istenen bir Arduino kodu.",
+    "Okulun yapay zekâ kullanım kuralları derse girmeden önce gözden geçirilmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_23.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_23.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_23.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 24,
+   "konu": "Projeye Web Kontrol Paneli",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "etiketler": [
+    "Arduino",
+    "Web",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "HTML ve JavaScript ile sistemini yöneten ve durumunu gösteren bir kontrol paneli tasarlar.",
+    "Web Serial ile Arduino'dan gelen sensör verisini okuyup panelde anlık olarak gösterir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "LDR, LED, servo",
+    "Chrome veya Edge tarayıcısı (Web Serial desteği için)",
+    "11. sınıfta hazırlanan web sayfası örnekleri",
+    "Ders Öncesi Hazırlık",
+    "Öğrencilerin 11. sınıftaki HTML ve CSS bilgisini hatırlaması için kısa bir panel şablonu hazırlanmalıdır: başlık, durum kutusu, düğmeler, kaydırıcı.",
+    "Arduino'dan veri okuma kodu (okuyucu döngüsü) öğretmen tarafından önceden test edilmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_24.pdf",
+   "mb": 0.5,
+   "sayfa": 6,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_24.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_24.pdf",
+     "mb": 0.9,
+     "sayfa": 6
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 25,
+   "konu": "Kullanıcı Testi ve İyileştirme",
+   "sure": "40 Dakika",
+   "erdem": "Saygılı",
+   "gosterge": "Farklı düşüncelere saygı duyar.",
+   "etiketler": [
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Ürünü için kullanıcı görevleri hazırlayarak bir kullanıcı testi yürütür.",
+    "Test gözlemlerini önceliklendirip en önemli sorunları düzelterek ürününü iyileştirir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Önceki haftalarda geliştirilen sistemler ve kontrol paneli",
+    "Kullanıcı testi gözlem kâğıdı (haftanın sonunda yer alır)",
+    "Ders Öncesi Hazırlık",
+    "Gözlem kâğıdı çoğaltılmalıdır: görev, başarılı mı, takıldığı yer, kullanıcının söylediği.",
+    "Gruplar eşleştirilmelidir. Her grup başka bir grubun ürününü kullanıcı olarak test edecektir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_25.pdf",
+   "mb": 0.2,
+   "sayfa": 4,
+   "ck": [
+    5
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_25.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_25.pdf",
+     "mb": 0.3,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 26,
+   "konu": "Projemizin Etik Denetimi: Önyargı, Mahremiyet ve Sorumluluk",
+   "sure": "40 Dakika",
+   "erdem": "Adil",
+   "gosterge": "Karar verirken tarafsız davranır.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Bir yapay zekâ sisteminde önyargının nasıl oluştuğunu açıklar.",
+    "Mahremiyet ve sorumluluk açısından bir sistemi değerlendirir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Vaka çalışması kâğıtları",
+    "Öğrencilerin eğittiği modeller",
+    "Ders Öncesi Hazırlık",
+    "Vaka çalışması kâğıtları hazırlanmalıdır. Her vakada bir yapay zekâ sisteminin yol açtığı bir sorun anlatılmalı ve tartışma soruları bulunmalıdır.",
+    "Vakalar gerçek örneklerden veya gerçekçi kurgulardan seçilmelidir. İşe alım sistemleri, kredi değerlendirme, yüz tanıma ve içerik önerileri uygun başlıklardır.",
+    "Bu ders tartışma ağırlıklıdır. Öğretmenin görevi doğru cevabı söylemek değil, farklı görüşlerin ortaya çıkmasını sağlamaktır.",
+    "Öğrencilerin yirminci haftada Türkçe konuşma tanımanın daha çok hata yaptığını gözlemlediği hatırlanmalıdır. Bu deneyim önyargı konusuna doğrudan bağlanacaktır.",
+    "Sınıfta farklı görüşler çıkması beklenmelidir. Tartışmanın kişiselleşmemesi için baştan bir kural konulmalıdır: fikirler eleştirilir, kişiler eleştirilmez."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_26.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_26.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_26.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 27,
+   "konu": "Modül Projesi: Yapay Zekâ Destekli Ürün",
+   "sure": "40 Dakika",
+   "erdem": "Üretken",
+   "gosterge": "Verilen görevlerden daha fazlasını yapmaya gayret eder.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Eğittiği modeli çalışan bir ürünün parçası hâline getirir.",
+    "Ürününü test ederek sınırlarını belirler ve kullanım notu hazırlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı ve mikrofonlu)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "On dört ile yirmi beşinci haftalarda kullanılan model, kod, devre ve kontrol panelleri",
+    "Proje planlama kâğıdı",
+    "Ders Öncesi Hazırlık",
+    "Öğrencilerin model bağlantılarına ve örnek kodlara erişebildiği kontrol edilmelidir. Kaybedenler için yedek bağlantılar hazır bulundurulmalıdır.",
+    "Bu ders bir üretim dersidir. Anlatım on dakikayı geçmemelidir.",
+    "Proje seçenekleri hazırlanmalı, her birinin hangi haftanın çalışmasını temel aldığı belirtilmelidir.",
+    "Planlama kâğıdında şu bölümler bulunmalıdır: ürünün adı, kullanıcısı, çözdüğü ihtiyaç, kullanılan model, güven eşiği, test sonuçları, sınırlar.",
+    "Öğretmen bir ürünü baştan sona kurmalı ve kırk dakikada bitip bitmediğini görmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_27.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [
+    6
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_27.pdf",
+     "mb": 0.4,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_27.pdf",
+     "mb": 0.4,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 28,
+   "konu": "Bitirme Projesi: Problem, Kullanıcı ve Veri",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Kendisi ve insanlığın faydası için hayaller kurar.",
+   "etiketler": [
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Çevresinde gözlemlediği bir ihtiyaca yönelik özgün bir proje fikri geliştirir.",
+    "Projesinin verisini, yöntemini ve adımlarını planlar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Proje planlama formu (haftanın sonunda yer alır)",
+    "Yıl boyunca kullanılan araçların listesi",
+    "Ders Öncesi Hazırlık",
+    "Yıl boyunca kullanılan bütün araç ve yöntemlerin listesi tek bir sayfada toplanıp öğrencilerle paylaşılmalıdır. Öğrenciler neyi kullanabileceklerini görmeden fikir üretmekte zorlanır.",
+    "Proje planlama formu hazırlanmalıdır. Formda şu bölümler bulunmalıdır: problem, kullanıcı, çözüm fikri, kullanılacak yöntem, veri kaynağı, adım listesi, iş bölümü.",
+    "Örnek proje fikirleri hazırlanmalı, ancak öncelikle öğrencilerin kendi fikirlerini üretmesi teşvik edilmelidir.",
+    "Projelerin iki ders saatinde tamamlanabilir ölçekte olması gerektiği baştan belirtilmelidir.",
+    "Öğretmen, hangi proje türünün ne kadar sürdüğünü kestirebilmek için birkaç örnek üzerinden düşünmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_28.pdf",
+   "mb": 0.3,
+   "sayfa": 5,
+   "ck": [
+    7
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_28.pdf",
+     "mb": 0.4,
+     "sayfa": 5
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_28.pdf",
+     "mb": 0.4,
+     "sayfa": 5
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 29,
+   "konu": "Bitirme Projesi: Tasarım ve İlk Prototip",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
+   "etiketler": [
+    "Arduino",
+    "Yapay Zekâ",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Bitirme projesinin girdi, yapay zekâ veya karar ve çıkış bölümlerini gösteren bir sistem şeması çizer.",
+    "Projesinin uçtan uca çalışan en basit ilk prototipini kurar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, USB kablosu, breadboard ve jumper kablolar (9. ve 10. sınıf seti)",
+    "Geçen hafta hazırlanan planlama formu",
+    "Proje için gereken sensör, motor ve malzemeler",
+    "Ders Öncesi Hazırlık",
+    "Grupların geçen haftaki planlama formları önceden okunmalıdır. Malzeme ihtiyaçları belirlenip eksikler tamamlanmalıdır.",
+    "İlk prototipin \"en basit çalışan sürüm\" olduğu, bütün özelliklerin bu hafta beklenmediği gruplara önceden söylenmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_29.pdf",
+   "mb": 0.1,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_29.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_29.pdf",
+     "mb": 0.3,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 30,
+   "konu": "Bitirme Projesi: Geliştirme Atölyesi 1",
+   "sure": "40 Dakika",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Python",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Planındaki adımları sırayla uygulayarak projesinin temel yapısını kurar.",
+    "Karşılaştığı sorunu sistemli biçimde arayarak çözer."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı ve mikrofonlu)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Google Colab ve Teachable Machine erişimi",
+    "Yirmi sekizinci haftada hazırlanan planlama formu ve yirmi dokuzuncu haftadaki prototip",
+    "Yıl boyunca kullanılan örnek kodlar",
+    "Ders Öncesi Hazırlık",
+    "Yıl boyunca kullanılan bütün örnek kodlar ve model bağlantıları tek bir klasörde toplanıp öğrencilerle paylaşılmalıdır. Öğrencilerin kod aramakla zaman kaybetmesi önlenir.",
+    "Grupların yirmi sekizinci haftada seçtikleri projeler önceden gözden geçirilmelidir. Kapsamı fazla geniş olanlar ders başında sadeleştirilmeye yönlendirilmelidir.",
+    "Bu bir üretim dersidir. Anlatım on dakikayı geçmemelidir; öğretmenin görevi gruplar arasında dolaşmaktır.",
+    "Hangi grubun hangi yöntemi kullanacağı önceden bilinirse, o yönteme özgü sorunlar için hazırlık yapılabilir.",
+    "Veri toplayacak grupların malzemesi hazır bulundurulmalıdır: sınıflandırılacak nesneler, anket formu veya hazır veri setleri."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_30.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_30.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_30.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 31,
+   "konu": "Bitirme Projesi: Geliştirme Atölyesi 2 ve Test",
+   "sure": "40 Dakika",
+   "erdem": "İlkeli",
+   "gosterge": "Başladığı işi bitirmede sebat eder.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Projesini test ederek tamamlar ve sınırlarını belirler.",
+    "Çalışmasını amacı ve sonuçlarıyla birlikte sunar."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları (kameralı ve mikrofonlu)",
+    "Projeksiyon veya akıllı tahta",
+    "İnternet erişimi",
+    "Otuzuncu haftadan devam eden projeler",
+    "Planlama formu ve kullanım notu kâğıdı",
+    "Ders Öncesi Hazırlık",
+    "Grupların geçen haftaki ilerleme durumu gözden geçirilmelidir. Geride kalan gruplar için sadeleştirilmiş bitiş hedefleri önceden düşünülmelidir.",
+    "Bu son ders olduğu için zaman planı sıkı tutulmalıdır. Tamamlama, test ve paylaşım bölümleri baştan duyurulmalıdır.",
+    "Kullanım notu kâğıdı çoğaltılmalıdır. Yirmi yedinci haftada kullanılan biçim aynen kullanılabilir.",
+    "Paylaşım için sınıf düzeni önceden planlanmalıdır. Her gruba iki dakika ayrıldığında sınıf mevcuduna göre süre hesaplanmalıdır.",
+    "Projesi çalışmayan grupların da paylaşım yapacağı baştan belirtilmelidir. Süreç ve öğrenilenler de sunulabilir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_31.pdf",
+   "mb": 0.1,
+   "sayfa": 4,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_31.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_31.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 32,
+   "konu": "Teknoloji Fuarı: Proje Sunumları",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Duygu ve düşüncelerini anlaşılır bir şekilde ifade eder.",
+   "etiketler": [
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Bitirme projesini amacı, çalışma biçimi ve sınırlarıyla birlikte ziyaretçilere anlaşılır biçimde sunar.",
+    "Ziyaretçilerden gelen geri bildirimleri kaydederek projesinin bir sonraki sürümü için öneriler çıkarır."
+   ],
+   "materyaller": [
+    "Proje stantları için masa ve priz",
+    "Öğrenci bilgisayarları, Arduino setleri ve proje maketleri",
+    "Proje posterleri ve kullanım notları",
+    "Ziyaretçi geri bildirim formu (haftanın sonunda yer alır)",
+    "Değerlendirme formu (haftanın sonunda yer alır)",
+    "Ders Öncesi Hazırlık",
+    "Fuar alanı, priz ve internet erişimi önceden planlanmalıdır. Web Serial ve konuşma tanıma kullanan projeler için Chrome kurulu bilgisayarlar hazır olmalıdır.",
+    "Her grubun stant yeri ve sunum sırası önceden belirlenmelidir.",
+    "Ziyaretçi geri bildirim formu ve değerlendirme formu çoğaltılmalıdır.",
+    "Projelerin çalışmama ihtimaline karşı her gruptan kısa bir video veya ekran kaydı hazırlaması istenmelidir."
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/Hafta_32.pdf",
+   "mb": 0.4,
+   "sayfa": 5,
+   "ck": [
+    8,
+    9
+   ],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_32.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_32.pdf",
+     "mb": 0.4,
+     "sayfa": 4
+    }
+   },
+   "detay": true
+  }
+ ],
+ "calisma_kagitlari": [
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_01.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/ck01.jpg",
+    "gorsel_buyuk": "onizleme/en/ck01_b.jpg"
+   },
+   "no": 1,
+   "baslik": "Python hatırlatma görevleri",
+   "hafta": 1,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_01.pdf",
+   "mb": 0.1,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck01.jpg",
+   "gorsel_buyuk": "onizleme/ck01_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_02.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/ck02.jpg",
+    "gorsel_buyuk": "onizleme/en/ck02_b.jpg"
+   },
+   "no": 2,
+   "baslik": "Kod okuma kâğıdı",
+   "hafta": 9,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_02.pdf",
+   "mb": 0.1,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck02.jpg",
+   "gorsel_buyuk": "onizleme/ck02_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_03.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck03.jpg",
+    "gorsel_buyuk": "onizleme/en/ck03_b.jpg"
+   },
+   "no": 3,
+   "baslik": "Kural mı, model mi? karşılaştırma kâğıdı",
+   "hafta": 12,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_03.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck03.jpg",
+   "gorsel_buyuk": "onizleme/ck03_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_04.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck04.jpg",
+    "gorsel_buyuk": "onizleme/en/ck04_b.jpg"
+   },
+   "no": 4,
+   "baslik": "Komut karşılaştırma kâğıdı",
+   "hafta": 22,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_04.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck04.jpg",
+   "gorsel_buyuk": "onizleme/ck04_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_05.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck05.jpg",
+    "gorsel_buyuk": "onizleme/en/ck05_b.jpg"
+   },
+   "no": 5,
+   "baslik": "Kullanıcı testi gözlem kâğıdı",
+   "hafta": 25,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_05.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck05.jpg",
+   "gorsel_buyuk": "onizleme/ck05_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_06.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck06.jpg",
+    "gorsel_buyuk": "onizleme/en/ck06_b.jpg"
+   },
+   "no": 6,
+   "baslik": "Ürün kullanım notu",
+   "hafta": 27,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_06.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck06.jpg",
+   "gorsel_buyuk": "onizleme/ck06_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_07.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck07.jpg",
+    "gorsel_buyuk": "onizleme/en/ck07_b.jpg"
+   },
+   "no": 7,
+   "baslik": "Proje planlama formu",
+   "hafta": 28,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_07.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck07.jpg",
+   "gorsel_buyuk": "onizleme/ck07_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_08.pdf",
+    "mb": 0.1,
+    "gorsel": "onizleme/en/ck08.jpg",
+    "gorsel_buyuk": "onizleme/en/ck08_b.jpg"
+   },
+   "no": 8,
+   "baslik": "Ziyaretçi geri bildirim formu",
+   "hafta": 32,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_08.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck08.jpg",
+   "gorsel_buyuk": "onizleme/ck08_b.jpg"
+  },
+  {
+   "en": {
+    "dosya": "calisma_kagitlari/en/Worksheet_09.pdf",
+    "mb": 0.2,
+    "gorsel": "onizleme/en/ck09.jpg",
+    "gorsel_buyuk": "onizleme/en/ck09_b.jpg"
+   },
+   "no": 9,
+   "baslik": "Proje değerlendirme formu",
+   "hafta": 32,
+   "dosya": "calisma_kagitlari/Calisma_Kagidi_09.pdf",
+   "mb": 0.2,
+   "sayfa": 1,
+   "gorsel": "onizleme/ck09.jpg",
+   "gorsel_buyuk": "onizleme/ck09_b.jpg"
+  }
+ ]
+}
