@@ -1,0 +1,279 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "JavaScript'e Giriş: Değişken, Koşul, Olay",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "JavaScript ile değişken tanımlar ve koşul yazar.",
+  "Bir düğmeye tıklandığında çalışan olay kodu yazar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Metin düzenleyici ve geliştirici konsolu olan tarayıcı",
+  "Öğrencilerin geçen haftadan web sayfaları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Şimdiye kadar yapılan sayfaların hiçbir şeye tepki vermediği fark ettirilerek derse başlanır. Bir düğmeye tıklandığında rengin değiştiği örnek bir sayfa gösterilir. Sınıfa sorulur: &quot;Bu sayfayı diğerlerinden ayıran ne?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç dilin görevi netleştirilir: HTML iskelet, CSS görünüm, JavaScript davranış. JavaScript&#x27;in sayfayı canlandıran, kullanıcı hareketine tepki veren dil olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> JavaScript&#x27;te her tepkinin bir sebebe bağlı olduğu belirtilir: Sebep olarak kullanıcı bir şey yapar, sonuç olarak kod çalışır. Araştırmacı bireylerin olaylar arasında neden sonuç ilişkisi kurduğu açıklanır. Bir kodun neden çalıştığını ya da neden çalışmadığını anlamanın da bu ilişkiyi kurmaktan geçtiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "JavaScript&#x27;in web sayfasındaki yeri anlatılır: HTML sayfanın iskeletini, CSS görünüşünü, JavaScript ise davranışını belirler. Düğmeye tıklanınca bir şey olması, formun kontrol edilmesi ve sayfanın kendini güncellemesi JavaScript ile yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Olay (event) kavramı açıklanır: Web sayfası kullanıcının yaptığı her şeyi bir olay olarak algılar: tıklama, tuşa basma, fareyi gezdirme. Program bu olayları dinler ve olay gerçekleşince ilgili kodu çalıştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir videonun beğen düğmesine basınca sayının hemen artması ve arama kutusuna yazarken önerilerin çıkması JavaScript&#x27;in olayları dinlemesiyle olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "JavaScript&#x27;in sayfaya nasıl eklendiği gösterilir ve temel yapılar Python&#x27;la karşılaştırılarak tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;button id=&quot;btn&quot;&gt;Bana tıkla&lt;/button&gt;  &lt;!-- düğme --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;p id=&quot;mesaj&quot;&gt;Henüz tıklamadın.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;script src=&quot;kod.js&quot;&gt;&lt;/script&gt;  &lt;!-- JavaScript dosyasını bağlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// Değişken - Python&#x27;daki gibi ama &quot;let&quot; ile"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let yas = 16;                       // değişebilen değişken"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const isim = &quot;Ali&quot;;        // const: değişmez"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// Koşul - Python&#x27;la aynı mantık, süslü parantezli"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let not = 85;                       // not değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if (not &gt;= 85) {                    // 85 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.log(&quot;Çok iyi&quot;);         // konsola yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "} else if (not &gt;= 60) {             // değilse 60 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.log(&quot;Orta&quot;);            // konsola yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "} else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.log(&quot;Geliştirilmeli&quot;);  // konsola yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Python ile fark vurgulanır: Satır sonunda noktalı virgül kullanılır, bloklar süslü parantezle yazılır, girinti zorunlu değildir. Bu ilk satırlar konsolda denenir. kod.js dosyasına yalnızca aşağıdaki olay kodu yazılır. Aynı dosyada bir değişken iki kez let ile tanımlanırsa &quot;already declared&quot; hatası alınır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfadaki bir öğeye erişim ve olay dinleyici tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "const dugme = document.getElementById(&quot;btn&quot;);  // düğmeyi bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// mesaj paragrafını bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const mesaj = document.getElementById(&quot;mesaj&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let sayac = 0;                      // tıklama sayacı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dugme.addEventListener(&quot;click&quot;, function() {  // tıklanınca çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sayac = sayac + 1;              // sayacı artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // mesajı günceller"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    mesaj.textContent = &quot;Toplam &quot; + sayac + &quot; kez tıkladın.&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (sayac &gt;= 5) {               // 5 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        mesaj.style.color = &quot;red&quot;;  // yazıyı kırmızı yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "});"
+    },
+    {
+     "t": "li",
+     "h": "Üç adım vurgulanır: Önce öğe seçilir, sonra click gibi bir olay dinlenir, en son tepki yazılır. F12 ile açılan tarayıcının geliştirici konsolu tanıtılır: console.log() çıktılarının ve hata mesajlarının burada göründüğü gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img005.jpg",
+     "cap": "<b>Şekil 4a: </b>Konsoldaki kırmızı satır hatayı gösterir: document yanlış yazılıp documnet olduğu için tanımlı değildir. Sağdaki kod.js:2 bağlantısı hatanın 2. satırda olduğunu söyler. Tıklanınca o satır açılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfasına bir düğme ekleyip kod.js dosyasını bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Konsolu (F12) açıp console.log() ile ilk çıktısını görür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tıklandıkça sayan bir sayaç düğmesi yapar ve sayıyı sayfada gösterir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta4_index.html ve kod.js adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tıklandığında sayfanın arka plan rengini değiştiren bir düğme yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayaç belirli bir değeri geçtiğinde farklı bir mesaj gösteren koşul ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bilerek bir yazım hatası yapıp konsoldaki hata mesajını okur ve neyi bozduğunu not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bir olay dinleyici kurmanın üç adımı neydi? Konsoldaki hata mesajı size ne söyledi? JavaScript ile Python arasında hangi farkları gördünüz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfanın artık kullanıcıya tepki verdiği, ancak hâlâ kullanıcıdan bilgi almadığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kullanıcıdan veri almayı sağlayacak Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere düğme ve bağlantısı hazır bir şablon verilir. Yalnızca tıklandığında bir metni değiştiren tek satırlık kodu yazmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden birden fazla düğmeyi tek bir fonksiyonla yönetmeleri veya karanlık/aydınlık tema değiştiren bir düğme yapmaları istenir. Ayrıca setInterval() ile çalışan bir sayaç deneyebilirler."
+ ]
+}

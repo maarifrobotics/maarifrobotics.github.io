@@ -1,0 +1,421 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "Bilgisayar Nasıl \"Görür\"? Görüntü Tanımanın Mantığı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+ },
+ "kazanim": [
+  "Bir görüntünün bilgisayarda sayılarla temsil edildiğini açıklar.",
+  "Piksel, çözünürlük ve renk kanalı kavramlarını tanır.",
+  "p5.js ile bir görüntünün piksel değerlerine erişip üzerinde işlem yapar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "editor.p5js.org adresindeki p5.js Web Editor",
+  "Öğrencilerin yükleyeceği, kendi çektikleri veya telif sorunu olmayan birer fotoğraf",
+  "Kareli kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Akıllı tahtada bir fotoğraf çok fazla büyütülerek derse başlanır. Görüntünün renkli kareciklere ayrıldığı gösterilir. Sınıfa sorulur: &quot;Bilgisayar bu fotoğrafta bir yüz görüyor mu, yoksa başka bir şey mi görüyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Temel gerçek belirtilir: bilgisayar görüntü görmez, sayı tablosu görür. Her piksel bir sayıdır. Renkli görüntülerde her piksel kırmızı, yeşil ve mavi için üç ayrı sayı taşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir hesap yapılır: 100 × 100 piksellik küçük bir renkli fotoğraf bile 30.000 sayı demektir. Bu yüzden görüntü tanımanın kuralla yazılamayacak kadar karmaşık olduğu, geçen haftaki tartışmanın buraya bağlandığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu hafta kullanılacak araç tanıtılır: p5.js Web Editor. Tarayıcıda açılan, kurulum istemeyen bir JavaScript ortamıdır. Bir görselin tek tek piksellerine erişmeyi sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Sürüm notu:</b> p5.js Web Editor yeni projeleri p5.js 2 sürümüyle açar. Bu modüldeki kodlar preload() kullandığı için p5.js 1 sürümüne göre yazılmıştır. p5.js 2&#x27;de preload() yoktur. Bu yüzden her yeni projede sağ üstteki dişli simgeli Ayarlar → Library Management → p5.js Version listesinden 1.11.13 seçilir. Seçilen sürüm sağ üstte görünür. 25. haftada eklenecek ml5.js 0.12.2 de yalnızca p5.js 1 ile çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img033.jpg",
+     "cap": "<b>Şekil 24a: </b>Dişli simgeli Ayarlar → Library Management → p5.js Version listesinden 1.11.13 seçilir. Yanındaki Not Maintained ifadesi bu sürümün artık geliştirilmediğini belirtir. Ders kodları bu sürümle sorunsuz çalışır."
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Karmaşık görünen bir işin, adımlarına ayrıldığında anlaşılır hâle geldiği belirtilir. Araştırmacı bireylerin problem çözme basamaklarını bildiği açıklanır. &quot;Bilgisayar nasıl görüyor?&quot; sorusunun sihirli bir cevabı olmadığı, görüntüyü sayıya çevirmek, sayılardan desen çıkarmak ve desenleri karşılaştırmak gibi basamaklara ayrıldığında çözülebildiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bilgisayarın bir görüntüyü nasıl gördüğü anlatılır: Bilgisayar için bir fotoğraf, her biri kırmızı, yeşil ve mavi değerlerinden oluşan piksellerin dizisidir. Görüntü işleme, bu sayılar üzerinde hesap yapmaktır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kenar bulmanın görüntü tanımadaki yeri açıklanır: Komşu pikseller arasındaki büyük parlaklık farkları, nesnelerin kenarlarını gösterir. Görüntü tanıyan yapay zekâ modellerinin ilk katmanları da önce bu tür kenarları ve şekilleri bulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon kameralarının portre modu, belge tarama uygulamalarının kâğıdın kenarını bulması ve plaka okuma sistemleri bu hafta yapılan işlemlerin gelişmiş hâlleridir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce kâğıt üzerinde bir gösterim yapılır. Tahtaya 8 × 8&#x27;lik ızgara çizilip içine sayılar yazılır. 0 siyahı, 255 beyazı gösterir. Öğrencilerden yalnızca sayılara bakarak hangi şeklin çizildiğini tahmin etmeleri istenir. &quot;Sayı tablosundan desen okuma&quot; fikri böyle somutlaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görüntü tanımanın basamakları tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görüntüyü piksellere, yani sayılara çevir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Griye çevirme ve boyut küçültme ile gereksiz bilgiyi azalt",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kenarlar ve köşeler gibi anlamlı desenleri bul",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu desenleri göz, burun veya tekerlek gibi daha büyük parçalara birleştir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğrenilen örneklerle karşılaştırıp en olası cevabı ver",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "p5.js editörü akıllı tahtada açılır. Önce bir görsel yüklenip ekrana çizilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "let foto;                           // fotoğraf değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function preload() {                // başlamadan önce yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // sol paneldeki dosya listesine yüklenir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  foto = loadImage(&quot;foto.jpg&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function setup() {                  // bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  createCanvas(foto.width, foto.height);  // fotoğraf boyutunda tuval"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  image(foto, 0, 0);                // fotoğrafı çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "<b>Tek pikselin sayı olduğu</b> canlı gösterilir. Fotoğrafın üzerine tıklandığında o pikselin üç değeri konsola yazdırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "function mousePressed() {           // tıklanınca çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  let renk = get(mouseX, mouseY);   // tıklanan pikselin rengi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // renk değerlerini yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  console.log(&quot;R:&quot;, red(renk), &quot;G:&quot;, green(renk), &quot;B:&quot;, blue(renk));"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img034.jpg",
+     "cap": "<b>Şekil 24b: </b>Fotoğrafa tıklanınca konsola o pikselin kırmızı, yeşil ve mavi değerleri yazılır: açık mavi arka plan R 208, G 227, B 244. Koyu mavi alan R 46, G 93, B 137. Bu örnekte fotoğraf bir adresten yüklendi. Editöre kendi dosyanızı yüklemek için oturum açmak gerekir."
+    },
+    {
+     "t": "li",
+     "h": "Gökyüzüne, bir gölgeye ve beyaz bir alana tıklanıp sayıların nasıl değiştiği izlenir. Bu anın dersin can alıcı noktası olduğu vurgulanır: gördüğümüz renk, bilgisayar için üç sayıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Griye çevirme iki aşamada gösterilir. Önce p5&#x27;in hazır komutu çalıştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "filter(GRAY);                       // resmi griye çevirir"
+    },
+    {
+     "t": "li",
+     "h": "Ardından sorulur: &quot;Peki bu komut perde arkasında ne yapıyor?&quot; ve aynı işlem elle kodlanır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "function griYap() {                 // elle griye çeviren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  loadPixels();                     // piksellere erişimi açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (let i = 0; i &lt; pixels.length; i += 4) {  // her piksel için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // RGB ortalaması"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    let gri = (pixels[i] + pixels[i + 1] + pixels[i + 2]) / 3;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pixels[i]     = gri;   // kırmızı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pixels[i + 1] = gri;   // yeşil"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    pixels[i + 2] = gri;   // mavi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  updatePixels();                   // değişiklikleri ekrana yansıtır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "i += 4 neden yazıldığı açıklanır: her piksel dört sayı kaplar (R, G, B ve saydamlık). Griye çevirmenin veriyi üçte bire indirdiği, bu yüzden çoğu işlemde ilk adım olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Çözünürlük düşürme</b> gösterilir. Bilginin nerede kaybolduğu fark ettirilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "function pikselleştir(blok) {       // pikselleştiren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  image(foto, 0, 0);                // fotoğrafı çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  noStroke();                       // kenar çizgisini kaldırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (let y = 0; y &lt; height; y += blok) {  // satırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    for (let x = 0; x &lt; width; x += blok) {  // sütunlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      fill(get(x, y));              // o noktanın rengini alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      rect(x, y, blok, blok);       // kare çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "blok değeri 2, 5, 10, 20 yapılarak görüntünün hangi noktada tanınamaz hâle geldiği izlenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kareli kâğıtta 8 × 8&#x27;lik bir ızgaraya harf, rakam veya kalp gibi basit bir şekil çizip her kareye 0 ile 255 arasında değer yazar. Kâğıdını bir arkadaşıyla değiştirip yalnızca sayılara bakarak şekli tahmin etmeye çalışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "p5.js editöründe hesap açıp yeni bir proje oluşturur ve kendi fotoğrafını yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "mousePressed() ile fotoğrafın aydınlık, karanlık ve renkli alanlarına tıklayıp okuduğu RGB değerlerini bir tabloya not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini hafta24_goruntu adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hazır filter(GRAY) komutunu çalıştırır, ardından griye çevirmeyi kendisi kodlayarak aynı sonucu üretir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çözünürlük düşürme fonksiyonunu farklı blok değerleriyle çalıştırıp görüntünün hangi değerde tanınamaz olduğunu belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "filter(THRESHOLD, 0.5) komutunu deneyip eşik değerini değiştirerek şeklin sınırlarının nasıl ortaya çıktığını gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir görüntü tanıma sisteminin hangi durumlarda yanılabileceğine dair en az üç örnek yazar. Kötü ışık, bulanıklık, nesnenin yarısının görünmesi ve benzer şekilli farklı nesneler buna örnektir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler kâğıt üzerindeki tahmin oyununun sonuçlarını ve çözünürlüğün hangi değerde görüntüyü tanınamaz kıldığını paylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Görüntü tanımanın basamakları nelerdi? Tıkladığın piksellerin sayıları neden bu kadar farklıydı? Griye çevirmek veriyi neden azaltıyor? Bilgisayarın &quot;gördüğü&quot; ile senin gördüğün arasındaki fark ne?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu işlemleri sıfırdan yazıp bir nesneyi tanıyacak seviyeye gelmenin çok uzun süreceği, ancak başkalarının eğitip paylaştığı hazır modellerin kullanılabileceği belirtilir. Bir sonraki haftada kullanılacak ml5.js kütüphanesinin de bu p5.js ortamı üzerine kurulu olduğu söylenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu hazır modelleri kendi sayfamıza bağlayacağımız Hazır Yapay Zekâ Servislerini Uygulamaya Bağlamak konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere görseli yüklenmiş, kodu hazır bir p5.js projesi bağlantısı verilir. Yalnızca fotoğrafa tıklayıp piksel değerlerini okumaları ve filter(GRAY) ile filter(THRESHOLD) komutlarını denemeleri yeterlidir. Elle kodlama adımı isteğe bağlı bırakılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden komşu pikseller arasındaki farkı hesaplayarak basit bir kenar bulma kodu yazmaları istenir:",
+  "function kenarBul() {               // kenar bulan fonksiyon",
+  "foto.loadPixels();                // piksellere erişim",
+  "loadPixels();                     // piksellere erişimi açar",
+  "for (let y = 0; y &lt; foto.height - 1; y++) {  // her satır",
+  "for (let x = 0; x &lt; foto.width - 1; x++) {  // her sütun",
+  "let i   = (x + y * foto.width) * 4;  // pikselin sırası",
+  "let sag = ((x + 1) + y * foto.width) * 4;  // sağ komşu",
+  "let alt = (x + (y + 1) * foto.width) * 4;  // alt komşu",
+  "// pikselin parlaklığı",
+  "let g    = (foto.pixels[i]   + foto.pixels[i + 1]   + foto.pixels[i + 2]) / 3;",
+  "// sağ komşunun parlaklığı",
+  "let gSag = (foto.pixels[sag] + foto.pixels[sag + 1] + foto.pixels[sag + 2]) / 3;",
+  "// alt komşunun parlaklığı",
+  "let gAlt = (foto.pixels[alt] + foto.pixels[alt + 1] + foto.pixels[alt + 2]) / 3;",
+  "let fark  = abs(g - gSag) + abs(g - gAlt);  // parlaklık farkı",
+  "let deger = fark &gt; 30 ? 0 : 255;  // fark büyükse siyah",
+  "// pikseli boyar",
+  "pixels[i] = pixels[i + 1] = pixels[i + 2] = deger;",
+  "pixels[i + 3] = 255;          // tam opak",
+  "}",
+  "}",
+  "updatePixels();                   // değişiklikleri ekrana yansıtır",
+  "}",
+  "Eşik değerini (30) değiştirerek hangi ayrıntıların kenar sayıldığını inceleyebilir, sonucu filter(THRESHOLD) ile karşılaştırabilirler. Bu kodun doğru çalışması için setup() içinde createCanvas satırından hemen sonra pixelDensity(1) yazılır. Aksi hâlde yüksek çözünürlüklü ekranlarda tuvalin piksel dizisi fotoğraftan büyük olur ve kenarlar kayık çizilir."
+ ]
+}

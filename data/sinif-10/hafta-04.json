@@ -1,0 +1,295 @@
+{
+ "no": 4,
+ "meta": {
+  "Konu": "Hata Yakalama ve Programı Sağlamlaştırma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Hatalarını tekrar etmemek için kararlı davranır."
+ },
+ "kazanim": [
+  "try-except yapısını kullanarak hataları yakalar.",
+  "Kullanıcı hatalarına karşı programı dayanıklı hâle getirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Basit bir yaş sorma programı akıllı tahtada çalıştırılır ve sayı yerine bilinçli olarak metin girilir. Program çöker. Sınıfa sorulur: &quot;Kullandığınız bir uygulamaya yanlış bilgi girdiğinizde uygulama kapanıyor mu, yoksa uyarı mı veriyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buradan şu fikir fark ettirilir: kullanıcı her zaman doğru veri girmez. İyi bir program bunu öngörür ve çökmek yerine uyarı verir. Bu davranışa programı &quot;sağlamlaştırmak&quot; dendiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir programın karşılaştığı hatadan ders çıkarıp bir daha aynı sebeple çökmemesi gerektiği belirtilir. Sorumluluk sahibi bireylerin hatalarını fark ettiğinde onları tekrar etmemek için kararlı davrandığı açıklanır. İyi bir programcının da aldığı her hatayı bir uyarı olarak görüp programını bir daha aynı yerden kırılmayacak biçimde düzelttiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Hatalarla başa çıkmanın önemi anlatılır: Kullanıcı her zaman beklenen bilgiyi girmez; sayı yerine harf yazabilir veya dosya silinmiş olabilir. İyi bir program bu durumlarda çökmez, kullanıcıya ne olduğunu söyler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "try-except yapısının mantığı açıklanır: Hata çıkabilecek kod try bloğuna yazılır. Hata çıkarsa program durmaz, except bloğundaki kod çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Banka uygulamasına yanlış formatta IBAN yazıldığında uygulama kapanmaz, &quot;Geçersiz IBAN&quot; uyarısı verir. Arka planda bu tür bir hata yakalama çalışmaktadır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sık karşılaşılan hata türleri hatırlatılır: Uygun olmayan dönüşümde ValueError, sıfıra bölmede ZeroDivisionError, olmayan bir dosya açılırken FileNotFoundError, listede olmayan bir sıraya erişilirken IndexError oluşur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "try-except yapısı akıllı tahtada tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "try:                                # hata çıkabilecek bölüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yas = int(input(&quot;Yaşınızı girin: &quot;))  # yaşı sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Gelecek yıl&quot;, yas + 1, &quot;olacaksınız.&quot;)  # sonucu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "except ValueError:                  # sayı yerine yazı girilirse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Lütfen sadece sayı girin!&quot;)  # uyarı yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Yapının mantığı açıklanır: try bloğu &quot;denenecek kod&quot;, except bloğu ise &quot;hata olursa yapılacak iş&quot;tir. Program çökmek yerine kontrollü biçimde devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birden fazla hatanın ayrı ayrı yakalanabildiği ve finally bloğunun her durumda çalıştığı gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "try:                                # hata çıkabilecek bölüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sayi = int(input(&quot;Bir sayı girin: &quot;))  # sayıyı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sonuc = 100 / sayi              # bölme yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Sonuç:&quot;, sonuc)          # sonucu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "except ValueError:                  # sayı yerine yazı girilirse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Bu bir sayı değil!&quot;)     # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "except ZeroDivisionError:           # sıfıra bölünürse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Sıfıra bölme yapılamaz!&quot;)  # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "finally:                            # her durumda çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;İşlem tamamlandı.&quot;)      # bitiş mesajı"
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftanın dosya programı hata yakalama ile birleştirilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "try:                                # hata çıkabilecek bölüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # dosyayı okumak için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    with open(&quot;notlar.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(dosya.read())         # dosyanın tamamını yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "except FileNotFoundError:           # dosya yoksa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Dosya bulunamadı. Önce kayıt eklemelisiniz.&quot;)"
+    },
+    {
+     "t": "li",
+     "h": "Döngü ile birleştirildiğinde programın doğru veri girilene kadar sormayı sürdürebildiği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "while True:                         # çıkılana kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    try:                            # hata çıkabilecek bölüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        yas = int(input(&quot;Yaşınızı girin: &quot;))  # yaşı sayı olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        break                      # sayı geldiyse döngüden çık"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    except ValueError:              # sayı yerine yazı girilirse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        # uyarı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Lütfen sadece sayı girin, tekrar deneyin.&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Gelecek yıl&quot;, yas + 1, &quot;olacaksınız.&quot;)  # sonucu yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Mantık açıklanır: while True sonsuz bir döngü başlatır. Sayı doğru girilirse break satırına gelinir ve döngüden çıkılır. Hata oluşursa program doğrudan except bloğuna atlar, break çalışmadığı için soru yeniden sorulur.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yukarıdaki örnekleri kendisi yazıp bilinçli olarak hatalı veri girerek programın çökmediğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu iki görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan iki sayı alıp bölen bir program yazar. Hem metin girişini hem sıfıra bölmeyi yakalar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftaki dosya okuma programını, dosya yoksa çökmeyecek biçimde yeniden yazar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Programını hafta4_hata_yakalama.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Döngü ve try-except yapısını birlikte kullanarak kullanıcı geçerli bir sayı girene kadar soruyu tekrar soran bir program yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yanlış veri, boş giriş veya sıfır girerek kendi yazdığı bir programı bilerek bozmaya çalışır ve her seferinde çökmediğinden emin olur.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Programınızı hangi girdiyle çökertmeye çalıştınız, ne oldu? Hangi hata türünü yakalamak en gerekliydi? Kullanıcıya &quot;hata&quot; demek yerine nasıl bir uyarı yazdınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programın artık verisini koruduğu ve beklenmedik girdilere karşı da dayanıklı olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta programlara hazır araçlar kazandıracak Hazır Kütüphanelerle Çalışmak konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca ValueError hata türünü yakalayan basit bir program yazmaları istenir. try-except yapısının iskeleti kod şablonu olarak verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden hata mesajını except Exception as e ile yakalayıp ekrana yazdırmaları istenir. Ayrıca kullanıcı girdisinin sayı olup olmadığını ve istenen aralıkta olup olmadığını doğrulayan, tekrar kullanılabilir bir fonksiyon yazabilirler."
+ ]
+}

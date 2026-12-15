@@ -1,0 +1,282 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Dosya İşlemleri: Veriyi Kaydetmek ve Okumak",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kendisine emanet edilenlere sahip çıkar."
+ },
+ "kazanim": [
+  "Metin dosyasına veri yazar ve dosyadan veri okur.",
+  "Program kapandığında verinin nasıl korunacağını açıklar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki öğrenci listesi programı çalıştırılıp kapatılarak derse başlanır. Program yeniden açıldığında girilen tüm verilerin kaybolduğu gösterilir. Sınıfa sorulur: &quot;Kullandığınız uygulamalar kapanınca verileriniz siliniyor mu? Peki neden bizimki siliniyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Buradan iki kavram ayrılır: bellekteki veri geçicidir, dosyadaki veri kalıcıdır. Programın verisini korumak için diske yazması gerektiği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir programa girilen verinin aslında kullanıcının programcıya emanet ettiği bilgi olduğu belirtilir. Güvenilir bireylerin kendisine emanet edilenlere sahip çıktığı açıklanır. İyi bir programcının da kullanıcının verisini kaybetmeyecek, koruyacak bir sistem kurmakla yükümlü olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kalıcı veri kavramı anlatılır: Değişkenlerdeki bilgiler program kapanınca silinir. Bilginin saklanması için diske, yani bir dosyaya yazılması gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dosya açma kiplerinin farkı açıklanır: &quot;w&quot; kipi dosyayı sıfırdan yazar ve eski içeriği siler, &quot;a&quot; kipi sonuna ekler, &quot;r&quot; kipi yalnızca okur. Yanlış kip seçmek bütün kayıtların kaybolmasına yol açabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyunların kayıt dosyaları, telefonların ayar dosyaları ve bilgisayarların günlük (log) dosyaları programların bilgiyi kapanınca kaybetmemek için yazdığı dosyalardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dosya açma kipleri akıllı tahtada tanıtılır: &quot;w&quot; yazma kipidir ve dosyanın içini siler. &quot;a&quot; ekleme kipidir ve dosyanın sonuna ekler. &quot;r&quot; ise okuma kipidir.",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# YAZMA - dikkat: dosyanın içindekileri siler!"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# dosyayı yazmak için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya = open(&quot;notlar.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya.write(&quot;Ali;90\\n&quot;)             # bir satır yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya.write(&quot;Ayşe;75\\n&quot;)            # bir satır yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya.close()                       # dosyayı kaydedip kapatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# EKLEME - var olanı korur, sonuna ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# dosyayı eklemek için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya = open(&quot;notlar.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya.write(&quot;Mert;60\\n&quot;)            # sonuna satır ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dosya.close()                       # dosyayı kaydedip kapatır"
+    },
+    {
+     "t": "li",
+     "h": "&quot;w&quot; ile &quot;a&quot; arasındaki fark canlı gösterilir: aynı program iki kez &quot;w&quot; ile çalıştırılınca eski verinin silindiği fark ettirilir. Bu yüzden veri eklerken &quot;a&quot; kullanılması gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Okuma ve with yapısı tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# with kullanımı: dosyayı otomatik kapatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# dosyayı okumak için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "with open(&quot;notlar.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    for satir in dosya:             # dosyayı satır satır okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        satir = satir.strip()          # satır sonundaki \\n temizlenir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        parcalar = satir.split(&quot;;&quot;)    # &quot;Ali;90&quot; → [&quot;Ali&quot;, &quot;90&quot;]"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(parcalar[0], &quot;→&quot;, parcalar[1])  # ad ve notu yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Üç ayrıntı vurgulanır: encoding=&quot;utf-8&quot; Türkçe karakterler için gereklidir, strip() satır sonu karakterini temizler, split() satırı parçalara ayırır. with kullanıldığında dosyanın kendiliğinden kapandığı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yukarıdaki yazma ve okuma programlarını kendisi yazıp çalıştırır. Oluşan notlar.txt dosyasını bilgisayarında açıp içeriğini görür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu iki görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan ad ve not alıp dosyaya ekleyen bir program yazar. Programı birkaç kez çalıştırarak verilerin biriktiğini kontrol eder.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Dosyadaki tüm kayıtları okuyup sınıf ortalamasını hesaplayan bir program yazar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Programını hafta3_dosya.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan önce 12.09.2025 gibi bir tarihi, sonra o günün notunu alıp ikisini aynı satırda dosyaya ekleyen basit bir günlük programı yazar. Tarihin otomatik eklenmesi 5. haftada öğrenilecektir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu – Örnek çözüm:",
+     "lv": 2
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Basit günlük programı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "tarih = input(&quot;Bugünün tarihi (ör. 12.09.2025): &quot;)  # tarihi alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "not_metni = input(&quot;Bugün ne yaptın? &quot;)  # günlük notunu alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# günlüğü eklemek için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "with open(&quot;gunluk.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    dosya.write(tarih + &quot; - &quot; + not_metni + &quot;\\n&quot;)  # yeni satırı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Kaydedildi. Günlüğün şu an şöyle:&quot;)  # bilgi yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# günlüğü okumak için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "with open(&quot;gunluk.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(dosya.read())             # dosyanın tamamını yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "&quot;w&quot; ile &quot;a&quot; kipini bilerek karıştırıp sonucu gözlemler. Hangisinin veri kaybına yol açtığını not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Var olmayan bir dosyayı okumayı deneyerek FileNotFoundError hatasını görür.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: &quot;w&quot; ve &quot;a&quot; kipleri arasındaki fark verinizi nasıl etkiledi? Olmayan bir dosyayı okumaya çalışınca ne oldu? Kullanıcının verisini korumak için hangi kipi seçmelisiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Programın artık verisini koruyabildiği, ancak olmayan dosya gibi durumlarda hâlâ çöktüğü fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta programın bu tür durumlarda çökmeden çalışmasını sağlayacak Hata Yakalama ve Programı Sağlamlaştırma konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Dosya yolları ve kipler karışabildiğinden bu öğrencilerin yanına gidilir. Yalnızca birinci görevi tamamlamaları yeterlidir. Yazma ve okuma adımları için kısa bir kod şablonu verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden dosyadaki kayıtları sözlük listesine dönüştürüp en yüksek notu bulmaları istenir. Ayrıca kayıt silme veya güncelleme özelliği ekleyerek küçük bir kayıt yönetim programı yazabilirler."
+ ]
+}

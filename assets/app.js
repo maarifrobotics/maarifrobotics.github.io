@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261211j";
+const SURUM = "?v=20261215a";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -302,30 +302,58 @@ async function haftaSayfasi() {
     const bosluk = h.match(/^\s*/)[0];
     let s = bosluk + c(h.trim());
     const ham = cozHtml(s);
-    const m = s.match(/(^|\s)(#\s.*)$/) || s.match(/(^|\s|;|\{|\))(\/\/.*)$/);
+    const m = s.match(/(^|\s)(&lt;!--.*--&gt;)\s*$/) || s.match(/(^|\s|;|\{|\})(\/\*.*\*\/)\s*$/) || s.match(/(^|\s)(#\s.*)$/) || s.match(/(^|\s|;|\{|\))(\/\/.*)$/);
     if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
     return [s, ham];
   };
   let kodNo = 0, sbSpecler = [], simSpecler = [];
+  // Web dilleri: HTML, CSS, JavaScript, p5.js, JSON
+  const kodDili = (L) => {
+    const t = L.join("\n");
+    if (/^\s*[{\[]/.test(t) && L.every((l) => /^\s*([{}\[\],]+|"[^"]*"\s*:.*|-?[\d."].*)\s*$/.test(l))) return "json";
+    if (L.some((l) => /^\s*<(!DOCTYPE|!--|html|head|body|div|p|h\d|ul|ol|li|button|script|meta|link|section|header|main|footer|form|input|label|canvas|img|a|span|table|style|nav|article|title)\b/i.test(l))) return "html";
+    if (/\b(void\s+(setup|loop)|pinMode|#include|Serial\.)/.test(t)) return null;
+    if (/\b(createCanvas|createCapture|loadImage|mousePressed|ml5\.|loadPixels|background\(|noStroke\(|filter\(\s*[A-Z]|image\(\w+,|function\s+(setup|draw|preload)\s*\()/.test(t)) return "p5";
+    if (/(\b(let|var)\s+\w+|\bconst\s+[A-Za-z_]\w*\s*=|\bfunction\s*\w*\s*\(|document\.|console\.log|addEventListener|=>|\bawait\s|\.(textContent|innerHTML|style|classList)\b)/.test(t) && !/^\s*(def|import|from|print\(|#\s)/m.test(t)) return "js";
+    if (/\{/.test(t) && /[\w-]+\s*:\s*[^;{]+;/.test(t) && !/[=]|\bfunction\b/.test(t)) return "css";
+    if (L.some((l) => /^\s*[@.#:\w\[\]*>,\s-]+\{\s*(\/\*.*\*\/)?\s*$/.test(l)) && L.some((l) => /^\s*[\w-]+\s*:\s*[^;]+;/.test(l))) return "css";
+    if (L.every((l) => /^\s*(\/\*.*\*\/|[\w-]+\s*:\s*[^;]+;\s*(\/\*.*\*\/)?|)\s*$/.test(l))) return "css";
+    return null;
+  };
   const kodPencere = (satirlar, hamlar) => {
     const kod = hamlar.join("\n");
-    const arduino = hamlar.some((l) => /\b(void\s+(setup|loop)|pinMode|digitalWrite|digitalRead|analogWrite|analogRead|Serial\.|delay\(|#include)\b|^\s*(int|float|long|const|bool|String|byte)\s+\w+.*;/.test(l));
-    const kodular = !arduino && hamlar.some((l) => /^\s*(when|set|initialize|call)\s/.test(l));
-    const ciktiMi = hamlar.every((l) => /^\s*(\w+(Error|Exception)\b|Traceback|File ")/.test(l));
-    const python = !arduino && !kodular && !ciktiMi;
+    const web = kodDili(hamlar);
+    const arduino = !web && hamlar.some((l) => /\b(void\s+(setup|loop)|pinMode|digitalWrite|digitalRead|analogWrite|analogRead|Serial\.|delay\(|#include)\b|^\s*(const\s+)?(int|float|long|bool|String|byte|char|unsigned)\s+\w+.*;/.test(l));
+    const kodular = !web && !arduino && hamlar.some((l) => /^\s*(when|set|initialize|call)\s/.test(l));
+    const ciktiMi = !web && hamlar.every((l) => /^\s*(\w+(Error|Exception)\b|Traceback|File ")/.test(l));
+    const python = !web && !arduino && !kodular && !ciktiMi;
     kodNo++;
-    const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${python ? "py" : arduino ? "ino" : "txt"}`;
-    return `<div class="kodpencere${arduino ? " arduino" : ""}" data-python="${python ? 1 : 0}" data-dosya="${dosya}" data-kod="${esc(kod)}">
-      <div class="kodbar"><span class="kodetiket">${python ? "🐍 Python" : arduino ? "♾️ Arduino" : ciktiMi ? "⚠️ " + t("cikti") : "🧩 Kodular"}</span>
+    const UZ = { html: "html", css: "css", js: "js", p5: "js", json: "json" }, ETK = { html: "🌐 HTML", css: "🎨 CSS", js: "📜 JavaScript", p5: "🖌️ p5.js", json: "{ } JSON" };
+    const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${web ? UZ[web] : python ? "py" : arduino ? "ino" : "txt"}`;
+    return `<div class="kodpencere${arduino ? " arduino" : ""}${web ? " web" : ""}" data-python="${python ? 1 : 0}"${web ? ` data-dil="${web}"` : ""} data-dosya="${dosya}" data-kod="${esc(kod)}">
+      <div class="kodbar"><span class="kodetiket">${web ? ETK[web] : python ? "🐍 Python" : arduino ? "♾️ Arduino" : ciktiMi ? "⚠️ " + t("cikti") : "🧩 Kodular"}</span>
         <span class="kodbtn">${python ? `<button class="kb-calistir">▶ ${t("calistir")}</button>` : ""}
-        ${python || arduino ? `<button class="kb-indir">⬇ ${t("indir_kod")}</button>` : ""}
+        ${python || arduino || web ? `<button class="kb-indir">⬇ ${t("indir_kod")}</button>` : ""}
         <button class="kb-kopyala">⧉ ${t("kopyala")}</button></span></div>
       <pre class="kodblok"><code>${satirlar.join("\n")}</code></pre>
       <div class="kodcikti" hidden></div></div>`;
   };
   const blok = (bl) => {
     let o = "", ul = false, ks = null, kh = null;
-    const kapat = () => { if (ks) { o += kodPencere(ks, kh); ks = kh = null; } };
+    // Word'de arka arkaya yazılmış HTML + CSS / HTML + JS kutularını ayrı pencerelere böler
+    const tur = (l) => (/^<[!a-zA-Z/]/.test(l) ? "h" : /^[.#@a-zA-Z][\w\s.#:>,\[\]="'-]*\{\s*(\/\*.*\*\/)?\s*$/.test(l) && !/^(if|for|while|function|else|switch)\b/.test(l) ? "c" : /^(\/\/|let\s|const\s|var\s|function\s|document\.|console\.)/.test(l) ? "j" : null);
+    const bol = (ks, kh) => {
+      if (!kh.some((l) => /^\s*</.test(l)) || kh.some((l) => /^\s*(#include|def |import )/.test(l))) return [[ks, kh]];
+      const parcalar = []; let bas = 0, onceki = null;
+      kh.forEach((l, i) => {
+        const k = /^\S/.test(l) ? tur(l) : null;
+        if (k && onceki && k !== onceki && i > bas && (onceki === "h" || k === "h")) { parcalar.push([ks.slice(bas, i), kh.slice(bas, i)]); bas = i; }
+        if (k) onceki = k;
+      });
+      parcalar.push([ks.slice(bas), kh.slice(bas)]);
+      return parcalar;
+    };
+    const kapat = () => { if (ks) { for (const [a, b] of bol(ks, kh)) o += kodPencere(a, b); ks = kh = null; } };
     for (const b of bl) {
       if (b.t === "kodsatir") {
         if (ul) { o += "</ul>"; ul = false; }
@@ -433,12 +461,14 @@ async function haftaSayfasi() {
     if (typeof AppSim !== "undefined") document.querySelectorAll(".appsim").forEach((k) => {
       try { AppSim.kur(k, sbSpecler[+k.dataset.i].appsim, dil); } catch (e) { console.error(e); }
     });
+    if (typeof ArduinoSim !== "undefined") ArduinoSim.hepsiniDurdur();
     document.querySelectorAll(".widget").forEach((k) => {
       try {
         const sp = simSpecler[+k.dataset.i];
         if (k.dataset.tip === "makey" && typeof MakeySim !== "undefined") MakeySim.kur(k, sp, dil);
         if (k.dataset.tip === "mbkesif" && typeof MicrobitSim !== "undefined") MicrobitSim.kesif(k, dil);
         if (k.dataset.tip === "arduinokesif" && typeof ArduinoSim !== "undefined") ArduinoSim.kesif(k, dil);
+        if (k.dataset.tip === "ardbb" && typeof ArduinoSim !== "undefined") ArduinoSim.kur(k, sp, dil);
       } catch (e) { console.error(e); }
     });
     if (typeof MicrobitSim !== "undefined") document.querySelectorAll(".mbsim").forEach((k) => {
@@ -450,7 +480,8 @@ async function haftaSayfasi() {
     });
     if (typeof KodBloklari !== "undefined") KodBloklari.bagla(document.getElementById("hicerik"));
     if (typeof PythonCalistir !== "undefined") PythonCalistir.bagla(document.getElementById("hicerik"), t);
-    if (typeof ArduinoSim !== "undefined") { ArduinoSim.hepsiniDurdur(); ArduinoSim.bagla(document.getElementById("hicerik"), dil); }
+    if (typeof ArduinoSim !== "undefined") ArduinoSim.bagla(document.getElementById("hicerik"), dil);
+    if (typeof WebCalistir !== "undefined") WebCalistir.bagla(document.getElementById("hicerik"), dil);
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);

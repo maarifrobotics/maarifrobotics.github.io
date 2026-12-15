@@ -1,0 +1,348 @@
+{
+ "no": 9,
+ "meta": {
+  "Konu": "Dış Kaynaktan Veri Çekmek: API ve JSON",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Bilgi kaynaklarının güvenilirliğini sorgular."
+ },
+ "kazanim": [
+  "API kavramını ve uygulamalar arası veri alışverişini açıklar.",
+  "JSON biçimindeki veriyi okur ve yorumlar.",
+  "Bir API&#x27;den veri çekip sayfasında gösterir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Metin düzenleyici ve tarayıcı",
+  "Anahtar ve üyelik gerektirmeyen açık bir API: open-meteo.com adresindeki Open-Meteo hava durumu servisi"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa bir soru yöneltilerek derse başlanır: &quot;Hava durumu uygulaması sıcaklığı nereden biliyor? Kendi termometresi mi var?&quot; Cevaplardan yola çıkarak uygulamaların birbirinden veri aldığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "API kavramı tanıtılır: bir sistemin, verisini başka programların kullanabilmesi için açtığı düzenli bir kapı. Restoran benzetmesi kullanılır — mutfağa giremezsiniz ama menüden sipariş verirsiniz. API o menüdür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "JSON tanıtılır: verinin uygulamalar arasında taşınırken kullandığı ortak biçim. JavaScript nesnelerine çok benzediği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İnternetten gelen her verinin doğru olmadığı belirtilir. Araştırmacı bireylerin bilgi kaynaklarının güvenilirliğini sorguladığı açıklanır. Bir API kullanmadan önce onu kimin sağladığını, verinin ne zaman güncellendiğini ve ne kadar güvenilir olduğunu sormanın geliştiricinin sorumluluğu olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "API&#x27;nin ne olduğu anlatılır: API, bir programın başka bir programdan veri istemesini sağlayan kapıdır. Sayfa bir adrese istek gönderir, servis de veriyi genellikle JSON biçiminde geri yollar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Asenkron çalışmanın neden gerektiği açıklanır: İnternetten veri gelmesi zaman alır. Sayfanın bu sürede donmaması için istek arka planda yapılır; veri gelince ilgili kod çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hava durumu, döviz kuru, harita ve maç skoru gösteren siteler bu bilgileri kendileri üretmez; her açılışta ilgili servisin API&#x27;sinden çeker.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Open-Meteo servisinin adresi doğrudan tarayıcıda açılır: <a href=\"https://api.open-meteo.com/v1/forecast?latitude=41.01&amp;longitude=28.97&amp;current=temperature_2m,wind_speed_10m\" target=\"_blank\">https://api.open-meteo.com/v1/forecast?latitude=41.01&amp;longitude=28.97&amp;current=temperature_2m,wind_speed_10m</a>. Dönen ham JSON gösterilir. Öğrenciler ilk kez &quot;işlenmemiş veri&quot;yi görür. Sadeleştirilmiş hâli:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "{"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;latitude&quot;: 41.0,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;longitude&quot;: 28.98,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;current_units&quot;: {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;temperature_2m&quot;: &quot;°C&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;wind_speed_10m&quot;: &quot;km/h&quot;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  },"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;current&quot;: {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;time&quot;: &quot;2026-11-12T10:00&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;temperature_2m&quot;: 14.2,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;wind_speed_10m&quot;: 9.8"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img011.jpg",
+     "cap": "<b>Şekil 9a: </b>Open-Meteo adresi tarayıcıda açıldığında gelen gerçek JSON yanıtı. Görselde Okunaklı hale getir seçeneği işaretlidir. Anlık değerler current anahtarının içindedir."
+    },
+    {
+     "t": "li",
+     "h": "JSON&#x27;un kuralları belirtilir: anahtarlar çift tırnak içinde yazılır, değer metin, sayı, mantıksal değer, dizi veya nesne olabilir. Geçen haftaki JSON.parse ve JSON.stringify ile ilişkisi hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Veri çekme kodu birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// hava durumu servisinin adresi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const ADRES = &quot;https://api.open-meteo.com/v1/forecast&quot; +"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;?latitude=41.01&amp;longitude=28.97&quot; +  // konum: İstanbul"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;&amp;current=temperature_2m,wind_speed_10m&quot;;  // istenen bilgiler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "async function veriGetir() {        // veriyi çeken fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // durum yazısını bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const durum = document.getElementById(&quot;durum&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  durum.textContent = &quot;Yükleniyor...&quot;;  // bekleme mesajı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  try {                             // hata çıkabilecek bölüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const cevap = await fetch(ADRES);  // servise istek gönderir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (!cevap.ok) {                // cevap başarısız mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // hata oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      throw new Error(&quot;Sunucu hatası: &quot; + cevap.status);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const veri = await cevap.json();  // JSON&#x27;u nesneye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum.textContent = &quot;&quot;;         // mesajı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    document.getElementById(&quot;sonuc&quot;).textContent =  // sonucu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // sıcaklık bilgisi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &quot;Sıcaklık: &quot; + veri.current.temperature_2m + &quot; °C, rüzgâr: &quot; +"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      veri.current.wind_speed_10m + &quot; km/sa&quot;;  // rüzgâr bilgisi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } catch (hata) {                  // hata olursa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // uyarı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum.textContent = &quot;Veri alınamadı. Bağlantınızı kontrol edin.&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.error(hata);            // hatayı konsola yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Üç nokta vurgulanır: veri gelmesi zaman aldığı için await beklenir, bu sırada kullanıcıya &quot;Yükleniyor&quot; gösterilir. İnternet kesik olabileceği için try-catch şarttır. cevap.ok kontrolü sunucunun hata döndürdüğü durumları yakalar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "veri.current.temperature_2m yazımı açıklanır: İç içe nesnede önce current anahtarına, sonra onun içindeki temperature_2m anahtarına inilir. Bu, 8. haftada öğrenilen nesne bilgisinin uygulamasıdır. Verinin kaynağının sayfada &quot;Veri: Open-Meteo&quot; biçiminde belirtilmesi istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelen veriden liste üretmek için 8. haftadaki forEach yönteminin aynen kullanıldığı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir API&#x27;yi değerlendirme ölçütleri tahtaya yazılır: kaynağı kim sağlıyor, veri ne sıklıkla güncelleniyor, belgelenmiş mi, ücretsiz kullanım sınırı ne, kişisel veri istiyor mu?",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Verilen API adreslerinden birini tarayıcıda açıp dönen JSON&#x27;u inceler. Hangi anahtarların bulunduğunu kâğıda not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "fetch ile veriyi çekip sayfada bir alanda gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Veri beklenirken &quot;Yükleniyor&quot; mesajı, hata durumunda ise anlaşılır bir uyarı gösteren yapıyı kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta9_index.html ve kod.js adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullandığı API&#x27;nin sağlayıcısını ve güncellenme sıklığını araştırıp kısaca yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gelen veri bir dizi içeriyorsa forEach ile kartlar hâlinde listeler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İnternet bağlantısını kısa süreliğine kesip hata mesajının çalıştığını test eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci çektiği veriyi ve kullandığı kaynağı paylaşır. Kaynağın güvenilirliği birlikte tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kullandığın API&#x27;nin verisi ne kadar güvenilir, nasıl karar verdin? Adresi bilerek bozunca uygulaman ne yaptı? Bir API kullanmadan önce hangi soruları sormalısın?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Web modülünde öğrenilen HTML, CSS, JavaScript, DOM, dizi ve nesneler ile API konularının artık tamamlandığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Arduino modülüne geçileceği, bu yıl 9. ve 10. sınıfta tanınan parçaların her hafta bir projede birleştirileceği ve ilk projenin Refleks Ölçer Oyunu olacağı söylenerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere tek ve basit bir alan döndüren hazır bir API adresi ve fetch iskeleti verilir. Yalnızca gelen veriden bir değeri ekranda göstermeleri yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden kullanıcının girdiği şehir adı veya arama kelimesi gibi bir değere göre API adresini değiştirip sonuç getirmeleri istenir. Ayrıca birden fazla şehrin verisini bir dizide toplayıp karşılaştırmalı bir tablo hâlinde gösterebilirler."
+ ]
+}

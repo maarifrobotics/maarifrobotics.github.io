@@ -1,0 +1,218 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Bitirme Projesi: Kapsam ve Planlama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Yapacaklarını önem sırasına göre planlar."
+ },
+ "kazanim": [
+  "Projesinin kapsamını gerçekçi biçimde belirler.",
+  "Yapılacak işleri önem sırasına koyarak bir çalışma takvimi oluşturur.",
+  "Olası zorlukları önceden öngörüp önlem planı hazırlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Öğrencilerin geçen haftadan proje fikirleri",
+  "&quot;Proje Planım&quot; çalışma kâğıdı",
+  "Malzeme listesi için kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki fikirlerin bu hafta gerçekçi bir plana dönüştürüleceği belirtilerek derse başlanır. Elde yalnızca iki ders saati üretim zamanı kaldığı hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfa bir soru sorulur: &quot;Bir proje neden yarım kalır?&quot; Cevaplar tahtaya yazılır: çok büyük tutulması, malzemenin eksik olması, zamanın kötü kullanılması, önce süslemeye başlanması.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kapsam belirleme kavramı tanıtılır: neyi yapacağına karar vermek kadar, neyi yapmayacağına karar vermek de plandır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sınırlı sürede bir işi bitirmenin, yapılacakları önem sırasına koymaktan geçtiği belirtilir. Sorumluluk sahibi bireylerin yapacaklarını önem sırasına göre planladığı açıklanır. &quot;Olmazsa olmaz&quot; ile &quot;vakit kalırsa&quot; arasındaki ayrımı baştan yapmanın, projeyi zamanında bitirmenin anahtarı olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kapsam belirlemenin önemi anlatılır: Projeler çoğunlukla fazla özellik eklenmeye çalışıldığı için bitmez. Önce mutlaka olması gereken özellikler, sonra zaman kalırsa eklenecekler ayrı ayrı yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın nasıl yapıldığı açıklanır: İş küçük görevlere bölünür, her göreve bir sorumlu ve bir tarih atanır. Böylece takım projenin hangi aşamada olduğunu her an görebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yazılım şirketleri yeni bir uygulamayı önce en temel özellikleriyle çıkarır, kullanıcı geri bildirimlerine göre özellik ekler. Buna &quot;en küçük çalışan ürün&quot; yaklaşımı denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öncelik belirleme yöntemi tanıtılır. Yapılacaklar üçe ayrılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Çekirdek:</b> bu olmazsa proje olmaz, örneğin sensörün okuması ve uyarı vermesi,",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Önemli:</b> olursa proje güçlenir, örneğin ekranda gösterim, arayüz düzeni,",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İsteğe bağlı:</b> vakit kalırsa, örneğin kutu tasarımı, ek özellikler, animasyon,",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kural belirtilir: çekirdek tamamlanmadan diğerlerine geçilmez. Süslemeyle başlayıp işlevi yetiştiremeyen projelerin en sık yapılan hata olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir örnek proje tahtada bu üçe ayrılarak çözümlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki haftalık takvim örneği yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>31. hafta:</b> çekirdek işlev çalışır hâle getirilir, test edilir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>31. hafta sonu:</b> eksikler belirlenir, evde tamamlanacaklar not edilir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>32. hafta:</b> son düzeltmeler, sunum hazırlığı ve fuar",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Risk planlama tanıtılır: &quot;ya olmazsa?&quot; sorusunun önceden sorulması. Malzeme gelmezse, kod çalışmazsa, sensör bozulursa ne yapılacağının B planı olarak yazılması istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Malzeme listesinin bugün kesinleştirilmesi gerektiği, eksik malzemenin gelecek haftaya kadar tamamlanacağı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler &quot;Proje Planım&quot; kâğıdında sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesinin adını ve çözdüğü sorunu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projenin somut çıktısını tanımlar. Örneğin &quot;Çalışan bir sera takip sistemi ve web paneli&quot; yazılabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yapılacak tüm işleri madde madde listeler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu maddeleri çekirdek, önemli ve isteğe bağlı olarak üçe ayırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İhtiyaç duyacağı malzeme, sensör ve yazılımları listeler. Eksik olanları işaretler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki haftalık çalışma takvimini yazar. Hangi işin hangi derste yapılacağını belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öngördüğü en az iki zorluğu ve bunlara karşı B planını not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Planını bir arkadaşına gösterip &quot;bu iki haftada biter mi?&quot; diye sorar ve gerekiyorsa kapsamı daraltır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci planını paylaşır. Kapsamın gerçekçi olup olmadığı sınıfça değerlendirilir. Fazla iddialı planlar birlikte sadeleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projenin çekirdek işlevi nedir? Planından neyi çıkarmak zorunda kaldın? Öngördüğün en büyük risk ne ve B planın var mı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eksik malzemesi olan öğrencilerin gelecek haftaya kadar tamamlaması gerektiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta planın hayata geçirileceği Bitirme Projesi: Geliştirme Atölyesi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere yapılacak işleri bölünmüş hâlde içeren bir plan şablonu verilir. Yalnızca çekirdek işlevi belirlemeleri ve malzeme listesini çıkarmaları yeterlidir. Kapsam öğretmenle birlikte sadeleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden projelerini alt görevlere bölüp her birine süre tahmini yazmaları istenir. Ayrıca projelerini nasıl test edeceklerini gösteren bir test listesi hazırlayabilirler."
+ ]
+}

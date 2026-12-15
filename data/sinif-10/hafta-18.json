@@ -1,0 +1,217 @@
+{
+ "no": 18,
+ "meta": {
+  "Konu": "Kodular Tekrarı ve Zamanlayıcı (Clock) ile Kronometre",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
+ },
+ "kazanim": [
+  "Kodular geliştirme ortamını ve temel bileşenleri hatırlayarak yeni bir proje oluşturur.",
+  "Clock bileşeniyle zamana bağlı olayları programlar.",
+  "Global değişkenle sayaç tutar ve sonucu ekranda gösterir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "creator.kodular.io adresinden Kodular Creator hesabı",
+  "Kodular Companion uygulaması kurulu Android telefon veya tablet"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrencilere telefonlarındaki kronometre, alarm veya geri sayım uygulamalarının ortak noktası sorularak derse başlanır: &quot;Siz ekrana dokunmadığınız hâlde bu uygulamalar ekrandaki sayıyı nasıl değiştiriyor?&quot; Cevap birlikte bulunur: içlerinde belirli aralıklarla &quot;tık&quot; diye çalışan bir zamanlayıcı vardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen yıl Kodular ile yapılan çalışmalar kısaca hatırlatılır: arayüz bileşenleri, ekranlar arası geçiş, TinyDB ile veri saklama, telefon sensörleri ve Bluetooth ile Arduino kontrolü. Bu yılki mobil modülde bunların üzerine zamanlayıcı, dokunmatik oyun, prosedürler, internetten veri çekme ve Bluetooth ile Arduino&#x27;dan veri alma konularının ekleneceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün herkesin her gün kullandığı zamanlayıcılı uygulamaların arka tarafına geçileceği belirtilir. Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Bir teknolojiyi yalnızca kullanan değil, nasıl çalıştığını bilen ve üretebilen kişi olmanın bugünün önemli bir yetkinliği olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Mobil uygulama geliştirmenin blok tabanlı yolu anlatılır: Kodular ve App Inventor, uygulamayı kod yazmadan, blokları birleştirerek yapmayı sağlar. Ortaya çıkan uygulama gerçek bir Android uygulamasıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zamanlayıcının (Clock) görevi açıklanır: Clock bileşeni belirli aralıklarla bir olay üretir. Kronometre, geri sayım ve animasyonlar bu düzenli tetikleme sayesinde çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlardaki kronometre, mutfak zamanlayıcısı ve spor uygulamalarındaki antrenman sayaçları bu hafta yapılan uygulamanın aynısıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kodular Creator akıllı tahtada açılır ve iki bölüm hatırlatılır: ekranın nasıl görüneceğinin belirlendiği Designer ve uygulamanın ne yapacağının yazıldığı Blocks. Kronometre adıyla yeni bir proje oluşturulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ekrana şu bileşenler eklenir: Adı Label_Sure, Text değeri 0 ve Font Size değeri 48 olan büyük yazılı bir Label ile bir Horizontal Arrangement içinde Button_Baslat, Button_Durdur ve Button_Sifirla adlı üç Button. Sensors paletinden Clock eklenir. Görünmeyen bir bileşen olduğu için telefon önizlemesinin altında belirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Clock1&#x27;in iki özelliği gösterilir: Timer Interval zamanlayıcının kaç milisaniyede bir çalışacağını belirler. Örneğin 1000 değeri 1 saniyedir. Timer Enabled ise zamanlayıcının açık olup olmadığını belirler. Timer Enabled kutusunun işareti kaldırılır, böylece kronometre ancak Başlat düğmesine basılınca çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img030.jpg",
+     "cap": "<b>Şekil 18a: </b>Kronometrenin Designer görünümü. Clock1 görünmez bileşen olarak ekranın altında listelenir. Özelliklerinde Timer Enabled kapalı, Timer Interval 1000 yapılır."
+    },
+    {
+     "t": "li",
+     "h": "Bloklar birlikte kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Variables çekmecesinden initialize global saniye to 0",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Clock1.Timer → set global saniye to (get global saniye + 1) ve set Label_Sure.Text to get global saniye",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Button_Baslat.Click → set Clock1.Timer Enabled to true",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Button_Durdur.Click → set Clock1.Timer Enabled to false",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Button_Sifirla.Click → set Clock1.Timer Enabled to false, set global saniye to 0 ve set Label_Sure.Text to 0",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img031.jpg",
+     "cap": "<b>Şekil 18b: </b>Kronometrenin blokları: global saniye değişkeni, her saniye çalışan Clock1.Timer olayı ve Başlat, Durdur, Sıfırla düğmeleri."
+    },
+    {
+     "t": "li",
+     "h": "Süreyi dakika:saniye biçiminde göstermek için Math çekmecesindeki açılır listeli blok tanıtılır: Bölümün tam kısmını veren quotient of dakikayı, kalanı veren modulo of saniyeyi verir. Örneğin 125 saniye için 125 ÷ 60&#x27;ın tam kısmı 2, kalanı 5&#x27;tir. Ekranda 2:5 yazar. İki değer Text çekmecesindeki join bloğuyla &quot;:&quot; arasına konarak birleştirilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kronometre projesini oluşturur, bileşenleri ekleyip anlamlı adlar verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Clock1&#x27;in Timer Interval değerini 1000 yapar ve Timer Enabled işaretini kaldırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Başlat, Durdur ve Sıfırla bloklarını kurup uygulamayı Companion ile telefonda dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu – Telefonda deneme: Üst menüde Test → Connect to Companion seçilir. Ekranda çıkan kare kod telefondaki Kodular Companion uygulamasıyla okutulur.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Projesine hafta18_kronometre adını verir. Kodular projeyi otomatik kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Label_Sure&#x27;yi süreyi &quot;dk:sn&quot; biçiminde gösterecek şekilde günceller.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu: set Label_Sure.Text to join (quotient of get global saniye ÷ 60) &quot;:&quot; (modulo of get global saniye ÷ 60)",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Şu görevlerden en az birini tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "10&#x27;dan geriye sayan bir sayaç yapar. 0&#x27;a gelince zamanlayıcıyı durdurup ekrana &quot;Süre doldu!&quot; yazar. İpucu: saniye 10&#x27;dan başlar ve Timer olayında 1 azaltılır. Durdurmak için if get global saniye = 0 then set Clock1.Timer Enabled to false bloğu kullanılır.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Timer Interval&#x27;ı 100 yaparak saniyenin onda birini de sayan hassas bir kronometre yapar.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Timer Enabled işareti açık kalsaydı ne olurdu? Timer Interval&#x27;ı 100 yapınca ne değişti? Zamanlayıcıyla çalışan başka hangi uygulamaları düşünebilirsiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zamanlayıcının oyunlardaki hareketin de temeli olduğu, ekrandaki her hareketli nesnenin aslında belirli aralıklarla yer değiştirdiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta dokunmatik ekranda çizim ve oyun yapılacak Canvas ve Sprite&#x27;larla Dokunmatik Oyun konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kodular&#x27;ı hatırlamakta zorlanan öğrencilerin yanına gidilir. Yalnızca Başlat düğmesi ve Clock1.Timer bloğundan oluşan basit bir sayaç yapmaları yeterlidir. Bileşen adları tahtaya yazılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden lap adı da verilen tur zamanını kaydeden bir düğme ekleyip turları bir List View&#x27;de listelemeleri istenir. Ayrıca call Clock1.Format Time instant (call Clock1.Now) bloğuyla ekranda canlı bir saat gösterebilirler."
+ ]
+}

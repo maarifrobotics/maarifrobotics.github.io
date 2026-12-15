@@ -1,0 +1,202 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Mekanik Parça Tasarımı: Kutu, Kapak ve Montaj Payı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Bulunduğu ortamın gerekliliklerini dikkate alır."
+ },
+ "kazanim": [
+  "Ölçülü bir kutu ve kapak tasarlar.",
+  "Parçaların birbirine oturması için montaj payı da denen toleransı bırakır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp yüklü ortam",
+  "Ölçü almak için Arduino kartı, breadboard ve birkaç sensör",
+  "Cetvel veya kumpas"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ekranda kusursuz görünen ama gerçekte birbirine oturmayan iki parça örneği anlatılarak derse başlanır. Sınıfa sorulur: &quot;50 mm genişliğindeki bir karta 50 mm&#x27;lik bir yuva tasarlarsak kart girer mi?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Montaj payı da denen tolerans kavramı tanıtılır: Üretimdeki küçük sapmalar ve malzeme kalınlığı nedeniyle parçaların arasında pay bırakılması gerektiği açıklanır. Üç boyutlu baskıda genellikle 0,2–0,5 mm boşluk verildiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir tasarımın yalnızca ekranda değil, gerçek dünyada da çalışması gerektiği belirtilir. Bilinçli bireylerin bulunduğu ortamın gerekliliklerini dikkate alarak karar verdiği açıklanır. Gerçek üretimin tolerans, duvar kalınlığı ve malzeme gibi kendi kuralları olduğu ve bunları göz ardı eden bir tasarımın kâğıt üstünde kalacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Üretilecek parça tasarımında dikkat edilecekler anlatılır: Bir kutu ile kapağı tam aynı ölçüde çizilirse birbirine geçmez. Parçalar arasında montaj payı denen küçük bir boşluk bırakılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Montaj payının neden gerektiği açıklanır: 3B yazıcılar ve kesim makineleri her zaman küçük ölçü sapmaları yapar. Genellikle 0,2-0,4 mm&#x27;lik bir pay, parçaların zorlanmadan birleşmesini sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Plastik saklama kaplarının kapakları, telefon kılıfları ve LEGO parçaları bu tür hassas paylarla tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek ölçü alma gösterilir: Arduino kartının uzunluk, genişlik ve yükseklik ölçüleri cetvelle veya kumpasla ölçülüp tahtaya yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Birim ayarı:</b> Üç boyutlu baskıya gidecek parçalar milimetreyle çizilir. Yeni model açarken Create new yanındaki oktan Decimal - Millimeters şablonu seçilir. Açık bir modelde sağdaki Model Info panelinde Length Units → Format: Millimeter yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img056.jpg",
+     "cap": "<b>Şekil 28a: </b>Açık bir modelde sağdaki Model Info panelinde Length Units → Format: Millimeter seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Kutu tasarımının adımları akıllı tahtada birlikte uygulanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İç hacim, kart ölçüsüne tolerans eklenerek hesaplanır, örneğin kart 53 × 68 mm ise iç hacim 55 × 70 mm.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dikdörtgen çizilip İt/Çek ile yükseltilir, Ofset ve İt/Çek ile içi boşaltılarak duvar kalınlığı verilir. Duvar kalınlığı için 2 mm önerilir. Örneğin 55 × 70 mm iç hacim için dış ölçü 59 × 74 mm çizilir (Şekil 28b).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapak tasarımı adım adım gösterilir. Önce kutu gruplanır ki kapak çizilirken kutuya yapışmasın. Kutunun yanına 59 × 74 mm dikdörtgen çizilip 2 mm yükseltilir; bu, kutuyla aynı dış ölçüde bir kapak plakasıdır. Plakanın üst yüzeyine Ofset aracıyla kenardan 2,3 mm içeri bir dikdörtgen çizilir; 2,3 mm, 2 mm duvar kalınlığı ile 0,3 mm montaj payının toplamıdır. Bu iç dikdörtgen İt/Çek ile 5 mm yükseltilerek kutunun ağzına girecek dil oluşturulur. Dilin ölçüsü 54,4 × 69,4 mm olur, yani 55 × 70 mm&#x27;lik ağızdan her yanda 0,3 mm küçüktür. Kapak gruplanır, Döndür aracıyla 180° çevrilerek dil aşağıya getirilir ve Taşı aracıyla köşesinden tutulup kutunun üst köşesine oturtulur (Şekil 28c).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ek detaylar gösterilir: USB kablosu için yan yüze delik açılması, LED veya sensör için üst yüzeye yuva oluşturulması, havalandırma delikleri.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img057.jpg",
+     "cap": "<b>Şekil 28b: </b>Elektronik kart kutusu adım adım. Dış ölçü çizilir, yükseltilir, 2 mm ofsetle içi boşaltılır; kapak dili 0,3 mm pay bırakılarak küçültülür ve yan yüze USB deliği açılır."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img058.jpg",
+     "cap": "<b>Şekil 28c: </b>Kapak ve montaj payı adım adım. Kapak plakası çizilir, 2,3 mm ofsetle dil işaretlenir ve 5 mm yükseltilir; kapak ters çevrilip kutuya oturtulur. Kesitte dil ile kutu duvarı arasındaki 0,3 mm boşluk görülür."
+    },
+    {
+     "t": "li",
+     "h": "Üç boyutlu baskı için pratik kurallar hatırlatılır: çok ince duvarlardan (1 mm altı) kaçınmak, keskin çıkıntıları desteklemek, mümkünse düz bir yüzeyin tablaya oturmasını sağlamak.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Elindeki karta veya belirlenen ölçülere göre iç hacmi hesaplar ve tolerans ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "2 mm duvar kalınlığına sahip, ölçülü bir kutu modeller.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Modelini hafta28_kutu.skp adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kutunun ağzına oturacak, 0,3 mm pay bırakılmış bir kapak tasarlar (Şekil 28c).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kutuya kablo çıkışı için bir delik ve bir sensör için yuva ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kapağı kutunun üzerine taşıyarak ölçülerin uyduğunu kontrol eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci kutu ve kapağını gösterir. Ölçü kararları tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Tolerans bırakmasaydın ne olurdu? Duvar kalınlığını neye göre belirledin? Gerçek üretimin hangi gerekliliğini tasarımına yansıttın?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu kutunun 14. haftada kurulan çok sensörlü akıllı sistemin muhafazası olarak kullanılabileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu bilgilerin özgün bir ürüne dönüştürüleceği Proje: Üç Boyutlu Yazdırılabilir Ürün Tasarlıyorum konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere ölçüleri önceden belirlenmiş bir kutu görevi verilir. Yalnızca kutuyu modelleyip duvar kalınlığı vermeleri yeterlidir. Kapak ve delik adımları isteğe bağlı bırakılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden kapağa snap-fit adı verilen geçmeli tırnak veya menteşe detayı eklemeleri istenir. Ayrıca vida yuvası tasarlayarak parçaların birleştirilebildiği bir muhafaza kurabilirler."
+ ]
+}

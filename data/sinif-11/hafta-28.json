@@ -1,0 +1,247 @@
+{
+ "no": 28,
+ "meta": {
+  "Konu": "Yapay Zekâda Yanlılık, Etik ve Sınırlar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Kişiler ve olaylara yaklaşımında önyargıdan uzak durur."
+ },
+ "kazanim": [
+  "Yapay zekâ sistemlerinde yanlılığın nasıl ortaya çıktığını açıklar.",
+  "Bir sistemin kararının sonuçlarını ve sorumluluğunu değerlendirir.",
+  "Kendi ürününü etik açıdan gözden geçirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Öğrencilerin geçen haftadan ürünleri",
+  "Tartışma senaryoları çalışma kâğıdı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki ürünler hatırlatılarak derse başlanır. Öğrencilere kendi ürünlerinin yanıldığı anlar sorulur. Ardından zorlayıcı bir soru gelir: &quot;Ürünün bir sınıf ödevinde yanılırsa ne olur? Peki aynı sistem bir hastanede ya da bir işe alım sürecinde yanılsaydı?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İngilizce adı bias olan yanlılık kavramı tanıtılır: Bir sistemin belirli gruplar ya da durumlar için sistematik olarak daha çok hata yapmasıdır. Bunun 23. haftadaki veri tartışmasına doğrudan bağlandığı belirtilir. Model, gördüğü dünyayı öğrenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önemli bir nokta vurgulanır: yapay zekâ kötü niyetli değildir, tarafsız da değildir. Kendisine verilen verinin taşıdığı eğilimleri devralır ve büyütür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sistemin kararının insanları etkilediği yerde tarafsızlığın hayati olduğu belirtilir. Güvenilir bireylerin kişilere ve olaylara yaklaşımında önyargıdan uzak durduğu açıklanır. Bir geliştiricinin de ürettiği sistemin kimlere haksızlık edebileceğini önceden düşünmesinin ve bunu görmezden gelmemesinin sorumluluğu olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekâda yanlılığın nasıl oluştuğu anlatılır: Model, eğitildiği verideki dengesizlikleri de öğrenir. Bir gruba ait örnekler az olursa model o grupta daha çok hata yapar. Sorun çoğu zaman modelden değil veriden kaynaklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etik soruların neden önemli olduğu açıklanır: Yapay zekâ işe alım, kredi ve sağlık gibi insanların hayatını etkileyen kararlarda kullanılmaya başlandı. Bu yüzden modelin kime nasıl davrandığı, verinin nereden geldiği ve hatanın sorumluluğunun kimde olduğu sorulmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bazı yüz tanıma sistemlerinin koyu tenli kişilerde daha fazla hata yaptığı araştırmalarla gösterildi. Bazı şirketler de geçmiş verilerle eğitilen işe alım modellerinin önyargılı olduğunu fark edip kullanmaktan vazgeçti.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yanlılığın nereden geldiği üç başlıkta incelenir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Veri kaynaklı:</b> eğitim verisinde bazı grupların az temsil edilmesi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Etiket kaynaklı:</b> verileri etiketleyen insanların kendi eğilimlerini taşıması",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Kullanım kaynaklı:</b> sistemin tasarlandığı amacın dışında bir yerde kullanılması",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Somut, tarafsız örnekler üzerinden tartışılır: yalnızca belirli bir aksanla eğitilen ses tanıma sisteminin farklı konuşanlarda daha çok hata yapması. Yalnızca aydınlık ortamda çekilmiş fotoğraflarla eğitilen bir sistemin karanlıkta yanılması. Belirli bir bölgenin geçmiş verisiyle eğitilen bir sistemin başka bir bölgede işe yaramaması.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sorumluluk sorusu ortaya atılır: bir sistem yanlış karar verdiğinde sorumlu kimdir? Veriyi toplayan mı, modeli eğiten mi, ürünü satan mı, kullanan mı? Sınıfta tartışılır ve tek bir doğru cevap olmadığı, ancak &quot;sistem karar verdi&quot; demenin sorumluluğu ortadan kaldırmadığı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etik ölçütler tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Şeffaflık:</b> kullanıcı bir yapay zekâyla konuştuğunu bilmeli",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Açıklanabilirlik:</b> sistemin neden o kararı verdiği anlaşılabilmeli",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Mahremiyet:</b> kişisel veri izinsiz toplanmamalı, gereğinden fazla saklanmamalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>İnsan denetimi:</b> kritik kararlarda son sözü insan söylemeli",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Erişilebilirlik:</b> sistem farklı kullanıcı gruplarında da çalışmalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Nerede kullanılmaması gerektiği tartışılır: bir öğrencinin sınav sonucunu tek başına belirlemek, bir kişiyi görüntüsüne bakarak yargılamak, izinsiz kimlik tespiti yapmak gibi durumlar örneklenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Verilen dört senaryoyu okuyup her biri için &quot;bu sistem kime haksızlık edebilir?&quot; sorusuna cevap yazar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğrenci devamsızlığını kameradan yüz tanımayla tutan bir sistem",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "İş başvurularını geçmiş çalışan verisine bakarak sıralayan bir sistem",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Sesli komutla çalışan bir hastane çağrı sistemi",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Sosyal medya paylaşımlarını otomatik silen bir içerik denetleyicisi",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Kendi ürününü etik ölçütlere göre gözden geçirir ve şu soruları yanıtlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcı bir yapay zekâ kullandığını anlıyor mu?",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Ürünüm hangi kullanıcı grubunda daha çok yanılabilir?",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Topladığım veriden gereksiz olan var mı?",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Sistem yanıldığında kullanıcı bunu fark edip düzeltebiliyor mu?",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Ürününe en az bir iyileştirme uygular: şeffaflık uyarısı ekleme, düşük güven skorunda &quot;emin değilim&quot; gösterme, gereksiz veri toplamayı kaldırma veya kullanıcıya düzeltme imkânı verme.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ürününün kullanılmaması gereken bir alanı belirleyip bir cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yaptığı iyileştirmeyi kısaca not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler senaryo değerlendirmelerini ve ürünlerine ekledikleri iyileştirmeyi paylaşır. Aynı senaryoda farklı öğrencilerin farklı riskler görmesi, konunun tek bir doğru cevabı olmadığını gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kendi ürününde fark ettiğin en büyük risk neydi? &quot;Sistem öyle karar verdi&quot; demek sorumluluğu ortadan kaldırır mı? Bir yapay zekâ ürününü kullanmadan önce hangi soruyu sormalısın?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yedi haftalık yapay zekâ modülünün tamamlandığı belirtilir. Yıl boyunca web, Arduino ve yapay zekâ alanlarının hepsinde ürün verildiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu üç alandan birini seçerek yılın bitirme projesine başlanacağı, Bitirme Projesi: Fikir Üretme ve Konu Belirleme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere dört senaryo yerine iki net senaryo verilir. &quot;Bu sistem kime zor gelir?&quot; tek sorusuna odaklanmaları yeterlidir. Cevaplarını sözlü olarak ifade edebilirler.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden kendi ürünlerinin kısa bir &quot;kullanım rehberi&quot; yazmaları istenir: ne yapar, ne yapamaz, hangi durumlarda güvenilmemeli. Ayrıca yapay zekâ düzenlemeleri konusundaki güncel yaklaşımları araştırıp sınıfa kısaca aktarabilirler."
+ ]
+}

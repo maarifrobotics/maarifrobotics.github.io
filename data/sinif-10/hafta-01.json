@@ -1,0 +1,283 @@
+{
+ "no": 1,
+ "meta": {
+  "Konu": "Python Tekrarı ve Fonksiyonlarla Düzenli Kod",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrendikleri arasında bağlantı kurar."
+ },
+ "kazanim": [
+  "Değişken, koşul ve döngü yapılarını hatırlayarak çalışan bir program yazar.",
+  "Tekrar eden kod bloklarını fonksiyona dönüştürür.",
+  "Parametre ve geri dönüş değeri kullanır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrencilere bu yıl dört farklı alanda üretim yapacakları duyurularak derse başlanır: Python&#x27;da derinleşme, Arduino ile sensör sistemleri, mobil uygulama geliştirme ve üç boyutlu tasarım. Ancak hepsinin temelinde geçen yıl öğrenilen programlama mantığının bulunduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen yılın son projeleri kısaca hatırlatılır. Bu yılın farkının &quot;daha fazla komut öğrenmek&quot; değil, kodu daha düzenli, tekrar kullanılabilir ve okunabilir yazmak olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün geçen yıl öğrendiklerinin bu yılın temelini oluşturduğu belirtilir. Araştırmacı bireylerin öğrendiği bilgileri birbirinden kopuk parçalar olarak değil, aralarında bağlantı kurarak bir bütün hâlinde ele aldığı açıklanır. Yeni bir konuyu öğrenmenin en kolay yolunun, onu daha önce bilinen bir şeye bağlamaktan geçtiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Düzenli kod yazmanın neden önemli olduğu anlatılır: Bir program yalnızca bilgisayar için değil, onu okuyacak ve değiştirecek insanlar için de yazılır. Gerçek yazılım projelerinde kodun büyük bölümü yazıldıktan sonra yıllarca başkaları tarafından okunur ve güncellenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyonların bu düzene katkısı açıklanır: Aynı hesap programın birçok yerinde gerekiyorsa bir kez fonksiyon olarak yazılır. Hesapta bir hata bulunduğunda yalnızca fonksiyonun içi düzeltilir, düzeltme her yere birden yansır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir bankanın faiz hesaplama kodu yüzlerce ekranda kullanılır. Bu hesap tek bir fonksiyonda tutulduğu için faiz oranı değiştiğinde yalnızca bir yer güncellenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç temel yapı akıllı tahtada tek bir örnek üzerinden hızlıca hatırlatılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Öğrenci not değerlendirme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kisi_sayisi = int(input(&quot;Kaç öğrenci var? &quot;))  # öğrenci sayısını sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = []                         # boş not listesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for i in range(kisi_sayisi):        # her öğrenci için tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # öğrencinin notunu sorar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yeni_not = float(input(str(i + 1) + &quot;. öğrencinin notu: &quot;))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    notlar.append(yeni_not)         # notu listeye ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ortalama = sum(notlar) / len(notlar)  # ortalamayı hesaplar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Ortalama:&quot;, ortalama)        # ekranda ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "if ortalama &gt;= 85:                  # 85 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Durum: Çok iyi&quot;)         # durumu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "elif ortalama &gt;= 60:                # değilse 60 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Durum: Orta&quot;)            # durumu yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(&quot;Durum: Geliştirilmeli&quot;)  # durumu yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Kod satır satır okunurken sınıfa sorulur: Hangi satırda değişken var? Döngü kaç kez dönüyor? Koşul hangi satırda karar veriyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ardından bir sorun fark ettirilir: aynı ortalama hesabı programın başka bir yerinde de gerekirse kod tekrar yazılmak zorunda kalır. Bu tekrarın çözümü olarak fonksiyon tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "def ortalama_hesapla(liste):        # ortalama bulan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return sum(liste) / len(liste)  # ortalamayı döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "def durum_belirle(ort):             # durumu bulan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if ort &gt;= 85:                   # 85 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;Çok iyi&quot;            # sonucu döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif ort &gt;= 60:                 # değilse 60 ve üstü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;Orta&quot;               # sonucu döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return &quot;Geliştirilmeli&quot;     # sonucu döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = [90, 75, 60]               # örnek notlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ort = ortalama_hesapla(notlar)      # fonksiyonla ortalamayı bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Ortalama:&quot;, ort)             # ortalamayı yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Durum:&quot;, durum_belirle(ort))  # durumu yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Üç kavram vurgulanır: def ile fonksiyon tanımlanır, parantez içindeki değer parametredir, return ise sonucu geri gönderir. Fonksiyonun bir kez yazılıp defalarca çağrılabildiği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yukarıdaki fonksiyonlu programı kendisi yazıp çalıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendisine verilen sayının tek mi çift mi olduğunu döndüren bir fonksiyon yazar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalışmayan öğrenci, hata mesajını okuyup hangi satırda ne yazdığını not eder ve düzeltmeye çalışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Programını hafta1_fonksiyonlar.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Listedeki en yüksek ve en düşük notu bulan bir fonksiyon ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir listeyi parametre alıp yalnızca elliden büyük sayıları yeni bir liste olarak döndüren fonksiyon yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıdan alınan iki sayının toplamını, farkını ve çarpımını hesaplayan üç ayrı fonksiyon yazıp hepsini tek bir programda çağırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "return kullanan fonksiyon ile yalnızca print() yapan fonksiyon arasındaki farkı deneyerek gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Aynı işi fonksiyonla yazmak kodunuzu nasıl değiştirdi? return ile print() arasındaki fark neydi? Hangi görevde en çok zorlandınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fonksiyonun aslında geçen yıl öğrenilen yapıları düzenli bir kutuya koymak olduğu, bu yıl yazılacak tüm büyük programların bu düzene dayanacağı hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta verilerin daha düzenli biçimde saklanmasını sağlayan Listeler, Demetler ve Sözlüklerle Veri Saklama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Python&#x27;u çok az hatırlayan öğrencilerin yanına gidilir. Bu öğrenciler yalnızca birinci görevi tamamlar. Ders sonunda yanlarına temel yapıları ve fonksiyon yazımını hatırlatan kısa bir özet kâğıdı verilir. Mümkünse hızlı ilerleyen bir öğrenciyle eşleştirilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden fonksiyonlarına varsayılan parametre değeri eklemeleri ve birden fazla değer döndüren bir fonksiyon yazmaları istenir. Ayrıca not programını tamamen fonksiyonlara bölerek yeniden düzenleyebilirler."
+ ]
+}

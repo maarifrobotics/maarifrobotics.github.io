@@ -1,0 +1,192 @@
+{
+ "no": 30,
+ "meta": {
+  "Konu": "Final Projesi: Fikir, Tasarım ve Planlama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Yapacaklarını önem sırasına göre planlar."
+ },
+ "kazanim": [
+  "Yıl boyunca öğrendiği alanlardan birini seçerek özgün bir proje belirler.",
+  "Projesini amaç, malzeme ve aşamalarıyla planlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Yıl boyunca kullanılan tüm yazılım ve donanımlar",
+  "&quot;Proje Planım&quot; çalışma kâğıdı",
+  "Öğrencilerin yıl boyunca ürettiği çalışmalar"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yılın son projesine gelindiği ve bu haftanın üretim değil, planlama haftası olduğu belirtilerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yıl boyunca çalışılan dört alan hatırlatılır: program ve oyun yazımıyla Python, sensörlü sistemlerle Arduino, Kodular ile telefon uygulaması yapımıyla mobil uygulama ve ürün modellemeyle üç boyutlu tasarım. Öğrencilerin bu alanlardan birini seçebileceği, isterlerse ikisini birleştirebileceği belirtilir. Örneğin bir Arduino sistemi tasarlanmış bir kutuyla birleştirilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçekçi hedef koymanın önemi vurgulanır: iki haftada bitirilebilecek bir proje, yarım kalan iddialı bir projeden daha değerlidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sınırlı sürede bir işi bitirmenin, yapılacakları önem sırasına koymaktan geçtiği belirtilir. Sorumluluk sahibi bireylerin yapacaklarını önem sırasına göre planladığı açıklanır. &quot;Olmazsa olmaz&quot; ile &quot;vakit kalırsa&quot; arasındaki ayrımı baştan yapmanın, projeyi zamanında bitirmenin anahtarı olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevredeki gerçek bir sorundan çıkar. Bu yıl öğrenilen sensörler, Python, mobil uygulama ve 3B tasarım bir arada kullanılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planlamanın neden önemli olduğu açıklanır: Proje önce kâğıt üzerinde tasarlanır: hangi parçalar kullanılacak, hangi kod yazılacak ve kim ne yapacak yazılır. Plan, sınırlı sürenin verimli kullanılmasını sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST ve TÜBİTAK proje yarışmalarında ödül alan birçok öğrenci projesi, öğrencilerin kendi çevrelerinde gördükleri bir sorundan doğmuştur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir proje fikrinin ölçütleri tanıtılır: bir soruna veya ihtiyaca dayanır, öğrencinin becerisiyle yapılabilir, iki haftada tamamlanabilir ve sunulabilir bir çıktısı vardır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her alandan örnek proje fikirleri paylaşılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Python:</b> ders programı takip programı, kelime öğrenme uygulaması, basit bir oyun",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Mobil uygulama:</b> okul kulübü tanıtım uygulaması, hava durumuna göre kıyafet önerisi, ders bilgi yarışması, dokunmatik mini oyun",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Üç boyutlu tasarım:</b> sınıfta bir ihtiyaca çözüm üreten yazdırılabilir ürün seti",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Arduino:</b> akıllı sera, güvenlik sistemi, otomatik aydınlatma, engelli bireyler için uyarı sistemi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öncelik belirleme yöntemi tanıtılır: Yapılacaklar üçe ayrılır. Çekirdek işler olmazsa proje olmaz. Önemli işler olursa proje güçlenir. İsteğe bağlı işler ise vakit kalırsa yapılır. Önce çekirdek tamamlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki haftalık takvim örneği tahtaya yazılır: 31. hafta çekirdek işlevin çalışır hâle getirilmesi, 32. hafta sunum ve son düzenlemeler.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler &quot;Proje Planım&quot; kâğıdında sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çalışacağı alanı seçer ve projesinin konusunu belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesinin çözdüğü sorunu veya karşıladığı ihtiyacı bir cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projenin çıktısını netleştirir. Örneğin &quot;Çalışan bir sera sistemi ve kutusu&quot; veya &quot;Telefona kurulmuş bir tanıtım uygulaması&quot; yazılabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İhtiyaç duyacağı malzeme ve yazılımları listeler. Eksik olanları belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yapılacakları çekirdek, önemli ve isteğe bağlı olarak üçe ayırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki haftalık çalışma takvimini yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öngördüğü zorlukları ve bunlara karşı planını not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci proje planını sınıfla paylaşır. Planın gerçekçi olup olmadığı birlikte değerlendirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projenin çekirdek işlevi nedir? Vakit yetmezse neyi çıkarırsın? İki haftada bitirebileceğinden emin misin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eksik malzemesi olan öğrencilerin gelecek haftaya kadar tamamlaması gerektiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta planın hayata geçirileceği Final Projesi: Geliştirme Atölyesi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan öğrencilere her alandan üçer hazır proje seçeneği ve bunların malzeme listesi sunulur. Daha önce yaptıkları bir çalışmayı geliştirerek proje hâline getirmeleri de kabul edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden iki alanı birleştiren bir proje planlamaları, örneğin Arduino sistemi + üç boyutlu tasarlanmış muhafaza + mobil uygulama arayüzü, istenir. Ayrıca projelerini bir teknoloji yarışmasına uygun biçimde belgeleyebilirler."
+ ]
+}

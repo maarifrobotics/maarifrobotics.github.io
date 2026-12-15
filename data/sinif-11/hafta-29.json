@@ -1,0 +1,227 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Bitirme Projesi: Fikir Üretme ve Konu Belirleme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+ },
+ "kazanim": [
+  "Yıl boyunca öğrendiği alanlardan yola çıkarak özgün proje fikirleri üretir.",
+  "Fikirlerini ölçütlere göre değerlendirip birini seçer.",
+  "Seçtiği projenin amacını ve hedef kullanıcısını tanımlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Öğrencilerin yıl boyunca ürettiği tüm çalışmalar",
+  "Fikir çalışması için kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yılın son dört haftasına gelindiği ve bu sürenin tamamen bitirme projesine ayrıldığı belirtilerek derse başlanır. Bu haftanın kod yazma değil, fikir üretme haftası olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yıl boyunca çalışılan üç alan hatırlatılır: web uygulamaları, Arduino ile fiziksel sistemler, yapay zekâ destekli ürünler. Öğrencilerin bunlardan birini seçebileceği ya da ikisini birleştirebileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikir üretmenin kuralı söylenir: bu aşamada eleştiri yok. Önce çok sayıda fikir çıkarılır, seçim sonra yapılır. En iyi fikrin genellikle ilk akla gelen olmadığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir projenin &quot;ne yapabilirim&quot; sorusundan değil, &quot;ne işe yarayabilir&quot; sorusundan doğduğu belirtilir. Girişimci bireylerin kendisi ve insanlığın faydası için hayaller kurduğu açıklanır. Hayal kurmanın boş bir uğraş değil, üretimin ilk adımı olduğu, bugün kurulan hayalin önümüzdeki üç haftada gerçeğe dönüşeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İyi bir bitirme projesi fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevredeki gerçek bir sorundan çıkar. &quot;Okulda, evde veya mahallede kim, hangi konuda zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikrin değerlendirilmesi açıklanır: Fikir seçilirken üç soru sorulur: Bu sorun gerçekten var mı, eldeki malzeme ve sürede yapılabilir mi, bu yıl öğrenilen web, Arduino ve yapay zekâ bilgileri kullanılabiliyor mu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST ve TÜBİTAK proje yarışmalarında ödül alan birçok öğrenci projesi, öğrencilerin kendi çevrelerinde gördükleri bir sorundan doğmuştur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikir üretmenin üç kaynağı tanıtılır ve her biri için sınıfta örnek toplanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Kendi zorlukların:</b> günlük hayatında seni zorlayan ne var?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Başkasının zorlukları:</b> ailenden, arkadaşlarından, okuldan gözlediğin bir sorun",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Toplumsal konular:</b> çevre, enerji, erişilebilirlik, güvenlik, eğitim",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Beyin fırtınası tahtada yapılır ve fikirler alan gözetmeksizin yazılır. En az 15 fikir çıkması hedeflenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fikirleri değerlendirme ölçütleri belirlenir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Gerçekten bir işe yarıyor mu?</b> Kime, ne faydası var?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Yapılabilir mi?</b> Elimizdeki malzeme ve becerilerle üç haftada bitirilir mi?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Özgün mü?</b> Hazır bir çözümün birebir kopyası mı?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Gösterilebilir mi?</b> Fuarda çalışır hâlde sunulabilir mi?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir uyarı yapılır: iddialı ama yarım kalan bir proje, sade ama çalışan bir projeden daha az değerlidir. Kapsamı baştan gerçekçi tutmanın önemi vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek proje yönleri paylaşılır: enerji tasarrufu sağlayan akıllı sınıf sistemi, görme engelliler için nesne tanıyan sesli yardımcı, okul kulübü için etkileşimli tanıtım sitesi, sera veya bitki takip sistemi, ders çalışma takip uygulaması, atık ayrıştırmayı öğreten tanıma uygulaması.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Beş dakika boyunca hiç eleştirmeden en az sekiz proje fikri yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Fikirlerini faydalı, yapılabilir, özgün ve gösterilebilir olma ölçütlerine göre puanlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En yüksek puanlı üç fikri belirleyip her birini birer cümleyle açıklar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu üçünü bir arkadaşına anlatıp hangisinin daha anlaşılır ve gerekli göründüğünü sorar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aldığı geri bildirimle birlikte bir fikri seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Seçtiği proje için şu üç soruyu yanıtlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu proje hangi sorunu çözüyor?",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Kim kullanacak?",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Bittiğinde elimde ne olacak? Çalışan bir devre, bir web sitesi veya bir uygulama olabilir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesinin web, Arduino, yapay zekâ veya karma alanlarından hangisinde olduğunu belirtir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler seçtikleri fikri birer cümleyle sınıfa duyurur. Benzer fikirler varsa farklılaştırma yolları kısaca konuşulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: İlk aklına gelen fikir mi seçildi, yoksa sonradan çıkan bir fikir mi? Arkadaşının geri bildirimi seçimini değiştirdi mi? Projen bittiğinde kimin işine yarayacak?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrencilerden bir sonraki derse kadar projeleri için gereken malzemeyi düşünmeleri istenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu fikrin gerçekçi bir plana dönüştürüleceği Bitirme Projesi: Kapsam ve Planlama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir üretmekte zorlanan öğrencilere her alandan üçer hazır proje seçeneği sunulur. Daha önce yaptıkları bir çalışmayı geliştirerek proje hâline getirmeleri de kabul edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden iki alanı birleştiren bir proje düşünmeleri, örneğin sensör verisini web panelinde gösteren ve yapay zekâ ile yorumlayan bir sistem, istenir. Ayrıca fikirlerini birer cümlelik &quot;tanıtım özeti&quot; hâline getirip en güçlü anlatımı seçebilirler."
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Proje: Kendi Mobil Uygulamam",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Modül boyunca öğrendiği yapıları birleştirerek çalışan bir mobil uygulama üretir.",
+  "Uygulamasını kurulabilir bir dosya (APK) olarak dışa aktarır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Mobil geliştirme ortamı",
+  "Öğrenci telefonları",
+  "Proje planı için kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bu haftanın mobil modülünün proje haftası olduğu belirtilerek derse başlanır. Modülde öğrenilen zamanlayıcı, Canvas ile dokunmatik oyun, prosedür ve listeler, internetten veri çekme ve Bluetooth ile Arduino&#x27;dan veri alma konularının, geçen yıl öğrenilen arayüz, ekranlar arası geçiş ve TinyDB gibi temellerle birlikte tek bir uygulamada birleştirileceği duyurulur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ancak konunun serbestçe değil, gerçek bir ihtiyaçtan yola çıkarak seçileceği vurgulanır. Sınıfa sorulur: &quot;Günlük hayatında hangi küçük işi bir uygulama kolaylaştırırdı?&quot; Cevaplar tahtaya yazılır. Örnek fikirler: ders çalışırken odaklanma zamanlayıcısı, hava durumuna göre kıyafet önerisi, ders konularıyla bilgi yarışması, odanın sıcaklığını gösteren sensör paneli, dokunmatik mini oyun, sınav geri sayımı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir fikri hayata geçirmenin, ona uygun ve ulaşılabilir bir hedef koymaktan geçtiği belirtilir. Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedef belirlediği açıklanır. Bir derste bitirilebilecek sade bir uygulamanın, yarım kalan iddialı bir fikirden daha değerli olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir mobil uygulama projesinin adımları anlatılır: Önce uygulamanın kimin hangi sorununu çözeceği belirlenir, sonra ekranlar kâğıda çizilir, en son bloklar yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcı arayüzü tasarımının ilkeleri açıklanır: Düğmeler parmakla rahat basılacak büyüklükte, yazılar okunaklı ve renkler tutarlı olmalıdır. Kullanıcı bir işi en az dokunuşla yapabilmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok başarılı uygulama, okulda veya mahallede fark edilen küçük bir sorunu çözmek için geliştirilmiş basit uygulamalar olarak başlamıştır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir uygulamayı planlamanın adımları tanıtılır: ihtiyacı belirle → ekranları çiz → hangi verinin alınıp saklanacağına karar ver → blokları kur → test et → dışa aktar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje için asgari ölçütler tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Düzenli ve okunur bir arayüz",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bu modülde öğrenilen Clock, Canvas ve Sprite, prosedür ve listeler, Web ve JSON, Bluetooth ile veri alma konularından en az ikisi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az bir prosedür",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gerekiyorsa verinin TinyDB ile kalıcı saklanması",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kullanılan dış kaynakların, örneğin hava durumu servisi, uygulamada belirtilmesi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamanın APK olarak dışa aktarılması gösterilir: uygulama adı ve simgesi sağ üstteki dişli simgesiyle açılan Project settings penceresinin General bölümünden ayarlanır. Ardından üst menüde Export → Android App (.apk) seçilerek APK indirilir ve telefona kurulur. Kurulum sırasında telefonun bilinmeyen kaynaklardan kuruluma izin istemesinin nedeni açıklanır. Kurulan uygulamanın artık bilgisayara bağlı olmadan çalıştığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çözeceği ihtiyacı bir cümleyle yazar. Örneğin &quot;Ne kadar su içtiğimi unutuyorum, takip eden bir uygulama gerekiyor&quot; yazılabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamanın ekranlarını ve akışını kâğıda çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçütlere uygun olarak arayüzü kurar ve düzenler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Seçtiği konuların bloklarını yazar. Tekrar eden blokları prosedürlerde toplar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamayı telefonunda baştan sona test edip eksiklerini düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasına isim ve simge verip APK olarak dışa aktarır ve telefonuna kurar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler uygulamalarını kısaca tanıtır: hangi ihtiyacı çözüyor, nasıl çalışıyor?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kendine nasıl bir hedef koydun, tutturabildin mi? Vazgeçmek zorunda kaldığın bir özellik oldu mu? Uygulamanı telefonuna kurulu görmek nasıl bir duyguydu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Altı haftalık mobil programlama modülünün tamamlandığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta üç boyutlu tasarım modülüne geçileceği, SketchUp Tekrarı: Arayüz ve Temel Araçlarla Isınma konusuyla başlanacağı söylenerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan öğrencilere üç hazır proje seçeneği ve ekran taslakları sunulur. Tek ekranlı, tek veri saklayan sade bir uygulama tamamlamaları yeterlidir. APK alma adımı öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden uygulamalarına bir sensör kullanımı, listeleme özelliği veya toplam ve ortalama gösteren basit bir istatistik ekranı eklemeleri istenir. Ayrıca uygulamanın simgesini kendileri tasarlayıp arayüzü bir marka bütünlüğüne kavuşturabilirler."
+ ]
+}

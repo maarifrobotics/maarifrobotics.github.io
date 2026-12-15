@@ -1,0 +1,271 @@
+{
+ "no": 7,
+ "meta": {
+  "Konu": "JavaScript ve DOM: Sayfayı Kodla Değiştirmek",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+ },
+ "kazanim": [
+  "DOM kavramını ve sayfanın bir ağaç yapısı olarak temsil edildiğini açıklar.",
+  "JavaScript ile sayfadaki öğeleri seçer, içeriğini ve stilini değiştirir.",
+  "Birden fazla öğeye tek seferde işlem uygular."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Metin düzenleyici ve geliştirici konsolu",
+  "Öğrencilerin önceki haftalardan web sayfaları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir web sayfası tarayıcıda açılıp F12 ile geliştirici araçları gösterilerek derse başlanır. Elements sekmesindeki iç içe geçmiş etiket yapısı gösterilir ve sorulur: &quot;Bu yapı neye benziyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "DOM kavramı tanıtılır: tarayıcı, HTML dosyasını okuduğunda onu bir ağaç yapısına çevirir. Her etiket bu ağaçta bir düğümdür ve JavaScript bu düğümlere erişip onları değiştirebilir. Yani JavaScript, HTML dosyasını değil, tarayıcının bellekteki temsilini değiştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Konsoldan canlı bir deneme yapılır: document.body.style.backgroundColor = &quot;lightblue&quot; yazılıp sayfanın anında değiştiği gösterilir. Ardından sayfa yenilenip eski hâline döndüğü fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> DOM ile çalışırken her sonucun bir sebebi olduğu belirtilir: bir öğe seçilir, bir özelliği değiştirilir, sayfa buna göre tepki verir. Araştırmacı bireylerin olaylar arasında neden sonuç ilişkisi kurduğu açıklanır. Bir kodun neden çalıştığını ya da neden çalışmadığını anlamanın da bu zinciri adım adım takip etmekten geçtiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "DOM&#x27;un ne olduğu anlatılır: Tarayıcı HTML dosyasını okuduğunda sayfadaki her etiketi bir nesneye çevirir ve bunları bir ağaç yapısında tutar. Bu ağaca DOM denir; JavaScript sayfayı bu ağaç üzerinden değiştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfanın yeniden yüklenmeden değişmesi açıklanır: JavaScript, DOM&#x27;daki bir öğenin yazısını, rengini veya sınıfını değiştirdiğinde tarayıcı yalnızca o kısmı yeniden çizer. Sayfanın tamamı yeniden yüklenmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bir mesajlaşma uygulamasının web sürümünde yeni mesaj geldiğinde sayfa yenilenmez; yalnızca listeye yeni bir öğe eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğe seçme yöntemleri akıllı tahtada tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// kimliğe göre bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const baslik  = document.getElementById(&quot;baslik&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const ilk     = document.querySelector(&quot;.kart&quot;);        // ilk eşleşen"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// tüm eşleşenler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const hepsi   = document.querySelectorAll(&quot;.kart&quot;);"
+    },
+    {
+     "t": "li",
+     "h": "querySelector içinde CSS seçicilerinin aynen kullanıldığı vurgulanır: #baslik.kart, ul li.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Seçilen öğede yapılabilecekler gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "baslik.textContent = &quot;Yeni Başlık&quot;;          // metni değiştir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "baslik.style.color = &quot;crimson&quot;;              // stilini değiştir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "baslik.classList.add(&quot;vurgulu&quot;);             // sınıf ekle"
+    },
+    {
+     "t": "kodsatir",
+     "h": "baslik.classList.toggle(&quot;gizli&quot;);            // varsa çıkar, yoksa ekle"
+    },
+    {
+     "t": "li",
+     "h": "Doğrudan style yazmak yerine classList kullanmanın daha düzenli olduğu belirtilir: görünüm CSS&#x27;te tanımlı kalır, JavaScript yalnızca sınıfı açıp kapatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Birden fazla öğeye işlem uygulama gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// bütün kartları bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const kartlar = document.querySelectorAll(&quot;.kart&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "kartlar.forEach(function (kart) {   // her kart için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kart.addEventListener(&quot;click&quot;, function () {  // karta tıklanınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        // seçili sınıfını açar/kapatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        kart.classList.toggle(&quot;secili&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    });"
+    },
+    {
+     "t": "kodsatir",
+     "h": "});"
+    },
+    {
+     "t": "li",
+     "h": "Yeni öğe oluşturma kısaca gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// yeni liste maddesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const yeni = document.createElement(&quot;li&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "yeni.textContent = &quot;Yeni madde&quot;;    // metnini yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "document.getElementById(&quot;liste&quot;).appendChild(yeni);  // listeye ekler"
+    },
+    {
+     "t": "li",
+     "h": "Sık yapılan bir hata belirtilir: &lt;script&gt; etiketi &lt;head&gt; içine konursa öğeler henüz oluşmadığı için null hatası alınır. Bu yüzden script &lt;/body&gt; etiketinden hemen önce yazılır ya da defer kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img010.jpg",
+     "cap": "<b>Şekil 7a: </b>script etiketi &lt;head&gt; içindeyken alınan hata: kod çalıştığında düğme henüz oluşmadığı için getElementById null döndürür ve addEventListener çağrılamaz."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftalardan bir sayfayı açıp kod.js dosyasını bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir düğmeye tıklandığında başlığın metnini ve rengini değiştiren kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "classList.toggle() kullanarak sayfayı karanlık ve aydınlık tema arasında geçiren bir düğme yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta7_index.html ve kod.js adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "querySelectorAll ile birden fazla kartı seçip tıklananın öne çıkmasını sağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir düğmeyle listeye yeni madde ekleyen kodu yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Script etiketini bilerek &lt;head&gt; içine taşıyıp konsolda çıkan hatayı okur, sonra düzeltir ve sebebini not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: DOM tam olarak neyi temsil ediyor? Script&#x27;i &lt;head&gt; içine alınca hangi hatayı aldın ve neden? style yerine classList kullanmanın avantajı ne oldu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfanın artık kodla değişebildiği, ancak henüz düzenli bir veri üzerinde çalışmadığı, her şeyin tek tek elle yazıldığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta veriyi düzenli tutmayı sağlayacak Dizi ve Nesnelerle Veri Yönetimi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere HTML&#x27;i hazır, öğe kimlikleri tanımlanmış bir şablon verilir. Yalnızca bir düğmeye tıklandığında metni değiştiren kodu yazmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden listeye eklenen maddelerin yanına silme düğmesi koymaları ve parentElement.removeChild() ile öğe silmeyi denemeleri istenir. Ayrıca event delegation adı verilen olay temsilcisi mantığını keşfedebilirler."
+ ]
+}

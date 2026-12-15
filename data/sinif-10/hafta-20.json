@@ -1,0 +1,212 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Prosedürler ve Listelerle Bilgi Yarışması Uygulaması",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Yapacaklarını önem sırasına göre planlar."
+ },
+ "kazanim": [
+  "Tekrar eden blokları prosedür içinde toplar ve gerektiği yerden çağırır.",
+  "Parametre alan bir prosedür yazar.",
+  "Listelerden index adı verilen sıra numarasıyla veri seçerek uygulamanın akışını yönetir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Kodular Creator ve Companion kurulu telefon veya tablet",
+  "Soruları hazırlamak için kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki oyunda yeniden başlatma bloklarının birden fazla yerde tekrar yazıldığı hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Bu blokları bir kez yazıp her yerden tek satırla çağırabilseydik?&quot; 1. haftada Python&#x27;da öğrenilen def ile fonksiyon tanımlama hatırlatılır. Kodular&#x27;daki karşılığının prosedür olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dersin ürünü tanıtılır: soruları listelerde tutan, her soruda üç şık sunan ve doğru cevaplarda puan veren beş soruluk bir bilgi yarışması uygulaması.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir uygulamayı blok blok rastgele değil, hangi işlerin gerektiğini önce sırayla planlayarak kurmanın gerekli olduğu belirtilir. Sorumluluk sahibi bireylerin yapacaklarını önem sırasına göre planladığı açıklanır. Önce &quot;soruyu göster&quot; ve &quot;cevabı kontrol et&quot; gibi temel işleri belirleyip sonra ayrıntılara geçmenin, uygulamayı dağılmadan bitirmeyi sağladığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prosedürün ne işe yaradığı anlatılır: Prosedür, blok tabanlı programlamadaki fonksiyondur. Aynı blok grubunu birçok yerde kullanmak yerine bir kez tanımlanır ve adıyla çağrılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Listelerle veri yönetimi açıklanır: Sorular, şıklar ve doğru cevaplar listelerde tutulursa yeni bir soru eklemek için yalnızca listeye bir eleman eklemek yeterli olur; bloklar değişmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Kelime ezberleme ve sınav hazırlık uygulamaları binlerce soruyu aynı ekran tasarımıyla gösterir. Sorular listede ya da veritabanında tutulur, ekran yalnızca bir kez tasarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yarışmanın planı tahtada birlikte çıkarılır. Veriler sorular, A/B/C şıkları, doğru cevaplar, sıra ve puandır. İşler ise soruyu göstermek, cevabı kontrol etmek ve yarışmayı bitirmektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Veriler Variables ve Lists çekmeceleriyle global listelerde tutulur:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "initialize global sorular to make a list (&quot;Türkiye&#x27;nin başkenti?&quot;, &quot;5 × 6 kaçtır?&quot;...)",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "initialize global siklarA, global siklarB, global siklarC: her listede şıklar sorularla aynı sırada yazılır",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "initialize global dogrular to make a list (&quot;A&quot;, &quot;C&quot;...), initialize global sira to 1, initialize global puan to 0",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img034.jpg",
+     "cap": "<b>Şekil 20a: </b>Sorular, şıklar, doğru cevaplar, sıra ve puan global değişken olarak tanımlanır. Düğmelerin her biri tek satırla prosedürü çağırır."
+    },
+    {
+     "t": "li",
+     "h": "Procedures çekmecesi gösterilir. Birinci prosedür: to soruyuGoster do → set Label_Soru.Text to select list item list = get global sorular, index = get global sira. Set Button_A.Text to select list item list = get global siklarA, index = get global sira. Button_B ve Button_C için de aynısı yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İkinci prosedür parametre alır. Prosedür bloğundaki mavi dişli simgesine tıklanıp bir input eklenir ve adı secim yapılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "to cevapKontrol secim do → if get secim = select list item (get global dogrular, get global sira) then set global puan to (get global puan + 1) ve call Notifier1.Show Alert notice &quot;Doğru!&quot; else call Notifier1.Show Alert notice &quot;Yanlış&quot;",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ardından set global sira to (get global sira + 1). if get global sira &gt; length of list (get global sorular) then set Label_Soru.Text to join &quot;Bitti! Puanın: &quot; get global puan. else call soruyuGoster",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Düğmeler artık tek satırdır: when Button_A.Click → call cevapKontrol secim = &quot;A&quot;. Button_B için &quot;B&quot;, Button_C için &quot;C&quot; yazılır. when Screen1.Initialize → call soruyuGoster ile ilk soru açılışta gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 20b: </b>soruyuGoster prosedürü sıradaki soruyu ve şıkları ekrana yazar. cevapKontrol prosedürü secim parametresini doğru cevapla karşılaştırır."
+    },
+    {
+     "t": "li",
+     "h": "Kodular listelerinde ilk öğenin sıra numarasının 1 olduğu vurgulanır. Python&#x27;da bu numara 0&#x27;dı. Bütün listelerde aynı sayıda öğe bulunması gerektiği, yoksa &quot;Select list item: Attempt to get item number 6 of a list of length 5&quot; benzeri bir hata çıkacağı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kâğıda yarışmasının konusunu, beş sorusunu, şıklarını ve doğru cevaplarını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arayüzü kurar: Label_Soru, Button_A, Button_B ve Button_C adlı üç düğme, Label_Puan ve User Interface paletinden Notifier.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Global listeleri kendi sorularıyla doldurur. Her listedeki öğe sayısının aynı olduğunu kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "soruyuGoster ve cevapKontrol prosedürlerini yazar. Düğmelerden ve Screen1.Initialize olayından çağırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamayı telefonda baştan sona oynayarak her sorunun doğru cevabı tanıdığını test eder. Projesine hafta20_yarisma adını verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yarışma bitince set Button_A.Visible to false gibi bloklarla şık düğmelerini gizler ve bir Yeniden Başla düğmesi ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu: Yeniden Başla düğmesinde sira 1, puan 0 yapılır, şık düğmeleri tekrar görünür yapılır ve call soruyuGoster çağrılır. Bu bloklar da yeniBaslat adlı bir prosedüre toplanabilir.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci yarışmasını bir arkadaşına telefonda çözdürür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Prosedür kullanmasaydın düğme blokların ne kadar uzun olurdu? Listelerde öğe sayısı farklı olsaydı ne olurdu? Uygulamayı kurarken ilk hangi parçayı planladın, neden?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uygulamanın sorularını kendi içinde taşıdığı, oysa hava durumu, haber veya harita gibi pek çok uygulamanın verisini internetten aldığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta İnternetten Veri Çekme: Web Bileşeni ve JSON ile Hava Durumu konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere listeleri hazır girilmiş üç soruluk bir başlangıç projesi verilir. Yalnızca soruyuGoster prosedürünü yazmaları yeterlidir. Cevap kontrol blokları birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden Clock ile her soruya 10 saniyelik süre koymaları ve süre dolunca soruyu yanlış saymaları istenir. Ayrıca en yüksek puanı TinyDB&#x27;de saklayabilir veya yanlış cevaplanan soruları ayrı bir listede toplayıp sonunda gösterebilirler."
+ ]
+}

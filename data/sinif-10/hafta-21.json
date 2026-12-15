@@ -1,0 +1,248 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "İnternetten Veri Çekme: Web Bileşeni ve JSON ile Hava Durumu",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Başkalarının hakkına riayet eder."
+ },
+ "kazanim": [
+  "Web bileşeniyle bir web servisine (API) istek gönderir.",
+  "JSON biçimindeki yanıttan ihtiyaç duyduğu bilgiyi ayıklar.",
+  "Kullandığı veri kaynağını uygulamasında belirtir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Kodular Creator ve Companion kurulu telefon veya tablet. Telefonun internete bağlı olması gerekir.",
+  "Servisin yanıtını görmek için web tarayıcısı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Telefondaki hava durumu uygulaması gösterilerek derse başlanır. Sınıfa sorulur: &quot;Bu uygulama sıcaklığı nereden biliyor? Telefonun içinde termometre mi var?&quot; Cevap birlikte bulunur: uygulama bilgiyi internetteki bir hava durumu servisinden ister.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "API kavramı tanıtılır: API, bir uygulamanın başka bir bilgisayardaki servise belirli bir adres üzerinden soru sorup cevap aldığı kapıdır. Bu derste ücretsiz olan ve anahtar adı verilen bir şifre gerektirmeyen Open-Meteo hava durumu servisinin kullanılacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Başkasının hazırladığı veriyi kullanmanın onun emeğinden yararlanmak olduğu belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Bir servisin kullanım koşullarına uymanın ve verinin kaynağını uygulamada açıkça yazmanın bu hakka saygının gereği olduğu vurgulanır. Kullanım koşullarına uymak, gereksiz yere çok sık istek göndermemek ve ticari kullanım sınırlarına dikkat etmek demektir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Uygulamaların internetten nasıl veri aldığı anlatılır: Uygulama bir web adresine istek gönderir, sunucu da cevabı genellikle JSON biçiminde verir. Bu adreslere API denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "JSON biçimi açıklanır: JSON, veriyi &quot;anahtar: değer&quot; çiftleriyle düzenleyen bir metin biçimidir. Python&#x27;daki sözlüğe çok benzer; bu yüzden hem insanlar hem programlar kolayca okuyabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hava durumu, döviz kuru ve maç sonucu gösteren uygulamalar bu bilgileri her açıldığında bir API&#x27;den çeker.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tarayıcının adres çubuğuna şu adres yazılarak servisin yanıtı gösterilir. Adreste boşluk yoktur: https://api.open-meteo.com/v1/forecast?latitude=41.01&amp;longitude=28.97&amp;current=temperature_2m,wind_speed_10m",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Adresin parçaları açıklanır: latitude enlem, longitude boylam, current ise istenen anlık bilgilerdir. Bu derste sıcaklık için temperature_2m, rüzgâr hızı için wind_speed_10m istenir. Okulun bulunduğu ilin enlem ve boylamının bir harita uygulamasından bulunabileceği ve ondalık ayırıcı olarak nokta kullanıldığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelen yanıtın JSON biçiminde olduğu gösterilir. Sadeleştirilmiş hâli tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "{"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;latitude&quot;: 41.0,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;longitude&quot;: 29.0,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &quot;current&quot;: {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;time&quot;: &quot;2026-03-12T10:00&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;temperature_2m&quot;: 12.4,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &quot;wind_speed_10m&quot;: 9.8"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "JSON&#x27;un 2. haftada öğrenilen Python sözlüğüne benzediği fark ettirilir: anahtar-değer çiftleri ve iç içe yapı. Sıcaklığa ulaşmak için önce &quot;current&quot;, sonra &quot;temperature_2m&quot; anahtarına gidilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img036.jpg",
+     "cap": "<b>Şekil 21a: </b>Open-Meteo adresi tarayıcıda açıldığında gelen gerçek yanıt. Görselde Okunaklı hale getir seçeneği işaretlidir. Anlık değerler current anahtarının içindedir."
+    },
+    {
+     "t": "li",
+     "h": "Kodular&#x27;da Connectivity paletinden görünmez bir bileşen olan Web eklenir. Ekrana TextBox_Enlem, TextBox_Boylam, Button_Getir, Label_Sicaklik, Label_Ruzgar ve en alta &quot;Hava durumu verisi: Open-Meteo.com&quot; yazan küçük yazılı bir Label_Kaynak eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img037.jpg",
+     "cap": "<b>Şekil 21b: </b>Hava durumu uygulamasının Designer görünümü: metin kutuları, düğme, etiketler, kaynak etiketi ve görünmez Web1 bileşeni."
+    },
+    {
+     "t": "li",
+     "h": "Bloklar birlikte kurulur:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "when Button_Getir.Click → set Web1.URL to join (&quot;https://api.open-meteo.com/v1/forecast?latitude=&quot;, TextBox_Enlem.Text, &quot;&amp;longitude=&quot;, TextBox_Boylam.Text, &quot;&amp;current=temperature_2m,wind_speed_10m&quot;) ve call Web1.Get",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Web1.Got Text (url, response Code, response Type, response Content) → if get response Code = 200 then: initialize local veri to call Web1.JSON Text Decode json Text = get response Content. İçine initialize local guncel to lookup in pairs key = &quot;current&quot;, pairs = get veri, notFound = &quot;yok&quot;",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bunun içinde: set Label_Sicaklik.Text to join &quot;Sıcaklık: &quot; (lookup in pairs key = &quot;temperature_2m&quot;, pairs = get guncel, notFound = &quot;?&quot;) &quot; °C&quot;. Rüzgâr için aynı blok &quot;wind_speed_10m&quot; ve &quot; km/sa&quot; ile kurulur. else kısmında: set Label_Sicaklik.Text to join &quot;Hata kodu: &quot; get response Code",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "JSON Text Decode bloğunun JSON nesnesini &quot;çiftler listesi&quot;ne çevirdiği, Lists çekmecesindeki lookup in pairs bloğunun bu listede anahtara göre arama yaptığı açıklanır. response Code değerinin 200 olmasının &quot;istek başarılı&quot; anlamına geldiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img038.jpg",
+     "cap": "<b>Şekil 21c: </b>Adres join ile birleştirilip Web1.Get ile istenir. Got Text olayında yanıt JSON Text Decode ile çözülür ve lookup in pairs ile current → temperature_2m değerine ulaşılır."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tarayıcıda kendi ilinin enlem ve boylamıyla adresi dener, JSON yanıtını inceleyip sıcaklığın hangi anahtarların içinde olduğunu bulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arayüzü kurar ve Web1 bileşenini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Button_Getir.Click ve Web1.Got Text bloklarını kurup uygulamayı telefonda dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu: Hiçbir şey olmuyorsa telefonun internete bağlı olduğu, join içindeki metinlerde boşluk veya Türkçe karakter bulunmadığı ve enlem-boylamın 41.01 gibi noktalı yazıldığı kontrol edilir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Ekranın altına veri kaynağını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Adresin sonuna ,relative_humidity_2m ekleyerek nem bilgisini de gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sıcaklığa göre öneri gösteren bir koşul ekler, örneğin 10 °C&#x27;nin altında &quot;Mont almayı unutma!&quot;. Projesine hafta21_hava adını verir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci farklı illerin hava durumunu uygulamasında gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: JSON ile 2. haftadaki sözlük arasında ne benzerlik var? response Code 200 olmasaydı uygulaman ne yapmalıydı? Veri kaynağını uygulamanda neden belirttin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Uygulamanın konumu kullanıcıdan elle aldığı, oysa telefonun kendi konumunu bulabildiği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Arduino&#x27;dan telefona veri göndereceğimiz Bluetooth ile Arduino&#x27;dan Veri Almak: Telefonda Sensör Paneli konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden enlem ve boylamı metin kutusu yerine doğrudan adrese yazdıkları, yalnızca sıcaklığı gösteren bir sürüm yapmaları yeterlidir. Web1.Got Text blokları adım adım birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden il adlarını ve koordinatlarını 20. haftadaki gibi paralel listelerde tutup bir List Picker ile il seçtirmeleri istenir. Ayrıca adrese &amp;daily=temperature_2m_max&amp;timezone=auto ekleyerek günlük en yüksek sıcaklıkların liste olarak geldiğini görebilir ve select list item ile listenin 2. öğesi olan yarının değerini gösterebilirler."
+ ]
+}

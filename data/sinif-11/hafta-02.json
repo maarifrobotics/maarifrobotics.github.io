@@ -1,0 +1,304 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "CSS ile Sayfayı Biçimlendirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
+  "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Metin düzenleyici ve tarayıcı",
+  "Öğrencilerin geçen haftadan HTML dosyaları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki sade HTML sayfası ile aynı içeriğin biçimlendirilmiş hâli tahtada yan yana gösterilerek derse başlanır. Sınıfa sorulur: &quot;İçerik aynı. Peki fark neyden kaynaklanıyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "CSS&#x27;in görevi tanıtılır: HTML ne olduğunu söyler, CSS nasıl görüneceğini söyler. İçerik ile görünümün ayrılmasının, aynı içeriğin farklı görünümlerle sunulabilmesini sağladığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sayfanın yalnızca çalışmasının yetmediği, aynı zamanda okunur ve göze hoş olması gerektiği belirtilir. Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. İyi bir geliştiricinin de içeriği doğru sunmanın yanında düzenli ve zarif bir görünüm kurmaya özen gösterdiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "CSS&#x27;in ne işe yaradığı anlatılır: CSS, sayfanın renklerini, yazı tiplerini, boşluklarını ve yerleşimini belirler. İçerik HTML&#x27;de, görünüm CSS&#x27;te tutulduğu için aynı içerik farklı görünümlerle sunulabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Stilin ayrı dosyada tutulmasının faydası açıklanır: Yüzlerce sayfalık bir sitede bütün sayfalar aynı CSS dosyasına bağlanır. Sitenin rengini değiştirmek için tek bir dosyayı düzenlemek yeterli olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok sitenin &quot;karanlık mod&quot; seçeneği, aynı HTML içeriğine farklı bir CSS uygulanmasıyla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "CSS&#x27;in üç ekleme yolu kısaca tanıtılır: etiket içi, sayfa içi &lt;style&gt; ve ayrı dosya. Profesyonel yolun ayrı dosya olduğu belirtilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;title&gt;İlk Sayfam&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;!-- CSS dosyasını bağlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/head&gt;"
+    },
+    {
+     "t": "li",
+     "h": "stil.css dosyası birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "body {                              /* bütün sayfanın stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    background-color: #f4f4f4;      /* arka plan rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    font-family: Arial, sans-serif;  /* yazı tipi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    color: #333333;                 /* yazı rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    margin: 0;                      /* dış boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 20px;                  /* iç boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "h1 {                                /* h1 öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    color: #1a5276;                 /* yazı rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    text-align: center;             /* yazı hizalaması */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "p {                                 /* p öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    line-height: 1.6;               /* satır aralığı */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    font-size: 16px;                /* yazı boyutu */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ul {                                /* ul öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    background-color: #ffffff;      /* arka plan rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 15px 30px;             /* iç boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Seçici mantığı tanıtılır: p gibi etiket seçici, .vurgu gibi sınıf seçici ve #baslik gibi kimlik seçici. Sınıfın birden fazla öğede, kimliğin ise tek bir öğede kullanıldığı vurgulanır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;p class=&quot;vurgu&quot;&gt;Bu paragraf öne çıkarılmıştır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".vurgu {                            /* vurgu sınıfının stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    background-color: #fff3cd;      /* arka plan rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    border-left: 4px solid #f39c12;  /* sol kenarlık */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 10px;                  /* iç boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kutu modeli kısaca gösterilir: padding iç boşluk, border kenarlık, margin ise dış boşluktur. Tarayıcıda bir öğe incelenerek bu üç katman fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 2a: </b>Bir öğeye sağ tıklayıp İncele denilince geliştirici araçları açılır. Computed sekmesindeki kutu modeli margin, border, padding ve içerik katmanlarını gösterir. Aynı renkler sayfada da belirir. Türkçe Chrome&#x27;da sekmeler Öğeler, Konsol gibi Türkçe adlarla görünebilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftaki HTML dosyasının yanına stil.css dosyası oluşturup &lt;link&gt; ile bağlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu iki görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayfanın arka plan rengini, yazı tipini ve metin rengini belirler.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Başlıkları ve paragrafları farklı biçimlendirir. Satır aralığı ve hizalama ayarlar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta2_index.html ve stil.css adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": ".vurgu gibi bir sınıf seçici tanımlayıp en az iki öğeye uygular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "padding ve margin değerlerini değiştirerek aradaki farkı gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uyumlu bir renk paleti seçmeye ve sayfayı okunur tutmaya dikkat eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci sayfasının önceki ve sonraki hâlini gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: padding ile margin arasındaki fark neydi? Sınıf seçiciyi neden kullandınız? Sayfanızı okunur kılmak için hangi kararı verdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfanın artık düzenli göründüğü, ancak telefonda açıldığında düzenin bozulabileceği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu sorunu çözecek duyarlı, yani responsive tasarım ve sayfa düzeni konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere içi kısmen doldurulmuş bir stil.css şablonu verilir. Yalnızca renk ve yazı tipi değerlerini değiştirerek sonucu gözlemlemeleri yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden :hover ile fare üzerine gelince değişen efektler eklemeleri ve box-shadow ile gölge vererek kart görünümü oluşturmaları istenir. Ayrıca Google Fonts&#x27;tan bir yazı tipi ekleyebilirler."
+ ]
+}

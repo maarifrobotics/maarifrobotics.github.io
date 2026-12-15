@@ -1,0 +1,181 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Malzeme, Doku ve Gölgeyle Gerçekçi Görselleştirme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerini zarifçe paylaşır."
+ },
+ "kazanim": [
+  "Modele uygun malzeme ve doku uygular.",
+  "Gölge ve kamera ayarlarıyla gerçekçi bir görsel üretir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp yüklü ortam",
+  "Öğrencilerin geçen haftadan model dosyaları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Aynı modelin tek renkli, dokusuz hâli ile malzeme ve gölge uygulanmış hâli tahtada yan yana gösterilerek derse başlanır. Sınıfa sorulur: &quot;Model aynı. Peki hangisi bir ürün gibi duruyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç aracın etkisi tanıtılır: malzeme/doku yüzeyin neyden yapıldığını anlatır, gölge hacmi ve derinliği ortaya çıkarır, kamera açısı ise izleyicinin modeli nasıl algıladığını belirler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir modeli üretmek kadar, onu güzel ve etkili biçimde sunmanın da önemli olduğu belirtilir. Üretken bireylerin ürettiklerini özensizce değil, zarifçe paylaştığı açıklanır. Emek verilen bir tasarımın, doğru sunulduğunda hak ettiği değeri gördüğü vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Gerçekçi görselleştirmenin önemi anlatılır: Malzeme, doku ve gölge eklenen bir model, müşterinin veya izleyicinin ürünü gerçekte nasıl görüneceğini hayal etmesini kolaylaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gölge ayarının ne gösterdiği açıklanır: SketchUp&#x27;ta tarih ve saat ayarlanarak güneşin konumu değiştirilebilir. Böylece bir binanın günün hangi saatinde hangi alana gölge düşüreceği görülür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Konut projelerinin satış broşürlerindeki gerçekçi görseller, bina henüz yapılmadan üç boyutlu modellerden hazırlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Malzeme paneli tanıtılır: Ahşap, metal, cam, taş ve kumaş gibi hazır malzeme kütüphaneleri gezilir ve boya kovası aracıyla yüzeylere uygulanır (Şekil 27b).",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Doku ayarları gösterilir: bir malzemenin ölçeği değiştirilerek desenin büyütülüp küçültülmesi, gerektiğinde döndürülmesi. Yanlış ölçekli bir dokunun, örneğin devasa tuğla deseni, modeli gerçek dışı gösterdiği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Saydamlık gösterilir: cam malzemesinin opaklık ayarıyla pencerelerin gerçekçi hâle getirilmesi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gölge paneli tanıtılır: gölgelerin açılıp kapatılması, tarih ve saat kaydırıcılarıyla güneşin konumunun değiştirilmesi. Aynı model sabah, öğle ve akşam ışığında karşılaştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunuma hazır görsel alma gösterilir: Uygun bir kamera açısı seçilir ve görüntü dışa aktarılır. SketchUp Free&#x27;de sol üstteki ☰ ana menüden Download → PNG, masaüstü sürümde File → Export → 2D Graphic seçilir. Ayrıca Styles adlı stil panelinden gerçekçi ve eskiz gibi farklı çizim stilleri denenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img054.jpg",
+     "cap": "<b>Şekil 27a: </b>Modelin görüntüsünü almak için sol üstteki ☰ ana menü → Download → PNG seçilir."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img055.jpg",
+     "cap": "<b>Şekil 27b: </b>Malzeme, doku ve gölge adımları. Materials panelinden malzeme seçilir, boya kovasıyla uygulanır, doku ölçeği ve cam saydamlığı ayarlanır, Shadows panelinden gölge ve saat seçilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi modelinin her parçasına zemine ahşap, duvara boya gibi uygun bir malzeme uygular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az bir dokunun ölçeğini ayarlayarak gerçekçi görünmesini sağlar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Modelini hafta27_gorsellestirme.skp adıyla, görselini hafta27_render.png adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gölgeleri açıp tarih ve saat ayarıyla en iyi ışığı bulur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygun bir kamera açısı seçip görselini dışa aktarır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aynı modelin farklı saatlerdeki iki görselini karşılaştırarak hangisinin daha etkili olduğuna karar verir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler dışa aktardıkları görselleri paylaşır. Birkaçı akıllı tahtada gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Doku ölçeğini ayarlamak görünümü nasıl değiştirdi? Gölgeler modele ne kattı? Sunumunu zarif kılmak için hangi kamera açısını seçtin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modellerin artık sunulabilir olduğu, ancak bunların yalnızca görüntü olduğu, henüz gerçek bir üretime dönüşmediği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta gerçekten üretilebilir parçalar tasarlanacak Mekanik Parça Tasarımı: Kutu, Kapak ve Montaj Payı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca hazır malzemelerden üç tanesini modele uygulamaları ve gölgeleri açmaları yeterlidir. Dışa aktarma adımı adım adım gösterilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden kendi görsellerini doku olarak içe aktarmaları, örneğin bir tabela veya poster, ve modele yerleştirmeleri istenir. Ayrıca aynı modelin farklı stillerde birkaç sunum görselini hazırlayabilirler."
+ ]
+}

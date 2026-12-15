@@ -1,0 +1,222 @@
+{
+ "no": 20,
+ "meta": {
+  "Konu": "Takım Projesi 1: Tasarım",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
+ },
+ "kazanim": [
+  "Gerçek bir soruna yönelik, birden fazla sensör ve çıkış içeren bir sistemi takım olarak tasarlar.",
+  "Girdi-karar-çıktı tablosu ve çakışmasız bir pin planı hazırlar.",
+  "Takım içinde görev dağılımı yapar ve gerçekçi bir hedef belirler."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "&quot;Takım Proje Planı&quot; çalışma kâğıdı, kâğıt ve kalem",
+  "İsteğe bağlı: devre şemasını bilgisayarda çizmek için Tinkercad Circuits"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Modül boyunca yapılan yedi proje ve öğrenilen teknikler tahtaya yazılarak derse başlanır: millis ile zaman ölçme, durum makinesi, fonksiyonlar ve kalibrasyon, modlar ve yetki, öncelik ve eşzamanlı izleme, motor kontrolü ve güvenlik kuralları, web panosu.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takım projesinin kuralları açıklanır: 3-4 kişilik takımlar kurulur. Proje gerçek bir soruna çözüm üretir ve bu tekniklerden en az ikisini kullanır. Örnek fikirler paylaşılır: boş sınıfta ışıkları kapatan akıllı sınıf, okul bahçesi için sulama uyarı sistemi, kütüphane için kartlı ödünç kutusu, görme engelliler için sesli mesafe uyarısı, kantin sırası sayacı, geri dönüşüm kutusu doluluk göstergesi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir projenin büyük hayallerden değil, iki derste gerçekten bitirilebilecek net bir hedeften doğduğu belirtilir. Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedef belirlediği açıklanır. Her takımın önce &quot;çekirdek&quot; bir sürüm hedeflemesi, ek özellikleri sonraya bırakması gerektiği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Takım projesinde tasarım aşaması anlatılır: Kod yazılmadan önce problem, kullanıcı, kullanılacak parçalar ve sistemin akışı belirlenir. İyi bir tasarım, geliştirme sırasında çıkacak sorunların çoğunu önceden gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görev dağılımının önemi açıklanır: Her takım üyesinin sorumlu olduğu bölüm baştan yazılır: donanım, Arduino kodu, web arayüzü, sunum. Bölümlerin birbirine nasıl bağlanacağı da önceden kararlaştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Yazılım şirketlerinde bir projeye başlamadan önce ekip, ekranların çizimlerini ve sistemin şemasını birlikte hazırlar; ardından herkes kendi parçasını geliştirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projenin asgari ölçütleri tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir cümleyle yazılmış gerçek bir sorun",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az bir sensör ile LED, buzzer, LCD, servo veya motor gibi en az iki farklı çıkış",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modülde öğrenilen tekniklerden en az ikisi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir derste kurulabilecek bir temel sürüm",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Girdi-karar-çıktı tablosu bir örnekle doldurulur. Örneğin akıllı sınıf için: LDR değeri eşiğin altında ve PIR hareket görüyor → ışık gerekli → LED yanar. PIR 5 dakikadır hareket görmüyor → sınıf boş → LED söner, LCD&#x27;de &quot;Enerji tasarrufu&quot; yazar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Pin planı kuralları hatırlatılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "I2C LCD her zaman A4 (SDA) ve A5 (SCL) pinlerindedir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "RFID okuyucu SPI pinlerini (10, 11, 12, 13) kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "IRremote kullanılıyorsa tone() çalışmaz ve aktif buzzer gerekir. Ayrıca 3 ve 11 numaralı pinlerde analogWrite kullanılamaz.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Servo kütüphanesi kullanılıyorsa 9 ve 10 numaralı pinlerde analogWrite kullanılamaz.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "0 ve 1 numaralı pinler seri port için boş bırakılır. Analog sensörler A0-A3&#x27;e bağlanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino&#x27;nun 5V çıkışından en fazla bir servo beslenir. Motorlar ve fazla servolar için ayrı pil ve ortak GND kullanılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Görev dağılımı yapılır: Donanım sorumlusu devreyi, yazılım sorumlusu kodu, test sorumlusu test listesini ve eşik ayarını, sunum sorumlusu tanıtımı üstlenir. Sorumlunun işi tek başına yapmak değil, o işin bitmesini takip etmek olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar &quot;Takım Proje Planı&quot; kâğıdında sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projenin adını ve çözdüğü sorunu bir cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Girdi-karar-çıktı tablosunu doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parça listesini çıkarır ve setten kontrol eder. Eksik parçaları işaretler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Pin planı tablosunu doldurur ve kurallara göre çakışma olup olmadığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Devre şemasını kâğıda çizer. Her parçayı 10-19. haftalardaki şemalar gibi ayrı ayrı gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yapılacakları çekirdek, önemli ve isteğe bağlı olarak ayırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Görev dağılımını ve gelecek haftanın ders içi zaman planını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her parçayı tek başına deneyen kısa test kodlarını hazırlamaya başlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Her takım projesini bir dakikada anlatır. Öğretmen pin planlarını ve kapsamı kontrol eder, fazla iddialı planlar birlikte sadeleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projenizin çekirdek işlevi nedir? Pin planında hangi çakışmayı fark ettiniz? Hangi iki tekniği kullanacaksınız?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek haftaya kadar eksik parçaların tamamlanması gerektiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta planın hayata geçirileceği Takım Projesi 2: Üretim ve Sunum konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerin takımlarına 10-19. haftalardaki projelerden birini seçip ona bir parça ve bir kural ekleyerek genişletmeleri önerilir. Pin planı öğretmenle birlikte kontrol edilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan takımlardan sistemlerinin durum diyagramını çizmeleri ve projelerine bir web panosu eklemeyi planlamaları istenir."
+ ]
+}

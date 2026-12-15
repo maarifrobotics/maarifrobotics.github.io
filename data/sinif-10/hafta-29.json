@@ -1,0 +1,192 @@
+{
+ "no": 29,
+ "meta": {
+  "Konu": "Proje: Üç Boyutlu Yazdırılabilir Ürün Tasarlıyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+ },
+ "kazanim": [
+  "Bir ihtiyaca yönelik özgün bir ürün tasarlar.",
+  "Modelini yazdırmaya uygun biçimde dışa aktarır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp Free. STL indirme hazır gelir, eklenti gerekmez.",
+  "Cetvel veya kumpas",
+  "Varsa üç boyutlu yazıcı ve slicer adı verilen dilimleme programı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bu haftanın üç boyutlu tasarım modülünün proje haftası olduğu belirtilerek derse başlanır. Ancak projenin konusunun serbestçe değil, gerçek bir ihtiyaçtan yola çıkarak belirleneceği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfa birkaç soru sorulur: &quot;Masanızda dağınık duran ne var? Sınıfta hangi küçük sorun sizi rahatsız ediyor? Evde bir eşyayı düzenlemek için neye ihtiyaç var?&quot; Cevaplar tahtaya yazılır: kablo düzenleyici, kulaklık askısı, telefon standı, kalemlik, kapı stoperi, saksı alt tabağı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir tasarımın havadan değil, fark edilen bir ihtiyaçtan doğduğu belirtilir. Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. Bir tasarımcının en değerli becerisinin, herkesin alıştığı küçük bir sorunu görüp ona çözüm üretmek olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tasarımdan ürüne giden yol anlatılır: Model STL olarak dışa aktarılır, dilimleme programında katmanlara bölünür ve 3B yazıcıda basılır. Basılan parça denenir, gerekirse model düzeltilip yeniden basılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tasarımın birkaç kez tekrar edilmesinin normal olduğu açıklanır: Profesyonel tasarımcılar da ilk denemede kusursuz parça elde edemez. Her baskı, bir sonraki tasarımı iyileştirmek için bilgi verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mühendisler yeni bir ürünün parçalarını önce 3B yazıcıda basıp dener, ancak tasarım kesinleşince seri üretime geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir ürün tasarımının adımları tanıtılır: ihtiyacı belirle → ölçüleri al → kabaca eskizle → modelle → yazdırılabilirliği kontrol et → dışa aktar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ölçü almanın önemi hatırlatılır: telefon standı tasarlanacaksa telefonun kalınlığı, kalemlik tasarlanacaksa kalem boyu ölçülmelidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yazdırılabilirlik kontrol listesi tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Duvar kalınlığı en az 1,5–2 mm olmalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Model su geçirmez, yani kapalı bir hacim olmalı ve açık yüzey kalmamalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Destek gerektiren, aşırı sarkan çıkıntılardan kaçınılmalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelin tablaya oturacak düz bir yüzeyi bulunmalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçü birimi mm olarak doğru ayarlanmalı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "STL olarak dışa aktarma gösterilir: SketchUp Free&#x27;de sol üstteki ☰ ana menüden Download → STL seçilir. Export menüsünde STL bulunmaz. Masaüstü sürümde ise File → Export → 3D Model → STL yolu izlenir. İndirme penceresinde birimin milimetre olduğu kontrol edilir. Varsa dilimleme programında model açılıp baskı süresi ve destek gereksinimi gösterilir (Şekil 29b).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img059.jpg",
+     "cap": "<b>Şekil 29a: </b>3B yazıcı için model ☰ ana menü → Download → STL ile indirilir."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img060.jpg",
+     "cap": "<b>Şekil 29b: </b>Örnek proje: kalemlik adım adım. Ölçüler alınır, daire Push/Pull ile yükseltilir, Offset ve Push/Pull ile içi boşaltılır, yazdırılabilirlik kontrolünden sonra STL olarak indirilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çevresinde fark ettiği bir ihtiyacı belirler ve bir cümleyle yazar. Örneğin &quot;Kablolarım masadan düşüyor, bir tutucu gerekiyor&quot; yazılabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gerekli ölçüleri cetvelle alır ve not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kabaca bir eskiz çizip formu belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürünü SketchUp&#x27;ta modeller. Duvar kalınlığı ve ölçülere dikkat eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yazdırılabilirlik kontrol listesini madde madde geçerek modelini denetler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modelini STL olarak dışa aktarır ve hafta29_urunum.stl adıyla kaydeder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler ürünlerini kısaca tanıtır: hangi ihtiyacı çözüyor, hangi ölçülere göre tasarlandı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bu ihtiyacı nasıl fark ettin? Ölçü almasaydın ne olurdu? Modelin yazdırılabilirlik listesinin hangi maddesinde takıldı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Altı haftalık üç boyutlu tasarım modülünün tamamlandığı belirtilir. Varsa seçilen modellerin baskıya gönderileceği söylenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta yıl boyunca öğrenilen dört alandan birinin seçileceği Final Projesi: Fikir, Tasarım ve Planlama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere kalemlik, kablo tutucu ve telefon standı gibi üç hazır ürün fikri ve yaklaşık ölçüler sunularak fikir bulma yükü hafifletilir. Basit, tek parçalı bir model tamamlamaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden birbirine geçen iki parçalı bir ürün tasarlamaları ve dilimleme programında dolgu oranı ve katman yüksekliği gibi baskı ayarlarını inceleyip yorumlamaları istenir. Ayrıca ürünlerinin sunum görselini hazırlayabilirler."
+ ]
+}

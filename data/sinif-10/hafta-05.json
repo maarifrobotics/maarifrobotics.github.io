@@ -1,0 +1,312 @@
+{
+ "no": 5,
+ "meta": {
+  "Konu": "Hazır Kütüphanelerle Çalışmak",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "random, math, time ve datetime kütüphanelerini içe aktarır.",
+  "Hazır fonksiyonları kendi programında kullanır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa &quot;rastgele bir sayı üretmek için nasıl bir kod yazardınız?&quot; sorusu yöneltilerek derse başlanır. Bunun sıfırdan yazılmasının zor olduğu, ancak Python&#x27;da tek satırda yapılabildiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kütüphane kavramı tanıtılır: başka programcıların yazıp paylaştığı, hazır fonksiyonlardan oluşan araç kutuları. import komutuyla programa dâhil edildiği açıklanır. Her şeyi baştan yazmanın gereksiz olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir işi baştan sona tek başına yapmak yerine hazır ve güvenilir araçlardan yararlanmanın akıllı bir üretim yolu olduğu belirtilir. Üretken bireylerin ürettiklerinde yenilikçi yöntemlerden istifade ettiği açıklanır. İyi bir programcının da hazır kütüphaneleri kullanıp kazandığı zamanı işin özgün kısmına ayırdığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kütüphanenin ne olduğu anlatılır: Kütüphane, başkalarının yazıp paylaştığı hazır kod koleksiyonudur. Rastgele sayı üretmek veya tarih hesaplamak için kodu sıfırdan yazmak yerine kütüphane kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hazır kod kullanmanın yazılım dünyasındaki yeri açıklanır: Bugünkü yazılımların büyük kısmı açık kaynak kütüphaneler üzerine kurulur. Python&#x27;un en büyük gücü de on binlerce hazır kütüphanesidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Oyunlardaki zar atma ve kart karıştırma random kütüphanesine, ajanda uygulamalarındaki tarih hesapları datetime kütüphanesine benzer araçlarla yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dört kütüphane akıllı tahtada tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "import random                       # random kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(random.randint(1, 6))              # 1-6 arası zar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# listeden rastgele seçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(random.choice([&quot;taş&quot;, &quot;kağıt&quot;, &quot;makas&quot;]))"
+    },
+    {
+     "t": "kodsatir",
+     "h": "liste = [1, 2, 3, 4, 5]             # örnek liste"
+    },
+    {
+     "t": "kodsatir",
+     "h": "random.shuffle(liste)                    # listeyi karıştırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(liste)                        # listeyi yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "import math                         # math kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(math.sqrt(144))    # 12.0  karekök"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(math.pi)           # 3.141592653589793"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(math.ceil(4.2))    # 5   yukarı yuvarlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(math.floor(4.8))   # 4   aşağı yuvarlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "import time                         # time kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Başlıyor...&quot;)                # mesaj yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "time.sleep(2)            # 2 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Bitti!&quot;)                     # mesaj yazdırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "from datetime import datetime       # datetime öğesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "simdi = datetime.now()              # şu anki tarih ve saati alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(simdi.strftime(&quot;%d.%m.%Y %H:%M&quot;))  # 12.09.2025 14:30"
+    },
+    {
+     "t": "li",
+     "h": "İki içe aktarma biçimi arasındaki fark gösterilir: import math yazıldığında fonksiyon math.sqrt biçiminde kullanılır. from datetime import datetime yazıldığında ise doğrudan datetime yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu araçların birleşimiyle küçük bir uygulamanın nasıl hızla kurulduğu gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "import random                       # random kütüphanesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "sayi = random.randint(1, 50)        # 1-50 arası rastgele sayı tutar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "tahmin = 0                          # ilk tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "while tahmin != sayi:               # bulunana kadar döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tahmin = int(input(&quot;Tahmininiz (1-50): &quot;))  # tahmini alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if tahmin &gt; sayi:               # tahmin büyük mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Daha küçük bir sayı deneyin.&quot;)  # ipucu verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    elif tahmin &lt; sayi:             # tahmin küçük mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        print(&quot;Daha büyük bir sayı deneyin.&quot;)  # ipucu verir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Tebrikler, buldunuz!&quot;)       # tebrik yazdırır"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dört kütüphaneyi kendi ortamında deneyerek çıktıları gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu iki görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayı tahmin oyununu yazar. Deneme sayısını da sayarak sonunda kaç denemede bulunduğunu gösterir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "time kullanarak 5, 4, 3, 2, 1 diye geriye sayan ve sonunda &quot;Süre doldu!&quot; yazan bir sayaç yazar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Programını hafta5_kutuphaneler.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "3. haftada yazdığı günlük programını geliştirerek her kayda datetime ile tarih ve saati otomatik ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu – Örnek çözüm:",
+     "lv": 2
+    },
+    {
+     "t": "kodsatir",
+     "h": "from datetime import datetime       # datetime öğesini yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "not_metni = input(&quot;Bugün ne yaptın? &quot;)  # günlük notunu alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# tarih artık otomatik"
+    },
+    {
+     "t": "kodsatir",
+     "h": "zaman = datetime.now().strftime(&quot;%d.%m.%Y %H:%M&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# günlüğü eklemek için açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "with open(&quot;gunluk.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    # zamanla birlikte yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    dosya.write(zaman + &quot; - &quot; + not_metni + &quot;\\n&quot;)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(&quot;Kaydedildi:&quot;, zaman)         # onay yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Programına geçen haftalardan bir fonksiyon ve bir hata yakalama bloğu ekleyerek öğrendiklerini birleştirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hangi kütüphane hangi işinizi kolaylaştırdı? Bu fonksiyonları kendiniz yazmaya çalışsaydınız ne kadar sürerdi? Hangi kütüphaneyi kendi projenizde kullanmak istersiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kütüphane kullanmanın &quot;kopya&quot; değil, profesyonel programcılığın olağan yöntemi olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Arduino modülüne geçileceği, Arduino Tekrarı: LED, Buzzer ve Buton ile Isınma konusuyla başlanacağı söylenerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca random kütüphanesiyle çalışmaları ve sayı tahmin oyununu tamamlamaları istenir. Diğer kütüphaneler tanıma düzeyinde bırakılır. Kod şablonu verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden random ile bir taş-kağıt-makas oyunu veya rastgele soru soran bir sınav programı yazmaları istenir. Ayrıca kütüphane belgelerine bakarak bilmedikleri bir fonksiyonu keşfedip kullanabilirler."
+ ]
+}

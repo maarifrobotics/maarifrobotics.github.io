@@ -1,0 +1,193 @@
+{
+ "no": 32,
+ "meta": {
+  "Konu": "Teknoloji Fuarı: Proje Sunumları",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Davranışlarında samimidir."
+ },
+ "kazanim": [
+  "Projesinin amacını, çalışma mantığını ve öğrendiklerini sunar.",
+  "Sürecinde yaşadığı zorlukları ve aldığı yardımları dürüstçe paylaşır.",
+  "Akranlarının projelerini yapıcı biçimde değerlendirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Öğrencilerin devre, kod, web sayfası veya uygulama olarak tamamlanmış projeleri",
+  "Sergileme için masa düzeni ve uzatma kabloları",
+  "Akran değerlendirme kâğıdı"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yılın son dersine gelindiği ve bu dersin bir fuar formatında geçeceği belirtilerek derse başlanır. Masalar düzenlenir, öğrenciler projelerini kurar ve çalışır duruma getirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir sunumun ögeleri hatırlatılır: projenin çözdüğü sorun, nasıl çalıştığı, karşılaşılan zorluklar ve çıkarılan dersler. Sunumun amacının ürünü övmek değil, süreci anlatmak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrencilerden projelerini olduğu gibi anlatmaları istenir: çalışmayan bir kısım varsa gizlemek yerine söylemek, yardım alınan yerleri belirtmek, hazır kod veya modelden yararlanıldıysa bunu açıkça ifade etmek.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Kendi çalışmasını sunarken abartıya kaçmadan, olduğu gibi anlatmanın önemli olduğu belirtilir. Güvenilir bireylerin davranışlarında samimi olduğu açıklanır. Eksiğini söyleyen bir sunumun, kusursuz göstermeye çalışan bir sunumdan daha güven verdiği, emeğin de dürüstlükle birlikte değer kazandığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir projeyi sunmanın önemi anlatılır: İyi bir proje kadar onu anlaşılır biçimde anlatmak da önemlidir. Dinleyici önce problemin ne olduğunu, sonra çözümün nasıl çalıştığını merak eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Canlı gösterimde dikkat edilecekler açıklanır: Gösterimden önce sistem mutlaka denenmeli, piller, kablolar ve internet bağlantısı kontrol edilmelidir. Bir şey ters giderse sorunu açıkça söylemek ve nedenini anlatmak, projenin anlaşıldığını gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Teknoloji şirketleri yeni ürünlerini tanıtım etkinliklerinde kısa ve net sunumlarla tanıtır. TEKNOFEST gibi festivallerde öğrenciler de projelerini stantlarda anlatır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kısa bir sunum planı tahtaya yazılır ve öğrencilerin birkaç dakika hazırlanması sağlanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projemin adı ve çözdüğü sorun: bir cümle",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Nasıl çalışıyor? Kısa bir gösterim",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En çok zorlandığım kısım ve nasıl çözdüğüm",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yararlandığım kaynaklar ve aldığım yardımlar",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Vaktim olsaydı ne eklerdim?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Akran değerlendirmesi tanıtılır: her öğrenci gezdiği projelerden en az üçü hakkında not tutacaktır. Değerlendirmenin nazik ve yapıcı olması gerektiği vurgulanır — bir güçlü yön ve bir geliştirme önerisi yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunum sırasında dinleyicilerden beklenen davranışlar hatırlatılır: dikkatle dinlemek, soru sormak, alay etmemek.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekâ içeren projelerde ek bir nokta belirtilir: sistemin yanılabileceğinin ziyaretçiye söylenmesi, bunun bir kusur değil dürüstlük olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Fuar başlar. Öğrenciler sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Projesini masasında kurar ve çalışır durumda sergiler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ziyaretçilere sunum planındaki beş başlığı kısaca anlatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesinin çalışmayan veya eksik kalan yönlerini dürüstçe belirtir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yararlandığı kaynakları ve aldığı yardımları açıkça ifade eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendisine sorulan soruları yanıtlar. Bilmediği bir soruda bilmediğini söyler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Gruplar hâlinde dolaşarak en az üç arkadaşının projesini inceler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Akran değerlendirme kâğıdına her proje için bir güçlü yön ve bir öneri yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıf toplanır. Birkaç öğrenci gezdiği projelerden en çok etkilendiğini ve nedenini paylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Projeni anlatırken eksiklerini söyleyebildin mi, nasıl hissettirdi? Bu yıl hangi alanda en çok geliştin? Arkadaşlarının projelerinden ne öğrendin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yıl boyunca çalışılan üç alan kısaca özetlenir: internetin nasıl çalıştığından kendi web uygulamasını yayımlamaya, refleks oyunundan kumandalı araca ve takım projelerine, yapay zekânın ne olduğundan kendi yapay zekâ destekli ürününü kurmaya kadar geniş bir yol katedildiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrencilerin emeği ve gelişimi takdir edilir. Gelecek yıl bu temellerin veri analizi ve model eğitme alanına taşınacağı belirtilerek yıl tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Kalabalık önünde konuşmakta zorlanan öğrencilerin küçük bir grup önünde veya yalnızca öğretmene sunum yapması kabul edilir. Sunum planındaki başlıkları önceden yazılı olarak hazırlamaları için destek verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı ve rahat sunum yapan öğrencilerden projelerinin geliştirme sürecini gösteren kısa bir poster veya sunum hazırlamaları istenir. Ayrıca fuar boyunca rehber rolü üstlenerek ziyaretçilere diğer projeleri tanıtabilirler."
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "no": 2,
+ "meta": {
+  "Konu": "Listeler, Demetler ve Sözlüklerle Veri Saklama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Karar alırken seçenekleri değerlendirir."
+ },
+ "kazanim": [
+  "Liste, demet ve sözlük yapılarını ayırt eder.",
+  "Verileri uygun yapıda saklar ve üzerinde işlem yapar.",
+  "Sözlükte anahtar-değer ilişkisi kurar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Python ve Thonny yüklü ortam"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen hafta notların bir listede tutulduğu hatırlatılarak derse başlanır. Ancak listenin yalnızca notu sakladığı, hangi notun kime ait olduğunu bilmediği fark ettirilir. Sınıfa sorulur: &quot;Ali&#x27;nin notunu nasıl bulacağız?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu ihtiyaçtan yola çıkarak Python&#x27;da verinin üç farklı yapıda saklanabildiği tanıtılır: Liste sıralı ve değiştirilebilir, demet sıralı ama değiştirilemez, sözlük ise anahtar-değer eşleşmesi tutar. Her birinin farklı bir işe uygun olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün aynı veriyi saklamanın birden fazla yolu olduğunu görecekleri belirtilir. Bilinçli bireylerin bir karar alırken elindeki seçenekleri amaca göre değerlendirdiği açıklanır. İyi bir programcının da &quot;hangi yapıyı kullanmalıyım?&quot; sorusunu rastgele değil, verinin ihtiyacına göre cevapladığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Verinin farklı biçimlerde saklanması anlatılır: Liste sıralı ve değiştirilebilir verileri, demet değişmemesi gereken verileri, sözlük ise ada göre aranacak verileri saklamak için kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sözlüğün gücü açıklanır: Sözlükte bir değer sıra numarasıyla değil anahtarla bulunur. &quot;ad&quot;, &quot;sinif&quot;, &quot;not&quot; gibi anahtarlar sayesinde veri, gerçek bir kayıt formu gibi okunabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefon rehberi bir sözlüğe benzer: kişinin adı anahtar, telefon numarası değerdir. İnternetteki uygulamaların birbirine gönderdiği veriler de çoğunlukla sözlük biçimindedir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç yapı akıllı tahtada aynı veri üzerinden karşılaştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# LİSTE - sıralı, değiştirilebilir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar = [90, 75, 60]               # örnek notlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar.append(85)        # ekleme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "notlar[0] = 95           # değiştirme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(notlar)            # [95, 75, 60, 85]"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# DEMET (TUPLE) - sıralı, DEĞİŞTİRİLEMEZ"
+    },
+    {
+     "t": "kodsatir",
+     "h": "gunler = (&quot;Pazartesi&quot;, &quot;Salı&quot;, &quot;Çarşamba&quot;)  # demet: değiştirilemez"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(gunler[0])         # Pazartesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# gunler[0] = &quot;Cuma&quot;     # HATA! Demet değiştirilemez"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# SÖZLÜK (DICT) - anahtar : değer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "# sözlük: anahtar-değer çiftleri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ogrenci = {&quot;ad&quot;: &quot;Ali&quot;, &quot;sinif&quot;: &quot;10-A&quot;, &quot;not&quot;: 90}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(ogrenci[&quot;ad&quot;])     # Ali"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ogrenci[&quot;not&quot;] = 95      # güncelleme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ogrenci[&quot;devamsizlik&quot;] = 2   # yeni anahtar ekleme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "print(ogrenci)                      # sözlüğün tamamını yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Her yapının ne zaman kullanılacağı sınıfça belirlenir: Sürekli değişen bir koleksiyon için liste, günler, aylar ve renk kodları gibi sabit kalması gereken bilgiler için demet, bir varlığa ait farklı bilgileri bir arada tutmak için sözlük kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sözlükte döngü kullanımı gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# sözlük: anahtar-değer çiftleri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ogrenci = {&quot;ad&quot;: &quot;Ali&quot;, &quot;sinif&quot;: &quot;10-A&quot;, &quot;not&quot;: 90}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for anahtar, deger in ogrenci.items():  # her anahtar ve değeri alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(anahtar, &quot;:&quot;, deger)      # çifti yazdırır"
+    },
+    {
+     "t": "li",
+     "h": "Sözlüklerden oluşan bir listenin gerçek bir veri tablosu gibi çalıştığı gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "sinif = [                           # sözlüklerden oluşan liste"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    {&quot;ad&quot;: &quot;Ali&quot;, &quot;not&quot;: 90},       # bir öğrenci kaydı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    {&quot;ad&quot;: &quot;Ayşe&quot;, &quot;not&quot;: 75},      # bir öğrenci kaydı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    {&quot;ad&quot;: &quot;Mert&quot;, &quot;not&quot;: 60}       # bir öğrenci kaydı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "]"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for kisi in sinif:                  # her kaydı sırayla alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    print(kisi[&quot;ad&quot;], &quot;→&quot;, kisi[&quot;not&quot;])  # ad ve notu yazdırır"
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yukarıdaki üç yapıyı kendisi yazıp çalıştırır. Demeti değiştirmeyi deneyerek çıkan hata mesajını okur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu iki görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendi haftalık ders programındaki günleri bir demette, o günün derslerini bir listede saklayan bir program yazar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Ad, sınıf, numara ve favori ders gibi kendisine ait bilgileri bir sözlükte tutar ve döngüyle ekrana yazdırır.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Kodu çalışmayan öğrenci, hata mesajını okuyup hangi satırda ne yazdığını not eder ve düzeltmeye çalışır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Programını hafta2_veri_yapilari.py adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "En az üç öğrenciyi sözlüklerden oluşan bir listede saklar. Sınıfın not ortalamasını ve en yüksek notu alan öğrencinin adını bulan bir program yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üçüncü görevde geçen haftaki fonksiyonlarını kullanmayı dener.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Üçüncü görevde neden liste yerine sözlüğe ihtiyaç duydunuz? Demeti değiştirmeye çalıştığınızda hangi hatayı aldınız? Sabit kalması gereken bir veri için hangi yapıyı seçerdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sözlüklerden oluşan listenin aslında bir veri tablosu olduğu, bu yapının gelecek haftaki dosya işlemlerinde ve gelecek yıl veri analizinde temel olacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu verilerin program kapandığında kaybolmaması için Dosya İşlemleri: Veriyi Kaydetmek ve Okumak konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Üç yapıyı bir arada takip etmekte zorlanan öğrencilerin yanına gidilir. Bu öğrenciler yalnızca liste ve sözlük üzerinde çalışır. Demet konusu tanıma düzeyinde bırakılır. Kendilerine üç yapıyı tek sayfada karşılaştıran kısa bir özet kâğıdı verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sınıf listesini nota göre sıralamaları ve belirli bir notun üzerindeki öğrencileri ayrı bir listede toplamaları istenir. Ayrıca bir öğrencinin birden fazla dersteki notunu tutan iç içe sözlük yapısını deneyebilirler."
+ ]
+}

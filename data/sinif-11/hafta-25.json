@@ -1,0 +1,485 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "Hazır Yapay Zekâ Servislerini Uygulamaya Bağlamak",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Yeniliklere ve fırsatlara cesaretle yaklaşır."
+ },
+ "kazanim": [
+  "Önceden eğitilmiş bir modelin kendi uygulamasında kullanılabileceğini açıklar.",
+  "ml5.js kütüphanesini p5.js projesine ekleyip kamera görüntüsünü sınıflandırır.",
+  "Modelin döndürdüğü tahmin ve güven skorunu yorumlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları, internet erişimi ve kamerası olan cihazlar",
+  "Projeksiyon veya akıllı tahta",
+  "editor.p5js.org adresindeki p5.js Web Editor",
+  "ml5.js kütüphanesi — projeye index.html dosyasından eklenecek",
+  "Test için sınıfa getirilen kalem, şişe, kupa, kitap, meyve ve oyuncak gibi çeşitli nesneler"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftanın sonucu hatırlatılarak derse başlanır: bir görüntü tanıma sistemini sıfırdan kurmak milyonlarca örnek, büyük işlem gücü ve uzun süre ister. Sınıfa sorulur: &quot;Peki bunu her geliştirici baştan mı yapıyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önceden eğitilmiş model kavramı tanıtılır: birileri modeli eğitmiş, sonucu paylaşmıştır. Biz onu indirip kendi uygulamamızda kullanabiliriz. Bunun 8. haftada dizi metotlarını, 12. haftada DHT kütüphanesini kullanmakla aynı mantık olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanılacak araç netleştirilir: Geçen haftaki p5.js Web Editor&#x27;da kalınacak, üzerine ml5.js adlı kütüphane eklenecektir. ml5.js&#x27;in p5.js üzerine kurulu olduğu, bu yüzden aynı ortamda sorunsuz çalıştığı söylenir. 24. haftadaki sürüm notunda belirtildiği gibi projenin p5.js sürümünün 1.x olduğu kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın hedefi tek cümleyle konur: kameranın gördüğü nesneyi tanıyıp adını ekrana yazan bir uygulama.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> &quot;Yapay zekâ&quot; kelimesinin ilk duyulduğunda erişilmez göründüğü, oysa bugün birkaç satır kodla kendi projene eklenebildiği belirtilir. Girişimci bireylerin yeniliklere ve fırsatlara cesaretle yaklaştığı açıklanır. Yeni bir teknolojiyi &quot;bu benim seviyemi aşar&quot; diye reddetmek yerine deneyerek tanımanın, öğrenmenin en hızlı yolu olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Hazır yapay zekâ modellerinin nasıl kullanıldığı anlatılır: Her uygulama için modeli sıfırdan eğitmek gerekmez. MobileNet gibi milyonlarca fotoğrafla önceden eğitilmiş modeller birkaç satır kodla bir web sayfasına eklenebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güven değerinin anlamı açıklanır: Model her tahmininin yanında ne kadar emin olduğunu gösteren bir sayı verir. Bu sayı düşükse sonuca güvenmemek ve kullanıcıya &quot;emin değilim&quot; demek daha doğrudur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Bitki tanıma uygulamaları, telefon galerilerinin fotoğrafları otomatik etiketlemesi ve görme engelliler için çevreyi sesli anlatan uygulamalar hazır görüntü modelleri kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 — Kütüphaneyi projeye eklemek.</b> p5.js editöründe sol taraftaki dosya listesinden index.html açılır. &lt;/head&gt; etiketinden hemen önce şu satır eklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;!-- dış kütüphaneyi yükler --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;script src=&quot;https://unpkg.com/ml5@0.12.2/dist/ml5.min.js&quot;&gt;&lt;/script&gt;"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img035.jpg",
+     "cap": "<b>Şekil 25a: </b>index.html dosyasında ml5 satırı p5.js satırının altına, &lt;/head&gt; etiketinden önce eklenir. Sağ üstte projenin p5.js sürümü (1.11.13) görünür."
+    },
+    {
+     "t": "li",
+     "h": "Bu satırın ne yaptığı açıklanır: internetten hazır bir kütüphaneyi projeye çağırır. Sürüm numarasının yazılmasının sebebi belirtilir — sürüm değişince komutlar değişebilir, sabitlemek çalışmayı garanti eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 2 — Kamerayı ekrana almak.</b> sketch.js dosyasına geçilir ve önce yalnızca kamera görüntüsü alınır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "let video;                          // kamera görüntüsü"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function setup() {                  // bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  createCanvas(640, 480);           // tuval oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video = createCapture(VIDEO);     // kamerayı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video.size(640, 480);             // görüntü boyutu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video.hide();              // ham video gizlenir, canvas&#x27;a çizilecek"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function draw() {                   // sürekli çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  image(video, 0, 0);               // görüntüyü çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kod çalıştırıldığında tarayıcının kamera izni istediği gösterilir. Bu iznin kullanıcı güvenliği için konduğu, hiçbir sayfanın izinsiz kamera açamayacağı vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 — </b>Modeli yüklemek ve sınıflandırmak. Kod tamamlanır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "let video;                          // kamera görüntüsü"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let siniflandirici;                 // model değişkeni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let etiket = &quot;Model yükleniyor...&quot;;  // ekrandaki etiket"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let guven = 0;                      // güven değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function preload() {                // başlamadan önce yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // hazır modeli yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  siniflandirici = ml5.imageClassifier(&quot;MobileNet&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function setup() {                  // bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  createCanvas(640, 520);           // alta yazı alanı bırakır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video = createCapture(VIDEO);     // kamerayı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video.size(640, 480);             // görüntü boyutu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video.hide();                     // ayrı görüntüyü gizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  textSize(18);                     // yazı boyutu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // görüntüyü sınıflandırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  siniflandirici.classify(video, sonucGeldi);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function sonucGeldi(hata, sonuclar) {  // sonuç gelince çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (hata) {                       // hata var mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.error(hata);            // hatayı konsola yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return;                         // fonksiyondan çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  etiket = sonuclar[0].label;       // en iyi tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  guven  = sonuclar[0].confidence;  // tahminin güveni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // tekrar sor: sürekli tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  siniflandirici.classify(video, sonucGeldi);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function draw() {                   // sürekli çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  image(video, 0, 0);               // görüntüyü çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  noStroke();                       // kenar çizgisini kaldırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  fill(0);                          // siyah dolgu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  rect(0, 480, width, 40);          // alt şerit"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  fill(255);                        // beyaz yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (guven &lt; 0.5) {                // emin değil mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    text(&quot;Emin değilim...&quot;, 10, 507);  // uyarı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // etiket ve yüzde"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    text(etiket + &quot;   (%&quot; + nf(guven * 100, 2, 1) + &quot;)&quot;, 10, 507);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Dört kavram vurgulanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>preload():</b> model birkaç megabayt olduğu için çizim başlamadan önce yüklenir. Bu, 9. haftadaki API beklemesiyle aynı ihtiyaçtır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>sonuclar bir dizidir:</b> model tek cevap değil, olasılık sırasına dizilmiş birkaç tahmin döndürür. sonuclar[0] en olası olandır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>confidence, yani güven skoru:</b> 0 ile 1 arasında bir değerdir, kesinlik değil olasılık gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Fonksiyonun kendini tekrar çağırması:</b> bir tahmin bittiğinde yenisi istenir, böylece görüntü sürekli sınıflandırılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Canlı deneme yapılır: kameraya farklı nesneler gösterilip tahminler ve güven skorları izlenir. Modelin bazı nesneleri hiç bilmediği, çünkü eğitim verisinde bulunmadığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir uygulama notu verilir: p5 editöründe kamera açılmazsa önizleme penceresi yeni sekmede açılır ya da tarayıcı adres çubuğundaki kamera izni kontrol edilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "p5.js editöründe yeni bir proje açıp hafta25_taniyici adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "index.html dosyasına ml5.js script satırını ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önce yalnızca kamerayı ekrana alan kodu yazıp çalıştırır ve kamera iznini verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modeli yükleyip ilk tahmini ekrana yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kameraya en az beş farklı nesne gösterip hangilerinin doğru, hangilerinin yanlış tanındığını bir tabloya not eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güven skoru 0,5&#x27;in altındayken &quot;Emin değilim&quot; gösteren koşulu ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodu geliştirerek yalnızca en iyi tahmini değil, ilk üç tahmini güven skorlarıyla alt alta listeler. sonuclar dizisi yalnızca sonucGeldi() içinde tanımlı olduğu için draw() içinde kullanılabilmesi için global bir değişkende saklanır. Üç satır sığsın diye tuval büyütülür:",
+     "lv": 1
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 1) en üste:              let tumSonuclar = [];"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 2) sonucGeldi() içine:   tumSonuclar = sonuclar;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 3) setup() içinde:       createCanvas(640, 560);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 4) draw() içinde siyah şerit: rect(0, 480, width, 80); ardından:"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// ilk üç tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "for (let i = 0; i &lt; min(3, tumSonuclar.length); i++) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const s = tumSonuclar[i];         // sıradaki tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yazıyı hazırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const yazi = s.label + &quot;  %&quot; + nf(s.confidence * 100, 2, 1);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  text(yazi, 10, 505 + i * 22);     // alt alta yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img036.jpg",
+     "cap": "<b>Şekil 25b: </b>Kamera yerine Wikimedia Commons&#x27;taki bir elma fotoğrafı sınıflandırıldı. Fotoğraf Abhijit Tembhekar&#x27;a aittir ve CC BY 2.0 lisanslıdır. MobileNet&#x27;in öğrendiği 1000 sınıf arasında kırmızı elma olmadığı için model en yakın gördüğü kroket topu anlamındaki croquet ball cevabını %86,9 güvenle verdi. İkinci tahmin bir yeşil elma türü olan Granny Smith. Yüksek güven yüzdesi cevabın doğru olduğu anlamına gelmez."
+    },
+    {
+     "t": "li",
+     "h": "Modeli yanıltmayı dener: nesneyi yarım gösterme, ışığı azaltma, ters çevirme, arka planı kalabalıklaştırma. Her denemenin sonucunu kaydeder.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler modeli en çok hangi nesnede yanılttıklarını paylaşır. Sınıfça en ilginç yanlış tahminler tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: preload() neden gerekliydi? Güven skoru düşükken &quot;Emin değilim&quot; demeyi tercih ettik, bu neden daha doğru bir davranış? Model hangi nesneleri hiç tanıyamadı, sebebi ne olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin yalnızca görüntüyle çalıştığı, oysa insanların çoğunlukla yazı ve konuşmayla iletişim kurduğu fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta aynı ortamda metin ve sesle çalışacağımız Metin ve Ses İşleyen Uygulamalar konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere ml5.js satırı eklenmiş, kamera kodu hazır bir p5.js proje bağlantısı verilir. Yalnızca sonucGeldi fonksiyonunu tamamlayıp birkaç nesne denemeleri yeterlidir. Üçlü liste adımı isteğe bağlı bırakılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden tahmin sonuçlarını bir dizide biriktirip en sık tanınan nesneleri listelemeleri istenir. Ayrıca ml5.js&#x27;in bodyPose veya handPose gibi başka bir hazır modelini deneyip sonuçları karşılaştırabilirler."
+ ]
+}

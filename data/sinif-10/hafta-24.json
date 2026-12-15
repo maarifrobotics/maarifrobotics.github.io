@@ -1,0 +1,236 @@
+{
+ "no": 24,
+ "meta": {
+  "Konu": "SketchUp Tekrarı: Arayüz ve Temel Araçlarla Isınma",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrenme motivasyonuna sahiptir."
+ },
+ "kazanim": [
+  "SketchUp arayüzünü ve temel çizim araçlarını hatırlar.",
+  "Basit bir üç boyutlu nesne modeller."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Masaüstü veya web sürümüyle SketchUp yüklü ortam",
+  "İnternet erişimi"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bu haftadan itibaren altı hafta boyunca üç boyutlu tasarım yapılacağı, ancak sıfırdan başlanmayacağı belirtilerek derse başlanır. Geçen yıl SketchUp ile yapılan çalışmalar hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu modülde geçen yılın ötesine geçileceği duyurulur: karmaşık formlar, düzenli model yönetimi, gerçekçi görselleştirme ve üç boyutlu yazdırılabilir parça tasarımı. Bu hafta ise arayüz ve temel araçların tazeleneceği söylenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir yıl aradan sonra bir programa dönmenin, unutulanları yeniden öğrenmeye istekli olmayı gerektirdiği belirtilir. Araştırmacı bireylerin öğrenme motivasyonuna sahip olduğu, unuttuğu bir konuya &quot;ben bunu bilmiyorum&quot; diye değil, &quot;hatırlayabilirim&quot; diye yaklaştığı açıklanır. Öğrenmenin tek seferlik değil, tekrarla derinleşen bir süreç olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Üç boyutlu modellemenin bu yılki yeri anlatılır: Bu yıl SketchUp&#x27;ta yalnızca görsel model değil, üretilebilecek parçalar tasarlanacaktır. Bu yüzden ölçülere ve parçaların birbirine uyumuna daha çok dikkat edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Temel araçların tekrarı açıklanır: Çizgi, dikdörtgen, İt/Çek ve Mezura araçları bütün modellerin temelidir. Bu araçlarda hızlanmak, ileri araçlara geçmeyi kolaylaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Ürün tasarımcıları bir telefon kılıfı veya oyuncak parçası tasarlarken önce bu basit araçlarla kaba bir model çizer, sonra ayrıntıları ekler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SketchUp arayüzü akıllı tahtada tanıtılır: çizim alanı, kırmızı, yeşil ve mavi eksenler, araç çubuğu ve Measurements adlı ölçü kutusu.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Sürüm notu:</b> Bu modülde app.sketchup.com adresindeki ücretsiz web sürümü SketchUp Free esas alınmıştır. Masaüstü sürümde menü adları farklı olabilir. Yeni model açarken Create new düğmesinin yanındaki oktan Decimal - Centimeters şablonu seçilirse ölçüler doğrudan santimetre olarak yazılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img044.jpg",
+     "cap": "<b>Şekil 24a: </b>SketchUp Free ana sayfası: Create new yanındaki oktan birimi belirlenmiş bir şablon, örneğin Decimal - Centimeters, seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Temel araçlar canlı olarak hatırlatılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Line adlı Çizgi</b> ve <b>Rectangle adlı Dikdörtgen:</b> yüzey oluşturma",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Push/Pull adlı İt/Çek:</b> iki boyutlu yüzeyi hacme dönüştürme",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Offset adlı Ofset:</b> bir yüzeyin içine paralel yüzey oluşturma",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Move adlı Taşı</b> ve <b>Scale adlı Ölçek:</b> nesne konumlandırma ve boyutlandırma",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Orbit adlı Yörünge</b>, <b>Pan adlı Kaydır</b>, <b>Zoom adlı Yakınlaş:</b> görüntüyü döndürme ve gezinme",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçü kutusunun kullanımı vurgulanır: Bir araç seçildikten sonra klavyeden değer yazılarak hassas çizim yapılabildiği gösterilir. Örneğin Dikdörtgen aracıyla ilk köşeye tıklandıktan sonra 100cm,50cm yazılıp Enter&#x27;a basılır. Yazılan değer sağ alttaki ölçü kutusunda görünür. Bu kutuda normalde Measurements, dikdörtgen çizerken Dimensions yazar. Değerin yanına cm veya mm gibi bir birim yazılırsa şablonun birimi ne olursa olsun doğru ölçü çizilir. Birim yazılmazsa şablonun birimi kullanılır. Örneğin metre şablonunda 100 yazmak 100 metre demektir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Ayırıcı notu:</b> SketchUp Free&#x27;de iki ölçü virgülle ayrılır, ondalık için nokta kullanılır. Örneğin 100cm,50cm ve 2.5cm yazılır. Türkçe tarayıcıda da böyledir. Masaüstü SketchUp&#x27;ta bilgisayar Türkçe ayarlıysa iki ölçü arasındaki ayırıcı 100cm;50cm örneğindeki gibi noktalı virgül, ondalık ayırıcı ise virgül olabilir. Değer kabul edilmezse bu ayar kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img045.jpg",
+     "cap": "<b>Şekil 24b: </b>Dikdörtgen aracıyla ilk köşeye tıklandıktan sonra 100cm,50cm yazılıp Enter’a basılır. Değer sağ alttaki Dimensions kutusunda görünür."
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada basit bir masa birlikte modellenir: tabla için dikdörtgen çizilip İt/Çek ile kalınlık verilir, tabla 70 cm yukarı taşınır, ayaklar için 5 × 5 cm kare çizilip yükseltilir ve Ctrl ile kopyalanır (Şekil 24c).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img046.jpg",
+     "cap": "<b>Şekil 24c: </b>Masa modeli adım adım (SketchUp Free ekran görüntüleri). Her adımda klavyeden yazılan değer sağ alttaki ölçü kutusunda görünür (turuncu çerçeve)."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "SketchUp&#x27;ı açıp arayüzün bölümlerini ve eksenleri tanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yörünge, kaydır ve yakınlaş araçlarıyla görüntüyü döndürmeyi tazeler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ölçü kutusunu kullanarak 100 × 50 cm ölçülerinde bir dikdörtgen çizip İt/Çek ile 5 cm kalınlık verir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "İpucu: Dikdörtgen (R) seçilip ilk köşeye tıklanır, 100cm,50cm yazılıp Enter&#x27;a basılır. İt/Çek (P) ile yüzey yukarı çekilirken 5cm yazılıp Enter&#x27;a basılır.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Modelini hafta24_isinma.skp adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu: SketchUp Free modeli Trimble Connect hesabına kaydeder. Bunun için sol üstteki ☰ ana menüden Save as seçilir. Bilgisayara .skp dosyası olarak indirmek için ☰ → Download → SKP seçilir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu tablaya dört ayak ekleyerek basit bir masa modeller.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ofset aracını kullanarak kalemlik veya saksı gibi bir kutunun içini boşaltır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir nesneyi kopyalarken Ctrl tuşunun işlevini deneyerek hatırlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu: Taşı (M) aracı seçiliyken Ctrl&#x27;ye bir kez basılır. İmlecin yanında + işareti belirir ve taşınan nesnenin kopyası oluşur.",
+     "lv": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci modelini gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Hangi aracı hatırlamakta zorlandın? Ölçü kutusunu kullanmak çizimini nasıl değiştirdi? Serbest çizim ile ölçülü çizim arasındaki fark ne oldu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu araçlarla ancak köşeli ve düz formlar üretilebildiği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta eğrisel ve karmaşık formlar üretmeyi sağlayacak İleri Çizim Araçları: Takip Et, Döndür ve Dizi Kopyalama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> SketchUp&#x27;ı ilk kez gören veya çok az hatırlayan öğrencilerin yanına gidilir. Bu öğrenciler yalnızca dikdörtgen çizip İt/Çek ile hacim verdikleri birinci görevi tamamlar. Araçların yerini gösteren kısa bir özet kâğıdı verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden masaya çekmece veya raf gibi ek parçalar eklemeleri ve tüm modeli ölçülü biçimde tamamlamaları istenir. Ayrıca kısayol tuşlarını kullanarak çizim hızlarını artırmayı deneyebilirler."
+ ]
+}

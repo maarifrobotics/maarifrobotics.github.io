@@ -1,0 +1,221 @@
+{
+ "no": 25,
+ "meta": {
+  "Konu": "İleri Çizim Araçları: Takip Et, Döndür ve Dizi Kopyalama",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Verilen görevlerden daha fazlasını yapmaya gayret eder."
+ },
+ "kazanim": [
+  "Follow Me aracıyla profil boyunca form oluşturur.",
+  "Döndürme ve dizi kopyalama ile karmaşık formlar üretir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp yüklü ortam",
+  "Öğrencilerin geçen haftadan model dosyaları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki masa modeli hatırlatılarak derse başlanır. Ardından akıllı tahtada bir vazo veya sütun modeli gösterilir ve sorulur: &quot;Bu formu İt/Çek ile yapabilir miydik?&quot; Köşeli araçlarla eğrisel formların üretilemeyeceği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın üç aracı tanıtılır: Follow Me adlı Takip Et aracı bir profili bir yol boyunca süpürerek hacim üretir. Rotate adlı Döndür aracı nesneyi belirli bir açıyla çevirir. Dizi kopyalama ise bir nesneyi eşit aralıklarla çoğaltır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Temel araçlarla yetinmek yerine yeni araçlar öğrenmenin, işi bir adım ileri taşıyan fazladan bir çaba olduğu belirtilir. Üretken bireylerin kendisinden isteneni yapmakla yetinmeyip daha fazlasını yapmaya gayret ettiği açıklanır. Aynı modeli daha zengin ve özenli hâle getirmenin bu gayretin ürünü olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İleri çizim araçları anlatılır: Takip Et aracı bir şekli bir yol boyunca sürükleyerek boru, korkuluk veya çerçeve gibi nesneler üretir. Döndür ve dizi kopyalama ise tekrar eden parçaları hızla çoğaltır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dizi kopyalamanın zaman kazandırması açıklanır: Bir merdivenin basamakları veya bir çitin direkleri tek tek çizilmez. Bir tanesi çizilir, sonra eşit aralıklarla istenen sayıda kopyalanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mimarlar binaların pencere dizilerini, mühendisler dişli çarkların dişlerini bu tür kopyalama araçlarıyla çizer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Follow Me adlı Takip Et aracı akıllı tahtada gösterilir. Aracın çalışma mantığı vurgulanır: Profil olarak bir yüzey ve path adı verilen bir yol gerekir. Araç profili yol boyunca süpürür.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yol olarak bir daire çizilir, kenarına dik bir profil çizilir, Follow Me ile boru veya halka üretilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dönel form için: bir eksen etrafında daire çizilip vazo profili süpürülerek simetrik bir vazo elde edilir (Şekil 25b).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sık yapılan hata gösterilir: profil ile yolun aynı düzlemde olmaması durumunda aracın çalışmadığı fark ettirilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>SketchUp Free notu:</b> Follow Me aracı SketchUp Free&#x27;de sol araç çubuğunun altındaki ··· düğmesiyle açılan diğer araçlar panelinde Pro Follow Me adıyla durur. Denememizde ücretsiz hesapta da seçilebiliyordu. Ancak &#x27;Pro&#x27; olarak işaretlendiği için ileride kısıtlanabilir, bu yüzden dersten önce okulun hesabında denenmelidir. Araç açılmazsa şu yedek yöntemler uygulanır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Follow Me olmadan halka veya boru: İç içe iki daire çizilir, içteki dairenin yüzeyi seçilip silinir. Kalan halka biçimli yüzey İt/Çek ile yükseltilerek boru elde edilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Follow Me olmadan vazo: Bir daire İt/Çek ile 2–3 cm yükseltilir. İt/Çek aracıyla üst yüzey yeniden çekilmeden önce Ctrl&#x27;ye bir kez basılır. Böylece yüzey yeni bir kat olarak çekilir. Her katın üst yüzeyi seçilip S tuşuyla açılan Ölçek aracıyla Ctrl basılıyken merkezden daraltılır veya genişletilir. Birkaç kat sonra kademeli bir vazo formu elde edilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img047.jpg",
+     "cap": "<b>Şekil 25a: </b>Sol araç çubuğunun altındaki ··· düğmesi diğer araçları açar. Follow Me burada Pro Follow Me adıyla yer alır."
+    },
+    {
+     "t": "li",
+     "h": "Rotate adlı Döndür aracı gösterilir: İletki yerleştirilip merkez seçildikten sonra klavyeden 45 veya 90 gibi bir açı yazılarak hassas döndürme yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Dizi kopyalama gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Doğrusal dizi: Taşı aracıyla Ctrl basılı kopyalanır, ardından 5x yazılarak beş kopya oluşturulur. /5 yazılırsa aradaki mesafeye beş eşit kopya sığdırılır (Şekil 25c).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dairesel dizi: Döndür aracıyla Ctrl basılıyken 30° döndürülerek bir kopya alınır, ardından 11x yazılır. Böylece asıl parçayla birlikte bir merkez etrafında on iki parça elde edilir. Saat kadranı ve çark dişleri bu yolla yapılabilir (Şekil 25c).",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img048.jpg",
+     "cap": "<b>Şekil 25b: </b>Takip Et (Follow Me) ile vazo adım adım. Yerde bir daire (yol) çizilir; A, B ve G noktalarından başlayarak yarım vazo profili parantezdeki ölçülerle dik olarak çizilir. Daire seçilip Pro Follow Me ile profile tıklanınca vazo oluşur; Ofset ve İt/Çek ile içi oyulur."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img049.jpg",
+     "cap": "<b>Şekil 25c: </b>Doğrusal ve dairesel dizi adım adım. Taşı + Ctrl ile ilk kopya alınır; hemen ardından 5x yazılırsa aynı aralıkla 5 kopya, /5 yazılırsa aradaki mesafeye eşit aralıklı 5 kopya oluşur. Döndür + Ctrl ile 30° kopya alınıp 11x yazılınca 12 parçalı saat kadranı elde edilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Takip Et aracıyla basit bir boru veya halka modeller.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir profil çizip vazo, bardak veya abajur gibi dönel bir form üretir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "İpucu: Follow Me açılmıyorsa Keşfetme bölümündeki yedek vazo yöntemi kullanılır.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Modelini hafta25_ileri_araclar.skp adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir nesneyi doğrusal dizi ile eşit aralıklarla çoğaltarak korkuluk veya çit modeller.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Döndür ve kopyala adımlarıyla saat kadranı, çark veya çiçek yaprakları gibi dairesel bir dizi oluşturur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Follow Me çalışmadığında profil ile yolun konumunu kontrol ederek sorunu kendisi çözmeye çalışır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci ürettiği dönel formu ve dizisini gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Follow Me aracının çalışması için hangi iki şey gerekliydi? 5x ile /5 arasındaki fark neydi? Bu araçlar olmasaydı aynı modeli yapmak ne kadar sürerdi?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modeller karmaşıklaştıkça parçaların birbirine yapıştığı ve seçmenin zorlaştığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu karmaşayı çözecek etiketler, yani katmanlar ve sahnelerle düzenli model yönetimi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Follow Me aracı profil-yol ilişkisi nedeniyle zorlayıcı olabildiğinden bu öğrencilerin yanına gidilir. Yalnızca doğrusal dizi kopyalama görevini tamamlamaları yeterlidir. Follow Me için hazır bir profil ve yol içeren dosya verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden Follow Me ile bir kenar boyunca kavisli bir pah oluşturmaları ve dairesel diziyi kullanarak dişli çark modellemeleri istenir. Ayrıca iki aracı birleştirerek özgün bir dekoratif obje tasarlayabilirler."
+ ]
+}

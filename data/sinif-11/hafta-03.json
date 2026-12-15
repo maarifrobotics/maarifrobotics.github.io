@@ -1,0 +1,354 @@
+{
+ "no": 3,
+ "meta": {
+  "Konu": "Duyarlı Tasarım ve Sayfa Düzeni",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+ },
+ "kazanim": [
+  "Sayfa düzenini bölümlere ayırır.",
+  "Farklı ekran boyutlarına uyum sağlayan bir düzen kurar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Metin düzenleyici ve tarayıcı",
+  "Öğrencilerin geçen haftadan HTML ve CSS dosyaları"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki sayfa tarayıcıda açılıp pencere daraltılarak derse başlanır. Düzenin bozulduğu, yazıların taştığı gösterilir. Sınıfa sorulur: &quot;Bu sayfayı telefondan açan biri onu rahat kullanabilir mi?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İngilizce adı responsive olan duyarlı tasarım kavramı tanıtılır: Sayfa, açıldığı ekranın boyutuna göre düzenini kendiliğinden ayarlar. Bugün insanların internete çoğunlukla telefondan bağlandığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir web sayfasının yalnızca geliştiricinin ekranında değil, kullanıcının elindeki her cihazda çalışması gerektiği belirtilir. Üretken bireylerin insanların gerçek ihtiyaçlarına yönelik ürünler ürettiği açıklanır. Telefonda okunmayan bir sayfanın, ne kadar güzel görünürse görünsün ihtiyacı karşılamadığı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Duyarlı tasarımın ne olduğu anlatılır: Bir sitenin telefon, tablet ve bilgisayarda ayrı ayrı yapılması yerine, aynı sayfa ekran genişliğine göre kendini düzenler. Buna duyarlı (responsive) tasarım denir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bunun neden önemli olduğu açıklanır: Bugün internet trafiğinin büyük kısmı cep telefonlarından gelir. Telefonda düzgün görünmeyen bir site, kullanıcılarının çoğunu kaybeder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Okulun veya bir haber sitesinin sayfası bilgisayarda yan yana sütunlar hâlinde, telefonda ise alt alta kartlar hâlinde görünür. İki görünümün de aynı sayfa olduğu tarayıcı penceresi daraltılarak gösterilebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce sayfanın telefonda doğru ölçeklenmesini sağlayan etiket tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;!-- telefonda doğru ölçeklenir --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Sayfa bölümlere ayrılır ve anlamlı etiketler tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;body&gt;                              &lt;!-- görünen içerik başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;header&gt;                        &lt;!-- sayfanın üst bölümü --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;h1&gt;Site Başlığım&lt;/h1&gt;      &lt;!-- ana başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/header&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;main&gt;                          &lt;!-- ana içerik --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 1&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 2&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 3&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/main&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;footer&gt;                        &lt;!-- sayfanın alt bölümü --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;p&gt;2026 - Tüm hakları saklıdır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/footer&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/body&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Esnek düzen için Flexbox gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "main {                              /* main öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    display: flex;                  /* esnek düzen: kutular yan yana */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    flex-wrap: wrap;        /* sığmayınca alt satıra geçer */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    gap: 20px;                      /* kutular arası boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    justify-content: center;        /* yatay hizalama */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".kart {                             /* kart sınıfının stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    background-color: #ffffff;      /* arka plan rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 20px;                  /* iç boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    flex: 1 1 300px;        /* en az 300px, yer varsa büyür */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "img {                               /* img öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    max-width: 100%;        /* görsel taşmaz */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    height: auto;                   /* yükseklik */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "İngilizce adı media query olan medya sorgusu tanıtılır: Belirli bir ekran genişliğinin altında farklı kurallar devreye girer.",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "@media (max-width: 600px) {  /* 600px ve daha dar ekranlar için */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    main {                          /* main öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        flex-direction: column;   /* kartlar alt alta */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    .kart {                         /* kart sınıfının stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        flex-basis: auto;   /* yükseklik içerik kadar olur */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    h1 {                            /* h1 öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        font-size: 24px;            /* yazı boyutu */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Tarayıcı penceresi daraltılarak kartların alt alta geçtiği canlı olarak gösterilir. Pencereyi daraltmak yerine geliştirici araçlarındaki cihaz görünümü Ctrl+Shift+M ile açılarak bir telefon genişliği de seçilebilir. Kartlar alt alta geçince flex: 1 1 300px kuralındaki 300px artık genişliği değil yüksekliği belirler ve kartlar boş yere uzar. Bu yüzden medya sorgusunda .kart için flex-basis: auto yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img003.jpg",
+     "cap": "<b>Şekil 3a: </b>Geniş ekranda kartlar Flexbox ile yan yana dizilir."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img004.jpg",
+     "cap": "<b>Şekil 3b: </b>Ctrl+Shift+M ile açılan geliştirici araçları cihaz görünümünde 400 piksel genişlikte medya sorgusu devreye girer ve kartlar alt alta geçer."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfasına viewport etiketini ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İçeriğini header, main ve footer bölümlerine ayırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu iki görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "main içine section etiketiyle en az üç kart yerleştirip Flexbox ile yan yana dizer.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Bir medya sorgusu yazarak dar ekranda kartların alt alta geçmesini sağlar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Tarayıcı penceresini daraltıp genişleterek düzenin nasıl davrandığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta3_index.html ve stil.css adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Görsellerin taşmasını engelleyen max-width kuralını ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci sayfasını dar ve geniş ekranda göstererek düzenin nasıl değiştiğini paylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Medya sorgusu hangi genişlikte devreye girdi? flex-wrap olmasaydı ne olurdu? Sayfanızı telefonda kullanan biri için neyi değiştirdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayfanın artık her cihazda okunur olduğu, ancak hâlâ tamamen durağan olduğu, kullanıcıyla etkileşime girmediği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta sayfaya davranış kazandıracak JavaScript&#x27;e Giriş: Değişken, Koşul, Olay konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere bölümleri hazır tanımlanmış bir HTML şablonu verilir. Yalnızca viewport etiketini eklemeleri ve max-width kuralıyla görselin taşmasını engellemeleri yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden dar ekranda açılıp kapanan bir menü tasarlamaları veya CSS Grid ile ikinci bir düzen kurmaları istenir. Ayrıca tarayıcının geliştirici araçlarındaki cihaz görünümünü kullanarak sayfayı farklı telefon boyutlarında test edebilirler."
+ ]
+}

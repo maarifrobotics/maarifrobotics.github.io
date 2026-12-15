@@ -1,0 +1,222 @@
+{
+ "no": 19,
+ "meta": {
+  "Konu": "Canvas ve Sprite'larla Dokunmatik Oyun",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+ },
+ "kazanim": [
+  "Canvas bileşeninde dokunma ve sürükleme olaylarını kullanarak çizim yapar.",
+  "Ball ve Image Sprite bileşenleriyle hareket eden nesneler oluşturur.",
+  "Kenar ve çarpışma olaylarıyla basit bir oyun kuralı programlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Kodular Creator ve Companion kurulu telefon veya tablet",
+  "Raket görseli için küçük bir png dosyası. Öğrencinin Paint ile çizdiği yaklaşık 100 × 25 piksel bir dikdörtgen yeterlidir."
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Top sektirme veya nesne yakalama gibi telefonda oynanan basit bir dokunmatik oyun hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Parmağımızı ekranda gezdirdiğimizde oyun bunu nasıl anlıyor? Top kendi kendine nasıl hareket ediyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tuval anlamına gelen Canvas bileşeninin hem çizim hem oyun alanı olduğu tanıtılır. Üzerine yerleştirilen Ball adlı top ile resimli hareketli nesne olan Image Sprite&#x27;ın kendi başlarına hareket edebildiği gösterilir. Python&#x27;da elle yazılması gereken oyun döngüsünün bu bileşenlerin içinde hazır bulunduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir oyunun yalnızca çalışmasının yetmediği, renkleri, nesnelerin boyutu ve ekran düzeniyle göze hoş ve oynanabilir olması gerektiği belirtilir. Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. Oyuncunun bir oyunu ilk saniyede görünüşüne göre yargıladığı, bu yüzden özenin işin bir parçası olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Dokunmatik ekranın oyunlarda nasıl kullanıldığı anlatılır: Canvas, üzerine çizim yapılabilen bir alandır. Sprite&#x27;lar ise bu alanda hareket eden, dokunulabilen ve birbirine çarpabilen nesnelerdir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyun döngüsü kavramı açıklanır: Her oyun aynı döngüyle çalışır: kullanıcı girdisini al, nesneleri hareket ettir, çarpışmaları kontrol et, ekranı yeniden çiz. Bu döngü saniyede birçok kez tekrarlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlardaki basit iki boyutlu oyunların çoğu, dokunmaya tepki veren ve birbirine çarpan nesnelerden oluşan bu yapıyla yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce çizim uygulaması kurulur. Drawing and Animation paletinden Canvas eklenir. Width Fill parent, Height 300 piksel yapılır. Fırça rengini belirleyen Paint Color ve çizgi kalınlığını belirleyen Line Width ayarlanır. Çizgi kalınlığı örneğin 5 olabilir. Altına Button_Temizle eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Parmakla çizim tek blokla yapılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "when Canvas1.Dragged (start X, start Y, prev X, prev Y, current X, current Y, dragged Any Sprite) → call Canvas1.Draw Line x1 = get prev X, y1 = get prev Y, x2 = get current X, y2 = get current Y",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Button_Temizle.Click → call Canvas1.Clear",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Olay bloğundaki prev X gibi turuncu parametre adlarının üzerine fareyle gelindiğinde get bloğunun çıktığı ve oradan sürüklenerek alınabildiği gösterilir. Parmağın her küçük hareketinde önceki noktadan yeni noktaya kısa bir çizgi çekildiği, bunların birleşerek eğri oluşturduğu açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ardından oyun kısmına geçilir. Canvas&#x27;a Radius değeri 15 ve Paint Color değeri kırmızı olan bir Ball ile adı Image_Sprite1 olan ve Picture olarak raket görseli seçilen bir Image Sprite eklenir. Raket Canvas&#x27;ın altına yakın konumlandırılır. Ekrana puan için Label_Puan eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Topun hareketi blokla değil, özelliklerle verilir: Speed her adımda kaç piksel gideceğini belirler, örneğin 8. Interval kaç milisaniyede bir adım atacağını belirler, örneğin 30. Heading ise yön açısıdır: 0 sağ, 90 yukarı, 180 sol, 270 aşağı, 300 sağ-aşağı çapraz yöndür.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img032.jpg",
+     "cap": "<b>Şekil 19a: </b>Oyunun Designer görünümü: Canvas1 içinde Ball1 ve raketi temsil eden Image_Sprite1. Ball1&#x27;in Heading, Interval, Radius ve Speed özellikleri sağdaki panelden verilir."
+    },
+    {
+     "t": "li",
+     "h": "Oyun kuralları blokla yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "when Ball1.Edge Reached (edge) → if get edge = -1 then set Ball1.Speed to 0 ve set Label_Puan.Text to join &quot;Oyun bitti! Puan: &quot; get global puan. else call Ball1.Bounce edge = get edge",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Image_Sprite1.Dragged (... current X ...) → call Image_Sprite1.Move To x = get current X, y = Image_Sprite1.Y. Böylece raket yalnızca yatayda parmağı izler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "when Ball1.Collided With (other) → set Ball1.Heading to (360 − Ball1.Heading), set global puan to (get global puan + 1) ve set Label_Puan.Text to join &quot;Puan: &quot; get global puan",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kenar kodları tahtaya yazılır: 1 üst, 3 sağ, −1 alt, −3 sol kenardır. Çaprazlar 2, 4, −2 ve −4 ile gösterilir. Topun −1 koduyla alt kenara değmesinin, raketin topu kaçırdığı anlamına geldiği belirtilir. 360 − Heading işleminin topun yönünü yatay eksene göre aynaladığı, yani topu yukarı sektirdiği açıklanır.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img033.jpg",
+     "cap": "<b>Şekil 19b: </b>Oyunun blokları: kenar olayı, raketin parmağı izlemesi, çarpışınca yön değiştirme ve puan, Yeniden Başla düğmesi."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Canvas ile parmakla çizim uygulamasını kurup telefonda dener. En az iki renk düğmesi ve bir Temizle düğmesi ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu: Renk düğmesi için when Button_Kirmizi.Click → set Canvas1.Paint Color to bloğu kurulur ve ucuna Colors çekmecesinden kırmızı takılır.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Screen2 adlı yeni bir ekran açarak oyun için Canvas, Ball1, Image_Sprite1 ve Label_Puan ekler. initialize global puan to 0 bloğunu kurar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İpucu – Ball1 ayarları: Speed 8, Interval 30, Heading 300. Top hiç hareket etmiyorsa Speed&#x27;in 0 olmadığı ve Enabled kutusunun işaretli olduğu kontrol edilir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Edge Reached, Dragged ve Collided With bloklarını kurar. Alt kenara düşünce oyunun bittiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesine hafta19_oyun adını verir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeniden Başla düğmesi ekler: call Ball1.Move To x = 100, y = 50. Set Ball1.Heading to 300. Set Ball1.Speed to 8. Puan sıfırlanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Renkleri, top ve raket boyutunu oyunu hem güzel hem oynanabilir kılacak biçimde ayarlar. Oyununu bir arkadaşına oynatıp görüşünü alır.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci oyununu telefonda oynatarak sınıfa gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Topun hızını Speed mi Interval mi daha çok etkiledi? −1 gibi kenar kodlarını nasıl kullandın? Oyununu daha güzel göstermek için hangi tasarım kararlarını verdin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Oyun büyüdükçe yeniden başlatma gibi aynı blokların farklı yerlerde tekrar tekrar yazılmak zorunda kalındığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu tekrarı önleyecek Prosedürler ve Listelerle Bilgi Yarışması Uygulaması konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca çizim uygulamasını ve topun kenarlardan seken hâlini tamamlamaları yeterlidir. Raket ve puan adımları isteğe bağlı bırakılır. Bloklar birlikte kurulur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden her 5 puanda topun hızını artırmaları istenir. Ayrıca ikinci bir top ekleyebilir veya en yüksek skoru TinyDB ile saklayarak &quot;rekor&quot; gösterebilirler."
+ ]
+}

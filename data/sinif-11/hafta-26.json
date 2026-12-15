@@ -1,0 +1,575 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Metin ve Ses İşleyen Uygulamalar",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "İhtiyaç duyanlara yardımcı olur."
+ },
+ "kazanim": [
+  "Tarayıcının konuşma tanıma ve seslendirme araçlarını p5.js projesinde kullanır.",
+  "Metin üzerinde kelime sayısı, anahtar kelime ve eğilim gibi basit bir analiz yapar.",
+  "Bu teknolojilerin erişilebilirlik açısından değerini açıklar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları, internet erişimi ve mikrofonu olan cihazlar",
+  "Projeksiyon veya akıllı tahta",
+  "editor.p5js.org adresindeki p5.js Web Editor",
+  "Web Speech API — tarayıcının kendi içinde hazır, ek kütüphane gerekmez",
+  "Kulaklık veya hoparlör",
+  "Tarayıcı: Chrome zorunludur, çünkü konuşma tanıma yalnızca Chrome tabanlı tarayıcılarda çalışır.",
+  "Test için hazırlanmış kısa metinler"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa bir durum anlatılarak derse başlanır: görme engelli bir kişi bir web sayfasını nasıl okur? İşitme engelli biri altyazısız bir videoyu nasıl izler? Elini kullanamayan biri bilgisayara nasıl yazı yazar?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın iki aracı tanıtılır: speech-to-text adı verilen konuşmayı metne çevirme ve text-to-speech adı verilen metni sese çevirme. İkisinin de tarayıcının içinde hazır bulunduğu, geçen haftaki gibi bir kütüphane eklemeye bile gerek olmadığı belirtilir. Bu araçlara topluca Web Speech API dendiği söylenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ortam netleştirilir: yine p5.js Web Editor kullanılacak, ancak bu kez dışarıdan hiçbir dosya eklenmeyecek. Komutlar doğrudan tarayıcıdan gelecek.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir uyarı yapılır: konuşma tanıma yalnızca Chrome ve benzeri tarayıcılarda çalışır. Firefox veya Safari kullanan öğrencilerin Chrome&#x27;a geçmesi gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir teknolojinin en değerli kullanımının, ona en çok ihtiyacı olanın işini kolaylaştırmak olduğu belirtilir. Merhametli bireylerin ihtiyaç duyanlara yardımcı olduğu açıklanır. Bir geliştiricinin uygulamasını yalnızca kendisi gibi kullananlar için değil, farklı ihtiyaçları olan insanlar için de düşünerek tasarlamasının gerçek bir katkı olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Metin ve ses işleyen yapay zekâ anlatılır: Konuşma tanıma sesi yazıya, metin seslendirme yazıyı sese çevirir. Metin analizi ise bir yazının olumlu mu olumsuz mu olduğunu tahmin edebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Basit kurallar ile öğrenen modellerin farkı açıklanır: Bu hafta yapılan duygu analizi olumlu ve olumsuz kelimeleri sayan basit bir kuraldır. &quot;Hiç de güzel değildi&quot; gibi cümleleri yanlış anlar. Öğrenen modeller ise kelimelerin cümle içindeki anlamını da hesaba katar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Sesli asistanlar, videolardaki otomatik altyazılar ve şirketlerin müşteri yorumlarını olumlu-olumsuz diye ayıran sistemler bu teknolojileri kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 1 — Metni sese çevirme.</b> En kolay olan bu araçla başlanır. p5.js editöründe yeni proje açılır, sketch.js dosyasına yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "let kutu, okuDugme;                 // metin kutusu ve düğme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function setup() {                  // bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  createCanvas(600, 200);           // tuval oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  background(240);                  // açık gri zemin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // metin kutusu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kutu = createInput(&quot;Merhaba, ben bir sesli okuyucuyum.&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kutu.position(20, 220);           // kutunun yeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kutu.size(400);                   // kutunun genişliği"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  okuDugme = createButton(&quot;Seslendir&quot;);  // düğme oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  okuDugme.position(440, 220);      // düğmenin yeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  okuDugme.mousePressed(seslendir);  // tıklanınca seslendirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function seslendir() {              // okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // okunacak metin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const konusma = new SpeechSynthesisUtterance(kutu.value());"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  konusma.lang = &quot;tr-TR&quot;;           // Türkçe okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  konusma.rate = 1;          // 0.5 yavaş, 2 hızlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  speechSynthesis.speak(konusma);   // sesli okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "createInput() ve createButton() komutlarının p5&#x27;in ekrana HTML öğesi eklemesini sağladığı belirtilir. Kod çalıştırılıp metin sesli okutulur. Rate değeri değiştirilerek hızın nasıl değiştiği canlı gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Adım 2 — Konuşmayı metne çevirme. Aynı projeye eklenir. Bir programda iki setup() olamayacağı için Adım 1&#x27;deki satırlar korunarak program tek setup() altında birleştirilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "let kutu, tanima;                   // kutu ve tanıma nesnesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let soylenen = &quot;&quot;;                  // tanınan metin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let durum = &quot;Hazır&quot;;                // ekrandaki durum"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function setup() {                  // bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  createCanvas(600, 200);           // tuval oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  textSize(18);                     // yazı boyutu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // Adım 1: metni sese çevirme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // metin kutusu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kutu = createInput(&quot;Merhaba, ben bir sesli okuyucuyum.&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kutu.position(20, 220);           // kutunun yeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kutu.size(400);                   // kutunun genişliği"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const okuDugme = createButton(&quot;Seslendir&quot;);  // düğme oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  okuDugme.position(440, 220);      // düğmenin yeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  okuDugme.mousePressed(seslendir);  // tıklanınca seslendirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // Adım 2: konuşmayı metne çevirme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // tanıma özelliğini bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const Tanima = window.SpeechRecognition ||"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                 window.webkitSpeechRecognition;  // Chrome sürümü"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!Tanima) {                    // destek yoksa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum = &quot;Bu tarayıcı desteklemiyor. Chrome kullanın.&quot;;  // uyarı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return;                         // fonksiyondan çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima = new Tanima();            // tanıma nesnesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima.lang = &quot;tr-TR&quot;;            // Türkçe tanır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima.continuous = false;       // tek cümle al, sonra dur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima.interimResults = false;   // yalnızca son sonucu ver"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima.onstart = () =&gt; { durum = &quot;Dinliyorum...&quot;; };  // başlayınca"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima.onresult = (olay) =&gt; {     // sonuç gelince"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    soylenen = olay.results[0][0].transcript;  // tanınan cümle"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum = &quot;Bitti&quot;;                // durum"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  };"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // hata olursa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanima.onerror = (olay) =&gt; { durum = &quot;Hata: &quot; + olay.error; };"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const dinleDugme = createButton(&quot;Dinle&quot;);  // Dinle düğmesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  dinleDugme.position(20, 260);     // düğmenin yeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  dinleDugme.mousePressed(() =&gt; tanima.start());  // tıklanınca dinler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function seslendir() {              // okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // okunacak metin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const konusma = new SpeechSynthesisUtterance(kutu.value());"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  konusma.lang = &quot;tr-TR&quot;;           // Türkçe okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  konusma.rate = 1;                // 0.5 yavaş, 2 hızlı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  speechSynthesis.speak(konusma);   // sesli okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function draw() {                   // sürekli çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  background(240);                  // açık gri zemin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  fill(80);                         // koyu gri yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  text(durum, 20, 40);              // durumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  fill(0);                          // siyah dolgu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  text(soylenen, 20, 90, 560, 100);  // tanınan metni yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Canlı denenir: sınıfta yüksek sesle bir cümle söylenip ekrana yazılması izlenir. Hızlı konuşmada, gürültüde veya farklı telaffuzda hata oranının arttığı fark ettirilir. Sistemin duyduğunu değil, en olası cümleyi yazdığı vurgulanır — geçen haftaki güven skoru mantığının aynısı.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki uygulama notu verilir: mikrofon izni verilmelidir. p5 editöründe mikrofon açılmazsa önizleme yeni sekmede açılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Adım 3 — Basit metin analizi.</b> Karmaşık bir modele gerek olmadan da metinden bilgi çıkarılabildiği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "function analizEt(metin) {          // metni puanlayan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // Türkçe küçük harfe çevir, noktalama işaretlerini boşluk yap"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const kucuk = metin.toLocaleLowerCase(&quot;tr-TR&quot;);  // Türkçe küçük harf"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // noktalamayı siler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const temiz = kucuk.replace(/[.,!?;:&quot;&#x27;]/g, &quot; &quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const kelimeler = temiz.trim().split(/\\s+/);  // kelimelere böler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // olumlu kelimeler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const olumlu = [&quot;güzel&quot;, &quot;harika&quot;, &quot;iyi&quot;, &quot;mutlu&quot;, &quot;teşekkür&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                  &quot;sevdim&quot;];"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // olumsuz kelimeler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const olumsuz = [&quot;kötü&quot;, &quot;berbat&quot;, &quot;üzgün&quot;, &quot;sorun&quot;, &quot;hata&quot;,"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                   &quot;sevmedim&quot;];"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  let puan = 0;                     // duygu puanı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kelimeler.forEach(kelime =&gt; {     // her kelime için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (olumlu.includes(kelime)) puan++;  // olumluysa artır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (olumsuz.includes(kelime)) puan--;  // olumsuzsa azalt"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  });"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return { adet: kelimeler.length, puan: puan };  // sonucu döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Bu yöntemin sınırı dürüstçe belirtilir: Kelime listesine dayalı analiz alay, deyim ve olumsuzlama karşısında yanılır. Örneğin &quot;hiç de güzel değil&quot; cümlesi olumlu sayılır. Gerçek modellerin bu yüzden çok daha büyük veriyle eğitildiği vurgulanır. Kodda toLocaleLowerCase(&quot;tr-TR&quot;) kullanılmasının sebebi de gösterilir: toLowerCase() &quot;İYİ&quot; kelimesini Türkçe kurala göre &quot;iyi&quot; yapmaz ve kelime listede bulunamaz. Noktalama işaretleri de temizlenir, yoksa &quot;güzel,&quot; kelimesi &quot;güzel&quot; ile eşleşmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ses kaydının hassas bir kişisel veri olduğu, izinsiz kaydedilip saklanmaması gerektiği belirtilir. Ayrıca Chrome&#x27;daki konuşma tanımanın sesi işlemek için Google sunucularına gönderdiği, bu yüzden internet bağlantısı gerektirdiği ve bu araçla kişisel veya gizli bilgilerin söylenmemesi gerektiği belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "p5.js editöründe yeni bir proje açıp hafta26_ses adıyla kaydeder ve Chrome kullandığını doğrular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Metin kutusu ve &quot;Seslendir&quot; düğmesini kurup yazdığı metni sesli okutur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Dinle&quot; düğmesini ekleyip konuşmasını metne çevirir ve ekranda gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "rate değerini createSlider ile oluşturulan bir kaydırıcıya bağlayarak okuma hızını ayarlanabilir hâle getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "onerror ile ses alınamadığında kullanıcıya anlaşılır bir uyarı gösterir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Söylenen veya yazılan metin üzerinde analiz yapar: kelime sayısı, en uzun kelime ve olumlu/olumsuz eğilim puanı.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Uygulamasını bir ihtiyaç senaryosuna göre biçimlendirir ve başlığını buna göre değiştirir: sesli not defteri, metni sesli okuyan okuma yardımcısı, konuşmayı yazıya döken ders notu aracı.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hızlı konuşma, gürültü, deyim kullanma veya &quot;hiç de güzel değil&quot; gibi bir cümleyle sistemi bilinçli olarak yanıltmayı dener ve sonuçları not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci uygulamasını çalıştırarak gösterir. Hangi cümlelerin doğru, hangilerinin yanlış yazıldığı birlikte izlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Konuşma tanıma hangi durumda yanıldı, sebebi ne olabilir? Kelime listesine dayalı duygu analizi neden yetersiz kaldı? Yaptığın uygulama kimin işini kolaylaştırabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modül boyunca öğrenilen veri, görüntü, hazır model, metin ve ses konularının artık tamamlandığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bunları gerçek bir ihtiyaç için birleştireceğimiz Yapay Zekâ Destekli Bir Ürün Tasarlıyorum konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca metni sesli okutan bölümü tamamlamaları yeterlidir. Bu kısım birkaç satırdır ve mikrofon gerektirmez. Konuşma tanıma kodu hazır bir proje bağlantısı olarak verilir, isterlerse deneyip sonucu gözlemleyebilirler.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sesle komut alan bir arayüz kurmaları istenir — örneğin &quot;kırmızı&quot; denince arka planın kırmızıya dönmesi:",
+  "// en üste eklenir; draw() içindeki background(240) yerine",
+  "// background(arkaPlan) yazılır",
+  "let arkaPlan = 240;                 // arka plan rengi",
+  "tanima.onresult = (olay) =&gt; {       // sonuç gelince",
+  "const metin = olay.results[0][0].transcript;  // tanınan cümle",
+  "// küçük harfe çevirir",
+  "const komut = metin.toLocaleLowerCase(&quot;tr-TR&quot;);",
+  "// kırmızı yapar",
+  "if (komut.includes(&quot;kırmızı&quot;)) arkaPlan = color(200, 60, 60);",
+  "// mavi yapar",
+  "if (komut.includes(&quot;mavi&quot;))    arkaPlan = color(60, 90, 200);",
+  "if (komut.includes(&quot;temizle&quot;)) arkaPlan = color(240);  // griye döner",
+  "};",
+  "Ayrıca continuous = true yaparak sürekli dinleyen bir yapı deneyebilir ve bunun mahremiyet açısından ne gibi sorunlar doğurabileceğini tartışabilirler."
+ ]
+}

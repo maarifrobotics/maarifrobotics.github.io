@@ -1,0 +1,228 @@
+{
+ "no": 27,
+ "meta": {
+  "Konu": "Yapay Zekâ Destekli Bir Ürün Tasarlıyorum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+ },
+ "kazanim": [
+  "Gerçek bir ihtiyaca yönelik yapay zekâ destekli bir ürün tasarlar.",
+  "Ürününde hangi yapay zekâ bileşenini neden kullandığını gerekçelendirir.",
+  "Ürününü çalışır bir prototipe dönüştürür."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Metin düzenleyici ve kamera ile mikrofon erişimi açık tarayıcı",
+  "Önceki haftaların kütüphaneleri ve kodları",
+  "Ürün planı için kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bu haftanın modülün proje haftası olduğu, son beş haftada öğrenilen parçaların tek bir üründe birleştirileceği belirtilerek derse başlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ancak konunun teknolojiden değil, ihtiyaçtan yola çıkarak seçileceği vurgulanır. Sınıfa sorulur: &quot;Çevrende kimin işi zor? Hangi küçük sorun herkesin alışıp fark etmediği bir sorun hâline gelmiş?&quot; Cevaplar tahtaya yazılır: küçük yazıları okuyamayan biri, ders notu tutmakta zorlanan bir arkadaş, geri dönüşüm kutusunu ayırt edemeyen kişiler, yabancı dilde metinle karşılaşan biri.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir uyarı yapılır: &quot;yapay zekâ kullanmak için yapay zekâ kullanmak&quot; kötü bir tasarım kararıdır. Basit bir kuralla çözülebilecek bir sorunu modele havale etmenin gereksiz olduğu, 22. haftadaki ayrımın burada işe yaradığı hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir ürünün havadan değil, fark edilen bir ihtiyaçtan doğduğu belirtilir. Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. Bir geliştiricinin en değerli becerisinin, herkesin alıştığı küçük bir zorluğu görüp ona çözüm üretmek olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekâ destekli bir ürünün nasıl tasarlandığı anlatılır: Önce çözülecek problem ve kullanıcı belirlenir, sonra yapay zekânın bu problemde gerçekten gerekli olup olmadığı sorgulanır. Her ürüne yapay zekâ eklemek doğru değildir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcıya dürüst olmanın önemi açıklanır: Yapay zekâ hata yapabilir. İyi bir ürün, modelin emin olmadığı durumları kullanıcıya gösterir ve son kararı gerektiğinde insana bırakır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Hastanelerde röntgen görüntülerini inceleyen yapay zekâ sistemleri doktorun yerine karar vermez; dikkat edilmesi gereken bölgeleri işaretleyerek doktora yardımcı olur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ürün tasarımının adımları tanıtılır: ihtiyacı belirle → kullanıcıyı tanımla → hangi yapay zekâ bileşeninin gerektiğine karar ver → arayüzü tasarla → prototipi kur → test et.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Elde bulunan bileşenler tahtaya listelenir: kamerayla görüntü sınıflandırma, mikrofonla konuşmayı metne çevirme, metni sese çevirme, basit metin analizi, API&#x27;den veri çekme.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek eşleştirmeler yapılır ve her biri için &quot;neden yapay zekâ gerekli?&quot; sorusu cevaplanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "İhtiyaç",
+       "Kullanılacak bileşen",
+       "Neden kural yetmez?"
+      ],
+      [
+       "Atığı doğru kutuya atamama",
+       "Görüntü sınıflandırma",
+       "Her nesnenin görünümü farklı, kural yazılamaz"
+      ],
+      [
+       "Ders notu tutmakta zorlanma",
+       "Konuşmayı metne çevirme",
+       "Konuşma her seferinde farklı"
+      ],
+      [
+       "Uzun metni okuyamama",
+       "Metni sese çevirme + özet",
+       "Doğal dil kurala sığmaz"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Proje için asgari ölçütler belirlenir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir ihtiyaca dayanması ve bunun bir cümleyle yazılmış olması",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az bir yapay zekâ bileşeni içermesi",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Düzenli ve anlaşılır bir arayüz",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sonucun belirsiz olduğu durumda kullanıcıyı yanıltmayan bir davranış",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öncelik belirleme hatırlatılır: önce çekirdek işlev çalıştırılır, süslemeler sonra eklenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Fark ettiği ihtiyacı ve bu ihtiyacın kime ait olduğunu bir cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hangi yapay zekâ bileşenini kullanacağına karar verir ve &quot;bu neden kuralla çözülemez?&quot; sorusuna cevap yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürünün ekran taslağını kâğıda çizer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Önceki haftaların kodlarından yararlanarak çekirdek işlevi kurar ve çalıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta27_urun.html ve kod.js adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arayüzü Flexbox ile düzenleyip okunur hâle getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sistemin emin olmadığı durumlarda ne yapacağını programlar. Örneğin güven skoru düşükse uyarı verir, ses girişi hatalıysa tekrar ister.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürününü en az üç farklı durumda test eder ve hangi durumda yanıldığını not eder.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler ürünlerini kısaca tanıtır: hangi ihtiyacı çözüyor, hangi bileşeni neden kullandı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bu ihtiyacı nasıl fark ettin? Ürünün yanıldığında kullanıcıya ne oluyor? Aynı sorunu yapay zekâ olmadan çözebilir miydin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ürünlerin hepsinin yanılma ihtimali taşıdığı, bunun bir kusur değil, bu teknolojinin doğası olduğu belirtilir. Ancak yanılan bir sistemin gerçek hayatta kullanılması durumunda sonuçlarının olabileceği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta tam da bunu tartışacağımız Yapay Zekâda Yanlılık, Etik ve Sınırlar konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan öğrencilere üç hazır ürün senaryosu ve ekran taslakları sunulur. Önceki haftaların kodundan birini alıp tek bir işlevle çalışır hâle getirmeleri yeterlidir.",
+  "İleri Seviyedeki Öğrenciler İçin: Hızlı tamamlayan öğrencilerden iki bileşeni birlikte kullanan bir ürün kurmaları, örneğin kamerayla tanınan nesnenin adını sesli söyleyen bir yardımcı, istenir. Ayrıca ürünlerini bir arkadaşına test ettirip geri bildirime göre iyileştirebilirler."
+ ]
+}

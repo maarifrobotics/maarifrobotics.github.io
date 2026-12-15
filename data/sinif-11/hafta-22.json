@@ -1,0 +1,242 @@
+{
+ "no": 22,
+ "meta": {
+  "Konu": "Yapay Zekâ Nedir? Kural Tabanlı Sistemden Öğrenen Sisteme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Eleştirel düşünür."
+ },
+ "kazanim": [
+  "Kural tabanlı sistem ile öğrenen sistem arasındaki farkı açıklar.",
+  "Yapay zekânın günlük hayattaki kullanım alanlarını örneklerle tanır.",
+  "Bir problemin kuralla mı yoksa öğrenmeyle mi çözülmesi gerektiğini değerlendirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Öğrencilerin geçen haftadan Arduino projeleri",
+  "Tartışma için örnek görsel ve senaryolar"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Arduino modülünde kurulan projeler hatırlatılarak derse başlanır. 12. haftadaki akıllı saksının kodu tahtaya yansıtılır ve if (isik &lt; ISIK_ESIGI) satırı gösterilir. Sınıfa sorulur: &quot;Bu eşiği kim belirledi?&quot; Cevap nettir: öğrenciler ölçerek belirledi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ardından zorlayıcı bir soru sorulur: &quot;Peki bir fotoğrafta kedi mi köpek mi olduğunu anlayan bir sistem yazsaydık, eşiği neye göre koyardık? Kediyi kediden yapan sayı hangisi?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıf birkaç dakika bunu tartışır. Kural yazmanın imkânsızlaştığı noktada yapay zekâ kavramı tanıtılır: kuralı insanın yazmadığı, sistemin çok sayıda örneğe bakarak kuralı kendisinin çıkardığı yaklaşım.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Yapay zekâ hakkında çok konuşulduğu, ancak söylenenlerin bir kısmının abartı, bir kısmının yanlış olduğu belirtilir. Araştırmacı bireylerin eleştirel düşündüğü açıklanır. Bu modülün amacının yapay zekâya hayranlık duymak ya da korkmak değil, ne yapabildiğini ve ne yapamadığını ayırt edebilmek olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Yapay zekânın ne olduğu anlatılır: Geleneksel programlarda kuralları insan yazar. Makine öğrenmesinde ise insan örnekler verir, bilgisayar bu örneklerden kuralları kendisi çıkarır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hangi problemlerde yapay zekânın gerektiği açıklanır: Kuralı kolayca yazılabilen işler (&quot;sıcaklık 28&#x27;i geçerse kapağı aç&quot;) için yapay zekâya gerek yoktur. Bir fotoğrafta kedi olup olmadığını anlamak gibi kuralı yazılamayan işlerde öğrenen sistemler kullanılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: E-posta servislerinin istenmeyen postaları ayırması, kullanıcıların &quot;spam&quot; diye işaretlediği milyonlarca örnekten öğrenen modellerle yapılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki yaklaşım tahtada karşılaştırılır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "",
+       "Kural tabanlı sistem",
+       "Öğrenen sistem"
+      ],
+      [
+       "Kuralı kim yazar?",
+       "İnsan",
+       "Sistem, veriden çıkarır"
+      ],
+      [
+       "Neye ihtiyaç duyar?",
+       "Net bir mantık",
+       "Çok sayıda örnek, yani veri"
+      ],
+      [
+       "Ne zaman uygun?",
+       "Kural açıkça yazılabiliyorsa",
+       "Kural yazılamayacak kadar karmaşıksa"
+      ],
+      [
+       "Sonucu",
+       "Her zaman aynı, öngörülebilir",
+       "Olasılığa dayalı, yanılabilir"
+      ],
+      [
+       "Örnek",
+       "Karanlıkta yanan lamba",
+       "Fotoğraftaki nesneyi tanıma"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Önemli bir nokta vurgulanır: öğrenen sistem &quot;kesin cevap&quot; değil, &quot;en olası cevap&quot; üretir. Bu yüzden %100 doğruluk beklenemez, yanılabilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yapay zekânın günlük hayattaki örnekleri sınıfça bulunur ve tahtaya yazılır: telefon kilidini açan yüz tanıma, sesli asistanlar, çeviri uygulamaları, video ve müzik önerileri, e-posta spam filtresi, banka dolandırıcılık tespiti.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her örnek için &quot;bu neden kuralla yazılamazdı?&quot; sorusu tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir ayrım daha yapılır: her otomatik sistem yapay zekâ değildir. Bir çamaşır makinesi programı, bir trafik lambası zamanlayıcısı ya da geçen haftaki projeler otomasyondur, yapay zekâ değildir. Bu ayrımın çoğu haberde karıştırıldığı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi Arduino projesini inceleyip kaç tane insan tarafından yazılmış kural içerdiğini sayar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Verilen sekiz senaryoyu &quot;kuralla çözülür&quot; ve &quot;öğrenmeyle çözülür&quot; diye sınıflandırır ve her biri için tek cümlelik gerekçe yazar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sıcaklık 30 dereceyi geçince fan çalıştırmak",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Bir sesin hangi şarkıya ait olduğunu bulmak",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Asansörü çağrılan kata göndermek",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Bir e-postanın spam olup olmadığına karar vermek",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "El yazısıyla yazılmış bir rakamı okumak",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Şifre doğruysa kapıyı açmak",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Bir metnin hangi dilde yazıldığını anlamak",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Öğrencinin notunu ortalamaya göre hesaplamak",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Günlük hayatında kullandığı bir uygulamayı seçip içindeki yapay zekâ özelliğini bulur ve nasıl çalışıyor olabileceğini tahmin eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu sistemin hangi durumda yanılabileceğini düşünüp bir örnek yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "&quot;Yapay zekânın yapamadığı bir şey&quot; başlığı altında en az bir madde yazar ve gerekçelendirir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Öğrenciler sınıflandırmalarını paylaşır. Tartışmalı çıkan senaryolar birlikte değerlendirilir. Bazı problemlerin her iki yolla da çözülebildiği, ancak birinin daha verimli olduğu fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kuralla çözülebilecek bir problemi yapay zekâya bırakmak mantıklı mı, neden? Yapay zekânın yanıldığı bir anla karşılaştın mı? Otomasyon ile yapay zekâyı nasıl ayırt edersin?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öğrenen bir sistemin kuralı veriden çıkardığı, dolayısıyla en kritik unsurun veri olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu sistemlerin yakıtını inceleyeceğimiz Veri: Yapay Zekânın Yakıtı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere sekiz senaryo yerine dört net senaryo verilir. Yalnızca &quot;bunu bir insan kuralla yazabilir mi?&quot; tek sorusuna odaklanmaları yeterlidir. Gerekçeyi sözlü olarak ifade edebilirler.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden hem kuralla hem öğrenmeyle çözülebilecek bir problem bulup iki yaklaşımın avantaj ve dezavantajlarını karşılaştırmaları istenir. Ayrıca yapay zekâ, makine öğrenmesi ve derin öğrenme kavramları arasındaki ilişkiyi araştırıp sınıfa kısaca aktarabilirler."
+ ]
+}

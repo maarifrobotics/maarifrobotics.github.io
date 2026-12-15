@@ -1,0 +1,196 @@
+{
+ "no": 26,
+ "meta": {
+  "Konu": "Etiketler (Katmanlar) ve Sahnelerle Düzenli Model Yönetimi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "Modeli etiketlerle düzenli biçimde yönetir.",
+  "Sahneler oluşturarak farklı görünümleri kaydeder."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "SketchUp yüklü ortam",
+  "Oda veya bina gibi çok parçalı örnek bir model dosyası"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Çok parçalı, dağınık bir model akıllı tahtada açılarak derse başlanır. Bir duvarın arkasındaki nesne seçilmeye çalışılır ve zorluk gösterilir. Sınıfa sorulur: &quot;Yüz parçalı bir modelde tek bir parçayı nasıl bulurduk?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki araç tanıtılır: Grup ve bileşen, parçaları birbirine yapışmaktan korur. İngilizce adı tag olan etiket ise parçaları kategorilere ayırıp gizlenip gösterilmesini sağlar. Ayrıca İngilizce adı scene olan sahne ile belirli bir kamera açısı ve görünürlük ayarının kaydedilebildiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Büyük bir modelde düzenin sonradan değil, en baştan kurulması gerektiği belirtilir. Sorumluluk sahibi bireylerin çalışmalarını rastgele değil, planlayarak gerçekleştirdiği açıklanır. Baştan planlı çalışmanın ileride saatlerce sürecek bir karmaşayı önlediği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Büyük modellerin nasıl düzenli tutulduğu anlatılır: Etiketler (katmanlar), modeldeki nesneleri gruplara ayırır. Örneğin bir evde duvarlar, mobilyalar ve tesisat ayrı etiketlerde tutulur ve istendiğinde gizlenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sahnelerin ne işe yaradığı açıklanır: Sahne, modelin belirli bir bakış açısını ve görünen etiketleri kaydeder. Sunumda tek tıkla &quot;önden görünüş&quot; veya &quot;iç mekân&quot; gibi görüntüler arasında geçilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Mimari projelerde elektrik, su tesisatı ve taşıyıcı sistem ayrı katmanlarda çizilir. Her usta yalnızca kendi katmanını görüntüleyerek çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Örnek model yoksa oda birlikte kurulur ve her parça çizilir çizilmez gruplanır: Zemin için 400 × 300 cm dikdörtgen çizilip 10 cm yükseltilir. Arka duvar için zeminin üstüne, arka kenara 400 × 10 cm, sol duvar için sol kenara 10 × 290 cm dikdörtgen çizilir ve ikisi de 250 cm yükseltilir. Masa 24. haftadaki adımlarla 100 × 50 × 75 cm ölçüsünde çizilir ve Taşı aracıyla odanın ortasına yerleştirilir (Şekil 26a).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img050.jpg",
+     "cap": "<b>Şekil 26a: </b>Oda modelinin kurulması. Zemin, arka duvar, sol duvar ve masa sırayla çizilir; her biri ayrı grup yapılır. Böylece parçalar birbirine yapışmaz ve sonraki adımlarda etiketlenebilir."
+    },
+    {
+     "t": "li",
+     "h": "Önce grup mantığı hatırlatılır: Bir nesne seçilip gruplandığında artık başka yüzeylere yapışmadığı, tek tıkla seçilebildiği gösterilir. Grup ile İngilizce adı component olan bileşen arasındaki fark belirtilir: Bileşenin bir kopyası düzenlendiğinde tüm kopyalar değişir. Bu özellik pencere, sandalye gibi tekrar eden öğeler için idealdir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Etiket paneli tanıtılır ve örnek model üzerinde etiketler oluşturulur: Duvarlar, Mobilya, Zemin, Elektrik. Her grup ilgili etikete atanır (Şekil 26d).",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img051.jpg",
+     "cap": "<b>Şekil 26b: </b>Sağdaki Tags paneli: + ile yeni etiket eklenir. Göz simgesi etiketteki nesneleri gizler veya gösterir."
+    },
+    {
+     "t": "li",
+     "h": "Etiketlerin göz simgesiyle gizlenip gösterilmesi canlı olarak yapılır: duvarlar gizlenerek iç mekânın rahatça çalışılabildiği gösterilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önemli bir kural vurgulanır: Çizim yapılırken aktif etiket her zaman Untagged, yani Etiketsiz kalmalı. Etiketler yalnızca gruplara atanmalıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İngilizce adı scene olan sahne oluşturma gösterilir: Bir kamera açısı ve etiket görünürlüğü ayarlanıp sahne olarak kaydedilir. İkinci bir sahne eklenip sekmeler arasında geçiş yapılarak sunuma hazır görünümler elde edilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img052.jpg",
+     "cap": "<b>Şekil 26c: </b>Scenes paneli: + düğmesi o anki kamera açısını ve etiket görünürlüğünü sahne olarak kaydeder."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img053.jpg",
+     "cap": "<b>Şekil 26d: </b>Grup, etiket ve sahne adımları. Parçalar gruplanır, Tags panelinde etiketler oluşturulup gruplara atanır, göz simgesiyle gizlenir ve iki farklı görünüm Scenes paneline kaydedilir."
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi modelindeki veya verilen örnek modeldeki parçaları gruplar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Şu görevi tamamlar:",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Zemin, Duvarlar ve Mobilya gibi en az üç etiket oluşturur ve grupları bu etiketlere atar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Modelini hafta26_etiket_sahne.skp adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir etiketi gizleyerek modelin iç kısmına erişir ve bir düzenleme yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az iki sahne oluşturur, örneğin &quot;Dış Görünüm&quot; ve &quot;İç Görünüm&quot;, ve aralarında geçiş yapar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sandalye veya pencere gibi tekrar eden bir nesneyi bileşen yapıp bir kopyasını düzenleyerek tüm kopyaların değiştiğini gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci sahneleri arasında geçiş yaparak modelini gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Etiket kullanmak çalışmanı nasıl kolaylaştırdı? Grup ile bileşen arasındaki fark neydi? Baştan planlı çalışmasaydın ne olurdu?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin artık düzenli olduğu ancak hâlâ tek renk ve yassı göründüğü fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta modele gerçekçilik kazandıracak Malzeme, Doku ve Gölgeyle Gerçekçi Görselleştirme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere parçaları önceden gruplanmış bir örnek model verilir. Yalnızca iki etiket oluşturup grupları atama ve gizle-göster denemesi yapmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden bir binanın katlarını ayrı etiketlere ayırarak kat kat gizlenebilen bir model kurmaları istenir. Ayrıca sahneleri sırayla kaydedip modelin animasyonlu bir gezinti sunumunu oluşturabilirler."
+ ]
+}

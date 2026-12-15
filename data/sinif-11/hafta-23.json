@@ -1,0 +1,240 @@
+{
+ "no": 23,
+ "meta": {
+  "Konu": "Veri: Yapay Zekânın Yakıtı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Doğru ve güvenilir bilgiyi ayırt eder."
+ },
+ "kazanim": [
+  "Öğrenen bir sistemin veriye neden ihtiyaç duyduğunu açıklar.",
+  "İyi veri ile kötü verinin özelliklerini ayırt eder.",
+  "Küçük bir veri kümesi toplayıp etiketler."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Etiketleme çalışması için hazırlanmış örnek görsel ve metin kümeleri",
+  "Kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Geçen haftaki soru hatırlatılarak derse başlanır: kedi ile köpeği ayıran kural yazılamıyordu. Sınıfa sorulur: &quot;Peki bir çocuk kediyi nasıl öğreniyor? Ona kural mı anlatıyoruz?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cevap birlikte bulunur: çocuğa defalarca kedi gösterilir. Öğrenen sistemlerin de aynı şekilde çalıştığı, kuralı örneklerden çıkardığı belirtilir. Buna eğitim verisi dendiği tanıtılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Basit bir zincir tahtaya yazılır: veri → model → tahmin. Verinin kalitesi bozuksa modelin de bozulacağı, bu yüzden yapay zekâ çalışmalarının büyük bölümünün aslında veriyle uğraşmak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sistemin ancak beslendiği veri kadar iyi olabileceği belirtilir. Araştırmacı bireylerin doğru ve güvenilir bilgiyi ayırt ettiği açıklanır. Hatalı, eksik ya da tek yönlü toplanmış bir veriyle eğitilen sistemin kendinden emin biçimde yanlış sonuç üreteceği, bu yüzden veriyi sorgulamanın işin en kritik adımı olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Verinin yapay zekâ için neden önemli olduğu anlatılır: Bir model, kendisine gösterilen örnekler kadar iyidir. Az, tek tip veya hatalı etiketlenmiş veriyle eğitilen bir model gerçek hayatta yanlış kararlar verir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İyi bir veri setinin özellikleri açıklanır: Veri yeterince çok, çeşitli ve doğru etiketlenmiş olmalıdır. Örneğin yalnızca gün ışığında çekilmiş fotoğraflarla eğitilen bir model gece çekilen fotoğraflarda zorlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otonom araç geliştiren şirketler, modellerini eğitmek için milyonlarca kilometrelik sürüş görüntüsünü tek tek etiketletir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Üç temel kavram tanıtılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Veri kümesi:</b> İngilizce adı dataset&#x27;tir. Sistemin öğrenmek için baktığı örneklerin tamamıdır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Özellik:</b> İngilizce adı feature&#x27;dır. Her örnekte ölçülen bilgidir. Bir evin metrekaresi veya bir fotoğrafın pikselleri buna örnektir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Etiket:</b> İngilizce adı label&#x27;dır. Doğru cevaptır. Bir fotoğrafın &quot;kedi&quot;, bir e-postanın &quot;spam&quot; olması buna örnektir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Basit bir tablo tahtaya çizilir ve öğrencilerin bunu 8. haftadaki nesne dizileriyle ilişkilendirmesi sağlanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Metrekare",
+       "Oda sayısı",
+       "Semt",
+       "Fiyat etiketi"
+      ],
+      [
+       "90",
+       "2",
+       "A",
+       "1.200.000"
+      ],
+      [
+       "140",
+       "3",
+       "B",
+       "2.000.000"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "İyi verinin ölçütleri belirlenir ve her biri için ters örnek verilir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Yeterli miktar:</b> 10 fotoğrafla eğitilen bir model işe yaramaz",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Çeşitlilik:</b> yalnızca gündüz çekilmiş fotoğraflarla eğitilen model gece yanılır",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Dengeli dağılım:</b> 900 kedi, 30 köpek fotoğrafı varsa model her şeye &quot;kedi&quot; demeyi öğrenir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Doğru etiket:</b> yanlış etiketlenmiş örnekler modele doğrudan yanlış öğretir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Temizlik:</b> boş, bozuk veya tekrar eden kayıtlar sonucu bozar",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Somut bir örnek üzerinden yanlılık gösterilir: yalnızca bir ülkedeki insanların yüzleriyle eğitilen bir yüz tanıma sisteminin başka bölgelerde neden daha çok hata yaptığı tartışılır. Sistemin kötü niyetli olmadığı, sadece gördüğü dünyayı öğrendiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Veri toplarken izin ve gizlilik konusuna değinilir: başkasının fotoğrafını, sesini veya kişisel bilgisini izinsiz toplamanın doğru olmadığı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Verilen bir veri tablosunu inceleyip hangi sütunların özellik, hangisinin etiket olduğunu işaretler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eksik hücreler, tekrar eden satırlar, saçma değerler ve yanlış etiketler içeren, bilerek bozulmuş bir veri kümesini inceleyip en az üç sorunu bulup yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sınıf içinde toplanabilecek küçük bir veri kümesi belirler, örneğin kalem uzunlukları, öğrencilerin günlük ekran süresi, sınıftaki nesnelerin fotoğrafları.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "En az 15 örnek toplayıp bunları düzenli bir tabloya yazar ve etiketler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Verisini toplarken kimseden izinsiz kişisel bilgi almadığını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Topladığı veriyi şu üç soruyla değerlendirir: yeterli mi, çeşitli mi, dengeli mi?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Veri kümesinin hangi durumda yanıltıcı sonuç üretebileceğini bir cümleyle yazar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci topladığı veri kümesini ve fark ettiği zayıf noktayı paylaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bozuk veri kümesinde hangi sorunu en zor fark ettin? Kendi verinin dengeli olduğunu söyleyebilir misin? Az ama temiz veri mi, çok ama kirli veri mi daha iyidir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sayısal bir tablonun modele nasıl verildiği anlaşıldı. Ancak bir fotoğrafın nasıl sayıya dönüştüğünün henüz açıklanmadığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bunu inceleyeceğimiz Bilgisayar Nasıl &quot;Görür&quot;? Görüntü Tanımanın Mantığı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere hazır ve küçük bir veri tablosu verilir. Yalnızca özellik ile etiketi ayırt etmeleri ve tablodaki iki bariz hatayı bulmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden internetten açık bir veri kümesi bulup kaynağını, boyutunu ve olası yanlılıklarını incelemeleri istenir. Ayrıca kendi topladıkları veriyi eğitim ve test diye ikiye ayırmanın neden gerekli olabileceğini tartışabilirler."
+ ]
+}

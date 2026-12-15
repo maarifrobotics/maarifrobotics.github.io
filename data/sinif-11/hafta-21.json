@@ -1,0 +1,203 @@
+{
+ "no": 21,
+ "meta": {
+  "Konu": "Takım Projesi 2: Üretim ve Sunum",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+ },
+ "kazanim": [
+  "Tasarladığı sistemi parça parça test ederek kurar ve birleştirir.",
+  "Eşik değerlerini gerçek ortamda ölçerek ayarlar.",
+  "Sisteminin hangi sorunu nasıl çözdüğünü kısa ve açık biçimde tanıtır."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve Arduino IDE",
+  "Projeksiyon veya akıllı tahta",
+  "Ders öncesi her takımın kutusunda hazır bulunan proje parçaları",
+  "Geçen haftaki &quot;Takım Proje Planı&quot; ve test kontrol listesi"
+ ],
+ "araclar": [
+  {
+   "ad": "Çıktı",
+   "logo": null,
+   "aciklama": []
+  },
+  {
+   "ad": "Aydınlatma hazır konuma geçer",
+   "logo": null,
+   "aciklama": []
+  },
+  {
+   "ad": "LED yanar, 10 sn sonra söner",
+   "logo": null,
+   "aciklama": []
+  },
+  {
+   "ad": "Servo ile kapak açılır",
+   "logo": null,
+   "aciklama": []
+  }
+ ],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bu dersin akışı açıklanarak derse başlanır: üretim için 25 dakika, tanıtım için 5 dakika ayrılmıştır. Takımlar geçen haftaki planlarını ve görev dağılımlarını hızla gözden geçirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "En önemli kural tahtaya yazılır: &quot;Her şeyi bir kerede bağlayıp çalıştırmayın.&quot; En sık yapılan hatanın tüm devreyi kurup kodu yükledikten sonra neyin çalışmadığını bulamamak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir projenin değerinin kaç parça içerdiğiyle değil, gerçek bir soruna ne kadar çözüm ürettiğiyle ölçüldüğü belirtilir. Üretken bireylerin toplumsal sorunların çözümüne katkı sağladığı açıklanır. Okulda, evde veya mahallede fark edilen küçük bir sorunun çözümünün de gerçek bir katkı olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Üretim aşamasında dikkat edilecekler anlatılır: Parçalar önce ayrı ayrı çalıştırılır, sonra adım adım birleştirilir. Her birleştirmeden sonra sistem yeniden test edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sunumun nasıl yapılacağı açıklanır: Sunumda önce çözülen problem, sonra çözümün nasıl çalıştığı ve canlı gösterim anlatılır. Sistemin sınırlarını ve bir sonraki adımda neyin geliştirilebileceğini söylemek projeyi güçlendirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Teknoloji girişimleri yatırımcılara ürünlerini birkaç dakikalık sunumlarla anlatır. İyi sunumlar problemle başlar, teknik ayrıntıya ancak sonra girer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kurma sırası anlatılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her parça, önceki haftalardaki kodlardan alınan kısa bir test koduyla tek başına denenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parçalar ikişer ikişer birleştirilir ve yeniden denenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Son olarak tüm sistem birleştirilir ve karar kuralları eklenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Hata ayıklama sırası hatırlatılır: önce kablolar, sonra ortak GND, sonra pin planı ile koddaki pin numaralarının uyumu, en son kodun mantığı. Seri Port Ekranı&#x27;na ara değerleri yazdırmanın hatayı bulmanın en hızlı yolu olduğu vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Eşiklerin sınıfta değil, sistemin kullanılacağı ortamda ölçülerek ayarlanması gerektiği 12. haftadaki kalibrasyon çalışması örnek verilerek hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir dakikalık tanıtımın planı verilir: 1 cümleyle çözülen sorun, 2-3 cümleyle girdi-karar-çıktı, canlı gösterim, en çok zorlanılan yer ve nasıl çözüldüğü.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar sırasıyla şu adımları tamamlar:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Her parçayı tek başına test eder ve test kontrol listesine işaret koyar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Parçaları kademeli olarak birleştirip her adımda yeniden dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Karar kurallarını yazar ve sistemi bütün olarak çalıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eşik değerlerini gerçek koşulda ölçerek ayarlar. Gereksiz tetiklenme varsa düzeltir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu takim_projesi.ino adıyla kaydeder ve tanıtımı hazırlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Karşılaştığı her sorunu &quot;ne yaptık, ne bekliyorduk, ne oldu&quot; biçiminde kısaca not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çekirdek sürüm çalıştıktan sonra plandaki &quot;önemli&quot; maddelere geçer.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Her takım sistemini bir dakikada tanıtır ve canlı olarak çalıştırır. Çalışmayan bir kısım varsa bunu açıkça söyler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Parça parça test etmek size ne kazandırdı? En çok hangi hatayla uğraştınız? Sisteminiz gerçek hayatta kimin işini kolaylaştırır?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arduino modülünün tamamlandığı belirtilir. Kurulan sistemlerin hepsinin &quot;eğer şu olursa şunu yap&quot; biçiminde, önceden yazılmış kurallarla çalıştığı fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kural yazmadan öğrenen sistemlere geçeceğimiz Yapay Zekâ Nedir? Kural Tabanlı Sistemden Öğrenen Sisteme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerin takımlarının yanına öncelikli olarak gidilir. Proje en sade hâline indirilerek yalnızca çekirdek işlevin çalışması hedeflenir. Hazır test kodları verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Çekirdek işlevi erken tamamlayan takımlardan sistemlerine web panosu veya durum diyagramına uygun yeni bir mod eklemeleri istenir. Ayrıca tıkanan takımlara rehberlik ederek destek verebilirler."
+ ]
+}

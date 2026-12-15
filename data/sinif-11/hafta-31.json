@@ -1,0 +1,193 @@
+{
+ "no": 31,
+ "meta": {
+  "Konu": "Bitirme Projesi: Geliştirme Atölyesi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "İlkeli",
+  "Davranış Göstergesi": "Başladığı işi bitirmede sebat eder."
+ },
+ "kazanim": [
+  "Planladığı projeyi üretir ve karşılaştığı sorunları çözer.",
+  "Sorun çözme adımlarını sistemli biçimde uygular.",
+  "Aldığı geri bildirimle projesini iyileştirir."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve internet erişimi",
+  "Projeksiyon veya akıllı tahta",
+  "Öğrencilerin Arduino, sensörler ve kablolar gibi proje malzemeleri ve kodları",
+  "Geçen haftadan proje planları",
+  "Sorun kaydı için kâğıt ve kalem"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bu haftanın tamamen üretime ayrıldığı, geçen haftaki planın çalışan bir ürüne dönüştürüleceği belirtilerek derse başlanır. Plandaki çekirdek işlevin bugün mutlaka çalışır hâle gelmesi gerektiği hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bir projede sorun çıkmasının olağan olduğu vurgulanır: kod hata verir, devre çalışmaz, model yanılır, tasarım bozulur. Asıl mesele sorunun çıkması değil, karşısında ne yapıldığıdır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sorun çözmenin adımları tahtaya yazılır: sorunu tam olarak tarif et → en son neyi değiştirdiğini hatırla → parçaları tek tek test et → hata mesajını oku veya arat → çözemezsen arkadaşına ya da öğretmene sor.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir projenin en zor anının, işin ilk denemede olmadığı an olduğu belirtilir. İlkeli bireylerin başladığı işi yarıda bırakmadan sebatla bitirdiği açıklanır. Yıl boyunca çalışmayan devrelerin ve hata veren kodların çoğunun sabırla çözüldüğü hatırlatılarak, tıkanmanın projenin bittiği değil, öğrenmenin başladığı yer olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Prototip geliştirmenin adımları anlatılır: Sistem parça parça kurulur ve her parça ayrı ayrı test edilir. Bütün parçalar çalıştıktan sonra birleştirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Hata ayıklamanın yöntemi açıklanır: Sistem çalışmadığında rastgele değişiklik yapmak yerine sırayla kontrol edilir: kablolar, Arduino kodu, seri ekrandaki değerler, tarayıcı konsolundaki hatalar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı seri üretime almadan önce onlarca prototip üretir ve her birini farklı koşullarda test eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Alan alan hızlı kontrol yolları hatırlatılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Web:</b> F12 konsolunu aç, kırmızı hata satırını oku, dosya yollarını ve script konumunu kontrol et",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Arduino:</b> önce kabloları, sonra ortak GND&#x27;yi, sonra pin numaralarını, en son kodu kontrol et. Seri portla değerleri izle",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Yapay zekâ:</b> modelin yüklenip yüklenmediğini kontrol et, kamera/mikrofon iznini doğrula, güven skorunu ekrana yazdır",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Yardım isteme yöntemi tanıtılır: sorunu &quot;çalışmıyor&quot; diye değil, &quot;şunu yaptım, şunu bekliyordum, şu oldu&quot; biçiminde tarif etmek. Bunun hem yardım isterken hem hatayı kendi başına ararken işi kolaylaştırdığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Zaman yönetimi hatırlatılır: bir noktada takılan öğrencinin oraya saplanıp kalmak yerine çekirdeğin diğer parçalarına geçmesi, sonra dönmesi önerilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfta karşılıklı destek düzeni kurulur: aynı alanda çalışan öğrenciler yakın oturur, aynı sorunu yaşayanlar birbirine yardım eder.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Planındaki çekirdek işlevi öncelikli olarak üretir ve çalışır hâle getirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Karşılaştığı her sorunu kısaca yazar: ne yaptım, ne bekliyordum, ne oldu.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sorun çözme adımlarını sırayla uygular. Hangi adımda çözüldüğünü not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Çözemediği noktada arkadaşından veya öğretmenden yardım ister. Aldığı çözümü kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ders sonunda projesinin hangi aşamada olduğunu ve gelecek haftaya neyin kaldığını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Çekirdek işlev çalıştıktan sonra plandaki &quot;önemli&quot; maddelere geçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Projesini bir arkadaşına gösterip geri bildirim alır ve en az bir öneriyi uygular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğretmen sınıfta dolaşarak tıkanan öğrencilere cevabı doğrudan vermek yerine sorunu daraltacak sorular yöneltir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci bugün karşılaştığı bir sorunu ve onu nasıl çözdüğünü paylaşır. Çözüm yolları sınıfça not edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Bugün en çok nerede tıkandın ve nasıl devam ettin? Vazgeçmeyi düşündüğün bir an oldu mu? Aldığın geri bildirim projene ne kattı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta fuar yapılacağı, bu yüzden projenin çalışır hâlinin ve kısa bir anlatımın hazır olması gerektiği belirtilir. Eksik kalan işler için evde yapılabilecekler kısaca planlanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Teknoloji Fuarı: Proje Sunumları ile yılın tamamlanacağı belirtilerek ders bitirilir.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerin yanına öncelikli olarak gidilir. Projeleri en sade hâline indirilerek yalnızca çekirdek işlevin çalışması hedeflenir. Gerekirse daha önce yaptıkları bir çalışmayı geliştirmeleri kabul edilir. Sorun çözme adımları birlikte uygulanır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Çekirdek işlevi erken tamamlayan öğrencilerden plandaki isteğe bağlı özelliklere geçmeleri ve projelerini kullanıcı deneyimi açısından iyileştirmeleri istenir. Ayrıca tıkanan arkadaşlarına rehberlik ederek destek verebilirler."
+ ]
+}
