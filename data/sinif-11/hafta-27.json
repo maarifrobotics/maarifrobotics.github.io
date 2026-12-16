@@ -117,6 +117,15 @@
     {
      "t": "istem",
      "h": "Sitemde [menü düğmesi] çalışmıyor. Konsolda şu hata var:<br>[kırmızı hata mesajını aynen buraya yapıştır]<br>İlgili kodum aşağıda. Hatanın nedenini açıkla ve yalnızca düzeltilmesi gereken satırları ver.<br>[kodu buraya yapıştır]"
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın bölümü sıkça sorulan sorular bölümüdür. Bölüm isteminde köşeli paranteze kendi ürününün soruları yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemin sıkça sorulan sorular bölümünü yapmak istiyorum. Şu an index.html&#x27;de bu bölüm boş:<br>[boş bölümün kodunu buraya yapıştır]<br>İçerik: Tıklanınca açılan 4 soru: [ürünümle ilgili gerçekten sorulabilecek 4 soru ve dürüst cevapları]. En az biri ürünün sınırlarıyla ilgili olsun (örneğin model yanılırsa ne olur?). Bir soru açılınca diğerleri kapansın, JavaScript kodunu da ver.<br>Tasarım: sitemin :root içindeki renklerini, yazı tiplerini ve mevcut kart üslubunu kullan.<br>Yalnızca bu bölümün HTML kodunu ve style.css&#x27;e eklenecek CSS&#x27;i ver, mevcut kodu değiştirme. Kodun önemli satırlarını kısa yorumlarla açıkla."
     }
    ]
   },
@@ -147,6 +156,11 @@
     {
      "t": "li",
      "h": "Eklenen kodun bir satırını bilerek değiştirip ne olacağını önce tahmin eder, sonra dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Kendi ürününün dört sorusuyla SSS bölümünü sitesine ekler ve açılıp kapanma kodunu kendi cümleleriyle açıklar.",
      "lv": 1
     },
     {

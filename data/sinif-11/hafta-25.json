@@ -114,6 +114,15 @@
      "t": "li",
      "h": "Kontrast kontrolü gösterilir: Geliştirici araçlarında bir yazının renk kutusuna tıklandığında kontrast oranı görünür. Oranın yanında iki onay işareti varsa yazı herkes için okunurdur.",
      "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın bölümü özellikler bölümüdür. Marka kimliği oturduktan sonra özellik kartları yeni renklerle istenir:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemin özellikler bölümünü yapmak istiyorum. Şu an index.html&#x27;de bu bölüm boş:<br>[boş bölümün kodunu buraya yapıştır]<br>İçerik: 6 özellik kartı. Her kartta bir simge (emoji olabilir), kısa bir başlık ve kullanıcıya faydasını anlatan bir cümle olsun: [özellik 1: fayda], [özellik 2: fayda], ... Kartlar bilgisayarda 3, telefonda 1 sütun olsun.<br>Tasarım: sitemin :root içindeki renklerini, yazı tiplerini ve mevcut kart üslubunu kullan.<br>Yalnızca bu bölümün HTML kodunu ve style.css&#x27;e eklenecek CSS&#x27;i ver, mevcut kodu değiştirme. Kodun önemli satırlarını kısa yorumlarla açıkla."
     }
    ]
   },
@@ -144,6 +153,11 @@
     {
      "t": "li",
      "h": "Geliştirici araçlarıyla en az üç yazının kontrastını kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Kendi ürününün altı özelliğini fayda cümleleriyle yazar ve özellikler bölümünü sitesine ekler. Ürünün yapamadığı bir özellik kartı varsa siler.",
      "lv": 1
     },
     {

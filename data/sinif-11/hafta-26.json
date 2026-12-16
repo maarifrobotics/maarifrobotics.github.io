@@ -109,6 +109,15 @@
     {
      "t": "kodsatir",
      "h": "&lt;img src=&quot;gorseller/kalemo-on.jpg&quot; alt=&quot;Kapağı açık KALEMO ve içindeki kalemler&quot; width=&quot;600&quot;&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın bölümü demo bölümüdür. Ürünün kendi fotoğrafları ve 20. haftada çekilen çalışma videosu bu bölüme konur:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemin demo bölümünü yapmak istiyorum. Şu an index.html&#x27;de bu bölüm boş:<br>[boş bölümün kodunu buraya yapıştır]<br>İçerik: Solda ürün videom olsun: [YouTube bağlantısı ya da video dosyasının adı]. Sağda kısa bir başlık, iki cümlelik açıklama ve ürünün gerçekten yaptığı 3 şeyin listesi. Altında ürün fotoğraflarım yan yana dursun: [fotoğraf dosya adları]. Her fotoğrafa alt açıklaması yaz. Telefonda hepsi alt alta dizilsin.<br>Tasarım: sitemin :root içindeki renklerini, yazı tiplerini ve mevcut kart üslubunu kullan.<br>Yalnızca bu bölümün HTML kodunu ve style.css&#x27;e eklenecek CSS&#x27;i ver, mevcut kodu değiştirme. Kodun önemli satırlarını kısa yorumlarla açıkla."
     }
    ]
   },
@@ -144,6 +153,11 @@
     {
      "t": "li",
      "h": "Sitesini kendi telefonunda açıp son kez kontrol eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Kendi ürününün videosu ve fotoğraflarıyla demo bölümünü sitesine ekler ve bölümü telefon görünümünde test eder.",
      "lv": 1
     },
     {

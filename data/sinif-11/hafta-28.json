@@ -120,7 +120,7 @@
     },
     {
      "t": "istem",
-     "h": "Sitemdeki paketler, ön sipariş formu ve sıkça sorulan sorular bölümlerini aşağıdaki bilgilere göre yeniden yaz.<br>Paketler: [paket adları, içerikleri ve tahmini fiyatları]. Ortadaki paketi öne çıkar ve altına &quot;Fiyatlar tahminidir, okul projesidir&quot; notunu ekle.<br>Form: yalnızca ad, paket ve adet alanları olsun. JavaScript ile ad boş mu, adet 1-30 arasında mı kontrol et. Bilgileri hiçbir yere gönderme, teşekkür mesajı göster. Mesajları textContent ile yaz.<br>SSS: şu soruları cevapla: [ürünün gerçekten sorulacak 4 sorusu ve cevapları]<br>Uydurma yorum, sahte sayı, &quot;son ürünler&quot; gibi baskı kuran ifadeler ekleme."
+     "h": "Sitemdeki boş paketler, ön sipariş ve yorumlar bölümlerini aşağıdaki bilgilere göre yap. Sitemin renklerini ve kart üslubunu kullan.<br>Paketler: [paket adları, içerikleri ve tahmini fiyatları]. Ortadaki paketi öne çıkar ve altına &quot;Fiyatlar tahminidir, okul projesidir&quot; notunu ekle.<br>Form: yalnızca ad, paket ve adet alanları olsun. JavaScript ile ad boş mu, adet 1-30 arasında mı kontrol et. Bilgileri hiçbir yere gönderme, teşekkür mesajı göster. Mesajları textContent ile yaz.<br>Yorumlar: bölüm şimdilik &quot;Yakında: kullanıcı testimizden yorumlar&quot; yazısını göstersin.<br>Uydurma yorum, sahte sayı, &quot;son ürünler&quot; gibi baskı kuran ifadeler ekleme."
     }
    ]
   },
@@ -140,17 +140,17 @@
     },
     {
      "t": "li",
-     "h": "Ürünü hakkında bir ziyaretçinin gerçekten sorabileceği dört soruyu ve dürüst cevaplarını yazar. En az biri ürünün sınırlarıyla ilgili olur.",
-     "lv": 1
-    },
-    {
-     "t": "li",
      "h": "<b>Sor → Dene → Açıkla:</b> Satış istemini kendi bilgileriyle doldurup YZ&#x27;ye verir. Gelen formu boş ad, 0 adet ve 50 adet ile dener ve hata mesajlarını kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
      "h": "Sitenin tamamını tarayarak YZ&#x27;nin eklediği uydurma yorum, sahte sayı ya da abartılı ifadeleri bulur ve siler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Paketler, ön sipariş ve yorumlar bölümlerini kendi ürününün gerçek maliyetine ve bilgilerine göre sitesine ekler.",
      "lv": 1
     },
     {

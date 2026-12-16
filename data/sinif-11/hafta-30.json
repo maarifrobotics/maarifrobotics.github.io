@@ -192,6 +192,11 @@
     },
     {
      "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Sitesindeki boş alt bilgi bölümünü kendi kaynakları, takım adı, proje deposunun bağlantısı ve YZ beyanıyla doldurur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
      "h": "<b>Haftanın commit&#x27;i:</b> Düzeltmeleri yükler, her düzeltmenin commit mesajında ilgili issue&#x27;yu Closes #numara ile kapatır.",
      "lv": 1
     },

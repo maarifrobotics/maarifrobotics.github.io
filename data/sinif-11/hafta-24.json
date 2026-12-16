@@ -124,6 +124,15 @@
      "t": "li",
      "h": "Bir şey bozulursa geri dönüş yolu hatırlatılır: Dosyanın History sayfasında eski commit&#x27;ler görülür ve önceki hâli oradan kopyalanabilir. Bu yüzden her değişiklik küçük commit&#x27;lerle yapılır.",
      "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın bölümleri sorun ve çözüm ile nasıl çalışır bölümleridir. Kodu okumayı öğrendikten sonra bu iki bölüm bölüm istemiyle YZ&#x27;den istenir:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemin sorun ve çözüm ile nasıl çalışır bölümünü yapmak istiyorum. Şu an index.html&#x27;de bu bölüm boş:<br>[boş bölümün kodunu buraya yapıştır]<br>İçerik: Sorun: [kullanıcının yaşadığı sorun, 2 cümle]. Çözüm: [ürünün bunu nasıl çözdüğü, 2 cümle]. Nasıl çalışır: 3 numaralı adım: [1. adım], [2. adım], [3. adım].<br>Tasarım: sitemin :root içindeki renklerini, yazı tiplerini ve mevcut kart üslubunu kullan.<br>Yalnızca bu bölümün HTML kodunu ve style.css&#x27;e eklenecek CSS&#x27;i ver, mevcut kodu değiştirme. Kodun önemli satırlarını kısa yorumlarla açıkla."
     }
    ]
   },
@@ -154,6 +163,11 @@
     {
      "t": "li",
      "h": "Bağlantıların doğru bölümlere gittiğini menüdeki her bağlantıya tıklayarak test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Kendi ürününün sorununu, çözümünü ve üç çalışma adımını bölüm istemine yazıp iki bölümü sitesine ekler. Gelen kodu kod haritasına ekler ve en az bir metni kendisi değiştirir.",
      "lv": 1
     },
     {

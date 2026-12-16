@@ -57,52 +57,62 @@
       [
        "Bölüm",
        "Görevi",
-       "KALEMO'daki örneği"
+       "KALEMO'daki örneği",
+       "Hangi hafta?"
       ],
       [
        "Üst menü",
        "Ziyaretçinin bölümler arasında gezinmesini sağlar",
-       "Nasıl çalışır?, Özellikler, Ön sipariş düğmesi"
+       "Nasıl çalışır?, Özellikler, Ön sipariş düğmesi",
+       "23"
       ],
       [
        "Giriş bölümü (hero)",
        "İlk 5 saniyede ürünün ne olduğunu ve faydasını anlatır",
-       "Slogan, kısa açıklama, ürün görseli, iki düğme"
+       "Slogan, kısa açıklama, ürün görseli, iki düğme",
+       "23"
       ],
       [
        "Sorun ve çözüm",
        "Ziyaretçinin kendi sorununu tanımasını sağlar",
-       "Masada kalem aramak"
+       "Masada kalem aramak",
+       "24"
       ],
       [
        "Nasıl çalışır?",
        "Ürünü üç adımda anlaşılır kılar",
-       "Göster, Tanısın, Açılsın"
+       "Göster, Tanısın, Açılsın",
+       "24"
       ],
       [
        "Özellikler",
        "Her özelliği bir faydayla anlatır",
-       "Altı özellik kartı"
+       "Altı özellik kartı",
+       "25"
       ],
       [
        "Demo",
        "Ürünün gerçekten çalıştığını gösterir",
-       "Video ve canlı veri panosu"
+       "Video ve canlı veri panosu",
+       "26 ve 29"
       ],
       [
        "Paketler",
        "Seçenekleri ve fiyatı netleştirir",
-       "Üç paket kartı"
+       "Üç paket kartı",
+       "28"
       ],
       [
        "Yorumlar ve SSS",
        "Güven oluşturur, soru işaretlerini giderir",
-       "Kullanıcı testinden yorumlar"
+       "Kullanıcı testinden yorumlar",
+       "SSS 27, yorumlar 31"
       ],
       [
        "Ön sipariş formu",
        "Ziyaretçiyi harekete geçirir",
-       "Ad, paket, adet"
+       "Ad, paket, adet",
+       "28"
       ],
       [
        "Alt bilgi",
@@ -110,6 +120,16 @@
        "Kaynaklar ve YZ beyanı"
       ]
      ]
+    },
+    {
+     "t": "li",
+     "h": "KALEMO yalnızca öğretmenin örneğidir. Her öğrenci bütün adımları <b>kendi ürününe</b> uygular: istemlerdeki köşeli parantezlere kendi ürününün adını, özelliklerini, fotoğraflarını, Arduino videosunu ve gerçek test sonuçlarını yazar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Site tek seferde değil, <b>bölüm bölüm</b> kurulur. Bu hafta YZ&#x27;den sitenin iskeleti, üst menü ve giriş bölümü istenir. Diğer bölümler şimdilik yalnızca başlığı olan boş kutular olarak durur. Sonraki her hafta tablodaki sırayla bir ya da iki bölüm YZ ile eklenir, denenir, kodu okunur ve commit edilir. Böylece öğrenci sitesindeki her bölümün kodunu tanır.",
+     "lv": 0
     },
     {
      "t": "li",
@@ -123,7 +143,7 @@
     },
     {
      "t": "istem",
-     "h": "Sen deneyimli bir web tasarımcısı ve ön yüz geliştiricisisin.<br>Ürünüm: [ürün adı]. [Ürün bir cümlede ne yapar?] Yapay zekâ modeli ve Arduino ile çalışıyor.<br>Hedef kullanıcı: [kim?]. Sitenin hissettirmesi gereken üç sıfat: [modern, güvenilir, eğlenceli].<br>Slogan: [slogan]. Tanıtım metni ve özellikler aşağıda: [site özetini buraya yapıştır]<br>Bu ürün için tek sayfalık, profesyonel bir tanıtım sitesi yap. Bölümler: üst menü, giriş (hero) bölümü, sorun ve çözüm, nasıl çalışır (3 adım), 6 özellik kartı, demo videosu alanı, 3 paket kartı, yorumlar, sıkça sorulan sorular, ön sipariş formu, alt bilgi.<br>Kurallar: Kodu üç ayrı dosya olarak ver: index.html, style.css, script.js. Kütüphane kullanma, saf HTML, CSS ve JavaScript yaz. Telefonda da düzgün görünsün. Renkleri CSS değişkenleriyle tanımla. Türkçe yaz ve her bölümün başına kısa bir açıklama yorumu ekle. Ürünün yapamadığı bir şeyi yazma."
+     "h": "Sen deneyimli bir web tasarımcısı ve ön yüz geliştiricisisin. Bir ürün tanıtım sitesini bölüm bölüm birlikte yapacağız.<br>Ürünüm: [ürün adı]. [Ürün bir cümlede ne yapar?] Yapay zekâ modeli ve Arduino ile çalışıyor.<br>Hedef kullanıcı: [kim?]. Sitenin hissettirmesi gereken üç sıfat: [modern, güvenilir, eğlenceli].<br>Slogan: [slogan]. Kısa tanıtım: [site özetinden iki cümle]<br>Bugün yalnızca şunları yap: sitenin iskeleti, üst menü ve giriş (hero) bölümü. Giriş bölümünde slogan, kısa açıklama, ürün görseli için bir alan ve iki düğme (Ön sipariş ver, Nasıl çalışıyor?) olsun.<br>Şu bölümleri şimdilik boş bırak, yalnızca id&#x27;si ve başlığı olsun: sorun ve çözüm, nasıl çalışır, özellikler, demo, paketler, yorumlar, sıkça sorulan sorular, ön sipariş, alt bilgi. Menüdeki bağlantılar bu bölümlere gitsin.<br>Kurallar: Kodu üç ayrı dosya olarak ver: index.html, style.css, script.js. Kütüphane kullanma. Telefonda da düzgün görünsün, telefonda menü ☰ simgesiyle açılsın. Renkleri CSS değişkenleriyle tanımla. Türkçe yaz ve her bölümün başına kısa bir açıklama yorumu ekle. Ürünün yapamadığı bir şeyi yazma."
     },
     {
      "t": "li",
@@ -159,7 +179,11 @@
      "t": "li",
      "h": "Yayımlanan sitenin herkese açık olduğu hatırlatılır: Sitede ad-soyad, telefon, adres ya da okul dışından fotoğraf gibi kişisel bilgiler yer almaz.",
      "lv": 0
-    }
+    },
+    [
+     "30",
+     "30"
+    ]
    ]
   },
   {
@@ -183,12 +207,12 @@
     },
     {
      "t": "li",
-     "h": "<b>Sor → Dene → Açıkla:</b> Sitede bütün bölümlerin olup olmadığını tablodaki listeyle karşılaştırır. Eksik ya da bozuk bir bölüm varsa YZ&#x27;ye neyin yanlış olduğunu açıkça yazarak düzeltmesini ister: &quot;Paketler bölümü yok, ekler misin?&quot; gibi.",
+     "h": "<b>Sor → Dene → Açıkla:</b> Menüdeki her bağlantının doğru boş bölüme gittiğini ve giriş bölümünün telefonda da düzgün göründüğünü kontrol eder. Bozuk bir şey varsa YZ&#x27;ye neyin yanlış olduğunu açıkça yazarak düzeltmesini ister: &quot;Telefonda düğmeler üst üste biniyor, düzeltir misin?&quot; gibi.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sitedeki her iddiayı ürünüyle karşılaştırır. YZ&#x27;nin uydurduğu bir özellik ya da sayı varsa siler veya gerçek değerle değiştirir.",
+     "h": "Giriş bölümündeki her iddiayı ürünüyle karşılaştırır. YZ&#x27;nin uydurduğu bir özellik ya da sayı varsa siler veya gerçek değerle değiştirir.",
      "lv": 1
     },
     {
@@ -203,7 +227,7 @@
     },
     {
      "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> Commit mesajına &quot;YZ ile ilk site sürümü&quot; yazar. README dosyasına sitenin bağlantısını ekler.",
+     "h": "<b>Haftanın commit&#x27;i:</b> Commit mesajına &quot;Site iskeleti, menü ve giriş bölümü&quot; yazar. README dosyasına sitenin bağlantısını ekler.",
      "lv": 1
     },
     {

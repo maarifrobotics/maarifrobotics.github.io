@@ -127,6 +127,11 @@
     },
     {
      "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Yorumlar bölümündeki &quot;Yakında&quot; yazısını kullanıcı testinden izinle alınan gerçek yorumlarla değiştirir. Böylece sitenin bütün bölümleri tamamlanmış olur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
      "h": "<b>Haftanın commit&#x27;i:</b> Son hâlini yükler. Commit mesajında hangi geri bildirimi uyguladığını yazar. README dosyasındaki site bağlantısının çalıştığını kontrol eder.",
      "lv": 1
     },
