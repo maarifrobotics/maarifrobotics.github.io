@@ -1,1 +1,469 @@
-{"no": 18, "meta": {"Konu": "Otonom Görev ve Robot Parkuru (Modlar ve Takım Çalışması)", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "Araştırmacı", "Davranış Göstergesi": "Araştırmalarının sonuçlarını kanıta dayandırır."}, "kazanim": ["Kumandayla seçilen modlara göre çizgi izleyen ya da engelden kaçan bir robot programlar.", "Farklı ayarları ölçerek karşılaştırır ve en iyi ayarı ölçüm sonuçlarına göre seçer."], "materyal": ["IRremote kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları", "Projeksiyon veya akıllı tahta", "Tamamlanmış araç: L298N ve motorlar, IR alıcı, HC-SR04, 2 çizgi sensörü. IR kumanda", "Ortak parkur: siyah bant, bitiş için kalın yatay bant, çizginin üzerine konulacak bir kutu. Kronometre olarak telefon kullanılır.", "Deneme no, hiz, donus, tur süresi ve çizgiden çıkıp çıkmadığı sütunlarını içeren ölçüm çizelgesi"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Son üç haftanın tahtada özeti çıkarılarak derse başlanır: 15. haftada araç kumandayla sürüldü, 16. haftada çizgiyi izledi, 17. haftada engellerden kaçtı. Sınıfa sorulur: &quot;Gerçek bir depo robotu bunların hangisini yapar?&quot; Cevap: hepsini. Görevine göre kumandayla yönlendirilir, yolunu çizgiyle bulur, önüne biri çıkınca durur.", "lv": 0}, {"t": "li", "h": "Bugünün görevi açıklanır: robot kumandadan 1&#x27;e basılınca çizgiyi izleyecek, 2&#x27;ye basılınca engelden kaçarak dolaşacak, OK tuşuyla duracak. Çizgi izlerken önüne bir kutu konulursa çarpmadan bekleyecek, kutu kaldırılınca devam edecek.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün takımların &quot;bizim robot daha hızlı&quot; demek yerine bunu ölçümle göstereceği belirtilir. Araştırmacı bireylerin araştırmalarının sonuçlarını kanıta dayandırdığı açıklanır. Her ayar değişikliğinin çizelgeye yazılacağı ve en iyi ayarın tahmine değil, ölçülen tur sürelerine göre seçileceği vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Modlu robotların nasıl çalıştığı anlatılır: Aynı robot farklı görevler için farklı modlarda çalışabilir: çizgi izleme, engelden kaçma veya bekleme. Kumanda yalnızca modu seçer, robot o moddaki davranışı kendisi yürütür.", "lv": 0}, {"t": "li", "h": "Takım çalışmasının yazılımdaki yeri açıklanır: Büyük projelerde her kişi bir bölümden sorumlu olur. Bölümlerin fonksiyonlara ayrılması, herkesin kendi kısmını diğerlerini bozmadan geliştirmesini sağlar.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Robot süpürgelerin otomatik, kenar temizleme ve nokta temizleme modları vardır. Robot yarışmalarında takımlar da görevleri modlara bölerek robotlarını hazırlar.", "lv": 0}, {"t": "li", "h": "Mod kavramı hatırlatılır: 13. haftadaki kartlı kapı sisteminde de KAPALI ve KURULU gibi modlar vardı. Bu kez enum ile üç mod tanımlanır: DUR, CIZGI, ENGEL. Kumandadan gelen tuş yalnızca modu değiştirir. Hareketi loop() içindeki mod kontrolü belirler.", "lv": 0}, {"t": "li", "h": "Aracın 15, 16 ve 17. haftalardaki bağlantıların birleşiminden oluşan tüm bağlantıları aşağıdadır:", "lv": 0}, {"t": "img", "src": "gorseller/img030.jpg", "cap": "<b>Şekil 18a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img031.jpg", "cap": "<b>Şekil 18b: Breadboard üzerinde kurulum. </b>Aracın tamamlanmış bağlantılarıdır. Çizgi sensörleri gerçekte aracın ön altına, HC-SR04 önüne, IR alıcı kumandanın görebileceği bir yere sabitlenir. ENA ve ENB jumperları çıkarılır. Pilin − ucu, L298N GND klemensi ve Arduino GND birbirine bağlanarak ortak GND oluşturulur. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "l298n", "pinler": ["OUT1", "OUT2", "OUT3", "OUT4", "12V", "GND", "IN1", "IN2", "ENA", "IN3", "IN4", "ENB"], "bag": {"OUT1": null, "OUT2": null, "OUT3": null, "OUT4": null, "12V": null, "GND": null, "IN1": 8, "IN2": 7, "ENA": 9, "IN3": 12, "IN4": 13, "ENB": 10}}, {"tur": "modul", "tip": "motorA", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "motorB", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "pil", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 2}}, {"tur": "ir", "bacak": {"OUT": ["f", 3], "GND": ["f", 4], "VCC": ["f", 5]}, "pin": 2}, {"tur": "hcsr04", "bacak": {"VCC": ["f", 9], "Trig": ["f", 10], "Echo": ["f", 11], "GND": ["f", 12]}, "trig": 4, "echo": 5}, {"tur": "cizgi", "bacak": {"VCC": ["f", 16], "GND": ["f", 17], "DO": ["f", 18]}, "ad": "sol", "pin": 14}, {"tur": "cizgi", "bacak": {"VCC": ["f", 21], "GND": ["f", 22], "DO": ["f", 23]}, "ad": "sag", "pin": 15}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 4]}, "b": {"ray": "-", "sut": 4}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 5]}, "b": {"ray": "+", "sut": 5}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 9]}, "b": {"ray": "+", "sut": 9}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 12]}, "b": {"ray": "-", "sut": 12}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 16]}, "b": {"ray": "+", "sut": 16}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 17]}, "b": {"ray": "-", "sut": 17}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 21]}, "b": {"ray": "+", "sut": 21}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 22]}, "b": {"ray": "-", "sut": 22}}, {"tur": "kablo", "renk": "#f2b705", "a": {"ard": "2"}, "b": {"d": ["j", 3]}}, {"tur": "kablo", "renk": "#7b4a26", "a": {"ard": "4"}, "b": {"d": ["j", 10]}}, {"tur": "kablo", "renk": "#17b3c1", "a": {"ard": "5"}, "b": {"d": ["j", 11]}}, {"tur": "kablo", "renk": "#eee", "a": {"ard": "A0"}, "b": {"d": ["j", 18]}}, {"tur": "kablo", "renk": "#555", "a": {"ard": "A1"}, "b": {"d": ["j", 23]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "l298n", "p": "GND"}, "b": {"ray": "-", "sut": 30}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "l298n", "p": "IN1"}, "b": {"ard": "8"}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "l298n", "p": "IN2"}, "b": {"ard": "7"}}, {"tur": "kablo", "renk": "#8e44ad", "a": {"mod": "l298n", "p": "ENA"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"mod": "l298n", "p": "IN3"}, "b": {"ard": "12"}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"mod": "l298n", "p": "IN4"}, "b": {"ard": "13"}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"mod": "l298n", "p": "ENB"}, "b": {"ard": "10"}}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"], ["3. IR alıcı (VS1838B)", "OUT → f3, GND → f4, VCC → f5"], ["4. HC-SR04 sensörü", "VCC → f9, Trig → f10, Echo → f11, GND → f12"], ["5. sol çizgi sensörü", "VCC → f16, GND → f17, DO → f18"], ["6. sağ çizgi sensörü", "VCC → f21, GND → f22, DO → f23"], ["7. L298N", "ENA ve ENB üzerindeki köprü görevi gören küçük jumperlar çıkarılır. Bu pinlere Arduino ~9 ve ~10 bağlanır"], ["8. Kablo (siyah)", "breadboard j4 → breadboard alt − (mavi) şerit, 4. sütun"], ["9. Kablo (kırmızı)", "breadboard j5 → breadboard alt + (kırmızı) şerit, 5. sütun"], ["10. Kablo (kırmızı)", "breadboard j9 → breadboard alt + (kırmızı) şerit, 9. sütun"], ["11. Kablo (siyah)", "breadboard j12 → breadboard alt − (mavi) şerit, 12. sütun"], ["12. Kablo (kırmızı)", "breadboard j16 → breadboard alt + (kırmızı) şerit, 16. sütun"], ["13. Kablo (siyah)", "breadboard j17 → breadboard alt − (mavi) şerit, 17. sütun"], ["14. Kablo (kırmızı)", "breadboard j21 → breadboard alt + (kırmızı) şerit, 21. sütun"], ["15. Kablo (siyah)", "breadboard j22 → breadboard alt − (mavi) şerit, 22. sütun"], ["16. Kablo (sarı)", "Arduino 2 → breadboard j3"], ["17. Kablo (kahverengi)", "Arduino 4 → breadboard j10"], ["18. Kablo (turkuaz)", "Arduino ~5 → breadboard j11"], ["19. Kablo (beyaz)", "Arduino A0 → breadboard j18"], ["20. Kablo (gri)", "Arduino A1 → breadboard j23"], ["21. Kablo (kırmızı)", "L298N motor klemensleri OUT1 pini → sol motor + pini"], ["22. Kablo (siyah)", "L298N motor klemensleri OUT2 pini → sol motor − pini"], ["23. Kablo (kırmızı)", "L298N motor klemensleri OUT3 pini → sağ motor + pini"], ["24. Kablo (siyah)", "L298N motor klemensleri OUT4 pini → sağ motor − pini"], ["25. Kablo (kırmızı)", "Pil yuvası (7–9 V) + pini → L298N güç klemensi 12V pini"], ["26. Kablo (siyah)", "Pil yuvası (7–9 V) − pini → L298N güç klemensi GND pini"], ["27. Kablo (siyah)", "L298N güç klemensi GND pini → breadboard alt − (mavi) şerit, 30. sütun"], ["28. Kablo (sarı)", "L298N IN1 pini → Arduino 8"], ["29. Kablo (mavi)", "L298N IN2 pini → Arduino 7"], ["30. Kablo (mor)", "L298N ENA pini → Arduino ~9"], ["31. Kablo (turuncu)", "L298N IN3 pini → Arduino 12"], ["32. Kablo (yeşil)", "L298N IN4 pini → Arduino 13"], ["33. Kablo (pembe)", "L298N ENB pini → Arduino ~10"]]}, {"t": "kodsatir", "h": "#include &lt;IRremote.hpp&gt;             // IRremote kütüphanesini ekler"}, {"t": "kodsatir", "h": "// Otonom görev: kumandayla mod seçilir"}, {"t": "kodsatir", "h": "// 1 = çizgi izle, 2 = engelden kaç, OK = dur"}, {"t": "kodsatir", "h": "const int IR_PIN = 2;               // 2 numaralı pin"}, {"t": "kodsatir", "h": "const int TRIG = 4;                 // 4 numaralı pin"}, {"t": "kodsatir", "h": "const int ECHO = 5;                 // 5 numaralı pin"}, {"t": "kodsatir", "h": "const int SOL_S = A0;               // sol çizgi sensörü"}, {"t": "kodsatir", "h": "const int SAG_S = A1;               // sağ çizgi sensörü"}, {"t": "kodsatir", "h": "const int SIYAH = HIGH;             // siyahta okunan değer"}, {"t": "kodsatir", "h": "// sol motor (ENA hız: PWM)"}, {"t": "kodsatir", "h": "const int IN2 = 7, IN1 = 8, ENA = 9;  // sol motor pinleri"}, {"t": "kodsatir", "h": "// sağ motor (ENB hız: PWM)"}, {"t": "kodsatir", "h": "const int ENB = 10, IN3 = 12, IN4 = 13;  // sağ motor pinleri"}, {"t": "kodsatir", "h": "// kumanda kodları: 15. haftadaki tablodan"}, {"t": "kodsatir", "h": "// mod tuşlarının kodları"}, {"t": "kodsatir", "h": "const uint8_t TUS1 = 0x45, TUS2 = 0x46, TUS_OK = 0x1C;"}, {"t": "kodsatir", "h": "enum Mod { DUR, CIZGI, ENGEL };     // üç mod"}, {"t": "kodsatir", "h": "Mod mod = DUR;                      // başlangıç modu"}, {"t": "kodsatir", "h": "const int ENGEL_MESAFE = 20;        // engel mesafesi (cm)"}, {"t": "kodsatir", "h": "int hiz = 140;                      // ileri hız"}, {"t": "kodsatir", "h": "int donus = 90;                     // dönüş hızı"}, {"t": "kodsatir", "h": "unsigned long sonOlcum = 0;         // son ölçüm zamanı"}, {"t": "kodsatir", "h": "int mesafe = 999;                   // son ölçülen mesafe"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"}, {"t": "kodsatir", "h": "  // IR alıcıyı başlatır"}, {"t": "kodsatir", "h": "  IrReceiver.begin(IR_PIN, DISABLE_LED_FEEDBACK);"}, {"t": "kodsatir", "h": "  pinMode(TRIG, OUTPUT);            // TRIG pinini çıkış yapar"}, {"t": "kodsatir", "h": "  pinMode(ECHO, INPUT);             // ECHO pinini giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(SOL_S, INPUT);            // SOL_S pinini giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(SAG_S, INPUT);            // SAG_S pinini giriş yapar"}, {"t": "kodsatir", "h": "  // bütün motor pinleri"}, {"t": "kodsatir", "h": "  int pinler[] = {IN1, IN2, ENA, IN3, IN4, ENB};"}, {"t": "kodsatir", "h": "  for (int p : pinler) pinMode(p, OUTPUT);  // hepsini çıkış yapar"}, {"t": "kodsatir", "h": "  motorlar(0, 0);                   // iki motoru durdurur"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  // 1) kumandadan mod seçimi"}, {"t": "kodsatir", "h": "  if (IrReceiver.decode()) {        // kumanda sinyali geldi mi?"}, {"t": "kodsatir", "h": "    uint8_t k = IrReceiver.decodedIRData.command;  // tuş kodu"}, {"t": "kodsatir", "h": "    IrReceiver.resume();            // yeni sinyali bekler"}, {"t": "kodsatir", "h": "    if (k == TUS1) mod = CIZGI;     // 1: çizgi modu"}, {"t": "kodsatir", "h": "    else if (k == TUS2) mod = ENGEL;  // 2: engel modu"}, {"t": "kodsatir", "h": "    else if (k == TUS_OK) mod = DUR;  // OK: dur"}, {"t": "kodsatir", "h": "    Serial.print(&quot;Mod: &quot;);          // seri ekrana yazar"}, {"t": "kodsatir", "h": "    Serial.println(mod);  // mod değerini yazar, satırı bitirir"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  // 2) mesafe 100 ms&#x27;de bir ölçülür (her turda değil)"}, {"t": "kodsatir", "h": "  if (millis() - sonOlcum &gt;= 100) {  // 100 ms geçti mi?"}, {"t": "kodsatir", "h": "    sonOlcum = millis();            // zamanı günceller"}, {"t": "kodsatir", "h": "    mesafe = mesafeOlc();           // mesafeyi ölçer"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  // 3) moda göre hareket"}, {"t": "kodsatir", "h": "  if (mod == DUR) {                 // dur modunda"}, {"t": "kodsatir", "h": "    motorlar(0, 0);                 // iki motoru durdurur"}, {"t": "kodsatir", "h": "  } else if (mod == CIZGI) {        // çizgi modunda"}, {"t": "kodsatir", "h": "    // güvenlik kuralı: çizgide engel varsa bekle"}, {"t": "kodsatir", "h": "    if (mesafe &lt; ENGEL_MESAFE) motorlar(0, 0);  // engel varsa durur"}, {"t": "kodsatir", "h": "    else cizgiIzle();               // yoksa çizgiyi izler"}, {"t": "kodsatir", "h": "  } else if (mod == ENGEL) {        // engel modunda"}, {"t": "kodsatir", "h": "    if (mesafe &lt; ENGEL_MESAFE) {    // engel yakın mı?"}, {"t": "kodsatir", "h": "      motorlar(-hiz, -hiz);         // geri gider"}, {"t": "kodsatir", "h": "      delay(300);                   // 300 milisaniye bekler"}, {"t": "kodsatir", "h": "      motorlar(hiz, -hiz);          // sağa döner"}, {"t": "kodsatir", "h": "      delay(400);                   // 400 milisaniye bekler"}, {"t": "kodsatir", "h": "      mesafe = mesafeOlc();         // mesafeyi ölçer"}, {"t": "kodsatir", "h": "    } else {"}, {"t": "kodsatir", "h": "      motorlar(hiz, hiz);           // ileri gider"}, {"t": "kodsatir", "h": "    }"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void cizgiIzle() {                  // çizgi izleyen fonksiyon"}, {"t": "kodsatir", "h": "  bool sol = digitalRead(SOL_S) == SIYAH;  // sol sensör çizgide mi?"}, {"t": "kodsatir", "h": "  bool sag = digitalRead(SAG_S) == SIYAH;  // sağ sensör çizgide mi?"}, {"t": "kodsatir", "h": "  if (!sol &amp;&amp; !sag) motorlar(hiz, hiz);  // düz gider"}, {"t": "kodsatir", "h": "  else if (sol &amp;&amp; !sag) motorlar(-donus, hiz);  // sola döner"}, {"t": "kodsatir", "h": "  else if (!sol &amp;&amp; sag) motorlar(hiz, -donus);  // sağa döner"}, {"t": "kodsatir", "h": "  else mod = DUR;                // bitiş çizgisi: görev tamam"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "// pozitif değer ileri, negatif değer geri döndürür"}, {"t": "kodsatir", "h": "void motorlar(int sol, int sag) {   // iki motoru süren fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(IN1, sol &gt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN2, sol &lt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENA, abs(sol));       // sol motor hızı"}, {"t": "kodsatir", "h": "  digitalWrite(IN3, sag &gt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN4, sag &lt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENB, abs(sag));       // sağ motor hızı"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "int mesafeOlc() {                   // mesafe ölçen fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, HIGH);         // TRIG pinini açar (HIGH)"}, {"t": "kodsatir", "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  long sure = pulseIn(ECHO, HIGH, 25000);  // yankı süresini ölçer"}, {"t": "kodsatir", "h": "  // yankı gelmediyse önü açık kabul edilir"}, {"t": "kodsatir", "h": "  if (sure == 0) return 999;        // yankı yoksa çok uzak say"}, {"t": "kodsatir", "h": "  return sure * 0.034 / 2;          // süreyi cm&#x27;ye çevirir"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "Kodun üç noktası üzerinde durulur:", "lv": 0}, {"t": "li", "h": "Mesafe her turda değil 100 milisaniyede bir ölçülür. pulseIn yankıyı beklerken programı durdurur. Çok sık ölçmek robotun çizgiye tepkisini yavaşlatır.", "lv": 1}, {"t": "li", "h": "Çizgi modundaki güvenlik kuralı: önde engel varsa robot motorları durdurur ama modu değiştirmez. Engel kalkınca kendiliğinden devam eder.", "lv": 1}, {"t": "li", "h": "Bitiş çizgisinde iki sensör de siyah gördüğünde mod DUR yapılır. Görev tamamlanmıştır.", "lv": 1}, {"t": "li", "h": "Tuş kodlarının kumandaya göre değişebileceği, 15. haftada kullanılan tablonun burada da geçerli olduğu hatırlatılır.", "lv": 0}, {"t": "li", "h": "Deney yöntemi tanıtılır: Her denemede yalnızca bir değer değiştirilir. Önce hiz, sonra donus değiştirilir. Her ayar üç kez denenir ve ortalama tur süresi yazılır. Çizgiden çıkan deneme geçersiz sayılır.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "Kodu yükler, kumanda tuş kodlarını kontrol eder ve üç modu sırayla dener.", "lv": 1}, {"t": "li", "h": "Çizgi modunda robotun önüne kutu koyar. Robotun durduğunu ve kutu kaldırılınca devam ettiğini gösterir.", "lv": 1}, {"t": "li", "h": "Robotunu ortak parkurda çalıştırır ve bitiş çizgisinde durduğunu görür.", "lv": 1}, {"t": "li", "h": "Mevcut ayarlarla üç tur süresi ölçer ve ölçüm çizelgesine yazar.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "hiz değerini iki farklı değere ayarlayıp her biri için üç tur ölçer. Çizgiden çıkan denemeleri geçersiz sayar.", "lv": 1}, {"t": "li", "h": "Çizelgeye bakarak en iyi ayarı seçer ve seçimini ölçümlerle gerekçelendirir.", "lv": 1}, {"t": "li", "h": "Robotun beklediği süreyi sayan bir sayaç ekler: Engel 5 saniyeden uzun süre kalkmazsa robot geri dönüp bitiş çizgisine değil başlangıca gider. Yaratıcı çözümler de kabul edilir.", "lv": 1}, {"t": "li", "h": "Kodunu hafta18_gorev.ino adıyla kaydeder.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Takımlar en iyi tur sürelerini ve seçtikleri ayarları tahtaya yazar. En hızlı ve en kararlı robotlar ayrı ayrı belirlenir.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: En iyi ayarı neye göre seçtiniz? Neden her ayarı üç kez denedik? Hız arttıkça robotun güvenilirliği nasıl değişti?", "lv": 0}, {"t": "li", "h": "Robot modülünün tamamlandığı, araçların gelecek haftalardaki takım projelerinde de kullanılabileceği belirtilir.", "lv": 0}, {"t": "li", "h": "Gelecek hafta Arduino ile web modülünü birleştireceğimiz Proje 10: Sensör Panosu: Verimi Web&#x27;de Görüyorum konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden kumandasız sürümü kullanmaları yeterlidir: setup() içinde mod = CIZGI yazılarak robot doğrudan çizgi izlemeye başlar. Engel testi ve tur süresi ölçümü takım arkadaşlarıyla birlikte yapılır.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden 3 tuşuyla çalışan üçüncü bir mod eklemeleri istenir: Robot çizgiyi izler, engelle karşılaşınca beklemek yerine engelin etrafından dolaşıp yeniden çizgiyi bulur. Ayrıca ölçüm çizelgesindeki verilerden hız ile tur süresi arasındaki ilişkiyi gösteren bir grafik çizebilirler."]}
+{
+ "no": 18,
+ "meta": {
+  "Konu": "YZ'den Arduino'ya: Model Arduino'yu Yönetiyor",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde yenilikçi yöntemlerden istifade eder."
+ },
+ "kazanim": [
+  "Tarayıcıda çalışan bir YZ modelinin sonucunu Web Serial ile Arduino&#x27;ya komut olarak gönderir.",
+  "Modelin güven skoru ve kararlılığına göre ne zaman komut gönderileceğine karar veren kurallar yazar.",
+  "Kendi eğittiği modeli kendi ürününün Arduino devresine bağlar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları, kamera ve Chrome veya Edge tarayıcısı",
+  "Projeksiyon veya akıllı tahta",
+  "14. haftadaki komut devresi ve kodu: LED, servo ve buzzer",
+  "5. haftada eğitilen Teachable Machine modelinin bağlantısı",
+  "Metin düzenleyici"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "İki parça masaya konarak derse başlanır: bir yanda 5. haftada eğitilen ve 6. haftada koda bağlanan YZ modeli, diğer yanda 14. haftada komutla çalışan Arduino. Sınıfa sorulur: &quot;Model kalemi tanıdığında kapağın kendiliğinden açılması için eksik olan ne?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cevap: aradaki köprü. Bugün tarayıcı, modelin sonucunu 14. haftadaki tek harflik komutlardan birine çevirip USB kablosundan Arduino&#x27;ya gönderecektir. Veri yolculuğu tahtaya çizilir: kamera → model → tarayıcıdaki kural → seri port → Arduino → servo.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bu haftanın yeni bir parça değil, iki modülü birleştiren yenilikçi bir yöntem olduğu belirtilir. Üretken bireylerin ürettiklerinde yenilikçi yöntemlerden yararlandığı açıklanır. Bugün kurulan bağlantının her öğrencinin yıl projesinin kalbi olacağı vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Web Serial tanıtılır: Chrome ve Edge tarayıcılarında bir web sayfasının kullanıcı izniyle USB&#x27;deki bir cihaza bağlanmasını sağlar. Güvenlik nedeniyle hiçbir sayfa izinsiz bağlanamaz, kullanıcı port seçme penceresinden cihazı kendisi seçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu derste p5.js Web Editor yerine bilgisayarda iki dosya kullanılır, çünkü seri porta bağlanan sayfanın tarayıcıda doğrudan açılması gerekir. Önce hafta18_yz.html adlı HTML dosyası yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;!DOCTYPE html&gt;                     &lt;!-- HTML5 belgesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;html lang=&quot;tr&quot;&gt;                    &lt;!-- sayfanın dili Türkçe --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;meta charset=&quot;UTF-8&quot;&gt;            &lt;!-- Türkçe karakterler doğru görünür --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;title&gt;YZ&#x27;den Arduino&#x27;ya&lt;/title&gt;  &lt;!-- sekme başlığı --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;!-- p5.js ve ml5.js kütüphaneleri --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;script src=&quot;https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js&quot;&gt;&lt;/script&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;script src=&quot;https://unpkg.com/ml5@0.12.2/dist/ml5.min.js&quot;&gt;&lt;/script&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/head&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;body&gt;                              &lt;!-- görünen içerik --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;button id=&quot;baglan&quot;&gt;Arduino&#x27;ya bağlan&lt;/button&gt;  &lt;!-- bağlantı düğmesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;p id=&quot;durum&quot;&gt;Bağlı değil&lt;/p&gt;     &lt;!-- durum yazısı --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;script src=&quot;yz_arduino.js&quot;&gt;&lt;/script&gt;  &lt;!-- kendi kodumuz --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/body&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/html&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Ardından aynı klasörde yz_arduino.js dosyası yazılır. MODEL satırına 5. haftada kaydedilen bağlantı, KOMUTLAR satırına da modeldeki sınıf adları birebir aynı yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 5. haftada kaydedilen model bağlantısı (sonunda / olmalı)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const MODEL = &quot;https://teachablemachine.withgoogle.com/models/XXXX/&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// sınıf adı → Arduino komutu (14. haftadaki tablo)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const KOMUTLAR = { &quot;Kalem&quot;: &quot;A&quot;, &quot;Silgi&quot;: &quot;Z&quot;, &quot;Arka plan&quot;: &quot;K&quot; };"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const GUVEN_ESIGI = 0.85;           // bundan az eminse komut gönderilmez"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const KARARLILIK = 5;               // aynı sonuç art arda kaç kez gelmeli"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let siniflandirici, video;          // model ve kamera"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let etiket = &quot;Model yükleniyor...&quot;;  // ekrandaki etiket"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let guven = 0;                      // güven skoru"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let aday = &quot;&quot;, sayac = 0;           // kararlılık sayacı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let yazici = null;                  // seri porta yazan nesne"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let sonKomut = &quot;&quot;;                  // en son gönderilen komut"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function preload() {                // başlamadan önce modeli yükler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  siniflandirici = ml5.imageClassifier(MODEL + &quot;model.json&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function setup() {                  // bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  createCanvas(640, 520);           // tuval"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video = createCapture(VIDEO);     // kamerayı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video.size(640, 480);             // görüntü boyutu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  video.hide();                     // ham videoyu gizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  textSize(20);                     // yazı boyutu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  siniflandirici.classify(video, sonucGeldi);  // ilk tahmini ister"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  document.getElementById(&quot;baglan&quot;).addEventListener(&quot;click&quot;, baglan);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function sonucGeldi(hata, sonuclar) {  // her tahminde çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (hata) { console.error(hata); return; }  // hata varsa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  etiket = sonuclar[0].label;       // en iyi tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  guven = sonuclar[0].confidence;   // tahminin güveni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (guven &gt; GUVEN_ESIGI &amp;&amp; etiket === aday) sayac++;  // aynı sonuç sürüyor"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else { aday = etiket; sayac = 0; }  // sonuç değişti: sayaç sıfırlanır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (sayac &gt;= KARARLILIK) komutGonder(KOMUTLAR[etiket]);  // kararlıysa gönder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  siniflandirici.classify(video, sonucGeldi);  // sıradaki tahmin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "async function baglan() {           // Arduino&#x27;ya bağlanır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!(&quot;serial&quot; in navigator)) {   // tarayıcı destekliyor mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durumYaz(&quot;Bu tarayıcı seri portu desteklemiyor. Chrome/Edge kullanın.&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  try {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const port = await navigator.serial.requestPort();  // kullanıcı portu seçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    await port.open({ baudRate: 9600 });  // Arduino ile aynı hız"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yazici = port.writable.getWriter();  // yazma nesnesini alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durumYaz(&quot;Bağlandı&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } catch (e) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durumYaz(&quot;Bağlanılamadı: Seri Port Ekranı açıksa kapatın.&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.error(e);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function komutGonder(komut) {       // Arduino&#x27;ya tek harf gönderir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!yazici || !komut || komut === sonKomut) return;  // gerek yoksa gönderme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  yazici.write(new TextEncoder().encode(komut));  // harfi baytlara çevirip yollar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  sonKomut = komut;                 // son komutu hatırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function durumYaz(yazi) {           // durum satırını günceller"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  document.getElementById(&quot;durum&quot;).textContent = yazi;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function draw() {                   // sürekli çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  image(video, 0, 0);               // kamerayı çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  noStroke();                       // kenar çizgisi yok"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  fill(0);                          // siyah şerit"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  rect(0, 480, width, 40);          // alt şerit"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  fill(255);                        // beyaz yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  text(etiket + &quot;  %&quot; + nf(guven * 100, 2, 1) + &quot;   komut: &quot; + sonKomut, 10, 507);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Üç kural vurgulanır: <b>Güven eşiği:</b> model yeterince emin değilse hiçbir şey yapılmaz. <b>Kararlılık:</b> aynı sonuç art arda beş kez gelmeden komut gönderilmez, böylece bir anlık yanlış tahmin kapağı açmaz. <b>Tekrar yok:</b> aynı komut üst üste gönderilmez, Arduino gereksiz yere meşgul edilmez.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kullanım sırası gösterilir: Arduino&#x27;ya 14. haftanın kodu yüklenir ve Seri Port Ekranı kapatılır, çünkü bir port aynı anda tek programa açılabilir. hafta18_yz.html Chrome ile açılır, kamera izni verilir, Arduino&#x27;ya bağlan düğmesiyle port seçilir. Kameraya kalem gösterilince kapak açılır, silgi gösterilince kapanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Arduino&#x27;ya 14. haftanın komut kodunu yükler ve Seri Port Ekranı&#x27;nı kapatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İki dosyayı aynı klasörde oluşturur, MODEL satırına kendi model bağlantısını, KOMUTLAR satırına kendi sınıf adlarını yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Sayfayı Chrome veya Edge ile açar, Arduino&#x27;ya bağlanır ve her sınıfın doğru komutu gönderdiğini test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "GUVEN_ESIGI ve KARARLILIK değerlerini değiştirip ürününün ne kadar hızlı ve ne kadar güvenilir tepki verdiğini karşılaştırır. Ürünü için en uygun değerleri not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Dosyalarını hafta18_yz.html, yz_arduino.js ve hafta18_komut.ino adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "15. haftadaki ışık ve ses dilini ekler: komut gelince Arduino tanidim(), güven düşükken hata() çalıştırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Arduino&#x27;nun gönderdiği OK satırlarını da okuyup sayfada gösterir. Bunun için 29. haftada kullanılacak okuma döngüsüne bakılabilir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci ürününün ilk YZ bağlantısını canlı gösterir. Sınıf, modelin yanıldığı anlarda Arduino&#x27;nun ne yaptığını izler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kararlılık sayacı olmasaydı ne olurdu? Güven eşiğini çok yüksek ya da çok düşük seçmek ürünü nasıl etkiler? Model yanıldığında ürününüzde kimin zararı olabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu bağlantının üzerine ürünün tamamını tasarlayacağımız Ürünüm 1: Tasarım konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere iki dosya hazır verilir. Yalnızca MODEL ve KOMUTLAR satırlarını kendi modellerine göre değiştirip sistemi çalıştırmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden modelin güven skorunu sayı olarak Arduino&#x27;ya göndermeleri istenir: örneğin G85 gibi bir komutla LCD&#x27;de güven yüzdesi gösterilir. Ayrıca 7. haftadaki konuşma tanımayla sesli komut gönderen bir sürüm deneyebilirler."
+ ]
+}

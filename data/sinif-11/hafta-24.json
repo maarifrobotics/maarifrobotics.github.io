@@ -1,22 +1,20 @@
 {
  "no": 24,
  "meta": {
-  "Konu": "Bilgisayar Nasıl \"Görür\"? Görüntü Tanımanın Mantığı",
+  "Konu": "CSS ile Sayfayı Biçimlendirme",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Araştırmacı",
-  "Davranış Göstergesi": "Problem çözme basamaklarını bilir."
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
  },
  "kazanim": [
-  "Bir görüntünün bilgisayarda sayılarla temsil edildiğini açıklar.",
-  "Piksel, çözünürlük ve renk kanalı kavramlarını tanır.",
-  "p5.js ile bir görüntünün piksel değerlerine erişip üzerinde işlem yapar."
+  "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
+  "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrenci bilgisayarları",
   "Projeksiyon veya akıllı tahta",
-  "editor.p5js.org adresindeki p5.js Web Editor",
-  "Öğrencilerin yükleyeceği, kendi çektikleri veya telif sorunu olmayan birer fotoğraf",
-  "Kareli kâğıt ve kalem"
+  "Metin düzenleyici ve tarayıcı",
+  "Öğrencilerin geçen haftadan HTML dosyaları"
  ],
  "araclar": [],
  "baglanti": null,
@@ -27,37 +25,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Akıllı tahtada bir fotoğraf çok fazla büyütülerek derse başlanır. Görüntünün renkli kareciklere ayrıldığı gösterilir. Sınıfa sorulur: &quot;Bilgisayar bu fotoğrafta bir yüz görüyor mu, yoksa başka bir şey mi görüyor?&quot;",
+     "h": "Geçen haftaki sade HTML sayfası ile aynı içeriğin biçimlendirilmiş hâli tahtada yan yana gösterilerek derse başlanır. Sınıfa sorulur: &quot;İçerik aynı. Peki fark neyden kaynaklanıyor?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Temel gerçek belirtilir: bilgisayar görüntü görmez, sayı tablosu görür. Her piksel bir sayıdır. Renkli görüntülerde her piksel kırmızı, yeşil ve mavi için üç ayrı sayı taşır.",
+     "h": "CSS&#x27;in görevi tanıtılır: HTML ne olduğunu söyler, CSS nasıl görüneceğini söyler. İçerik ile görünümün ayrılmasının, aynı içeriğin farklı görünümlerle sunulabilmesini sağladığı belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bir hesap yapılır: 100 × 100 piksellik küçük bir renkli fotoğraf bile 30.000 sayı demektir. Bu yüzden görüntü tanımanın kuralla yazılamayacak kadar karmaşık olduğu, geçen haftaki tartışmanın buraya bağlandığı vurgulanır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Bu hafta kullanılacak araç tanıtılır: p5.js Web Editor. Tarayıcıda açılan, kurulum istemeyen bir JavaScript ortamıdır. Bir görselin tek tek piksellerine erişmeyi sağlar.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Sürüm notu:</b> p5.js Web Editor yeni projeleri p5.js 2 sürümüyle açar. Bu modüldeki kodlar preload() kullandığı için p5.js 1 sürümüne göre yazılmıştır. p5.js 2&#x27;de preload() yoktur. Bu yüzden her yeni projede sağ üstteki dişli simgeli Ayarlar → Library Management → p5.js Version listesinden 1.11.13 seçilir. Seçilen sürüm sağ üstte görünür. 25. haftada eklenecek ml5.js 0.12.2 de yalnızca p5.js 1 ile çalışır.",
-     "lv": 0
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img033.jpg",
-     "cap": "<b>Şekil 24a: </b>Dişli simgeli Ayarlar → Library Management → p5.js Version listesinden 1.11.13 seçilir. Yanındaki Not Maintained ifadesi bu sürümün artık geliştirilmediğini belirtir. Ders kodları bu sürümle sorunsuz çalışır."
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Karmaşık görünen bir işin, adımlarına ayrıldığında anlaşılır hâle geldiği belirtilir. Araştırmacı bireylerin problem çözme basamaklarını bildiği açıklanır. &quot;Bilgisayar nasıl görüyor?&quot; sorusunun sihirli bir cevabı olmadığı, görüntüyü sayıya çevirmek, sayılardan desen çıkarmak ve desenleri karşılaştırmak gibi basamaklara ayrıldığında çözülebildiği vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sayfanın yalnızca çalışmasının yetmediği, aynı zamanda okunur ve göze hoş olması gerektiği belirtilir. Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. İyi bir geliştiricinin de içeriği doğru sunmanın yanında düzenli ve zarif bir görünüm kurmaya özen gösterdiği vurgulanır.",
      "lv": 0
     }
    ]
@@ -68,74 +46,76 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Bilgisayarın bir görüntüyü nasıl gördüğü anlatılır: Bilgisayar için bir fotoğraf, her biri kırmızı, yeşil ve mavi değerlerinden oluşan piksellerin dizisidir. Görüntü işleme, bu sayılar üzerinde hesap yapmaktır.",
+     "h": "CSS&#x27;in ne işe yaradığı anlatılır: CSS, sayfanın renklerini, yazı tiplerini, boşluklarını ve yerleşimini belirler. İçerik HTML&#x27;de, görünüm CSS&#x27;te tutulduğu için aynı içerik farklı görünümlerle sunulabilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Kenar bulmanın görüntü tanımadaki yeri açıklanır: Komşu pikseller arasındaki büyük parlaklık farkları, nesnelerin kenarlarını gösterir. Görüntü tanıyan yapay zekâ modellerinin ilk katmanları da önce bu tür kenarları ve şekilleri bulur.",
+     "h": "Stilin ayrı dosyada tutulmasının faydası açıklanır: Yüzlerce sayfalık bir sitede bütün sayfalar aynı CSS dosyasına bağlanır. Sitenin rengini değiştirmek için tek bir dosyayı düzenlemek yeterli olur.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Telefon kameralarının portre modu, belge tarama uygulamalarının kâğıdın kenarını bulması ve plaka okuma sistemleri bu hafta yapılan işlemlerin gelişmiş hâlleridir.",
+     "h": "Gerçek hayattan bir örnek verilir: Birçok sitenin &quot;karanlık mod&quot; seçeneği, aynı HTML içeriğine farklı bir CSS uygulanmasıyla çalışır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Önce kâğıt üzerinde bir gösterim yapılır. Tahtaya 8 × 8&#x27;lik ızgara çizilip içine sayılar yazılır. 0 siyahı, 255 beyazı gösterir. Öğrencilerden yalnızca sayılara bakarak hangi şeklin çizildiğini tahmin etmeleri istenir. &quot;Sayı tablosundan desen okuma&quot; fikri böyle somutlaşır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Görüntü tanımanın basamakları tahtaya yazılır:",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Görüntüyü piksellere, yani sayılara çevir",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Griye çevirme ve boyut küçültme ile gereksiz bilgiyi azalt",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Kenarlar ve köşeler gibi anlamlı desenleri bul",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Bu desenleri göz, burun veya tekerlek gibi daha büyük parçalara birleştir",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Öğrenilen örneklerle karşılaştırıp en olası cevabı ver",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "p5.js editörü akıllı tahtada açılır. Önce bir görsel yüklenip ekrana çizilir:",
+     "h": "CSS&#x27;in üç ekleme yolu kısaca tanıtılır: etiket içi, sayfa içi &lt;style&gt; ve ayrı dosya. Profesyonel yolun ayrı dosya olduğu belirtilir:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "let foto;                           // fotoğraf değişkeni"
+     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
     },
     {
      "t": "kodsatir",
-     "h": "function preload() {                // başlamadan önce yükler"
+     "h": "    &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
     },
     {
      "t": "kodsatir",
-     "h": "  // sol paneldeki dosya listesine yüklenir"
+     "h": "    &lt;title&gt;İlk Sayfam&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
     },
     {
      "t": "kodsatir",
-     "h": "  foto = loadImage(&quot;foto.jpg&quot;);"
+     "h": "    &lt;!-- CSS dosyasını bağlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/head&gt;"
+    },
+    {
+     "t": "li",
+     "h": "stil.css dosyası birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "body {                              /* bütün sayfanın stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    background-color: #f4f4f4;      /* arka plan rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    font-family: Arial, sans-serif;  /* yazı tipi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    color: #333333;                 /* yazı rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    margin: 0;                      /* dış boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 20px;                  /* iç boşluk */"
     },
     {
      "t": "kodsatir",
@@ -143,15 +123,51 @@
     },
     {
      "t": "kodsatir",
-     "h": "function setup() {                  // bir kez çalışır"
+     "h": "h1 {                                /* h1 öğelerinin stili */"
     },
     {
      "t": "kodsatir",
-     "h": "  createCanvas(foto.width, foto.height);  // fotoğraf boyutunda tuval"
+     "h": "    color: #1a5276;                 /* yazı rengi */"
     },
     {
      "t": "kodsatir",
-     "h": "  image(foto, 0, 0);                // fotoğrafı çizer"
+     "h": "    text-align: center;             /* yazı hizalaması */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "p {                                 /* p öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    line-height: 1.6;               /* satır aralığı */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    font-size: 16px;                /* yazı boyutu */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "ul {                                /* ul öğelerinin stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    background-color: #ffffff;      /* arka plan rengi */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 15px 30px;             /* iç boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
     },
     {
      "t": "kodsatir",
@@ -159,151 +175,42 @@
     },
     {
      "t": "li",
-     "h": "<b>Tek pikselin sayı olduğu</b> canlı gösterilir. Fotoğrafın üzerine tıklandığında o pikselin üç değeri konsola yazdırılır:",
+     "h": "Seçici mantığı tanıtılır: p gibi etiket seçici, .vurgu gibi sınıf seçici ve #baslik gibi kimlik seçici. Sınıfın birden fazla öğede, kimliğin ise tek bir öğede kullanıldığı vurgulanır:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "function mousePressed() {           // tıklanınca çalışır"
+     "h": "&lt;p class=&quot;vurgu&quot;&gt;Bu paragraf öne çıkarılmıştır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
     },
     {
      "t": "kodsatir",
-     "h": "  let renk = get(mouseX, mouseY);   // tıklanan pikselin rengi"
+     "h": ".vurgu {                            /* vurgu sınıfının stili */"
     },
     {
      "t": "kodsatir",
-     "h": "  // renk değerlerini yazar"
+     "h": "    background-color: #fff3cd;      /* arka plan rengi */"
     },
     {
      "t": "kodsatir",
-     "h": "  console.log(&quot;R:&quot;, red(renk), &quot;G:&quot;, green(renk), &quot;B:&quot;, blue(renk));"
+     "h": "    border-left: 4px solid #f39c12;  /* sol kenarlık */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    padding: 10px;                  /* iç boşluk */"
     },
     {
      "t": "kodsatir",
      "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kutu modeli kısaca gösterilir: padding iç boşluk, border kenarlık, margin ise dış boşluktur. Tarayıcıda bir öğe incelenerek bu üç katman fark ettirilir.",
+     "lv": 0
     },
     {
      "t": "img",
-     "src": "gorseller/img034.jpg",
-     "cap": "<b>Şekil 24b: </b>Fotoğrafa tıklanınca konsola o pikselin kırmızı, yeşil ve mavi değerleri yazılır: açık mavi arka plan R 208, G 227, B 244. Koyu mavi alan R 46, G 93, B 137. Bu örnekte fotoğraf bir adresten yüklendi. Editöre kendi dosyanızı yüklemek için oturum açmak gerekir."
-    },
-    {
-     "t": "li",
-     "h": "Gökyüzüne, bir gölgeye ve beyaz bir alana tıklanıp sayıların nasıl değiştiği izlenir. Bu anın dersin can alıcı noktası olduğu vurgulanır: gördüğümüz renk, bilgisayar için üç sayıdır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Griye çevirme iki aşamada gösterilir. Önce p5&#x27;in hazır komutu çalıştırılır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "filter(GRAY);                       // resmi griye çevirir"
-    },
-    {
-     "t": "li",
-     "h": "Ardından sorulur: &quot;Peki bu komut perde arkasında ne yapıyor?&quot; ve aynı işlem elle kodlanır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "function griYap() {                 // elle griye çeviren fonksiyon"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  loadPixels();                     // piksellere erişimi açar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  for (let i = 0; i &lt; pixels.length; i += 4) {  // her piksel için"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // RGB ortalaması"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    let gri = (pixels[i] + pixels[i + 1] + pixels[i + 2]) / 3;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    pixels[i]     = gri;   // kırmızı"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    pixels[i + 1] = gri;   // yeşil"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    pixels[i + 2] = gri;   // mavi"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  updatePixels();                   // değişiklikleri ekrana yansıtır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "li",
-     "h": "i += 4 neden yazıldığı açıklanır: her piksel dört sayı kaplar (R, G, B ve saydamlık). Griye çevirmenin veriyi üçte bire indirdiği, bu yüzden çoğu işlemde ilk adım olduğu belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Çözünürlük düşürme</b> gösterilir. Bilginin nerede kaybolduğu fark ettirilir:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "function pikselleştir(blok) {       // pikselleştiren fonksiyon"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  image(foto, 0, 0);                // fotoğrafı çizer"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  noStroke();                       // kenar çizgisini kaldırır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  for (let y = 0; y &lt; height; y += blok) {  // satırlar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    for (let x = 0; x &lt; width; x += blok) {  // sütunlar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      fill(get(x, y));              // o noktanın rengini alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      rect(x, y, blok, blok);       // kare çizer"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "li",
-     "h": "blok değeri 2, 5, 10, 20 yapılarak görüntünün hangi noktada tanınamaz hâle geldiği izlenir.",
-     "lv": 0
+     "src": "gorseller/img002.jpg",
+     "cap": "<b>Şekil 24a: </b>Bir öğeye sağ tıklayıp İncele denilince geliştirici araçları açılır. Computed sekmesindeki kutu modeli margin, border, padding ve içerik katmanlarını gösterir. Aynı renkler sayfada da belirir. Türkçe Chrome&#x27;da sekmeler Öğeler, Konsol gibi Türkçe adlarla görünebilir."
     }
    ]
   },
@@ -318,22 +225,37 @@
     },
     {
      "t": "li",
-     "h": "Kareli kâğıtta 8 × 8&#x27;lik bir ızgaraya harf, rakam veya kalp gibi basit bir şekil çizip her kareye 0 ile 255 arasında değer yazar. Kâğıdını bir arkadaşıyla değiştirip yalnızca sayılara bakarak şekli tahmin etmeye çalışır.",
+     "h": "Geçen haftaki HTML dosyasının yanına stil.css dosyası oluşturup &lt;link&gt; ile bağlar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "p5.js editöründe hesap açıp yeni bir proje oluşturur ve kendi fotoğrafını yükler.",
+     "h": "Şu iki görevi tamamlar:",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "mousePressed() ile fotoğrafın aydınlık, karanlık ve renkli alanlarına tıklayıp okuduğu RGB değerlerini bir tabloya not eder.",
+     "h": "Sayfanın arka plan rengini, yazı tipini ve metin rengini belirler.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Başlıkları ve paragrafları farklı biçimlendirir. Satır aralığı ve hizalama ayarlar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "<b>Yaz → Sor → Açıkla:</b> YZ aracından ürününe uygun, birbiriyle uyumlu üç ya da dört renkten oluşan bir palet ve iki yazı tipi önerisi ister. Önerilen renk kodlarını kendi stil.css dosyasına uygular ve her rengi nerede, neden kullandığını yorum satırıyla açıklar. Yazı ile arka plan arasındaki kontrastın okunur olduğunu kendi gözüyle kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Projesini hafta24_goruntu adıyla kaydeder.",
+     "h": "Dosyalarını hafta24_index.html ve stil.css adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> index.html ve stil.css dosyalarını depoya yükler. Commit mesajında bu haftanın değişikliğini bir cümleyle anlatır.",
      "lv": 1
     },
     {
@@ -343,22 +265,22 @@
     },
     {
      "t": "li",
-     "h": "Hazır filter(GRAY) komutunu çalıştırır, ardından griye çevirmeyi kendisi kodlayarak aynı sonucu üretir.",
+     "h": ".vurgu gibi bir sınıf seçici tanımlayıp en az iki öğeye uygular.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Çözünürlük düşürme fonksiyonunu farklı blok değerleriyle çalıştırıp görüntünün hangi değerde tanınamaz olduğunu belirler.",
+     "h": "padding ve margin değerlerini değiştirerek aradaki farkı gözlemler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "filter(THRESHOLD, 0.5) komutunu deneyip eşik değerini değiştirerek şeklin sınırlarının nasıl ortaya çıktığını gözlemler.",
+     "h": "Uyumlu bir renk paleti seçmeye ve sayfayı okunur tutmaya dikkat eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Bir görüntü tanıma sisteminin hangi durumlarda yanılabileceğine dair en az üç örnek yazar. Kötü ışık, bulanıklık, nesnenin yarısının görünmesi ve benzer şekilli farklı nesneler buna örnektir.",
+     "h": "Ürününün logosu için kâğıda bir taslak çizer veya YZ aracıyla bir logo görseli üretir. Üretilmiş bir görsel kullanırsa bunu sitede belirtmesi gerektiğini not eder.",
      "lv": 1
     }
    ]
@@ -369,53 +291,29 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Öğrenciler kâğıt üzerindeki tahmin oyununun sonuçlarını ve çözünürlüğün hangi değerde görüntüyü tanınamaz kıldığını paylaşır.",
+     "h": "Birkaç öğrenci sayfasının önceki ve sonraki hâlini gösterir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Görüntü tanımanın basamakları nelerdi? Tıkladığın piksellerin sayıları neden bu kadar farklıydı? Griye çevirmek veriyi neden azaltıyor? Bilgisayarın &quot;gördüğü&quot; ile senin gördüğün arasındaki fark ne?",
+     "h": "Ders şu sorularla değerlendirilir: padding ile margin arasındaki fark neydi? Sınıf seçiciyi neden kullandınız? Sayfanızı okunur kılmak için hangi kararı verdiniz?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bu işlemleri sıfırdan yazıp bir nesneyi tanıyacak seviyeye gelmenin çok uzun süreceği, ancak başkalarının eğitip paylaştığı hazır modellerin kullanılabileceği belirtilir. Bir sonraki haftada kullanılacak ml5.js kütüphanesinin de bu p5.js ortamı üzerine kurulu olduğu söylenir.",
+     "h": "Sayfanın artık düzenli göründüğü, ancak telefonda açıldığında düzenin bozulabileceği fark ettirilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta bu hazır modelleri kendi sayfamıza bağlayacağımız Hazır Yapay Zekâ Servislerini Uygulamaya Bağlamak konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta bu sorunu çözecek duyarlı, yani responsive tasarım ve sayfa düzeni konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere görseli yüklenmiş, kodu hazır bir p5.js projesi bağlantısı verilir. Yalnızca fotoğrafa tıklayıp piksel değerlerini okumaları ve filter(GRAY) ile filter(THRESHOLD) komutlarını denemeleri yeterlidir. Elle kodlama adımı isteğe bağlı bırakılır.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden komşu pikseller arasındaki farkı hesaplayarak basit bir kenar bulma kodu yazmaları istenir:",
-  "function kenarBul() {               // kenar bulan fonksiyon",
-  "foto.loadPixels();                // piksellere erişim",
-  "loadPixels();                     // piksellere erişimi açar",
-  "for (let y = 0; y &lt; foto.height - 1; y++) {  // her satır",
-  "for (let x = 0; x &lt; foto.width - 1; x++) {  // her sütun",
-  "let i   = (x + y * foto.width) * 4;  // pikselin sırası",
-  "let sag = ((x + 1) + y * foto.width) * 4;  // sağ komşu",
-  "let alt = (x + (y + 1) * foto.width) * 4;  // alt komşu",
-  "// pikselin parlaklığı",
-  "let g    = (foto.pixels[i]   + foto.pixels[i + 1]   + foto.pixels[i + 2]) / 3;",
-  "// sağ komşunun parlaklığı",
-  "let gSag = (foto.pixels[sag] + foto.pixels[sag + 1] + foto.pixels[sag + 2]) / 3;",
-  "// alt komşunun parlaklığı",
-  "let gAlt = (foto.pixels[alt] + foto.pixels[alt + 1] + foto.pixels[alt + 2]) / 3;",
-  "let fark  = abs(g - gSag) + abs(g - gAlt);  // parlaklık farkı",
-  "let deger = fark &gt; 30 ? 0 : 255;  // fark büyükse siyah",
-  "// pikseli boyar",
-  "pixels[i] = pixels[i + 1] = pixels[i + 2] = deger;",
-  "pixels[i + 3] = 255;          // tam opak",
-  "}",
-  "}",
-  "updatePixels();                   // değişiklikleri ekrana yansıtır",
-  "}",
-  "Eşik değerini (30) değiştirerek hangi ayrıntıların kenar sayıldığını inceleyebilir, sonucu filter(THRESHOLD) ile karşılaştırabilirler. Bu kodun doğru çalışması için setup() içinde createCanvas satırından hemen sonra pixelDensity(1) yazılır. Aksi hâlde yüksek çözünürlüklü ekranlarda tuvalin piksel dizisi fotoğraftan büyük olur ve kenarlar kayık çizilir."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere içi kısmen doldurulmuş bir stil.css şablonu verilir. Yalnızca renk ve yazı tipi değerlerini değiştirerek sonucu gözlemlemeleri yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden :hover ile fare üzerine gelince değişen efektler eklemeleri ve box-shadow ile gölge vererek kart görünümü oluşturmaları istenir. Ayrıca Google Fonts&#x27;tan bir yazı tipi ekleyebilirler."
  ]
 }

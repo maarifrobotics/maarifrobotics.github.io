@@ -1,20 +1,21 @@
 {
  "no": 2,
  "meta": {
-  "Konu": "CSS ile Sayfayı Biçimlendirme",
+  "Konu": "Veri: Yapay Zekânın Yakıtı",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Üretken",
-  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Doğru ve güvenilir bilgiyi ayırt eder."
  },
  "kazanim": [
-  "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
-  "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
+  "Öğrenen bir sistemin veriye neden ihtiyaç duyduğunu açıklar.",
+  "İyi veri ile kötü verinin özelliklerini ayırt eder.",
+  "Küçük bir veri kümesi toplayıp etiketler."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin geçen haftadan HTML dosyaları"
+  "Etiketleme çalışması için hazırlanmış örnek görsel ve metin kümeleri",
+  "Kâğıt ve kalem"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,22 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Geçen haftaki sade HTML sayfası ile aynı içeriğin biçimlendirilmiş hâli tahtada yan yana gösterilerek derse başlanır. Sınıfa sorulur: &quot;İçerik aynı. Peki fark neyden kaynaklanıyor?&quot;",
+     "h": "Geçen haftaki soru hatırlatılarak derse başlanır: kedi ile köpeği ayıran kural yazılamıyordu. Sınıfa sorulur: &quot;Peki bir çocuk kediyi nasıl öğreniyor? Ona kural mı anlatıyoruz?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "CSS&#x27;in görevi tanıtılır: HTML ne olduğunu söyler, CSS nasıl görüneceğini söyler. İçerik ile görünümün ayrılmasının, aynı içeriğin farklı görünümlerle sunulabilmesini sağladığı belirtilir.",
+     "h": "Cevap birlikte bulunur: çocuğa defalarca kedi gösterilir. Öğrenen sistemlerin de aynı şekilde çalıştığı, kuralı örneklerden çıkardığı belirtilir. Buna eğitim verisi dendiği tanıtılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sayfanın yalnızca çalışmasının yetmediği, aynı zamanda okunur ve göze hoş olması gerektiği belirtilir. Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. İyi bir geliştiricinin de içeriği doğru sunmanın yanında düzenli ve zarif bir görünüm kurmaya özen gösterdiği vurgulanır.",
+     "h": "Basit bir zincir tahtaya yazılır: veri → model → tahmin. Verinin kalitesi bozuksa modelin de bozulacağı, bu yüzden yapay zekâ çalışmalarının büyük bölümünün aslında veriyle uğraşmak olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sistemin ancak beslendiği veri kadar iyi olabileceği belirtilir. Araştırmacı bireylerin doğru ve güvenilir bilgiyi ayırt ettiği açıklanır. Hatalı, eksik ya da tek yönlü toplanmış bir veriyle eğitilen sistemin kendinden emin biçimde yanlış sonuç üreteceği, bu yüzden veriyi sorgulamanın işin en kritik adımı olduğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -46,171 +52,106 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "CSS&#x27;in ne işe yaradığı anlatılır: CSS, sayfanın renklerini, yazı tiplerini, boşluklarını ve yerleşimini belirler. İçerik HTML&#x27;de, görünüm CSS&#x27;te tutulduğu için aynı içerik farklı görünümlerle sunulabilir.",
+     "h": "Verinin yapay zekâ için neden önemli olduğu anlatılır: Bir model, kendisine gösterilen örnekler kadar iyidir. Az, tek tip veya hatalı etiketlenmiş veriyle eğitilen bir model gerçek hayatta yanlış kararlar verir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Stilin ayrı dosyada tutulmasının faydası açıklanır: Yüzlerce sayfalık bir sitede bütün sayfalar aynı CSS dosyasına bağlanır. Sitenin rengini değiştirmek için tek bir dosyayı düzenlemek yeterli olur.",
+     "h": "İyi bir veri setinin özellikleri açıklanır: Veri yeterince çok, çeşitli ve doğru etiketlenmiş olmalıdır. Örneğin yalnızca gün ışığında çekilmiş fotoğraflarla eğitilen bir model gece çekilen fotoğraflarda zorlanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Birçok sitenin &quot;karanlık mod&quot; seçeneği, aynı HTML içeriğine farklı bir CSS uygulanmasıyla çalışır.",
+     "h": "Gerçek hayattan bir örnek verilir: Otonom araç geliştiren şirketler, modellerini eğitmek için milyonlarca kilometrelik sürüş görüntüsünü tek tek etiketletir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "CSS&#x27;in üç ekleme yolu kısaca tanıtılır: etiket içi, sayfa içi &lt;style&gt; ve ayrı dosya. Profesyonel yolun ayrı dosya olduğu belirtilir:",
+     "h": "Üç temel kavram tanıtılır:",
      "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;title&gt;İlk Sayfam&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;!-- CSS dosyasını bağlar --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/head&gt;"
     },
     {
      "t": "li",
-     "h": "stil.css dosyası birlikte yazılır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "body {                              /* bütün sayfanın stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #f4f4f4;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    font-family: Arial, sans-serif;  /* yazı tipi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    color: #333333;                 /* yazı rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    margin: 0;                      /* dış boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 20px;                  /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "h1 {                                /* h1 öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    color: #1a5276;                 /* yazı rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    text-align: center;             /* yazı hizalaması */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "p {                                 /* p öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    line-height: 1.6;               /* satır aralığı */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    font-size: 16px;                /* yazı boyutu */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "ul {                                /* ul öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #ffffff;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 15px 30px;             /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
+     "h": "<b>Veri kümesi:</b> İngilizce adı dataset&#x27;tir. Sistemin öğrenmek için baktığı örneklerin tamamıdır.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Seçici mantığı tanıtılır: p gibi etiket seçici, .vurgu gibi sınıf seçici ve #baslik gibi kimlik seçici. Sınıfın birden fazla öğede, kimliğin ise tek bir öğede kullanıldığı vurgulanır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;p class=&quot;vurgu&quot;&gt;Bu paragraf öne çıkarılmıştır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": ".vurgu {                            /* vurgu sınıfının stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #fff3cd;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    border-left: 4px solid #f39c12;  /* sol kenarlık */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 10px;                  /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
+     "h": "<b>Özellik:</b> İngilizce adı feature&#x27;dır. Her örnekte ölçülen bilgidir. Bir evin metrekaresi veya bir fotoğrafın pikselleri buna örnektir.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Kutu modeli kısaca gösterilir: padding iç boşluk, border kenarlık, margin ise dış boşluktur. Tarayıcıda bir öğe incelenerek bu üç katman fark ettirilir.",
+     "h": "<b>Etiket:</b> İngilizce adı label&#x27;dır. Doğru cevaptır. Bir fotoğrafın &quot;kedi&quot;, bir e-postanın &quot;spam&quot; olması buna örnektir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Basit bir tablo tahtaya çizilir ve öğrencilerin bunu 9. ve 10. sınıfta Python&#x27;da kullandıkları liste ve sözlüklerle ilişkilendirmesi sağlanır:",
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 2a: </b>Bir öğeye sağ tıklayıp İncele denilince geliştirici araçları açılır. Computed sekmesindeki kutu modeli margin, border, padding ve içerik katmanlarını gösterir. Aynı renkler sayfada da belirir. Türkçe Chrome&#x27;da sekmeler Öğeler, Konsol gibi Türkçe adlarla görünebilir."
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Metrekare",
+       "Oda sayısı",
+       "Semt",
+       "Fiyat etiketi"
+      ],
+      [
+       "90",
+       "2",
+       "A",
+       "1.200.000"
+      ],
+      [
+       "140",
+       "3",
+       "B",
+       "2.000.000"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "İyi verinin ölçütleri belirlenir ve her biri için ters örnek verilir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Yeterli miktar:</b> 10 fotoğrafla eğitilen bir model işe yaramaz",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Çeşitlilik:</b> yalnızca gündüz çekilmiş fotoğraflarla eğitilen model gece yanılır",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Dengeli dağılım:</b> 900 kedi, 30 köpek fotoğrafı varsa model her şeye &quot;kedi&quot; demeyi öğrenir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Doğru etiket:</b> yanlış etiketlenmiş örnekler modele doğrudan yanlış öğretir",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Temizlik:</b> boş, bozuk veya tekrar eden kayıtlar sonucu bozar",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Somut bir örnek üzerinden yanlılık gösterilir: yalnızca bir ülkedeki insanların yüzleriyle eğitilen bir yüz tanıma sisteminin başka bölgelerde neden daha çok hata yaptığı tartışılır. Sistemin kötü niyetli olmadığı, sadece gördüğü dünyayı öğrendiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Veri toplarken izin ve gizlilik konusuna değinilir: başkasının fotoğrafını, sesini veya kişisel bilgisini izinsiz toplamanın doğru olmadığı belirtilir.",
+     "lv": 0
     }
    ]
   },
@@ -225,27 +166,27 @@
     },
     {
      "t": "li",
-     "h": "Geçen haftaki HTML dosyasının yanına stil.css dosyası oluşturup &lt;link&gt; ile bağlar.",
+     "h": "Verilen bir veri tablosunu inceleyip hangi sütunların özellik, hangisinin etiket olduğunu işaretler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu iki görevi tamamlar:",
+     "h": "Eksik hücreler, tekrar eden satırlar, saçma değerler ve yanlış etiketler içeren, bilerek bozulmuş bir veri kümesini inceleyip en az üç sorunu bulup yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sayfanın arka plan rengini, yazı tipini ve metin rengini belirler.",
-     "lv": 2
+     "h": "Sınıf içinde toplanabilecek küçük bir veri kümesi belirler, örneğin kalem uzunlukları, öğrencilerin günlük ekran süresi, sınıftaki nesnelerin fotoğrafları.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Başlıkları ve paragrafları farklı biçimlendirir. Satır aralığı ve hizalama ayarlar.",
-     "lv": 2
+     "h": "En az 15 örnek toplayıp bunları düzenli bir tabloya yazar ve etiketler.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta2_index.html ve stil.css adlarıyla kaydeder.",
+     "h": "Verisini toplarken kimseden izinsiz kişisel bilgi almadığını kontrol eder.",
      "lv": 1
     },
     {
@@ -255,17 +196,12 @@
     },
     {
      "t": "li",
-     "h": ".vurgu gibi bir sınıf seçici tanımlayıp en az iki öğeye uygular.",
+     "h": "Topladığı veriyi şu üç soruyla değerlendirir: yeterli mi, çeşitli mi, dengeli mi?",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "padding ve margin değerlerini değiştirerek aradaki farkı gözlemler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Uyumlu bir renk paleti seçmeye ve sayfayı okunur tutmaya dikkat eder.",
+     "h": "Veri kümesinin hangi durumda yanıltıcı sonuç üretebileceğini bir cümleyle yazar.",
      "lv": 1
     }
    ]
@@ -276,29 +212,29 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci sayfasının önceki ve sonraki hâlini gösterir.",
+     "h": "Birkaç öğrenci topladığı veri kümesini ve fark ettiği zayıf noktayı paylaşır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: padding ile margin arasındaki fark neydi? Sınıf seçiciyi neden kullandınız? Sayfanızı okunur kılmak için hangi kararı verdiniz?",
+     "h": "Ders şu sorularla değerlendirilir: Bozuk veri kümesinde hangi sorunu en zor fark ettin? Kendi verinin dengeli olduğunu söyleyebilir misin? Az ama temiz veri mi, çok ama kirli veri mi daha iyidir?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayfanın artık düzenli göründüğü, ancak telefonda açıldığında düzenin bozulabileceği fark ettirilir.",
+     "h": "Sayısal bir tablonun modele nasıl verildiği anlaşıldı. Ancak bir fotoğrafın nasıl sayıya dönüştüğünün henüz açıklanmadığı fark ettirilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta bu sorunu çözecek duyarlı, yani responsive tasarım ve sayfa düzeni konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta bunu inceleyeceğimiz Bilgisayar Nasıl &quot;Görür&quot;? Görüntü Tanımanın Mantığı konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere içi kısmen doldurulmuş bir stil.css şablonu verilir. Yalnızca renk ve yazı tipi değerlerini değiştirerek sonucu gözlemlemeleri yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden :hover ile fare üzerine gelince değişen efektler eklemeleri ve box-shadow ile gölge vererek kart görünümü oluşturmaları istenir. Ayrıca Google Fonts&#x27;tan bir yazı tipi ekleyebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere hazır ve küçük bir veri tablosu verilir. Yalnızca özellik ile etiketi ayırt etmeleri ve tablodaki iki bariz hatayı bulmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden internetten açık bir veri kümesi bulup kaynağını, boyutunu ve olası yanlılıklarını incelemeleri istenir. Ayrıca kendi topladıkları veriyi eğitim ve test diye ikiye ayırmanın neden gerekli olabileceğini tartışabilirler."
  ]
 }

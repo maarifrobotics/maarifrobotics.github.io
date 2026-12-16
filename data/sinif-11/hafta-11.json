@@ -1,1 +1,1224 @@
-{"no": 11, "meta": {"Konu": "Akıllı Otopark Bariyeri (Durum Makinesi)", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi", "Davranış Göstergesi": "Davranışlarının sonuçlarından sorumlu olduğunu bilir."}, "kazanim": ["Mesafe sensörü, servo, LED, buzzer ve LCD&#x27;yi tek bir sistemde birleştirir.", "Bir sistemin davranışını durumlar ve geçişlerden oluşan bir durum makinesi olarak tasarlayıp kodlar.", "Sistemin her durumunda güvenlik koşulunu düşünerek koda ekler."], "materyal": ["Öğrenci bilgisayarları ve Arduino IDE", "Projeksiyon veya akıllı tahta", "Arduino UNO, breadboard, jumper kablolar", "HC-SR04, SG90 servo, kırmızı ve yeşil LED, 2 adet 220 Ω direnç, pasif buzzer, buton, 16x2 I2C LCD", "Bariyer kolu için karton ve bant, araç yerine oyuncak araba veya küçük bir kutu"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Bir alışveriş merkezi otoparkının girişi hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Bariyer, altında araç varken inerse ne olur? Otopark doluysa bariyer ne yapmalı?&quot;", "lv": 0}, {"t": "li", "h": "Bariyerin her an belirli bir durumda olduğu fark ettirilir: kapalı ve bekliyor, açık, araç geçiyor, iniyor. Önüne araç gelmesi gibi aynı olay farklı durumlarda farklı sonuç doğurur. Bu fikre durum makinesi dendiği ve trafik lambaları, asansörler ve çamaşır makinelerinin de böyle çalıştığı belirtilir.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir bariyerin aracın üzerine inmesinin gerçek bir zarar doğurabileceği belirtilir. Sorumluluk sahibi bireylerin davranışlarının sonuçlarından sorumlu olduğunu bildiği açıklanır. Kodu yazan kişinin de her durumda &quot;burada bir şey ters giderse ne olur?&quot; sorusunu sormakla yükümlü olduğu vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Durum makinesinin ne olduğu anlatılır: Durum makinesi, sistemin her an hangi durumda olduğunu tutan ve yalnızca belirli olaylarla bir durumdan diğerine geçen bir tasarım yöntemidir. Otopark bariyeri bekleme, açık, geçiş ve kapanma durumları arasında geçer.", "lv": 0}, {"t": "li", "h": "Bu yöntemin faydası açıklanır: Durumlar ve geçişler önce kâğıda çizilir, sonra koda çevrilir. Böylece hangi durumda neyin olacağı açıkça görülür ve beklenmedik davranışlar azalır.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Trafik ışıkları, asansörler, otomatlar ve çamaşır makineleri durum makinesiyle çalışır. Çamaşır makinesi yıkama, durulama ve sıkma durumları arasında sırayla geçer.", "lv": 0}, {"t": "li", "h": "Önce durum diyagramı tahtaya çizilir. Durumlar daire, geçişler ok olarak gösterilir:", "lv": 0}, {"t": "li", "h": "BEKLE → ACIK: araç geldi ve boş yer var", "lv": 1}, {"t": "li", "h": "ACIK → GECIS: araç sensörün önünden ayrıldı", "lv": 1}, {"t": "li", "h": "GECIS → KAPANIYOR: 2 saniye boyunca araç görülmedi. Araç içeri girdiği için boş yer sayısı bir azalır.", "lv": 1}, {"t": "li", "h": "GECIS → ACIK: araç geri geldi. Bariyer açık kalır", "lv": 1}, {"t": "li", "h": "KAPANIYOR → ACIK: Bariyer inerken yeni araç geldi. Bu bir güvenlik kuralıdır.", "lv": 1}, {"t": "li", "h": "KAPANIYOR → BEKLE: 1 saniye geçti", "lv": 1}, {"t": "li", "h": "Devre: HC-SR04 Trig → ~6, Echo → 7. Servo → ~9. Kırmızı LED 4, yeşil LED ~5. Buzzer 8. Çıkış butonu 2 ile GND arası. LCD A4/A5.", "lv": 0}, {"t": "img", "src": "gorseller/img015.jpg", "cap": "<b>Şekil 11a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img016.jpg", "cap": "<b>Şekil 11b: Breadboard üzerinde kurulum. </b>LCD ve servo breadboard dışında durur. Servonun kırmızı kablosu + şeridine, kahverengi kablosu − şeridine, turuncu kablosu ~9&#x27;a bağlanır. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "lcd", "pinler": ["GND", "VCC", "SDA", "SCL"], "bag": {"GND": null, "VCC": null, "SDA": 18, "SCL": 19}}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 2}}, {"tur": "direnc", "deger": "220 Ω", "a": ["h", 2], "b": ["h", 5]}, {"tur": "led", "renk": "#ff3b30", "arti": ["g", 5], "eksi": ["g", 6], "pin": 4}, {"tur": "direnc", "deger": "220 Ω", "a": ["h", 8], "b": ["h", 11]}, {"tur": "led", "renk": "#34c759", "arti": ["g", 11], "eksi": ["g", 12], "pin": 5}, {"tur": "buzzer", "arti": ["g", 14], "eksi": ["g", 17], "pin": 8}, {"tur": "buton", "ad": "pin 2", "bacak": [["e", 19], ["e", 21], ["f", 19], ["f", 21]], "pin": 2}, {"tur": "hcsr04", "bacak": {"VCC": ["f", 23], "Trig": ["f", 24], "Echo": ["f", 25], "GND": ["f", 26]}, "trig": 6, "echo": 7}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 6]}, "b": {"ray": "-", "sut": 6}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 12]}, "b": {"ray": "-", "sut": 12}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 17]}, "b": {"ray": "-", "sut": 17}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 19]}, "b": {"ray": "-", "sut": 19}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 23]}, "b": {"ray": "+", "sut": 23}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 26]}, "b": {"ray": "-", "sut": 26}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"ard": "4"}, "b": {"d": ["j", 2]}}, {"tur": "kablo", "renk": "#8e44ad", "a": {"ard": "5"}, "b": {"d": ["j", 8]}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"ard": "8"}, "b": {"d": ["j", 14]}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"ard": "2"}, "b": {"d": ["j", 21]}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"ard": "6"}, "b": {"d": ["j", 24]}}, {"tur": "kablo", "renk": "#17b3c1", "a": {"ard": "7"}, "b": {"d": ["j", 25]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "lcd", "p": "GND"}, "b": {"ray": "-", "sut": 28}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"mod": "lcd", "p": "VCC"}, "b": {"ray": "+", "sut": 29}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "lcd", "p": "SDA"}, "b": {"ard": "A4"}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "lcd", "p": "SCL"}, "b": {"ard": "A5"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"servo": "turuncu"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"servo": "kırmızı"}, "b": {"ray": "+", "sut": 30}}, {"tur": "kablo", "renk": "#7b4a26", "a": {"servo": "kahverengi"}, "b": {"ray": "-", "sut": 30}}, {"tur": "servo", "pin": 9}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"], ["3. 220 Ω direnç", "bir ucu → h2, diğer ucu → h5"], ["4. LED (kırmızı)", "uzun bacak (+) → g5, kısa bacak (−) → g6"], ["5. 220 Ω direnç", "bir ucu → h8, diğer ucu → h11"], ["6. LED (yeşil)", "uzun bacak (+) → g11, kısa bacak (−) → g12"], ["7. Buzzer", "+ bacak → g14, − bacak → g17"], ["8. Buton – pin 2", "ortadaki boşluğun üzerine. Bacaklar e19, e21, f19, f21"], ["9. HC-SR04 sensörü", "VCC → f23, Trig → f24, Echo → f25, GND → f26"], ["10. LCD", "Breadboard dışında durur. 4 kablosu dişi-erkek jumper ile bağlanır"], ["11. Kablo (siyah)", "breadboard j6 → breadboard alt − (mavi) şerit, 6. sütun"], ["12. Kablo (siyah)", "breadboard j12 → breadboard alt − (mavi) şerit, 12. sütun"], ["13. Kablo (siyah)", "breadboard j17 → breadboard alt − (mavi) şerit, 17. sütun"], ["14. Kablo (siyah)", "breadboard j19 → breadboard alt − (mavi) şerit, 19. sütun"], ["15. Kablo (kırmızı)", "breadboard j23 → breadboard alt + (kırmızı) şerit, 23. sütun"], ["16. Kablo (siyah)", "breadboard j26 → breadboard alt − (mavi) şerit, 26. sütun"], ["17. Kablo (mavi)", "Arduino 4 → breadboard j2"], ["18. Kablo (mor)", "Arduino ~5 → breadboard j8"], ["19. Kablo (turuncu)", "Arduino 8 → breadboard j14"], ["20. Kablo (yeşil)", "Arduino 2 → breadboard j21"], ["21. Kablo (pembe)", "Arduino ~6 → breadboard j24"], ["22. Kablo (turkuaz)", "Arduino 7 → breadboard j25"], ["23. Kablo (siyah)", "LCD GND pini → breadboard alt − (mavi) şerit, 28. sütun"], ["24. Kablo (kırmızı)", "LCD VCC pini → breadboard alt + (kırmızı) şerit, 29. sütun"], ["25. Kablo (mavi)", "LCD SDA pini → Arduino A4"], ["26. Kablo (sarı)", "LCD SCL pini → Arduino A5"], ["27. Kablo (turuncu)", "servo turuncu kablo → Arduino ~9"], ["28. Kablo (kırmızı)", "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 30. sütun"], ["29. Kablo (kahverengi)", "servo kahverengi kablo → breadboard alt − (mavi) şerit, 30. sütun"]]}, {"t": "li", "h": "Kod, diyagramın birebir karşılığı olarak incelenir:", "lv": 0}, {"t": "kodsatir", "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"}, {"t": "kodsatir", "h": "// LiquidCrystal_I2C kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;LiquidCrystal_I2C.h&gt;"}, {"t": "kodsatir", "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"}, {"t": "kodsatir", "h": "LiquidCrystal_I2C lcd(0x27, 16, 2);  // adres 0x27, 16x2 ekran"}, {"t": "kodsatir", "h": "Servo bariyer;                      // servo nesnesi oluşturur"}, {"t": "kodsatir", "h": "// içeriden araç çıkınca basılır"}, {"t": "kodsatir", "h": "const int CIKIS_BUTONU = 2;         // 2 numaralı pin"}, {"t": "kodsatir", "h": "const int KIRMIZI = 4;              // 4 numaralı pin"}, {"t": "kodsatir", "h": "const int YESIL = 5;                // 5 numaralı pin"}, {"t": "kodsatir", "h": "const int TRIG = 6;                 // 6 numaralı pin"}, {"t": "kodsatir", "h": "const int ECHO = 7;                 // 7 numaralı pin"}, {"t": "kodsatir", "h": "const int BUZZER = 8;               // 8 numaralı pin"}, {"t": "kodsatir", "h": "const int SERVO_PIN = 9;            // 9 numaralı pin"}, {"t": "kodsatir", "h": "const int KAPASITE = 5;               // otoparktaki toplam yer"}, {"t": "kodsatir", "h": "// cm: bundan yakın nesne &quot;araç&quot; sayılır"}, {"t": "kodsatir", "h": "const int ARAC_MESAFESI = 10;       // araç sayılma mesafesi (cm)"}, {"t": "kodsatir", "h": "// sistemin durumları"}, {"t": "kodsatir", "h": "// bariyer kapalı, araç bekleniyor"}, {"t": "kodsatir", "h": "const int BEKLE = 0;                // durum 0"}, {"t": "kodsatir", "h": "// araç bariyerin önünde, bariyer açık"}, {"t": "kodsatir", "h": "const int ACIK = 1;                 // durum 1"}, {"t": "kodsatir", "h": "// araç sensörün önünden ayrıldı, geçmesi bekleniyor"}, {"t": "kodsatir", "h": "const int GECIS = 2;                // durum 2"}, {"t": "kodsatir", "h": "const int KAPANIYOR = 3;              // bariyer iniyor"}, {"t": "kodsatir", "h": "int durum = BEKLE;                  // başlangıç durumu"}, {"t": "kodsatir", "h": "unsigned long durumBasi = 0;          // şu anki duruma girilen an"}, {"t": "kodsatir", "h": "int bosYer = KAPASITE;              // boş yer sayısı"}, {"t": "kodsatir", "h": "bool doluUyarisiVerildi = false;    // dolu uyarısı verildi mi?"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  pinMode(TRIG, OUTPUT);            // TRIG pinini çıkış yapar"}, {"t": "kodsatir", "h": "  pinMode(ECHO, INPUT);             // ECHO pinini giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(KIRMIZI, OUTPUT);         // KIRMIZI pinini çıkış yapar"}, {"t": "kodsatir", "h": "  pinMode(YESIL, OUTPUT);           // YESIL pinini çıkış yapar"}, {"t": "kodsatir", "h": "  // CIKIS_BUTONU pinini dahili dirençli giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(CIKIS_BUTONU, INPUT_PULLUP);"}, {"t": "kodsatir", "h": "  bariyer.attach(SERVO_PIN);        // servoyu pine bağlar"}, {"t": "kodsatir", "h": "  lcd.init();                       // ekranı başlatır"}, {"t": "kodsatir", "h": "  lcd.backlight();                  // arka ışığı açar"}, {"t": "kodsatir", "h": "  durumaGec(BEKLE);                 // bekleme durumuna geçer"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  int mesafe = mesafeOlc();         // mesafeyi ölçer"}, {"t": "kodsatir", "h": "  // önde araç var mı?"}, {"t": "kodsatir", "h": "  bool aracVar = mesafe &gt; 0 &amp;&amp; mesafe &lt; ARAC_MESAFESI;"}, {"t": "kodsatir", "h": "  if (durum == BEKLE) {             // bekleme durumunda"}, {"t": "kodsatir", "h": "    if (aracVar &amp;&amp; bosYer &gt; 0) {    // araç var ve yer boş mu?"}, {"t": "kodsatir", "h": "      durumaGec(ACIK);              // bariyeri açar"}, {"t": "kodsatir", "h": "    // araç var ama yer yok"}, {"t": "kodsatir", "h": "    } else if (aracVar &amp;&amp; !doluUyarisiVerildi) {"}, {"t": "kodsatir", "h": "      // otopark dolu: tek uyarı sesi"}, {"t": "kodsatir", "h": "      tone(BUZZER, 400, 300);       // 300 ms boyunca 400 Hz ses"}, {"t": "kodsatir", "h": "      doluUyarisiVerildi = true;    // uyarı verildi"}, {"t": "kodsatir", "h": "    } else if (!aracVar) {          // araç gittiyse"}, {"t": "kodsatir", "h": "      doluUyarisiVerildi = false;   // uyarıyı sıfırlar"}, {"t": "kodsatir", "h": "    }"}, {"t": "kodsatir", "h": "  } else if (durum == ACIK) {       // açık durumunda"}, {"t": "kodsatir", "h": "    if (!aracVar) durumaGec(GECIS);  // araç ilerlediyse geçişe"}, {"t": "kodsatir", "h": "  } else if (durum == GECIS) {      // geçiş durumunda"}, {"t": "kodsatir", "h": "    if (aracVar) {                  // araç geri geldiyse"}, {"t": "kodsatir", "h": "      // araç geri geldi: bariyer açık kalır"}, {"t": "kodsatir", "h": "      durumaGec(ACIK);              // bariyeri açar"}, {"t": "kodsatir", "h": "    } else if (millis() - durumBasi &gt; 2000) {  // 2 saniye geçtiyse"}, {"t": "kodsatir", "h": "      bosYer--;                       // araç içeri girdi"}, {"t": "kodsatir", "h": "      durumaGec(KAPANIYOR);         // kapanmaya geçer"}, {"t": "kodsatir", "h": "    }"}, {"t": "kodsatir", "h": "  } else if (durum == KAPANIYOR) {  // kapanıyor durumunda"}, {"t": "kodsatir", "h": "    if (aracVar &amp;&amp; bosYer &gt; 0) {    // araç var ve yer boş mu?"}, {"t": "kodsatir", "h": "      // güvenlik: yeni araç gelirse bariyer yeniden açılır"}, {"t": "kodsatir", "h": "      durumaGec(ACIK);              // bariyeri açar"}, {"t": "kodsatir", "h": "    } else if (millis() - durumBasi &gt; 1000) {  // 1 saniye geçtiyse"}, {"t": "kodsatir", "h": "      durumaGec(BEKLE);             // bekleme durumuna geçer"}, {"t": "kodsatir", "h": "    }"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  // çıkış butonuna basıldı mı?"}, {"t": "kodsatir", "h": "  if (digitalRead(CIKIS_BUTONU) == LOW &amp;&amp; bosYer &lt; KAPASITE) {"}, {"t": "kodsatir", "h": "    bosYer++;                       // boş yeri artırır"}, {"t": "kodsatir", "h": "    ekranGuncelle();                // ekranı günceller"}, {"t": "kodsatir", "h": "    // bir basışın birden çok sayılmasını önler"}, {"t": "kodsatir", "h": "    delay(300);                     // 300 milisaniye bekler"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  // HC-SR04 ölçümleri arasında kısa ara"}, {"t": "kodsatir", "h": "  delay(60);                        // 60 milisaniye bekler"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void durumaGec(int yeni) {          // durum değiştiren fonksiyon"}, {"t": "kodsatir", "h": "  durum = yeni;                     // yeni durumu kaydeder"}, {"t": "kodsatir", "h": "  durumBasi = millis();             // geçiş zamanını kaydeder"}, {"t": "kodsatir", "h": "  if (durum == ACIK || durum == GECIS) {  // bariyer açık olmalı mı?"}, {"t": "kodsatir", "h": "    bariyer.write(90);              // servoyu 90 dereceye çevirir"}, {"t": "kodsatir", "h": "    digitalWrite(YESIL, HIGH);      // YESIL pinini açar (HIGH)"}, {"t": "kodsatir", "h": "    digitalWrite(KIRMIZI, LOW);     // KIRMIZI pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  } else {"}, {"t": "kodsatir", "h": "    bariyer.write(0);               // servoyu 0 dereceye çevirir"}, {"t": "kodsatir", "h": "    digitalWrite(YESIL, LOW);       // YESIL pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "    digitalWrite(KIRMIZI, HIGH);    // KIRMIZI pinini açar (HIGH)"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  if (durum == KAPANIYOR) tone(BUZZER, 1000, 200);  // kapanırken bip"}, {"t": "kodsatir", "h": "  ekranGuncelle();                  // ekranı günceller"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void ekranGuncelle() {              // ekranı güncelleyen fonksiyon"}, {"t": "kodsatir", "h": "  lcd.clear();                      // ekranı temizler"}, {"t": "kodsatir", "h": "  lcd.print(&quot;Bos yer: &quot;);           // ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.print(bosYer);                // bosYer değerini ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.print(&quot;/&quot;);                   // ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.print(KAPASITE);              // KAPASITE değerini ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.setCursor(0, 1);              // 2. satırın başına gider"}, {"t": "kodsatir", "h": "  // dolu uyarısı"}, {"t": "kodsatir", "h": "  if (durum == BEKLE &amp;&amp; bosYer == 0) lcd.print(&quot;OTOPARK DOLU&quot;);"}, {"t": "kodsatir", "h": "  // durumu yazar"}, {"t": "kodsatir", "h": "  else if (durum == BEKLE) lcd.print(&quot;Bariyer kapali&quot;);"}, {"t": "kodsatir", "h": "  else if (durum == ACIK) lcd.print(&quot;Gecebilirsiniz&quot;);  // durumu yazar"}, {"t": "kodsatir", "h": "  else if (durum == GECIS) lcd.print(&quot;Arac geciyor&quot;);  // durumu yazar"}, {"t": "kodsatir", "h": "  else lcd.print(&quot;Kapaniyor&quot;);      // durumu yazar"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "int mesafeOlc() {                   // mesafe ölçen fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, HIGH);         // TRIG pinini açar (HIGH)"}, {"t": "kodsatir", "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  // 25 ms içinde yankı yoksa 0 döner"}, {"t": "kodsatir", "h": "  long sure = pulseIn(ECHO, HIGH, 25000);  // yankı süresini ölçer"}, {"t": "kodsatir", "h": "  return sure * 0.034 / 2;          // süreyi cm&#x27;ye çevirir"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "Dört ayrıntı vurgulanır: durumaGec() fonksiyonu servo, LED ve ekranı tek yerden günceller. durumBasi değişkeni, 10. haftadaki millis fikriyle her durumda geçen süreyi ölçmeyi sağlar. doluUyarisiVerildi bayrağı uyarı sesinin bir kez çalmasını sağlar. HC-SR04 yankı alamazsa 0 döndürdüğü için &quot;mesafe &gt; 0&quot; kontrolü yapılır.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "Devreyi kurar. Servoya karton bir kol takar ve 0° kapalı, 90° açık olacak biçimde yerleştirir.", "lv": 1}, {"t": "li", "h": "Programı yükler. Elini veya oyuncak arabayı yaklaştırıp uzaklaştırarak dört durumu sırayla gözlemler, LCD&#x27;deki durum yazısını takip eder.", "lv": 1}, {"t": "li", "h": "Güvenlik testi yapar: bariyer inerken elini sensörün önüne koyar ve bariyerin yeniden açıldığını doğrular.", "lv": 1}, {"t": "li", "h": "Kodunu hafta11_otopark.ino adıyla kaydeder.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "KAPASITE değerini 2 yapar. Otopark dolduğunda bariyerin açılmadığını ve uyarı sesinin bir kez çaldığını test eder, sonra çıkış butonuyla yer açar.", "lv": 1}, {"t": "li", "h": "durumaGec() fonksiyonuna Serial.println(durum) satırı ekleyerek durum değişikliklerini Seri Port Ekranı&#x27;ndan izler.", "lv": 1}, {"t": "li", "h": "ARAC_MESAFESI ve 2000 ms geçiş süresini kendi maketine göre ayarlar.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Birkaç grup bariyerini çalıştırarak güvenlik testini gösterir.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: Araç gelmesi gibi aynı olay hangi durumlarda farklı sonuç verdi? KAPANIYOR durumundaki güvenlik kuralı olmasaydı ne olurdu? Durum diyagramını önce çizmek kodu yazmayı nasıl kolaylaştırdı?", "lv": 0}, {"t": "li", "h": "Bu projede tek bir sensörle karar verildiği, çoğu gerçek sistemin ise birden fazla sensöre bakarak karar verdiği fark ettirilir.", "lv": 0}, {"t": "li", "h": "Gelecek hafta üç sensörlü bir sistem kuracağımız Proje 3: Akıllı Saksı / Mini Sera konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden LCD ve buzzer olmadan sensör, servo ve iki LED&#x27;den oluşan temel sürümü kurmaları yeterlidir. Kod hazır verilir. Durum diyagramı birlikte okunur.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden diyagrama BAKIM durumu eklemeleri istenir: çıkış butonuna 3 saniye basılı tutulunca bariyer açık kalır ve LCD&#x27;de &quot;BAKIM&quot; yazar. Ayrıca gün içinde giren toplam araç sayısını tutabilirler."]}
+{
+ "no": 11,
+ "meta": {
+  "Konu": "Akıllı Otopark Bariyeri (Durum Makinesi)",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Davranışlarının sonuçlarından sorumlu olduğunu bilir."
+ },
+ "kazanim": [
+  "Mesafe sensörü, servo, LED, buzzer ve LCD&#x27;yi tek bir sistemde birleştirir.",
+  "Bir sistemin davranışını durumlar ve geçişlerden oluşan bir durum makinesi olarak tasarlayıp kodlar.",
+  "Sistemin her durumunda güvenlik koşulunu düşünerek koda ekler."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve Arduino IDE",
+  "Projeksiyon veya akıllı tahta",
+  "Arduino UNO, breadboard, jumper kablolar",
+  "HC-SR04, SG90 servo, kırmızı ve yeşil LED, 2 adet 220 Ω direnç, pasif buzzer, buton, 16x2 I2C LCD",
+  "Bariyer kolu için karton ve bant, araç yerine oyuncak araba veya küçük bir kutu"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir alışveriş merkezi otoparkının girişi hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Bariyer, altında araç varken inerse ne olur? Otopark doluysa bariyer ne yapmalı?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bariyerin her an belirli bir durumda olduğu fark ettirilir: kapalı ve bekliyor, açık, araç geçiyor, iniyor. Önüne araç gelmesi gibi aynı olay farklı durumlarda farklı sonuç doğurur. Bu fikre durum makinesi dendiği ve trafik lambaları, asansörler ve çamaşır makinelerinin de böyle çalıştığı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir bariyerin aracın üzerine inmesinin gerçek bir zarar doğurabileceği belirtilir. Sorumluluk sahibi bireylerin davranışlarının sonuçlarından sorumlu olduğunu bildiği açıklanır. Kodu yazan kişinin de her durumda &quot;burada bir şey ters giderse ne olur?&quot; sorusunu sormakla yükümlü olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Durum makinesinin ne olduğu anlatılır: Durum makinesi, sistemin her an hangi durumda olduğunu tutan ve yalnızca belirli olaylarla bir durumdan diğerine geçen bir tasarım yöntemidir. Otopark bariyeri bekleme, açık, geçiş ve kapanma durumları arasında geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu yöntemin faydası açıklanır: Durumlar ve geçişler önce kâğıda çizilir, sonra koda çevrilir. Böylece hangi durumda neyin olacağı açıkça görülür ve beklenmedik davranışlar azalır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Trafik ışıkları, asansörler, otomatlar ve çamaşır makineleri durum makinesiyle çalışır. Çamaşır makinesi yıkama, durulama ve sıkma durumları arasında sırayla geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce durum diyagramı tahtaya çizilir. Durumlar daire, geçişler ok olarak gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "BEKLE → ACIK: araç geldi ve boş yer var",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "ACIK → GECIS: araç sensörün önünden ayrıldı",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "GECIS → KAPANIYOR: 2 saniye boyunca araç görülmedi. Araç içeri girdiği için boş yer sayısı bir azalır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "GECIS → ACIK: araç geri geldi. Bariyer açık kalır",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "KAPANIYOR → ACIK: Bariyer inerken yeni araç geldi. Bu bir güvenlik kuralıdır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "KAPANIYOR → BEKLE: 1 saniye geçti",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Devre: HC-SR04 Trig → ~6, Echo → 7. Servo → ~9. Kırmızı LED 4, yeşil LED ~5. Buzzer 8. Çıkış butonu 2 ile GND arası. LCD A4/A5.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img015.jpg",
+     "cap": "<b>Şekil 11a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."
+    },
+    {
+     "t": "widget",
+     "tip": "ardbb",
+     "src": "gorseller/img016.jpg",
+     "cap": "<b>Şekil 11b: Breadboard üzerinde kurulum. </b>LCD ve servo breadboard dışında durur. Servonun kırmızı kablosu + şeridine, kahverengi kablosu − şeridine, turuncu kablosu ~9&#x27;a bağlanır. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.",
+     "spec": {
+      "ogeler": [
+       {
+        "tur": "modul",
+        "tip": "lcd",
+        "pinler": [
+         "GND",
+         "VCC",
+         "SDA",
+         "SCL"
+        ],
+        "bag": {
+         "GND": null,
+         "VCC": null,
+         "SDA": 18,
+         "SCL": 19
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "ard": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 1
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "ard": "5V"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 2
+        }
+       },
+       {
+        "tur": "direnc",
+        "deger": "220 Ω",
+        "a": [
+         "h",
+         2
+        ],
+        "b": [
+         "h",
+         5
+        ]
+       },
+       {
+        "tur": "led",
+        "renk": "#ff3b30",
+        "arti": [
+         "g",
+         5
+        ],
+        "eksi": [
+         "g",
+         6
+        ],
+        "pin": 4
+       },
+       {
+        "tur": "direnc",
+        "deger": "220 Ω",
+        "a": [
+         "h",
+         8
+        ],
+        "b": [
+         "h",
+         11
+        ]
+       },
+       {
+        "tur": "led",
+        "renk": "#34c759",
+        "arti": [
+         "g",
+         11
+        ],
+        "eksi": [
+         "g",
+         12
+        ],
+        "pin": 5
+       },
+       {
+        "tur": "buzzer",
+        "arti": [
+         "g",
+         14
+        ],
+        "eksi": [
+         "g",
+         17
+        ],
+        "pin": 8
+       },
+       {
+        "tur": "buton",
+        "ad": "pin 2",
+        "bacak": [
+         [
+          "e",
+          19
+         ],
+         [
+          "e",
+          21
+         ],
+         [
+          "f",
+          19
+         ],
+         [
+          "f",
+          21
+         ]
+        ],
+        "pin": 2
+       },
+       {
+        "tur": "hcsr04",
+        "bacak": {
+         "VCC": [
+          "f",
+          23
+         ],
+         "Trig": [
+          "f",
+          24
+         ],
+         "Echo": [
+          "f",
+          25
+         ],
+         "GND": [
+          "f",
+          26
+         ]
+        },
+        "trig": 6,
+        "echo": 7
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          6
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 6
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          12
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 12
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          17
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 17
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          19
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 19
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "d": [
+          "j",
+          23
+         ]
+        },
+        "b": {
+         "ray": "+",
+         "sut": 23
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          26
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 26
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2f6fdb",
+        "a": {
+         "ard": "4"
+        },
+        "b": {
+         "d": [
+          "j",
+          2
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#8e44ad",
+        "a": {
+         "ard": "5"
+        },
+        "b": {
+         "d": [
+          "j",
+          8
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "ard": "8"
+        },
+        "b": {
+         "d": [
+          "j",
+          14
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2e9e4f",
+        "a": {
+         "ard": "2"
+        },
+        "b": {
+         "d": [
+          "j",
+          21
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#e75a9b",
+        "a": {
+         "ard": "6"
+        },
+        "b": {
+         "d": [
+          "j",
+          24
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#17b3c1",
+        "a": {
+         "ard": "7"
+        },
+        "b": {
+         "d": [
+          "j",
+          25
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "mod": "lcd",
+         "p": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 28
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "mod": "lcd",
+         "p": "VCC"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 29
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2f6fdb",
+        "a": {
+         "mod": "lcd",
+         "p": "SDA"
+        },
+        "b": {
+         "ard": "A4"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f2b705",
+        "a": {
+         "mod": "lcd",
+         "p": "SCL"
+        },
+        "b": {
+         "ard": "A5"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "servo": "turuncu"
+        },
+        "b": {
+         "ard": "9"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "servo": "kırmızı"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 30
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#7b4a26",
+        "a": {
+         "servo": "kahverengi"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 30
+        }
+       },
+       {
+        "tur": "servo",
+        "pin": 9
+       }
+      ]
+     }
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. Kablo (kırmızı)",
+       "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"
+      ],
+      [
+       "3. 220 Ω direnç",
+       "bir ucu → h2, diğer ucu → h5"
+      ],
+      [
+       "4. LED (kırmızı)",
+       "uzun bacak (+) → g5, kısa bacak (−) → g6"
+      ],
+      [
+       "5. 220 Ω direnç",
+       "bir ucu → h8, diğer ucu → h11"
+      ],
+      [
+       "6. LED (yeşil)",
+       "uzun bacak (+) → g11, kısa bacak (−) → g12"
+      ],
+      [
+       "7. Buzzer",
+       "+ bacak → g14, − bacak → g17"
+      ],
+      [
+       "8. Buton – pin 2",
+       "ortadaki boşluğun üzerine. Bacaklar e19, e21, f19, f21"
+      ],
+      [
+       "9. HC-SR04 sensörü",
+       "VCC → f23, Trig → f24, Echo → f25, GND → f26"
+      ],
+      [
+       "10. LCD",
+       "Breadboard dışında durur. 4 kablosu dişi-erkek jumper ile bağlanır"
+      ],
+      [
+       "11. Kablo (siyah)",
+       "breadboard j6 → breadboard alt − (mavi) şerit, 6. sütun"
+      ],
+      [
+       "12. Kablo (siyah)",
+       "breadboard j12 → breadboard alt − (mavi) şerit, 12. sütun"
+      ],
+      [
+       "13. Kablo (siyah)",
+       "breadboard j17 → breadboard alt − (mavi) şerit, 17. sütun"
+      ],
+      [
+       "14. Kablo (siyah)",
+       "breadboard j19 → breadboard alt − (mavi) şerit, 19. sütun"
+      ],
+      [
+       "15. Kablo (kırmızı)",
+       "breadboard j23 → breadboard alt + (kırmızı) şerit, 23. sütun"
+      ],
+      [
+       "16. Kablo (siyah)",
+       "breadboard j26 → breadboard alt − (mavi) şerit, 26. sütun"
+      ],
+      [
+       "17. Kablo (mavi)",
+       "Arduino 4 → breadboard j2"
+      ],
+      [
+       "18. Kablo (mor)",
+       "Arduino ~5 → breadboard j8"
+      ],
+      [
+       "19. Kablo (turuncu)",
+       "Arduino 8 → breadboard j14"
+      ],
+      [
+       "20. Kablo (yeşil)",
+       "Arduino 2 → breadboard j21"
+      ],
+      [
+       "21. Kablo (pembe)",
+       "Arduino ~6 → breadboard j24"
+      ],
+      [
+       "22. Kablo (turkuaz)",
+       "Arduino 7 → breadboard j25"
+      ],
+      [
+       "23. Kablo (siyah)",
+       "LCD GND pini → breadboard alt − (mavi) şerit, 28. sütun"
+      ],
+      [
+       "24. Kablo (kırmızı)",
+       "LCD VCC pini → breadboard alt + (kırmızı) şerit, 29. sütun"
+      ],
+      [
+       "25. Kablo (mavi)",
+       "LCD SDA pini → Arduino A4"
+      ],
+      [
+       "26. Kablo (sarı)",
+       "LCD SCL pini → Arduino A5"
+      ],
+      [
+       "27. Kablo (turuncu)",
+       "servo turuncu kablo → Arduino ~9"
+      ],
+      [
+       "28. Kablo (kırmızı)",
+       "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 30. sütun"
+      ],
+      [
+       "29. Kablo (kahverengi)",
+       "servo kahverengi kablo → breadboard alt − (mavi) şerit, 30. sütun"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kod, diyagramın birebir karşılığı olarak incelenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// LiquidCrystal_I2C kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "LiquidCrystal_I2C lcd(0x27, 16, 2);  // adres 0x27, 16x2 ekran"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo bariyer;                      // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// içeriden araç çıkınca basılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int CIKIS_BUTONU = 2;         // 2 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KIRMIZI = 4;              // 4 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int YESIL = 5;                // 5 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int TRIG = 6;                 // 6 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ECHO = 7;                 // 7 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int BUZZER = 8;               // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int SERVO_PIN = 9;            // 9 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KAPASITE = 5;               // otoparktaki toplam yer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// cm: bundan yakın nesne &quot;araç&quot; sayılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ARAC_MESAFESI = 10;       // araç sayılma mesafesi (cm)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// sistemin durumları"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// bariyer kapalı, araç bekleniyor"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int BEKLE = 0;                // durum 0"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// araç bariyerin önünde, bariyer açık"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ACIK = 1;                 // durum 1"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// araç sensörün önünden ayrıldı, geçmesi bekleniyor"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int GECIS = 2;                // durum 2"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KAPANIYOR = 3;              // bariyer iniyor"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int durum = BEKLE;                  // başlangıç durumu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "unsigned long durumBasi = 0;          // şu anki duruma girilen an"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int bosYer = KAPASITE;              // boş yer sayısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "bool doluUyarisiVerildi = false;    // dolu uyarısı verildi mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(TRIG, OUTPUT);            // TRIG pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(ECHO, INPUT);             // ECHO pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(KIRMIZI, OUTPUT);         // KIRMIZI pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(YESIL, OUTPUT);           // YESIL pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // CIKIS_BUTONU pinini dahili dirençli giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(CIKIS_BUTONU, INPUT_PULLUP);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bariyer.attach(SERVO_PIN);        // servoyu pine bağlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.init();                       // ekranı başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.backlight();                  // arka ışığı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  durumaGec(BEKLE);                 // bekleme durumuna geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int mesafe = mesafeOlc();         // mesafeyi ölçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // önde araç var mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bool aracVar = mesafe &gt; 0 &amp;&amp; mesafe &lt; ARAC_MESAFESI;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (durum == BEKLE) {             // bekleme durumunda"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (aracVar &amp;&amp; bosYer &gt; 0) {    // araç var ve yer boş mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      durumaGec(ACIK);              // bariyeri açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // araç var ama yer yok"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (aracVar &amp;&amp; !doluUyarisiVerildi) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // otopark dolu: tek uyarı sesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      tone(BUZZER, 400, 300);       // 300 ms boyunca 400 Hz ses"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      doluUyarisiVerildi = true;    // uyarı verildi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (!aracVar) {          // araç gittiyse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      doluUyarisiVerildi = false;   // uyarıyı sıfırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (durum == ACIK) {       // açık durumunda"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (!aracVar) durumaGec(GECIS);  // araç ilerlediyse geçişe"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (durum == GECIS) {      // geçiş durumunda"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (aracVar) {                  // araç geri geldiyse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // araç geri geldi: bariyer açık kalır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      durumaGec(ACIK);              // bariyeri açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (millis() - durumBasi &gt; 2000) {  // 2 saniye geçtiyse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      bosYer--;                       // araç içeri girdi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      durumaGec(KAPANIYOR);         // kapanmaya geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (durum == KAPANIYOR) {  // kapanıyor durumunda"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (aracVar &amp;&amp; bosYer &gt; 0) {    // araç var ve yer boş mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // güvenlik: yeni araç gelirse bariyer yeniden açılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      durumaGec(ACIK);              // bariyeri açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    } else if (millis() - durumBasi &gt; 1000) {  // 1 saniye geçtiyse"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      durumaGec(BEKLE);             // bekleme durumuna geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // çıkış butonuna basıldı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (digitalRead(CIKIS_BUTONU) == LOW &amp;&amp; bosYer &lt; KAPASITE) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    bosYer++;                       // boş yeri artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    ekranGuncelle();                // ekranı günceller"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // bir basışın birden çok sayılmasını önler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    delay(300);                     // 300 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // HC-SR04 ölçümleri arasında kısa ara"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(60);                        // 60 milisaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void durumaGec(int yeni) {          // durum değiştiren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  durum = yeni;                     // yeni durumu kaydeder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  durumBasi = millis();             // geçiş zamanını kaydeder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (durum == ACIK || durum == GECIS) {  // bariyer açık olmalı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    bariyer.write(90);              // servoyu 90 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(YESIL, HIGH);      // YESIL pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(KIRMIZI, LOW);     // KIRMIZI pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    bariyer.write(0);               // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(YESIL, LOW);       // YESIL pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(KIRMIZI, HIGH);    // KIRMIZI pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (durum == KAPANIYOR) tone(BUZZER, 1000, 200);  // kapanırken bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  ekranGuncelle();                  // ekranı günceller"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void ekranGuncelle() {              // ekranı güncelleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.clear();                      // ekranı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(&quot;Bos yer: &quot;);           // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(bosYer);                // bosYer değerini ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(&quot;/&quot;);                   // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(KAPASITE);              // KAPASITE değerini ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.setCursor(0, 1);              // 2. satırın başına gider"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // dolu uyarısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (durum == BEKLE &amp;&amp; bosYer == 0) lcd.print(&quot;OTOPARK DOLU&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // durumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (durum == BEKLE) lcd.print(&quot;Bariyer kapali&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (durum == ACIK) lcd.print(&quot;Gecebilirsiniz&quot;);  // durumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (durum == GECIS) lcd.print(&quot;Arac geciyor&quot;);  // durumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else lcd.print(&quot;Kapaniyor&quot;);      // durumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int mesafeOlc() {                   // mesafe ölçen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(TRIG, HIGH);         // TRIG pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // 25 ms içinde yankı yoksa 0 döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  long sure = pulseIn(ECHO, HIGH, 25000);  // yankı süresini ölçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return sure * 0.034 / 2;          // süreyi cm&#x27;ye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Dört ayrıntı vurgulanır: durumaGec() fonksiyonu servo, LED ve ekranı tek yerden günceller. durumBasi değişkeni, 10. haftadaki millis fikriyle her durumda geçen süreyi ölçmeyi sağlar. doluUyarisiVerildi bayrağı uyarı sesinin bir kez çalmasını sağlar. HC-SR04 yankı alamazsa 0 döndürdüğü için &quot;mesafe &gt; 0&quot; kontrolü yapılır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devreyi kurar. Servoya karton bir kol takar ve 0° kapalı, 90° açık olacak biçimde yerleştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Programı yükler. Elini veya oyuncak arabayı yaklaştırıp uzaklaştırarak dört durumu sırayla gözlemler, LCD&#x27;deki durum yazısını takip eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Güvenlik testi yapar: bariyer inerken elini sensörün önüne koyar ve bariyerin yeniden açıldığını doğrular.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu hafta11_otopark.ino adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "KAPASITE değerini 2 yapar. Otopark dolduğunda bariyerin açılmadığını ve uyarı sesinin bir kez çaldığını test eder, sonra çıkış butonuyla yer açar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "durumaGec() fonksiyonuna Serial.println(durum) satırı ekleyerek durum değişikliklerini Seri Port Ekranı&#x27;ndan izler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "ARAC_MESAFESI ve 2000 ms geçiş süresini kendi maketine göre ayarlar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç grup bariyerini çalıştırarak güvenlik testini gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Araç gelmesi gibi aynı olay hangi durumlarda farklı sonuç verdi? KAPANIYOR durumundaki güvenlik kuralı olmasaydı ne olurdu? Durum diyagramını önce çizmek kodu yazmayı nasıl kolaylaştırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu projede tek bir sensörle karar verildiği, çoğu gerçek sistemin ise birden fazla sensöre bakarak karar verdiği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta üç sensörlü bir sistem kuracağımız Proje 3: Akıllı Saksı / Mini Sera konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden LCD ve buzzer olmadan sensör, servo ve iki LED&#x27;den oluşan temel sürümü kurmaları yeterlidir. Kod hazır verilir. Durum diyagramı birlikte okunur.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden diyagrama BAKIM durumu eklemeleri istenir: çıkış butonuna 3 saniye basılı tutulunca bariyer açık kalır ve LCD&#x27;de &quot;BAKIM&quot; yazar. Ayrıca gün içinde giren toplam araç sayısını tutabilirler."
+ ]
+}

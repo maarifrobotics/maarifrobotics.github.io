@@ -1,1 +1,348 @@
-{"no": 15, "meta": {"Konu": "Kumandalı Mini Araç", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "Bilinçli", "Davranış Göstergesi": "Teknolojik araçları amacına uygun kullanır."}, "kazanim": ["L298N ile iki DC motorun yönünü ve hızını kontrol eder.", "IR kumandadan gelen komutlarla hareket eden bir araç programlar.", "Sinyal kaybı ve engel durumları için güvenlik kurallarını koda yerleştirir."], "materyal": ["IRremote kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları", "Projeksiyon veya akıllı tahta", "2 DC motor, tekerlekler ve sarhoş teker içeren iki motorlu araç şasesi, L298N motor sürücü, Arduino UNO, mini breadboard, jumper kablolar", "Motor pili: 2×18650 (7,4 V) veya 6×AA pil yuvası. Arduino için powerbank veya USB kablo", "IR alıcı ve kumanda, HC-SR04", "Şase yoksa motorlar masaya bantlanarak tekerleklerin dönüşü gözlenir"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Sınıfa iki soru yöneltilerek derse başlanır: &quot;Kumandalı bir araba kumandanın menzilinden çıkınca ne yapmalı? Önünde duvar varken &#x27;ileri&#x27; tuşuna basarsanız araç ne yapmalı?&quot;", "lv": 0}, {"t": "li", "h": "Cevaplardan önemli bir fikir çıkarılır: iyi tasarlanmış bir makine komutu körü körüne uygulamaz. Komut güvenli değilse reddeder. Robot süpürgelerin, otonom araçların ve fabrika robotlarının bu tür kurallarla çalıştığı belirtilir.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Hareket eden bir aracın çarpma ve düşme gibi gerçek riskler taşıdığı belirtilir. Bilinçli bireylerin teknolojik araçları amacına uygun kullandığı açıklanır. Aracın oyuncak gibi görünse de kurallara uygun kullanılması, sınıfta insanlara ve eşyalara doğru sürülmemesi gerektiği vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Uzaktan kumandalı araçların nasıl çalıştığı anlatılır: Kumanda tuşa basılı tutulduğu sürece belirli aralıklarla aynı kodu gönderir. Araç bu sinyal kesildiğinde durur; böylece kumanda bırakılınca araç kontrolsüz gitmez.", "lv": 0}, {"t": "li", "h": "Motor sürücünün yön ve hız kontrolü açıklanır: İki giriş pininden hangisinin açık olduğu motorun dönüş yönünü, PWM pini ise hızını belirler. İki tekerleğin farklı yönlere dönmesiyle araç olduğu yerde döner.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Oyuncak araçlar, dronlar ve tehlikeli bölgelerde kullanılan bomba imha robotları uzaktan kumanda ile yönetilir. Hepsinde sinyal kesilince aracı durduran bir güvenlik önlemi vardır.", "lv": 0}, {"t": "li", "h": "10. sınıfın 28. haftasında görülen L298N hatırlatılır: IN1 ve IN2 yönü, PWM sinyali alan ENA ise hızı belirler. Bu kez ikinci motor için IN3, IN4 ve ENB de kullanılır. Yön tablosu tahtaya yazılır:", "lv": 0}, {"t": "li", "h": "İleri: iki motor ileri", "lv": 1}, {"t": "li", "h": "Geri: iki motor geri", "lv": 1}, {"t": "li", "h": "Sola dönüş: sol motor geri, sağ motor ileri döner ve araç olduğu yerde döner.", "lv": 1}, {"t": "li", "h": "Sağa dönüş: sol motor ileri, sağ motor geri", "lv": 1}, {"t": "li", "h": "Devre: L298N IN1 → 8, IN2 → 7, ENA → ~9, IN3 → 12, IN4 → 13, ENB → ~10. IR alıcı OUT → 2. HC-SR04 Trig → 4, Echo → ~5. Pin planı notu: IRremote kütüphanesi kullanıldığında 3 ve 11 numaralı pinlerde analogWrite çalışmaz. Bu yüzden hız pinleri 9 ve 10 seçilmiştir.", "lv": 0}, {"t": "img", "src": "gorseller/img024.jpg", "cap": "<b>Şekil 15a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img025.jpg", "cap": "<b>Şekil 15b: Breadboard üzerinde kurulum. </b>L298N, motorlar ve pil yuvası şasenin üzerinde durur. Şasede küçük bir breadboard kullanılır. ENA ve ENB jumperları çıkarılır. Pilin − ucu, L298N GND klemensi ve Arduino GND birbirine bağlanarak ortak GND oluşturulur. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "l298n", "pinler": ["OUT1", "OUT2", "OUT3", "OUT4", "12V", "GND", "IN1", "IN2", "ENA", "IN3", "IN4", "ENB"], "bag": {"OUT1": null, "OUT2": null, "OUT3": null, "OUT4": null, "12V": null, "GND": null, "IN1": 8, "IN2": 7, "ENA": 9, "IN3": 12, "IN4": 13, "ENB": 10}}, {"tur": "modul", "tip": "motorA", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "motorB", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "pil", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 2}}, {"tur": "ir", "bacak": {"OUT": ["f", 3], "GND": ["f", 4], "VCC": ["f", 5]}, "pin": 2}, {"tur": "hcsr04", "bacak": {"VCC": ["f", 9], "Trig": ["f", 10], "Echo": ["f", 11], "GND": ["f", 12]}, "trig": 4, "echo": 5}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 4]}, "b": {"ray": "-", "sut": 4}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 5]}, "b": {"ray": "+", "sut": 5}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 9]}, "b": {"ray": "+", "sut": 9}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 12]}, "b": {"ray": "-", "sut": 12}}, {"tur": "kablo", "renk": "#f2b705", "a": {"ard": "2"}, "b": {"d": ["j", 3]}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"ard": "4"}, "b": {"d": ["j", 10]}}, {"tur": "kablo", "renk": "#17b3c1", "a": {"ard": "5"}, "b": {"d": ["j", 11]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "l298n", "p": "GND"}, "b": {"ray": "-", "sut": 30}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "l298n", "p": "IN1"}, "b": {"ard": "8"}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "l298n", "p": "IN2"}, "b": {"ard": "7"}}, {"tur": "kablo", "renk": "#8e44ad", "a": {"mod": "l298n", "p": "ENA"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"mod": "l298n", "p": "IN3"}, "b": {"ard": "12"}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"mod": "l298n", "p": "IN4"}, "b": {"ard": "13"}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"mod": "l298n", "p": "ENB"}, "b": {"ard": "10"}}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"], ["3. IR alıcı (VS1838B)", "OUT → f3, GND → f4, VCC → f5"], ["4. HC-SR04 sensörü", "VCC → f9, Trig → f10, Echo → f11, GND → f12"], ["5. L298N", "ENA ve ENB üzerindeki köprü görevi gören küçük jumperlar çıkarılır. Bu pinlere Arduino ~9 ve ~10 bağlanır"], ["6. Kablo (siyah)", "breadboard j4 → breadboard alt − (mavi) şerit, 4. sütun"], ["7. Kablo (kırmızı)", "breadboard j5 → breadboard alt + (kırmızı) şerit, 5. sütun"], ["8. Kablo (kırmızı)", "breadboard j9 → breadboard alt + (kırmızı) şerit, 9. sütun"], ["9. Kablo (siyah)", "breadboard j12 → breadboard alt − (mavi) şerit, 12. sütun"], ["10. Kablo (sarı)", "Arduino 2 → breadboard j3"], ["11. Kablo (pembe)", "Arduino 4 → breadboard j10"], ["12. Kablo (turkuaz)", "Arduino ~5 → breadboard j11"], ["13. Kablo (kırmızı)", "L298N motor klemensleri OUT1 pini → sol motor + pini"], ["14. Kablo (siyah)", "L298N motor klemensleri OUT2 pini → sol motor − pini"], ["15. Kablo (kırmızı)", "L298N motor klemensleri OUT3 pini → sağ motor + pini"], ["16. Kablo (siyah)", "L298N motor klemensleri OUT4 pini → sağ motor − pini"], ["17. Kablo (kırmızı)", "Pil yuvası (7–9 V) + pini → L298N güç klemensi 12V pini"], ["18. Kablo (siyah)", "Pil yuvası (7–9 V) − pini → L298N güç klemensi GND pini"], ["19. Kablo (siyah)", "L298N güç klemensi GND pini → breadboard alt − (mavi) şerit, 30. sütun"], ["20. Kablo (sarı)", "L298N IN1 pini → Arduino 8"], ["21. Kablo (mavi)", "L298N IN2 pini → Arduino 7"], ["22. Kablo (mor)", "L298N ENA pini → Arduino ~9"], ["23. Kablo (turuncu)", "L298N IN3 pini → Arduino 12"], ["24. Kablo (yeşil)", "L298N IN4 pini → Arduino 13"], ["25. Kablo (pembe)", "L298N ENB pini → Arduino ~10"]]}, {"t": "kodsatir", "h": "#include &lt;IRremote.hpp&gt;             // IRremote kütüphanesini ekler"}, {"t": "kodsatir", "h": "const int IR_PIN = 2;               // 2 numaralı pin"}, {"t": "kodsatir", "h": "const int TRIG = 4;                 // 4 numaralı pin"}, {"t": "kodsatir", "h": "const int ECHO = 5;                 // 5 numaralı pin"}, {"t": "kodsatir", "h": "// sol motor (ENA hız: PWM)"}, {"t": "kodsatir", "h": "const int IN2 = 7, IN1 = 8, ENA = 9;  // sol motor pinleri"}, {"t": "kodsatir", "h": "// sağ motor (ENB hız: PWM)"}, {"t": "kodsatir", "h": "const int ENB = 10, IN3 = 12, IN4 = 13;  // sağ motor pinleri"}, {"t": "kodsatir", "h": "// kumanda tuşları: 10. sınıf 24. haftadaki okuma koduyla"}, {"t": "kodsatir", "h": "// kendi kumandanızda kontrol edin"}, {"t": "kodsatir", "h": "// yön tuşlarının kodları"}, {"t": "kodsatir", "h": "const uint8_t ILERI = 0x18, GERI = 0x52, DUR = 0x1C;"}, {"t": "kodsatir", "h": "const uint8_t SOL = 0x08, SAG = 0x5A;  // yön tuşlarının kodları"}, {"t": "kodsatir", "h": "// 1, 2, 3 tuşları"}, {"t": "kodsatir", "h": "// hız tuşlarının kodları"}, {"t": "kodsatir", "h": "const uint8_t HIZ1 = 0x45, HIZ2 = 0x46, HIZ3 = 0x47;"}, {"t": "kodsatir", "h": "const int GUVENLI_MESAFE = 20;        // cm"}, {"t": "kodsatir", "h": "int hiz = 180;                        // 0-255"}, {"t": "kodsatir", "h": "uint8_t komut = DUR;                // son komut"}, {"t": "kodsatir", "h": "unsigned long sonSinyal = 0;        // son sinyal zamanı"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"}, {"t": "kodsatir", "h": "  // IR alıcıyı başlatır"}, {"t": "kodsatir", "h": "  IrReceiver.begin(IR_PIN, DISABLE_LED_FEEDBACK);"}, {"t": "kodsatir", "h": "  pinMode(TRIG, OUTPUT);            // TRIG pinini çıkış yapar"}, {"t": "kodsatir", "h": "  pinMode(ECHO, INPUT);             // ECHO pinini giriş yapar"}, {"t": "kodsatir", "h": "  // bütün motor pinleri"}, {"t": "kodsatir", "h": "  int pinler[] = {IN1, IN2, ENA, IN3, IN4, ENB};"}, {"t": "kodsatir", "h": "  for (int p : pinler) pinMode(p, OUTPUT);  // hepsini çıkış yapar"}, {"t": "kodsatir", "h": "  dur();                            // aracı durdurur"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  if (IrReceiver.decode()) {        // kumanda sinyali geldi mi?"}, {"t": "kodsatir", "h": "    // basılı tutulunca aynı tuş tekrar gelir"}, {"t": "kodsatir", "h": "    uint8_t k = IrReceiver.decodedIRData.command;  // tuş kodu"}, {"t": "kodsatir", "h": "    IrReceiver.resume();            // yeni sinyali bekler"}, {"t": "kodsatir", "h": "    sonSinyal = millis();           // sinyal zamanını kaydeder"}, {"t": "kodsatir", "h": "    if (k == HIZ1) hiz = 120;       // yavaş"}, {"t": "kodsatir", "h": "    else if (k == HIZ2) hiz = 180;  // orta"}, {"t": "kodsatir", "h": "    else if (k == HIZ3) hiz = 255;  // hızlı"}, {"t": "kodsatir", "h": "    else komut = k;                 // yön komutu"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  // Güvenlik kuralı 1: tuş bırakılırsa"}, {"t": "kodsatir", "h": "  // (0,3 sn sinyal gelmezse) araç durur"}, {"t": "kodsatir", "h": "  if (millis() - sonSinyal &gt; 300) komut = DUR;  // tuş bırakıldıysa dur"}, {"t": "kodsatir", "h": "  // Güvenlik kuralı 2: önde engel varsa &quot;ileri&quot; komutu reddedilir"}, {"t": "kodsatir", "h": "  // önde engel var mı?"}, {"t": "kodsatir", "h": "  if (komut == ILERI &amp;&amp; mesafeOlc() &lt; GUVENLI_MESAFE) {"}, {"t": "kodsatir", "h": "    komut = DUR;                    // durdurur"}, {"t": "kodsatir", "h": "    // seri ekrana yazar, satırı bitirir"}, {"t": "kodsatir", "h": "    Serial.println(&quot;Engel var: ileri komutu reddedildi&quot;);"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  if (komut == ILERI) motorlar(hiz, hiz);  // ileri gider"}, {"t": "kodsatir", "h": "  else if (komut == GERI) motorlar(-hiz, -hiz);  // geri gider"}, {"t": "kodsatir", "h": "  // olduğu yerde sola döner"}, {"t": "kodsatir", "h": "  else if (komut == SOL) motorlar(-hiz, hiz);  // sola döner"}, {"t": "kodsatir", "h": "  else if (komut == SAG) motorlar(hiz, -hiz);  // sağa döner"}, {"t": "kodsatir", "h": "  else dur();                       // durur"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "// pozitif değer ileri, negatif değer geri döndürür"}, {"t": "kodsatir", "h": "void motorlar(int sol, int sag) {   // iki motoru süren fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(IN1, sol &gt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN2, sol &lt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENA, abs(sol));       // sol motor hızı"}, {"t": "kodsatir", "h": "  digitalWrite(IN3, sag &gt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN4, sag &lt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENB, abs(sag));       // sağ motor hızı"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void dur() {                        // durduran fonksiyon"}, {"t": "kodsatir", "h": "  motorlar(0, 0);                   // iki motoru durdurur"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "int mesafeOlc() {                   // mesafe ölçen fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, HIGH);         // TRIG pinini açar (HIGH)"}, {"t": "kodsatir", "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  long sure = pulseIn(ECHO, HIGH, 25000);  // yankı süresini ölçer"}, {"t": "kodsatir", "h": "  // yankı gelmediyse önü açık kabul edilir"}, {"t": "kodsatir", "h": "  if (sure == 0) return 999;        // yankı yoksa çok uzak say"}, {"t": "kodsatir", "h": "  return sure * 0.034 / 2;          // süreyi cm&#x27;ye çevirir"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "motorlar(sol, sag) fonksiyonu incelenir: sayının işareti yönü, büyüklüğü hızı belirler. Beş hareket tek bir fonksiyonla yazılabilmiştir.", "lv": 0}, {"t": "li", "h": "İki güvenlik kuralı vurgulanır: kumandanın tuşu basılı tutulunca sinyal yaklaşık 0,1 saniyede bir tekrar gelir, 0,3 saniye sinyal gelmezse tuş bırakılmış ya da kumanda menzil dışı demektir ve araç durur. Önde 20 cm&#x27;den yakın engel varsa &quot;ileri&quot; komutu uygulanmadan reddedilir. Kuralların komut uygulanmadan önce kontrol edildiği gösterilir.", "lv": 0}, {"t": "li", "h": "Güç notu verilir: L298N kendi üzerinde yaklaşık 2 V kaybettirir. 4×AA pille motorlar zayıf kalabilir. 7-9 V&#x27;luk pil önerilir. Pilin − ucu Arduino GND ile birleştirilir.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "Motorları ve L298N&#x27;i bağlar. ENA ve ENB jumperlarını çıkarır.", "lv": 1}, {"t": "li", "h": "Önce kumandasız bir deneme yapar: setup() içinde motorlar(150, 150) çağırıp iki tekerleğin de ileri döndüğünü kontrol eder. Ters dönen motorun iki kablosunu klemenste yer değiştirir.", "lv": 1}, {"t": "li", "h": "Kumanda tuş kodlarını 10. sınıftaki okuma koduyla kontrol eder ve sabitlere yazar.", "lv": 1}, {"t": "li", "h": "Programı yükler. Aracı sürer ve 1, 2, 3 tuşlarıyla hızı değiştirir.", "lv": 1}, {"t": "li", "h": "Engel testi yapar: aracı bir kutuya doğru sürer ve kaç santimetrede durduğunu ölçer.", "lv": 1}, {"t": "li", "h": "Kodunu hafta15_arac.ino adıyla kaydeder.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "Sinyal kaybı testi yapar: tuşu bıraktığında ve kumandanın önünü eliyle kapattığında aracın durduğunu gözlemler.", "lv": 1}, {"t": "li", "h": "map kullanarak engele yaklaştıkça hızı kademeli düşüren bir kural ekler. Araç 50 cm&#x27;de tam hızla, 20 cm&#x27;de yavaş gider.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Gruplar araçlarını sınıfta kurulan küçük bir parkurda dener.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: Engel kuralı hangi durumda işe yaradı? Araç geri giderken hangi risk var ve bu nasıl çözülebilir? Sinyal kesilince durma kuralı olmasaydı ne olurdu?", "lv": 0}, {"t": "li", "h": "Aracın şimdilik tamamen sürücüye bağlı olduğu, kumanda bırakılınca durduğu hatırlatılır. Sonraki üç haftada aynı aracın kendi kararlarını veren bir robota dönüşeceği belirtilir.", "lv": 0}, {"t": "li", "h": "Gelecek hafta aracı kendi kendine yol bulan bir robota dönüştüreceğimiz Proje 7: Çizgi İzleyen Robot konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden tek motorla ileri, geri ve dur komutlarını kumandayla çalıştırmaları yeterlidir. HC-SR04 ve dönüşler isteğe bağlı bırakılır.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden 9. sınıftaki HC-05 Bluetooth modülü ve Kodular uygulamasıyla aracı telefondan sürmeleri istenir. Ayrıca kumandanın 4 ve 6 tuşlarıyla tek tekerin yavaşladığı yumuşak dönüşler ekleyebilirler."]}
+{
+ "no": 15,
+ "meta": {
+  "Konu": "Ürünün Dili: RGB LED ve Sesli Geri Bildirim",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Merhametli",
+  "Davranış Göstergesi": "İnsanların ihtiyaçlarına duyarlıdır."
+ },
+ "kazanim": [
+  "Adreslenebilir RGB LED şeridindeki LED&#x27;leri ayrı ayrı renklendirir ve basit animasyonlar yapar.",
+  "Buzzer ile farklı anlamlar taşıyan ses desenleri üretir.",
+  "Ürününün durumlarını kullanıcıya ışık ve sesle anlatan bir geri bildirim tasarımı yapar."
+ ],
+ "materyal": [
+  "Adafruit NeoPixel kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Arduino UNO, breadboard, jumper kablolar",
+  "8 LED&#x27;li WS2812B (NeoPixel) şerit veya halka, 330 Ω direnç, pasif buzzer"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Günlük hayattaki cihazların bizimle nasıl konuştuğu sorularak derse başlanır: şarj olurken turuncu, dolunca yeşil yanan bir telefon ışığı, mikrodalganın bitince çaldığı üç bip, kapısı açık kalan buzdolabının uyarı sesi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sınıfa sorulur: &quot;Ürününüz kameradan bir şey tanıdığında kullanıcı bunu nasıl anlayacak? Ya emin olamadığında?&quot; Bu sorudan geri bildirim kavramı çıkarılır: ürünün ne düşündüğünü kullanıcıya göstermesi.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Her kullanıcının ekrana bakamayabileceği, rengi ayırt edemeyebileceği ya da sesi duyamayabileceği belirtilir. Merhametli bireylerin insanların ihtiyaçlarına duyarlı olduğu açıklanır. İyi bir geri bildirimin aynı bilgiyi hem ışıkla hem sesle vererek farklı kullanıcıları düşündüğü vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Adreslenebilir RGB LED tanıtılır: Şeritteki her LED&#x27;in içinde küçük bir denetleyici vardır. Tek bir veri kablosuyla her LED&#x27;e ayrı renk gönderilebilir. Renk, 0–255 arasında kırmızı, yeşil ve mavi değerlerinden oluşur. Bunun 4. haftadaki RGB pikseller ile aynı fikir olduğu hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre: Şeridin 5V ucu 5V&#x27;a, GND ucu GND&#x27;ye, DIN ucu 330 Ω direnç üzerinden 6 numaralı pine bağlanır. Pasif buzzer → 8. Güvenlik notu: Parlaklık düşük tutulur. 8 LED&#x27;den fazlası için ayrı bir 5V güç kaynağı ve ortak GND gerekir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ürünün üç durumu için ışık ve ses dili tahtada tasarlanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Durum",
+       "Işık",
+       "Ses"
+      ],
+      [
+       "Bekliyorum",
+       "Dönen tek mavi ışık",
+       "Sessiz"
+      ],
+      [
+       "Tanıdım",
+       "Bütün LED'ler yeşil",
+       "İki kısa, tiz bip"
+      ],
+      [
+       "Hata / emin değilim",
+       "Bütün LED'ler kırmızı",
+       "Bir uzun, kalın bip"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kod birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Adafruit_NeoPixel.h&gt;      // NeoPixel kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int SERIT_PIN = 6;            // şeridin veri ucu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int LED_SAYISI = 8;           // şeritteki LED sayısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int BUZZER = 8;               // pasif buzzer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Adafruit_NeoPixel serit(LED_SAYISI, SERIT_PIN, NEO_GRB + NEO_KHZ800);  // şerit nesnesi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  serit.begin();                    // şeridi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  serit.setBrightness(40);          // parlaklığı düşük tutar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  serit.show();                     // bütün LED&#x27;leri söndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void hepsiniBoya(int r, int g, int b) {  // bütün LED&#x27;leri aynı renge boyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (int i = 0; i &lt; LED_SAYISI; i++) {  // her LED için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    serit.setPixelColor(i, serit.Color(r, g, b));  // rengi ayarlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  serit.show();                     // renkleri şeride gönderir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void bekliyorum() {                 // dönen mavi ışık"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (int i = 0; i &lt; LED_SAYISI; i++) {  // her LED için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    serit.clear();                  // hepsini söndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    serit.setPixelColor(i, serit.Color(0, 0, 150));  // sıradaki LED mavi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    serit.show();                   // şeride gönderir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    delay(80);                      // kısa bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void tanidim() {                    // yeşil ışık ve iki tiz bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  hepsiniBoya(0, 150, 0);           // yeşil"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tone(BUZZER, 1319, 120);          // ilk bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(160);                       // ara"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tone(BUZZER, 1760, 120);          // ikinci bip, daha tiz"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(160);                       // ara"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void hata() {                       // kırmızı ışık ve kalın bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  hepsiniBoya(150, 0, 0);           // kırmızı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tone(BUZZER, 220, 400);           // uzun, kalın bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(450);                       // ses bitene kadar bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // durumları sırayla gösterir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bekliyorum();                     // bekleme animasyonu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bekliyorum();                     // ikinci tur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  tanidim();                        // tanıdım"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(1000);                      // 1 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  hata();                           // hata"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(1000);                      // 1 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Üç ayrıntı vurgulanır: setPixelColor() rengi yalnızca hafızada ayarlar, LED&#x27;ler show() çağrılınca değişir. Kırmızı ile yeşili ayırt edemeyen kullanıcılar için sesler farklı tutulmuştur: biri tiz ve kısa, diğeri kalın ve uzundur. Her durum ayrı bir fonksiyondadır, böylece 18. haftada bir komut geldiğinde tek satırla çağrılabilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devreyi kurar, Adafruit NeoPixel kütüphanesinin kurulu olduğunu kontrol eder ve kodu yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Üç durumun ışık ve sesini gözlemler. Gözlerini kapatıp yalnızca sesle hangi durumda olduğunu anlayabildiğini dener.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kendi ürününün durumlarını düşünür ve en az bir durum için kendi ışık ve ses desenini tasarlayıp kodlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu hafta15_geribildirim.ino adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Geçen haftanın komut sistemini ekler: T gelince tanidim(), H gelince hata() çalışsın. Böylece durumları bilgisayardan yönetir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Güven skorunu gösteren bir çubuk yapar: 0–100 arasındaki bir değere göre kaç LED&#x27;in yanacağını map() ile hesaplar.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci kendi tasarladığı durumu gösterir. Sınıf, ışığa ve sese bakarak durumun ne anlama geldiğini tahmin eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: show() çağrılmasaydı ne olurdu? Renk ayırt edemeyen bir kullanıcı ürününüzü nasıl anlar? Ürününüzün en önemli durumu hangisi, onu nasıl gösterdiniz?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ürünün hareketi algılamasını sağlayacağımız Hareketi Algılamak: İvmeölçer ile Eğme, Sallama ve Düşme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca hepsiniBoya() fonksiyonuyla üç renk göstermeleri ve bir bip eklemeleri istenir. Animasyon öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden LED&#x27;lerin yavaşça yanıp sönmesini sağlayan bir &quot;nefes alma&quot; animasyonu yapmaları istenir. Ayrıca delay() yerine millis() kullanarak animasyon sürerken başka işlerin de yapılabilmesini sağlayabilirler."
+ ]
+}

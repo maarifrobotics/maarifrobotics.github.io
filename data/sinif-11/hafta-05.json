@@ -1,20 +1,21 @@
 {
  "no": 5,
  "meta": {
-  "Konu": "Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi",
+  "Konu": "Teachable Machine ile Kendi Modelim",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Güvenilir",
-  "Davranış Göstergesi": "Başkalarının hakkına riayet eder."
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Araştırmalarının sonuçlarını kanıta dayandırır."
  },
  "kazanim": [
-  "Form öğeleriyle kullanıcıdan veri alır.",
-  "Alınan veriyi işleyip sayfada gösterir."
+  "Kod yazmadan, kendi topladığı örneklerle bir görüntü sınıflandırma modeli eğitir.",
+  "Modelini farklı kişi ve ortamlarla test ederek veri çeşitliliğinin etkisini açıklar.",
+  "Modelini paylaşılabilir bir bağlantıyla dışa aktarır."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları, internet erişimi ve kamerası olan cihazlar",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin geçen haftadan web sayfaları"
+  "teachablemachine.withgoogle.com adresindeki Teachable Machine",
+  "Sınıflandırma için kalem, silgi, kupa, kitap gibi nesneler veya el işaretleri"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Kayıt, anket ve sipariş gibi günlük hayatta doldurulan formlar hatırlatılarak derse başlanır. Bir formun aslında kullanıcıdan veri toplamanın yolu olduğu belirtilir.",
+     "h": "2. haftada veri toplanıp etiketlendiği, 4. haftada görüntünün sayılardan oluştuğu görüldüğü hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Bu etiketli verilerle bir modeli kendimiz eğitebilir miyiz?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Temel form öğeleri tanıtılır: metin kutusu, sayı kutusu, açılır liste, onay kutusu ve gönder düğmesi. JavaScript&#x27;in bu kutulardaki veriyi okuyup işleyebildiği açıklanır.",
+     "h": "Bu haftanın hedefi konur: kod yazmadan, 20 dakikada kameradan nesne ya da el işareti tanıyan bir model eğitmek. Bu model, yıl projesinin ilk denemesi olabilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir form doldurulduğunda kullanıcının kendi bilgisini geliştiriciye teslim ettiği belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Toplanan kişisel verinin yalnızca gerektiği kadar istenmesi, amacı dışında kullanılmaması ve korunması gerektiği, bunun bir tercih değil bir sorumluluk olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir modelin &quot;çalışıyor&quot; diyebilmek için tek bir denemenin yetmediği belirtilir. Araştırmacı bireylerin araştırmalarının sonuçlarını kanıta dayandırdığı açıklanır. Bu derste her öğrencinin modelini en az on denemeyle test edip sonucu sayıyla söylemesi beklenir.",
      "lv": 0
     }
    ]
@@ -46,189 +47,52 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Formların web&#x27;deki yeri anlatılır: Giriş yapmak, kayıt olmak, sipariş vermek ve anket doldurmak hep formlarla yapılır. Form, kullanıcıdan bilgi almanın standart yoludur.",
+     "h": "Teachable Machine tanıtılır: Tarayıcıda çalışan, ücretsiz bir model eğitme aracıdır. Görüntü, ses ve vücut duruşu projeleri yapılabilir. Bu derste görüntü projesi kullanılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Kullanıcı girdisinin neden kontrol edilmesi gerektiği açıklanır: Kullanıcı alanları boş bırakabilir veya yanlış türde bilgi girebilir. Program bilgiyi kullanmadan önce kontrol etmeli ve kullanıcıya neyin eksik olduğunu söylemelidir.",
+     "h": "Eğitimin üç adımı tahtaya yazılır:",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: e-Devlet veya okul kayıt formlarında T.C. kimlik numarası eksik girildiğinde alanın kırmızıyla işaretlenmesi bu hafta yapılan kontrolün aynısıdır.",
+     "h": "<b>Topla:</b> Her sınıf için kameradan örnek görüntüler kaydedilir. Sınıf, modelin ayırt edeceği bir gruptur: &quot;kalem&quot;, &quot;silgi&quot; gibi.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Eğit:</b> Train Model düğmesiyle model örneklerden öğrenir. Eğitim sürerken sekme değiştirilmez.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Dene:</b> Preview bölümünde kameraya yeni görüntüler gösterilir ve her sınıfın yüzdesi izlenir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Akıllı tahtada canlı bir örnek yapılır: Get Started → Image Project → Standard image model seçilir. Class 1 ve Class 2 adları &quot;Kalem&quot; ve &quot;Silgi&quot; olarak değiştirilir. Webcam → Hold to Record ile her sınıf için yaklaşık 100 görüntü kaydedilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Form yapısı akıllı tahtada yazılır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;label for=&quot;ad&quot;&gt;Adınız:&lt;/label&gt;     &lt;!-- kutunun etiketi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;!-- metin kutusu --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;input type=&quot;text&quot; id=&quot;ad&quot; placeholder=&quot;Adınızı girin&quot;&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;label for=&quot;yas&quot;&gt;Yaşınız:&lt;/label&gt;   &lt;!-- kutunun etiketi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;input type=&quot;number&quot; id=&quot;yas&quot;&gt;      &lt;!-- sayı kutusu --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;label for=&quot;ders&quot;&gt;Favori dersiniz:&lt;/label&gt;  &lt;!-- kutunun etiketi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;select id=&quot;ders&quot;&gt;                  &lt;!-- açılır liste --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;option value=&quot;matematik&quot;&gt;Matematik&lt;/option&gt;  &lt;!-- seçenek --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;option value=&quot;kodlama&quot;&gt;Kodlama&lt;/option&gt;  &lt;!-- seçenek --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;option value=&quot;muzik&quot;&gt;Müzik&lt;/option&gt;  &lt;!-- seçenek --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/select&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;button id=&quot;gonder&quot;&gt;Gönder&lt;/button&gt;  &lt;!-- düğme --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;p id=&quot;sonuc&quot;&gt;&lt;/p&gt;                  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "li",
-     "h": "Verinin JavaScript ile okunması ve işlenmesi gösterilir:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "// Gönder düğmesini bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const dugme = document.getElementById(&quot;gonder&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "dugme.addEventListener(&quot;click&quot;, function() {  // tıklanınca çalışır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // kutudaki adı alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const ad = document.getElementById(&quot;ad&quot;).value;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  // yaşı metin olarak alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  const yasMetni = document.getElementById(&quot;yas&quot;).value;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  const yas = Number(yasMetni);     // sayıya çevirir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // seçilen dersi alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const ders = document.getElementById(&quot;ders&quot;).value;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // sonuç paragrafını bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const sonuc = document.getElementById(&quot;sonuc&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // boş veya hatalı alan var mı?"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    if (ad === &quot;&quot; || yasMetni === &quot;&quot; || isNaN(yas)) {"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        // uyarı yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        sonuc.textContent = &quot;Lütfen tüm alanları doğru doldurun.&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        sonuc.style.color = &quot;red&quot;;  // kırmızı yapar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        return;                     // fonksiyondan çıkar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // cevabı birleştirir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    sonuc.textContent = ad + &quot;, &quot; + yas + &quot; yaşındasın ve favori dersin &quot; +"
-    },
-    {
-     "t": "kodsatir",
-     "h": "                        // cümlenin devamı"
-    },
-    {
-     "t": "kodsatir",
-     "h": "                        ders + &quot;. Gelecek yıl &quot; + (yas + 1) + &quot; olacaksın.&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    sonuc.style.color = &quot;green&quot;;    // yeşil yapar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "});"
-    },
-    {
-     "t": "li",
-     "h": "İki nokta vurgulanır: .value kutudaki veriyi alır ve bu veri her zaman metindir. Sayı işlemi yapılacaksa Number() ile dönüştürülmelidir. Bunun 9. sınıftaki input() – int() ilişkisiyle aynı mantık olduğu hatırlatılır. Boş kutu için Number(&quot;&quot;) sonucunun NaN değil 0 olduğu, bu yüzden kutunun boş olup olmadığının yasMetni === &quot;&quot; koşuluyla ayrıca kontrol edildiği gösterilir.",
+     "h": "Önemli bir püf noktası gösterilir: Kameranın önünde hiçbir nesne yokken model yine de &quot;kalem&quot; ya da &quot;silgi&quot; der, çünkü başka seçeneği yoktur. Bu yüzden boş masayı ve arka planı gösteren üçüncü bir &quot;Arka plan&quot; sınıfı eklenir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "İngilizce adı validation olan doğrulama kavramı tanıtılır: Boş bırakılan veya hatalı girilen alanlarda kullanıcıya nazik bir uyarı gösterilir. Bunun 10. sınıfta Python&#x27;da try-except ile öğrenilen hata yakalamanın web&#x27;deki karşılığı olduğu belirtilir.",
+     "h": "İyi verinin kuralları 2. haftaya bağlanarak hatırlatılır: Her sınıfa yaklaşık eşit sayıda örnek verilir. Nesne farklı açılardan, uzaklıklardan ve ışıklarda gösterilir. Yalnızca kendi elinle değil, bir arkadaşının eliyle de örnek eklenir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Modelin dışa aktarılması gösterilir: Export Model → Upload (shareable link) → Upload my model. Oluşan bağlantı kopyalanıp bir yere kaydedilir. Bu bağlantı 6. haftada kendi kodumuza, 18. haftada Arduino&#x27;yu yöneten programa bağlanacaktır. Teachable Machine&#x27;in açıklamasına göre yükleme yalnızca eğitilmiş modeli paylaşır, eğitim görüntüleri bilgisayarda kalır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gizlilik notu verilir: Örnek kaydederken yüzün görünmesine gerek yoktur. Nesne ya da el işareti kullanılır. Başkasının görüntüsü izni olmadan kaydedilmez.",
      "lv": 0
     }
    ]
@@ -244,22 +108,27 @@
     },
     {
      "t": "li",
-     "h": "Sayfasına en az üç öğeden oluşan bir form ekler.",
+     "h": "Teachable Machine&#x27;de bir görüntü projesi açar ve en az iki nesne sınıfı ile bir &quot;Arka plan&quot; sınıfı oluşturur.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu görevi tamamlar:",
+     "h": "Her sınıf için 80–150 arası örnek kaydeder ve modeli eğitir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Kullanıcının adını ve yaşını alıp kişiselleştirilmiş bir mesaj gösteren bir bölüm yapar.",
-     "lv": 2
+     "h": "Modeli on denemeyle test eder ve kaç tanesini doğru bildiğini yazar.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta5_index.html ve kod.js adlarıyla kaydeder.",
+     "h": "Bir arkadaşına modelini denetir. Arkadaşının elinde ya da farklı ışıkta başarı düşerse o koşuldan yeni örnekler ekleyip modeli yeniden eğitir ve testi tekrarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modeli Upload my model ile yükler ve bağlantısını hafta5_model.txt adlı bir dosyaya kaydeder.",
      "lv": 1
     },
     {
@@ -269,17 +138,12 @@
     },
     {
      "t": "li",
-     "h": "Boş bırakılan veya hatalı girilen alanlar için uyarı veren doğrulama ekler.",
+     "h": "Bir sınıfın örnek sayısını bilerek 20&#x27;ye düşürüp modeli yeniden eğitir ve sonucu karşılaştırır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Vücut kitle indeksi, not ortalaması veya harçlık hesabı gibi kendi seçtiği küçük bir hesaplayıcı yapar.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Formunda gerçekten gerekli olmayan bir alan, örneğin telefon numarası, olup olmadığını gözden geçirir ve gereksizse kaldırır.",
+     "h": "Aynı fikri bir ses projesiyle dener: el çırpma, ıslık ve sessizlik sınıflarıyla bir ses modeli eğitir.",
      "lv": 1
     }
    ]
@@ -290,29 +154,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci hesaplayıcısını sınıfla paylaşır.",
+     "h": "Öğrenciler modellerinin başarısını sayıyla paylaşır: &quot;Bende 10 denemede 8 doğru, arkadaşımın elinde 5 doğru.&quot; Yeni örnek ekledikten sonra başarının nasıl değiştiği karşılaştırılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: .value ile alınan veri neden sayıya dönüştürüldü? Kullanıcı boş gönderdiğinde ne oldu? Formunuzda gerçekten gerekli olmayan bir bilgi istiyor muydunuz?",
+     "h": "Ders şu sorularla değerlendirilir: Arka plan sınıfı neden gerekliydi? Modelin yanıldığı durumlarda verinizde ne eksikti? Modelinizin bir sonucuna güvenmek için kaç deneme yeterli?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "HTML, CSS ve JavaScript dillerinin artık bir arada kullanılabildiği belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta bunların birleştirileceği Proje: Kendi Web Sayfamı Yayınlıyorum konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta bu modeli ve hazır modelleri kendi kodumuza bağlayacağımız Hazır Yapay Zekâ Servislerini Uygulamaya Bağlamak konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere formu hazır yazılmış bir şablon verilir. Yalnızca tek bir kutudan veri okuyup ekranda gösteren kodu tamamlamaları yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden girilen verileri bir listede toplayıp sayfada tablo hâlinde göstermeleri istenir. Ayrıca birden fazla alanı tek bir fonksiyonla doğrulayan bir yapı kurabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden iki sınıflı bir modelle başlamaları istenir: &quot;nesne var&quot; ve &quot;arka plan&quot;. Kayıt ve eğitim adımları öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden yıl projesi için düşündükleri bir fikrin ilk modelini eğitmeleri istenir. Ayrıca Teachable Machine&#x27;in Advanced ayarlarındaki Epochs değerini değiştirip eğitim süresi ile başarı arasındaki ilişkiyi not edebilirler."
  ]
 }

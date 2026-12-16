@@ -1,21 +1,20 @@
 {
  "no": 23,
  "meta": {
-  "Konu": "Veri: Yapay Zekânın Yakıtı",
+  "Konu": "İnternet Nasıl Çalışır ve HTML'e Giriş",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Araştırmacı",
-  "Davranış Göstergesi": "Doğru ve güvenilir bilgiyi ayırt eder."
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
  },
  "kazanim": [
-  "Öğrenen bir sistemin veriye neden ihtiyaç duyduğunu açıklar.",
-  "İyi veri ile kötü verinin özelliklerini ayırt eder.",
-  "Küçük bir veri kümesi toplayıp etiketler."
+  "İstemci-sunucu ilişkisini ve web sayfasının nasıl görüntülendiğini açıklar.",
+  "Temel HTML etiketleriyle bir sayfa iskeleti oluşturur."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrenci bilgisayarları",
   "Projeksiyon veya akıllı tahta",
-  "Etiketleme çalışması için hazırlanmış örnek görsel ve metin kümeleri",
-  "Kâğıt ve kalem"
+  "VS Code veya Not Defteri gibi bir metin düzenleyici ve tarayıcı",
+  "İnternet erişimi"
  ],
  "araclar": [],
  "baglanti": null,
@@ -26,22 +25,22 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Geçen haftaki soru hatırlatılarak derse başlanır: kedi ile köpeği ayıran kural yazılamıyordu. Sınıfa sorulur: &quot;Peki bir çocuk kediyi nasıl öğreniyor? Ona kural mı anlatıyoruz?&quot;",
+     "h": "Web modülünün hedefi duyurularak derse başlanır: Arduino ile yapılan ürün için bir tanıtım sitesi kurulacak ve bu site 31. haftada internette yayına girecektir. Geçen hafta yazılan slogan ve tanıtım metni bu sitenin içeriği olacaktır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Cevap birlikte bulunur: çocuğa defalarca kedi gösterilir. Öğrenen sistemlerin de aynı şekilde çalıştığı, kuralı örneklerden çıkardığı belirtilir. Buna eğitim verisi dendiği tanıtılır.",
+     "h": "Sınıfa bir soru yöneltilir: &quot;Tarayıcıya bir adres yazıp Enter&#x27;a bastığınızda ne oluyor?&quot; Cevaplar dinlendikten sonra süreç adım adım anlatılır: İstemci olan tarayıcı bir istek gönderir, sunucu bu isteğe dosyalarla cevap verir, tarayıcı gelen dosyaları yorumlayıp ekranda gösterir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Basit bir zincir tahtaya yazılır: veri → model → tahmin. Verinin kalitesi bozuksa modelin de bozulacağı, bu yüzden yapay zekâ çalışmalarının büyük bölümünün aslında veriyle uğraşmak olduğu belirtilir.",
+     "h": "Bir web sayfasının üç parçadan oluştuğu tanıtılır: iskeleti oluşturan HTML, görünümü belirleyen CSS ve davranışı sağlayan JavaScript. Web modülünde üçünün de öğrenileceği belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sistemin ancak beslendiği veri kadar iyi olabileceği belirtilir. Araştırmacı bireylerin doğru ve güvenilir bilgiyi ayırt ettiği açıklanır. Hatalı, eksik ya da tek yönlü toplanmış bir veriyle eğitilen sistemin kendinden emin biçimde yanlış sonuç üreteceği, bu yüzden veriyi sorgulamanın işin en kritik adımı olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Her gün kullanılan internetin nasıl çalıştığını bilmenin, teknolojiyi bilinçli kullanmanın bir parçası olduğu belirtilir. Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Bir web sayfasını yalnızca tüketen değil, nasıl kurulduğunu bilen ve üretebilen kişi olmanın önemi vurgulanır.",
      "lv": 0
     }
    ]
@@ -52,105 +51,146 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Verinin yapay zekâ için neden önemli olduğu anlatılır: Bir model, kendisine gösterilen örnekler kadar iyidir. Az, tek tip veya hatalı etiketlenmiş veriyle eğitilen bir model gerçek hayatta yanlış kararlar verir.",
+     "h": "İnternetin nasıl çalıştığı anlatılır: Tarayıcıya bir adres yazıldığında bilgisayar, o sitenin dosyalarını tutan sunucuya bir istek gönderir. Sunucu sayfanın dosyalarını geri yollar, tarayıcı da bu dosyaları okuyup ekranda bir sayfaya dönüştürür.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "İyi bir veri setinin özellikleri açıklanır: Veri yeterince çok, çeşitli ve doğru etiketlenmiş olmalıdır. Örneğin yalnızca gün ışığında çekilmiş fotoğraflarla eğitilen bir model gece çekilen fotoğraflarda zorlanır.",
+     "h": "HTML&#x27;in görevi açıklanır: HTML bir programlama dili değil, işaretleme dilidir. Sayfadaki her parçanın ne olduğunu (başlık, paragraf, liste, resim) etiketlerle tarif eder; nasıl görüneceğine ise CSS karar verir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Otonom araç geliştiren şirketler, modellerini eğitmek için milyonlarca kilometrelik sürüş görüntüsünü tek tek etiketletir.",
+     "h": "Gerçek hayattan bir örnek verilir: Bir haber sitesinde tarayıcıda sağ tıklayıp &quot;Sayfa kaynağını görüntüle&quot; seçildiğinde, her gün okunan sayfanın da bu hafta yazılan etiketlerden oluştuğu görülür.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Üç temel kavram tanıtılır:",
+     "h": "Bilinen bir web sitesi tarayıcıda açılıp &quot;sayfa kaynağını görüntüle&quot; ile HTML kodu gösterilir. Görünen sayfanın arkasında etiketlerden oluşan bir metin dosyası bulunduğu fark ettirilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Veri kümesi:</b> İngilizce adı dataset&#x27;tir. Sistemin öğrenmek için baktığı örneklerin tamamıdır.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Özellik:</b> İngilizce adı feature&#x27;dır. Her örnekte ölçülen bilgidir. Bir evin metrekaresi veya bir fotoğrafın pikselleri buna örnektir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Etiket:</b> İngilizce adı label&#x27;dır. Doğru cevaptır. Bir fotoğrafın &quot;kedi&quot;, bir e-postanın &quot;spam&quot; olması buna örnektir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Basit bir tablo tahtaya çizilir ve öğrencilerin bunu 8. haftadaki nesne dizileriyle ilişkilendirmesi sağlanır:",
+     "h": "Temel HTML iskeleti akıllı tahtada birlikte yazılır:",
      "lv": 0
     },
     {
-     "t": "tablo",
-     "satirlar": [
-      [
-       "Metrekare",
-       "Oda sayısı",
-       "Semt",
-       "Fiyat etiketi"
-      ],
-      [
-       "90",
-       "2",
-       "A",
-       "1.200.000"
-      ],
-      [
-       "140",
-       "3",
-       "B",
-       "2.000.000"
-      ]
-     ]
+     "t": "kodsatir",
+     "h": "&lt;!DOCTYPE html&gt;  &lt;!-- HTML5 belgesi olduğunu bildirir --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;html lang=&quot;tr&quot;&gt;                    &lt;!-- sayfanın dili Türkçe --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;title&gt;İlk Sayfam&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/head&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;body&gt;                              &lt;!-- görünen içerik başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;h1&gt;Merhaba, ben Ali&lt;/h1&gt;       &lt;!-- ana başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;p&gt;Bu benim ilk web sayfam.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;h2&gt;İlgi Alanlarım&lt;/h2&gt;         &lt;!-- alt başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;ul&gt;                            &lt;!-- madde işaretli liste --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;li&gt;Kodlama&lt;/li&gt;            &lt;!-- liste maddesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;li&gt;Robotik&lt;/li&gt;            &lt;!-- liste maddesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;li&gt;Müzik&lt;/li&gt;              &lt;!-- liste maddesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/ul&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;h2&gt;Bu Yılki Hedeflerim&lt;/h2&gt;    &lt;!-- alt başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;ol&gt;                            &lt;!-- numaralı liste --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;li&gt;Kendi web sayfamı yayımlamak&lt;/li&gt;  &lt;!-- liste maddesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        &lt;li&gt;Arduino ile bir proje yapmak&lt;/li&gt;  &lt;!-- liste maddesi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/ol&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;!-- resim ekler --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;img src=&quot;resim.jpg&quot; alt=&quot;Profil fotoğrafım&quot; width=&quot;200&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;!-- bağlantı ekler --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;a href=&quot;https://www.meb.gov.tr&quot;&gt;MEB Sitesi&lt;/a&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/body&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/html&gt;"
     },
     {
      "t": "li",
-     "h": "İyi verinin ölçütleri belirlenir ve her biri için ters örnek verilir:",
+     "h": "Etiket mantığı açıklanır: Çoğu etiket &lt;p&gt; ... &lt;/p&gt; örneğindeki gibi açılır ve kapanır. &lt;img&gt; ve &lt;br&gt; gibi bazı etiketler ise tek başınadır. &lt;head&gt; sayfa hakkında bilgi, &lt;body&gt; görünen içerik barındırır. &lt;ul&gt; sırasız, yani madde işaretli liste, &lt;ol&gt; sıralı, yani numaralı liste oluşturur.",
      "lv": 0
     },
     {
-     "t": "li",
-     "h": "<b>Yeterli miktar:</b> 10 fotoğrafla eğitilen bir model işe yaramaz",
-     "lv": 1
+     "t": "img",
+     "src": "gorseller/img001.jpg",
+     "cap": "<b>Şekil 23a: </b>Solda sayfanın tarayıcıdaki hâli, sağda aynı sayfanın kaynağı görülür. Kaynak, sağ tık → Sayfa kaynağını görüntüle yoluyla ya da Ctrl+U ile açılır. &lt;ul&gt; madde işaretli, &lt;ol&gt; numaralı liste oluşturur."
     },
     {
      "t": "li",
-     "h": "<b>Çeşitlilik:</b> yalnızca gündüz çekilmiş fotoğraflarla eğitilen model gece yanılır",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Dengeli dağılım:</b> 900 kedi, 30 köpek fotoğrafı varsa model her şeye &quot;kedi&quot; demeyi öğrenir",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Doğru etiket:</b> yanlış etiketlenmiş örnekler modele doğrudan yanlış öğretir",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Temizlik:</b> boş, bozuk veya tekrar eden kayıtlar sonucu bozar",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Somut bir örnek üzerinden yanlılık gösterilir: yalnızca bir ülkedeki insanların yüzleriyle eğitilen bir yüz tanıma sisteminin başka bölgelerde neden daha çok hata yaptığı tartışılır. Sistemin kötü niyetli olmadığı, sadece gördüğü dünyayı öğrendiği vurgulanır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Veri toplarken izin ve gizlilik konusuna değinilir: başkasının fotoğrafını, sesini veya kişisel bilgisini izinsiz toplamanın doğru olmadığı belirtilir.",
+     "h": "Dosyanın .html uzantısıyla kaydedilip tarayıcıda açılması gösterilir.",
      "lv": 0
     }
    ]
@@ -166,27 +206,42 @@
     },
     {
      "t": "li",
-     "h": "Verilen bir veri tablosunu inceleyip hangi sütunların özellik, hangisinin etiket olduğunu işaretler.",
+     "h": "Metin düzenleyicide index.html adında bir dosya oluşturur ve temel iskeleti yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Eksik hücreler, tekrar eden satırlar, saçma değerler ve yanlış etiketler içeren, bilerek bozulmuş bir veri kümesini inceleyip en az üç sorunu bulup yazar.",
+     "h": "Sayfayı tarayıcıda açarak sonucu görür.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sınıf içinde toplanabilecek küçük bir veri kümesi belirler, örneğin kalem uzunlukları, öğrencilerin günlük ekran süresi, sınıftaki nesnelerin fotoğrafları.",
+     "h": "Şu iki görevi tamamlar:",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "En az 15 örnek toplayıp bunları düzenli bir tabloya yazar ve etiketler.",
+     "h": "Ürününün adını başlık, sloganını ve kısa tanıtımını paragraf olarak ekler.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "Ürünün özelliklerini sırasız, kullanım adımlarını sıralı liste olarak yazar.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "<b>Yaz → Sor → Açıkla:</b> Sayfasını kendisi yazdıktan sonra YZ aracına kodunu yapıştırıp &quot;Bu HTML iskeletinde eksik ya da yanlış olan ne var?&quot; diye sorar. Önerilerden hangilerini aldığını ve neden aldığını kodunda yorum satırı olarak yazar. Kullandığı istemi prompt günlüğüne ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Verisini toplarken kimseden izinsiz kişisel bilgi almadığını kontrol eder.",
+     "h": "Sayfasını hafta23_index.html adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> Sayfasını index.html adıyla proje deposunun ana klasörüne yükler ve commit mesajına &quot;Tanıtım sitesinin iskeleti&quot; yazar.",
      "lv": 1
     },
     {
@@ -196,12 +251,12 @@
     },
     {
      "t": "li",
-     "h": "Topladığı veriyi şu üç soruyla değerlendirir: yeterli mi, çeşitli mi, dengeli mi?",
+     "h": "Sayfaya bir görsel ve en az bir bağlantı ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Veri kümesinin hangi durumda yanıltıcı sonuç üretebileceğini bir cümleyle yazar.",
+     "h": "Bir etiketi bilerek kapatmadan sonucu gözlemler ve etiket kapatmanın neden önemli olduğunu not eder.",
      "lv": 1
     }
    ]
@@ -212,29 +267,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci topladığı veri kümesini ve fark ettiği zayıf noktayı paylaşır.",
+     "h": "Ders şu sorularla değerlendirilir: Tarayıcıya adres yazdığınızda hangi adımlar gerçekleşiyor? Etiketi kapatmayı unutunca ne oldu? HTML sayfanın hangi kısmını belirliyor?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Bozuk veri kümesinde hangi sorunu en zor fark ettin? Kendi verinin dengeli olduğunu söyleyebilir misin? Az ama temiz veri mi, çok ama kirli veri mi daha iyidir?",
+     "h": "Sayfanın çalıştığı ama görsel olarak sade kaldığı fark ettirilir. Bunun sebebinin henüz stil eklenmemiş olması olduğu belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayısal bir tablonun modele nasıl verildiği anlaşıldı. Ancak bir fotoğrafın nasıl sayıya dönüştüğünün henüz açıklanmadığı fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta bunu inceleyeceğimiz Bilgisayar Nasıl &quot;Görür&quot;? Görüntü Tanımanın Mantığı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta sayfaya renk, yazı tipi ve düzen kazandıracağımız CSS ile Sayfayı Biçimlendirme konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere hazır ve küçük bir veri tablosu verilir. Yalnızca özellik ile etiketi ayırt etmeleri ve tablodaki iki bariz hatayı bulmaları yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden internetten açık bir veri kümesi bulup kaynağını, boyutunu ve olası yanlılıklarını incelemeleri istenir. Ayrıca kendi topladıkları veriyi eğitim ve test diye ikiye ayırmanın neden gerekli olabileceğini tartışabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere temel iskeleti hazır bir HTML şablonu verilir. Yalnızca başlık, paragraf ve liste içeriklerini kendi bilgileriyle doldurmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sayfalarına &lt;table&gt; etiketiyle tablo ve &lt;header&gt;, &lt;section&gt;, &lt;footer&gt; gibi bölüm etiketleri eklemeleri istenir. Ayrıca ikinci bir HTML sayfası oluşturup iki sayfayı bağlantıyla birbirine bağlayabilirler."
  ]
 }

@@ -1,8 +1,20 @@
 {
  "sinif": 11,
  "baslik": "Robotik Kodlama Dersi",
- "alt": "Web Teknolojileri • Fiziksel Programlama • Yapay Zekâ • Akıllı Sistemler",
+ "alt": "Yapay Zekâ • Arduino ile Ürün Geliştirme • GitHub • Ürün Tanıtım Sitesi",
  "etiketler": [
+  {
+   "ad": "Yapay Zekâ",
+   "renk": "#D6336C"
+  },
+  {
+   "ad": "Arduino",
+   "renk": "#00878F"
+  },
+  {
+   "ad": "GitHub",
+   "renk": "#24292F"
+  },
   {
    "ad": "Web",
    "renk": "#E44D26"
@@ -12,77 +24,71 @@
    "renk": "#B5478A"
   },
   {
-   "ad": "Arduino",
-   "renk": "#00878F"
-  },
-  {
    "ad": "Tinkercad",
    "renk": "#1E7FC2"
-  },
-  {
-   "ad": "Yapay Zekâ",
-   "renk": "#D6336C"
   }
  ],
  "dosyalar": {
   "plan": {
    "dosya": "11_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
-   "mb": 10.0,
-   "sayfa": 165,
+   "mb": 13.1,
+   "sayfa": 136,
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_11_Weekly_Lesson_Plans.pdf",
-    "mb": 18.3,
-    "sayfa": 150,
+    "mb": 12.9,
+    "sayfa": 140,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
   "ck": {
    "dosya": "11_Sinif_Calisma_Kagitlari.pdf",
-   "mb": 1.4,
+   "mb": 0.3,
    "adet": 4,
    "gorsel": "onizleme/ck01.jpg",
    "en": {
     "dosya": "Grade_11_Worksheets.pdf",
-    "mb": 1.4,
+    "mb": 0.3,
     "adet": 4,
     "gorsel": "onizleme/en/ck01.jpg"
    }
   },
   "yillik": {
    "dosya": "11_Sinif_Yillik_Plan.pdf",
-   "mb": 0.1,
+   "mb": 0.2,
    "gorsel": "onizleme/yillik.jpg",
    "en": {
     "dosya": "Grade_11_Annual_Plan.pdf",
-    "mb": 0.1,
+    "mb": 0.2,
     "gorsel": "onizleme/en/yillik.jpg"
    }
   },
   "zip": {
    "dosya": "11_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 27.6
+   "mb": 30.7
   }
  },
  "haftalar": [
   {
    "no": 1,
-   "konu": "İnternet Nasıl Çalışır ve HTML'e Giriş",
+   "konu": "Yapay Zekâ Nedir? Kural Tabanlı Sistemden Öğrenen Sisteme",
    "sure": "40 Dakika",
-   "erdem": "Bilinçli",
-   "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Eleştirel düşünür.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ",
+    "Arduino"
    ],
    "kazanimlar": [
-    "İstemci-sunucu ilişkisini ve web sayfasının nasıl görüntülendiğini açıklar.",
-    "Temel HTML etiketleriyle bir sayfa iskeleti oluşturur."
+    "Kural tabanlı sistem ile öğrenen sistem arasındaki farkı açıklar.",
+    "Yapay zekânın günlük hayattaki kullanım alanlarını örneklerle tanır.",
+    "Bir problemin kuralla mı yoksa öğrenmeyle mi çözülmesi gerektiğini değerlendirir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "VS Code veya Not Defteri gibi bir metin düzenleyici ve tarayıcı",
-    "İnternet erişimi"
+    "Öğrencilerin 10. sınıftan Arduino projeleri (örnek kod olarak)",
+    "Tartışma için örnek görsel ve senaryolar"
    ],
    "akis": [
     {
@@ -103,42 +109,43 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_01.pdf",
+   "dosya": "haftalar/tr/Hafta_01.pdf",
    "mb": 0.3,
-   "sayfa": 4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_01.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.3,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_01.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.3,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 2,
-   "konu": "CSS ile Sayfayı Biçimlendirme",
+   "konu": "Veri: Yapay Zekânın Yakıtı",
    "sure": "40 Dakika",
-   "erdem": "Üretken",
-   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Doğru ve güvenilir bilgiyi ayırt eder.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ"
    ],
    "kazanimlar": [
-    "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
-    "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
+    "Öğrenen bir sistemin veriye neden ihtiyaç duyduğunu açıklar.",
+    "İyi veri ile kötü verinin özelliklerini ayırt eder.",
+    "Küçük bir veri kümesi toplayıp etiketler."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan HTML dosyaları"
+    "Etiketleme çalışması için hazırlanmış örnek görsel ve metin kümeleri",
+    "Kâğıt ve kalem"
    ],
    "akis": [
     {
@@ -159,42 +166,44 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_02.pdf",
+   "dosya": "haftalar/tr/Hafta_02.pdf",
    "mb": 0.3,
-   "sayfa": 4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_02.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.3,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_02.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.3,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 3,
-   "konu": "Duyarlı Tasarım ve Sayfa Düzeni",
+   "konu": "p5.js'e İlk Adım: Çizim, Değişken ve Olay",
    "sure": "40 Dakika",
-   "erdem": "Üretken",
-   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Merak eder.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "Sayfa düzenini bölümlere ayırır.",
-    "Farklı ekran boyutlarına uyum sağlayan bir düzen kurar."
+    "p5.js Web Editor'da tuval oluşturur ve temel şekiller çizer.",
+    "Değişken ve koşul kullanarak çizimin davranışını değiştirir.",
+    "Fare ve klavye olaylarına tepki veren bir program yazar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan HTML ve CSS dosyaları"
+    "editor.p5js.org adresindeki p5.js Web Editor",
+    "Kareli kâğıt ve kalem"
    ],
    "akis": [
     {
@@ -215,42 +224,45 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_03.pdf",
-   "mb": 0.3,
-   "sayfa": 4,
+   "dosya": "haftalar/tr/Hafta_03.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_03.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_03.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 4,
-   "konu": "JavaScript'e Giriş: Değişken, Koşul, Olay",
+   "konu": "Bilgisayar Nasıl \"Görür\"? Görüntü Tanımanın Mantığı",
    "sure": "40 Dakika",
    "erdem": "Araştırmacı",
-   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "gosterge": "Problem çözme basamaklarını bilir.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "JavaScript ile değişken tanımlar ve koşul yazar.",
-    "Bir düğmeye tıklandığında çalışan olay kodu yazar."
+    "Bir görüntünün bilgisayarda sayılarla temsil edildiğini açıklar.",
+    "Piksel, çözünürlük ve renk kanalı kavramlarını tanır.",
+    "p5.js ile bir görüntünün piksel değerlerine erişip üzerinde işlem yapar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve geliştirici konsolu olan tarayıcı",
-    "Öğrencilerin geçen haftadan web sayfaları"
+    "editor.p5js.org adresindeki p5.js Web Editor",
+    "Öğrencilerin yükleyeceği, kendi çektikleri veya telif sorunu olmayan birer fotoğraf",
+    "Kareli kâğıt ve kalem"
    ],
    "akis": [
     {
@@ -271,42 +283,43 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_04.pdf",
-   "mb": 0.2,
-   "sayfa": 3,
+   "dosya": "haftalar/tr/Hafta_04.pdf",
+   "mb": 0.7,
+   "sayfa": 6,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_04.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.7,
+     "sayfa": 6
     },
     "en": {
      "dosya": "haftalar/en/Hafta_04.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.7,
+     "sayfa": 6
     }
    },
    "detay": true
   },
   {
    "no": 5,
-   "konu": "Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi",
+   "konu": "Teachable Machine ile Kendi Modelim",
    "sure": "40 Dakika",
-   "erdem": "Güvenilir",
-   "gosterge": "Başkalarının hakkına riayet eder.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Araştırmalarının sonuçlarını kanıta dayandırır.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ"
    ],
    "kazanimlar": [
-    "Form öğeleriyle kullanıcıdan veri alır.",
-    "Alınan veriyi işleyip sayfada gösterir."
+    "Kod yazmadan, kendi topladığı örneklerle bir görüntü sınıflandırma modeli eğitir.",
+    "Modelini farklı kişi ve ortamlarla test ederek veri çeşitliliğinin etkisini açıklar.",
+    "Modelini paylaşılabilir bir bağlantıyla dışa aktarır."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları, internet erişimi ve kamerası olan cihazlar",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan web sayfaları"
+    "teachablemachine.withgoogle.com adresindeki Teachable Machine",
+    "Sınıflandırma için kalem, silgi, kupa, kitap gibi nesneler veya el işaretleri"
    ],
    "akis": [
     {
@@ -327,19 +340,19 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_05.pdf",
-   "mb": 0.1,
-   "sayfa": 3,
+   "dosya": "haftalar/tr/Hafta_05.pdf",
+   "mb": 0.3,
+   "sayfa": 2,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_05.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.3,
+     "sayfa": 2
     },
     "en": {
      "dosya": "haftalar/en/Hafta_05.pdf",
-     "mb": 0.4,
+     "mb": 0.3,
      "sayfa": 3
     }
    },
@@ -347,24 +360,25 @@
   },
   {
    "no": 6,
-   "konu": "Proje: Kendi Web Sayfamı Yayınlıyorum",
+   "konu": "Hazır Yapay Zekâ Servislerini Uygulamaya Bağlamak",
    "sure": "40 Dakika",
    "erdem": "Girişimci",
-   "gosterge": "Fikirlerini gerçekleştirmek için uygun hedef belirler.",
+   "gosterge": "Yeniliklere ve fırsatlara cesaretle yaklaşır.",
    "etiketler": [
-    "Web",
-    "Proje"
+    "Yapay Zekâ",
+    "Web"
    ],
    "kazanimlar": [
-    "HTML, CSS ve JavaScript'i birleştirerek kişisel bir web sayfası oluşturur.",
-    "Sayfasını çevrim içi olarak yayımlar."
+    "Önceden eğitilmiş bir modelin kendi uygulamasında kullanılabileceğini açıklar.",
+    "ml5.js kütüphanesini p5.js projesine ekleyip kamera görüntüsünü sınıflandırır.",
+    "Modelin döndürdüğü tahmin ve güven skorunu yorumlar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları, internet erişimi ve kamerası olan cihazlar",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici, tarayıcı ve internet erişimi",
-    "GitHub Pages veya benzeri ücretsiz bir yayınlama platformu hesabı",
-    "Öğrencilerin önceki haftalardan tüm dosyaları"
+    "editor.p5js.org adresindeki p5.js Web Editor",
+    "ml5.js kütüphanesi — projeye index.html dosyasından eklenecek",
+    "Test için sınıfa getirilen kalem, şişe, kupa, kitap, meyve ve oyuncak gibi çeşitli nesneler"
    ],
    "akis": [
     {
@@ -385,43 +399,47 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_06.pdf",
-   "mb": 0.5,
-   "sayfa": 4,
+   "dosya": "haftalar/tr/Hafta_06.pdf",
+   "mb": 0.8,
+   "sayfa": 5,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_06.pdf",
-     "mb": 0.7,
-     "sayfa": 4
+     "mb": 0.8,
+     "sayfa": 5
     },
     "en": {
      "dosya": "haftalar/en/Hafta_06.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.8,
+     "sayfa": 5
     }
    },
    "detay": true
   },
   {
    "no": 7,
-   "konu": "JavaScript ve DOM: Sayfayı Kodla Değiştirmek",
+   "konu": "Metin ve Ses İşleyen Uygulamalar",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "erdem": "Merhametli",
+   "gosterge": "İhtiyaç duyanlara yardımcı olur.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "DOM kavramını ve sayfanın bir ağaç yapısı olarak temsil edildiğini açıklar.",
-    "JavaScript ile sayfadaki öğeleri seçer, içeriğini ve stilini değiştirir.",
-    "Birden fazla öğeye tek seferde işlem uygular."
+    "Tarayıcının konuşma tanıma ve seslendirme araçlarını p5.js projesinde kullanır.",
+    "Metin üzerinde kelime sayısı, anahtar kelime ve eğilim gibi basit bir analiz yapar.",
+    "Bu teknolojilerin erişilebilirlik açısından değerini açıklar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları, internet erişimi ve mikrofonu olan cihazlar",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve geliştirici konsolu",
-    "Öğrencilerin önceki haftalardan web sayfaları"
+    "editor.p5js.org adresindeki p5.js Web Editor",
+    "Web Speech API — tarayıcının kendi içinde hazır, ek kütüphane gerekmez",
+    "Kulaklık veya hoparlör",
+    "Tarayıcı: Chrome zorunludur, çünkü konuşma tanıma yalnızca Chrome tabanlı tarayıcılarda çalışır.",
+    "Test için hazırlanmış kısa metinler"
    ],
    "akis": [
     {
@@ -442,43 +460,43 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_07.pdf",
-   "mb": 0.2,
-   "sayfa": 4,
+   "dosya": "haftalar/tr/Hafta_07.pdf",
+   "mb": 0.6,
+   "sayfa": 5,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_07.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.6,
+     "sayfa": 5
     },
     "en": {
      "dosya": "haftalar/en/Hafta_07.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.6,
+     "sayfa": 5
     }
    },
    "detay": true
   },
   {
    "no": 8,
-   "konu": "Dizi ve Nesnelerle Veri Yönetimi",
+   "konu": "Yapay Zekâda Yanlılık, Etik ve Sınırlar",
    "sure": "40 Dakika",
-   "erdem": "Bilinçli",
-   "gosterge": "Karar alırken seçenekleri değerlendirir.",
+   "erdem": "Güvenilir",
+   "gosterge": "Kişiler ve olaylara yaklaşımında önyargıdan uzak durur.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ"
    ],
    "kazanimlar": [
-    "JavaScript'te dizi ve nesne yapılarını ayırt eder.",
-    "Verileri uygun yapıda saklayıp üzerinde işlem yapar.",
-    "Veriden yola çıkarak sayfa içeriğini otomatik oluşturur."
+    "Yapay zekâ sistemlerinde yanlılığın nasıl ortaya çıktığını açıklar.",
+    "Bir sistemin kararının sonuçlarını ve sorumluluğunu değerlendirir.",
+    "Kendi uygulamasını etik açıdan gözden geçirir."
    ],
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan dosyaları"
+    "Öğrencilerin 5–7. haftalarda yaptığı uygulamalar",
+    "Tartışma senaryoları çalışma kâğıdı"
    ],
    "akis": [
     {
@@ -499,10 +517,12 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_08.pdf",
-   "mb": 0.1,
+   "dosya": "haftalar/tr/Hafta_08.pdf",
+   "mb": 0.4,
    "sayfa": 3,
-   "ck": [],
+   "ck": [
+    2
+   ],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_08.pdf",
@@ -512,30 +532,31 @@
     "en": {
      "dosya": "haftalar/en/Hafta_08.pdf",
      "mb": 0.4,
-     "sayfa": 4
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 9,
-   "konu": "Dış Kaynaktan Veri Çekmek: API ve JSON",
+   "konu": "Yıl Projesi Fikri: Yapay Zekâ Destekli Bir Ürün Tasarlıyorum",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Bilgi kaynaklarının güvenilirliğini sorgular.",
+   "erdem": "Girişimci",
+   "gosterge": "Çevresindeki ihtiyaçları fark eder.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ",
+    "Proje"
    ],
    "kazanimlar": [
-    "API kavramını ve uygulamalar arası veri alışverişini açıklar.",
-    "JSON biçimindeki veriyi okur ve yorumlar.",
-    "Bir API'den veri çekip sayfasında gösterir."
+    "Çevresindeki gerçek bir ihtiyaçtan yola çıkarak yapay zekâ ve Arduino kullanan ürün fikirleri üretir.",
+    "Fikirlerini ölçütlere göre değerlendirip birini seçer.",
+    "Seçtiği ürünün sorununu, kullanıcısını, yapay zekâ bileşenini ve Arduino parçalarını bir proje kartında tanımlar."
    ],
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Anahtar ve üyelik gerektirmeyen açık bir API: open-meteo.com adresindeki Open-Meteo hava durumu servisi"
+    "\"Proje Kartım\" çalışma kâğıdı",
+    "Fikir çalışması için kâğıt ve kalem"
    ],
    "akis": [
     {
@@ -556,20 +577,22 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_09.pdf",
-   "mb": 0.2,
-   "sayfa": 4,
-   "ck": [],
+   "dosya": "haftalar/tr/Hafta_09.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [
+    3
+   ],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_09.pdf",
      "mb": 0.4,
-     "sayfa": 4
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_09.pdf",
      "mb": 0.4,
-     "sayfa": 4
+     "sayfa": 3
     }
    },
    "detay": true
@@ -614,19 +637,19 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_10.pdf",
-   "mb": 0.6,
+   "dosya": "haftalar/tr/Hafta_10.pdf",
+   "mb": 1.0,
    "sayfa": 7,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_10.pdf",
-     "mb": 0.9,
+     "mb": 1.0,
      "sayfa": 7
     },
     "en": {
      "dosya": "haftalar/en/Hafta_10.pdf",
-     "mb": 0.9,
+     "mb": 1.0,
      "sayfa": 7
     }
    },
@@ -672,9 +695,9 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_11.pdf",
-   "mb": 0.7,
-   "sayfa": 8,
+   "dosya": "haftalar/tr/Hafta_11.pdf",
+   "mb": 1.0,
+   "sayfa": 7,
    "ck": [],
    "web": {
     "tr": {
@@ -730,19 +753,19 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_12.pdf",
-   "mb": 0.8,
+   "dosya": "haftalar/tr/Hafta_12.pdf",
+   "mb": 1.1,
    "sayfa": 7,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_12.pdf",
-     "mb": 1.0,
+     "mb": 1.1,
      "sayfa": 7
     },
     "en": {
      "dosya": "haftalar/en/Hafta_12.pdf",
-     "mb": 1.0,
+     "mb": 1.1,
      "sayfa": 7
     }
    },
@@ -750,7 +773,7 @@
   },
   {
    "no": 13,
-   "konu": "Kartlı Kapı ve Alarm Sistemi",
+   "konu": "Güvenlik Sistemi: Kartlı Kapı ve Tehlike Uyarısı",
    "sure": "40 Dakika",
    "erdem": "Güvenilir",
    "gosterge": "Başkalarının hakkına riayet eder.",
@@ -760,13 +783,14 @@
    "kazanimlar": [
     "RFID okuyucu, PIR sensörü, IR kumanda, servo, buzzer ve LCD'yi tek bir güvenlik sisteminde birleştirir.",
     "Sistemi kapalı, kurulu, alarm ve kilitli gibi modlarla yönetir.",
-    "Kimin hangi işlemi yapabileceğini belirleyen yetki kurallarını tasarlar."
+    "Kimin hangi işlemi yapabileceğini belirleyen yetki kurallarını tasarlar.",
+    "Çelişen kurallar arasında öncelik sırası belirleyerek karar veren bir program yazar."
    ],
    "materyaller": [
     "MFRC522 ve IRremote kütüphaneleri 10. sınıftan kurulu Arduino IDE ve öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
     "Arduino UNO, breadboard, jumper kablolar",
-    "RC522 RFID okuyucu ve kart/anahtarlık, HC-SR501 PIR, IR alıcı ve kumanda, SG90 servo, aktif buzzer, 16x2 I2C LCD"
+    "RC522 RFID okuyucu ve kart/anahtarlık, HC-SR501 PIR, IR alıcı ve kumanda, SG90 servo, aktif buzzer, 16x2 I2C LCD, MQ-2 gaz sensörü, gaz testi için alkollü mendil"
    ],
    "akis": [
     {
@@ -787,19 +811,19 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_13.pdf",
-   "mb": 0.8,
+   "dosya": "haftalar/tr/Hafta_13.pdf",
+   "mb": 1.2,
    "sayfa": 8,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_13.pdf",
-     "mb": 1.0,
-     "sayfa": 7
+     "mb": 1.2,
+     "sayfa": 8
     },
     "en": {
      "dosya": "haftalar/en/Hafta_13.pdf",
-     "mb": 1.0,
+     "mb": 1.2,
      "sayfa": 8
     }
    },
@@ -807,65 +831,7 @@
   },
   {
    "no": 14,
-   "konu": "Ev Güvenlik Merkezi",
-   "sure": "40 Dakika",
-   "erdem": "Güvenilir",
-   "gosterge": "Kendisine emanet edilenlere sahip çıkar.",
-   "etiketler": [
-    "Arduino"
-   ],
-   "kazanimlar": [
-    "Gaz ve yağmur sensörüyle iki tehlikeyi aynı anda izler.",
-    "Çelişen kurallar arasında öncelik sırası belirleyerek karar veren bir program yazar.",
-    "Step motoru programı bekletmeden adım adım hareket ettirir."
-   ],
-   "materyaller": [
-    "Öğrenci bilgisayarları ve Arduino IDE",
-    "Projeksiyon veya akıllı tahta",
-    "Arduino UNO, breadboard, jumper kablolar",
-    "MQ-2 gaz sensörü, kart ve plakadan oluşan yağmur sensörü, 28BYJ-48 step motor ve ULN2003 sürücü, kırmızı ve yeşil LED, 2 adet 220 Ω direnç, pasif buzzer",
-    "Pencere kanadı için karton. Damlalık ve su. Gaz testi için alkollü mendil"
-   ],
-   "akis": [
-    {
-     "baslik": "Giriş",
-     "dk": 10
-    },
-    {
-     "baslik": "Keşfetme",
-     "dk": 10
-    },
-    {
-     "baslik": "Geliştirme",
-     "dk": 15
-    },
-    {
-     "baslik": "Paylaşım ve Değerlendirme",
-     "dk": 5
-    }
-   ],
-   "araclar": [],
-   "dosya": "haftalar/Hafta_14.pdf",
-   "mb": 0.7,
-   "sayfa": 7,
-   "ck": [],
-   "web": {
-    "tr": {
-     "dosya": "haftalar/tr/Hafta_14.pdf",
-     "mb": 0.9,
-     "sayfa": 7
-    },
-    "en": {
-     "dosya": "haftalar/en/Hafta_14.pdf",
-     "mb": 0.9,
-     "sayfa": 7
-    }
-   },
-   "detay": true
-  },
-  {
-   "no": 15,
-   "konu": "Kumandalı Mini Araç",
+   "konu": "Bilgisayarla Konuşan Arduino: Seri Haberleşme ve Komutlar",
    "sure": "40 Dakika",
    "erdem": "Bilinçli",
    "gosterge": "Teknolojik araçları amacına uygun kullanır.",
@@ -873,17 +839,15 @@
     "Arduino"
    ],
    "kazanimlar": [
-    "L298N ile iki DC motorun yönünü ve hızını kontrol eder.",
-    "IR kumandadan gelen komutlarla hareket eden bir araç programlar.",
-    "Sinyal kaybı ve engel durumları için güvenlik kurallarını koda yerleştirir."
+    "Seri port üzerinden bilgisayardan Arduino'ya veri gönderir ve Arduino'da okur.",
+    "Tek harflik komutlardan oluşan bir komut sistemi tasarlar ve kodlar.",
+    "Arduino'nun komutu aldığını bilgisayara geri bildirerek iki yönlü haberleşme kurar."
    ],
    "materyaller": [
-    "IRremote kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve Arduino IDE",
     "Projeksiyon veya akıllı tahta",
-    "2 DC motor, tekerlekler ve sarhoş teker içeren iki motorlu araç şasesi, L298N motor sürücü, Arduino UNO, mini breadboard, jumper kablolar",
-    "Motor pili: 2×18650 (7,4 V) veya 6×AA pil yuvası. Arduino için powerbank veya USB kablo",
-    "IR alıcı ve kumanda, HC-SR04",
-    "Şase yoksa motorlar masaya bantlanarak tekerleklerin dönüşü gözlenir"
+    "Arduino UNO, breadboard, jumper kablolar",
+    "LED ve 220 Ω direnç, SG90 servo, pasif buzzer"
    ],
    "akis": [
     {
@@ -904,43 +868,100 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_15.pdf",
-   "mb": 0.7,
-   "sayfa": 7,
+   "dosya": "haftalar/tr/Hafta_14.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_14.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_14.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 15,
+   "konu": "Ürünün Dili: RGB LED ve Sesli Geri Bildirim",
+   "sure": "40 Dakika",
+   "erdem": "Merhametli",
+   "gosterge": "İnsanların ihtiyaçlarına duyarlıdır.",
+   "etiketler": [
+    "Arduino"
+   ],
+   "kazanimlar": [
+    "Adreslenebilir RGB LED şeridindeki LED'leri ayrı ayrı renklendirir ve basit animasyonlar yapar.",
+    "Buzzer ile farklı anlamlar taşıyan ses desenleri üretir.",
+    "Ürününün durumlarını kullanıcıya ışık ve sesle anlatan bir geri bildirim tasarımı yapar."
+   ],
+   "materyaller": [
+    "Adafruit NeoPixel kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları",
+    "Projeksiyon veya akıllı tahta",
+    "Arduino UNO, breadboard, jumper kablolar",
+    "8 LED'li WS2812B (NeoPixel) şerit veya halka, 330 Ω direnç, pasif buzzer"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/tr/Hafta_15.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_15.pdf",
-     "mb": 0.9,
-     "sayfa": 7
+     "mb": 0.4,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_15.pdf",
-     "mb": 0.9,
-     "sayfa": 7
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 16,
-   "konu": "Çizgi İzleyen Robot",
+   "konu": "Hareketi Algılamak: İvmeölçer ile Eğme, Sallama ve Düşme",
    "sure": "40 Dakika",
-   "erdem": "İlkeli",
-   "gosterge": "Değişen koşullar karşısında hedefinde istikrarlı davranır.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Elde ettiği bilgileri sorgular.",
    "etiketler": [
     "Arduino"
    ],
    "kazanimlar": [
-    "Kızılötesi çizgi sensörlerinin siyah ve beyaz zemini nasıl ayırt ettiğini açıklar.",
-    "İki sensörün durumuna göre yön değiştiren bir çizgi izleyen robot programlar."
+    "İvmeölçerden üç eksendeki ivme değerlerini I2C ile okur.",
+    "Ölçülen değerlerden eğim açısını hesaplar.",
+    "Eşik değerleriyle sallama ve düşme gibi hareketleri algılayan bir program yazar."
    ],
    "materyaller": [
     "Öğrenci bilgisayarları ve Arduino IDE",
     "Projeksiyon veya akıllı tahta",
-    "15. haftada kurulan, L298N, pil yuvası, Arduino UNO ve mini breadboard içeren iki motorlu araç",
-    "2 adet kızılötesi çizgi sensörü modülü (TCRT5000), dişi-erkek jumper kablolar, küçük tornavida",
-    "Parkur: Karton veya masa gibi beyaz bir zemine yapıştırılmış 2 cm genişliğinde siyah elektrik bandı. Düz kısımlar ve geniş kavisler"
+    "Arduino UNO, breadboard, jumper kablolar",
+    "GY-521 (MPU6050) ivmeölçer-jiroskop modülü, SG90 servo, LED ve 220 Ω direnç, pasif buzzer"
    ],
    "akis": [
     {
@@ -961,42 +982,43 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_16.pdf",
-   "mb": 0.7,
-   "sayfa": 7,
+   "dosya": "haftalar/tr/Hafta_16.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_16.pdf",
-     "mb": 0.9,
-     "sayfa": 6
+     "mb": 0.4,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_16.pdf",
-     "mb": 0.9,
-     "sayfa": 7
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 17,
-   "konu": "Engelden Kaçan Robot",
+   "konu": "Tuş Takımıyla Menü Sistemi",
    "sure": "40 Dakika",
-   "erdem": "Girişimci",
-   "gosterge": "Olası sorunları öngörür.",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Çalışmalarını planlayarak gerçekleştirir.",
    "etiketler": [
     "Arduino"
    ],
    "kazanimlar": [
-    "Mesafe sensöründen gelen bilgiye göre hareketini değiştiren bir robot programlar.",
-    "Algıla, karar ver, uygula döngüsünü bir robot üzerinde açıklar."
+    "4x4 tuş takımından basılan tuşu okur.",
+    "LCD üzerinde ekranlar arasında gezilebilen bir menü tasarlar ve durum makinesiyle kodlar.",
+    "Kullanıcıdan alınan sayıyı doğrulayıp bir ayar olarak kaydeder."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve Arduino IDE",
+    "Keypad ve LiquidCrystal_I2C kütüphaneleri kurulu Arduino IDE ve öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "15. haftada kurulan iki motorlu araç. HC-SR04 aracın önüne, ileri bakacak biçimde sabitlenmiş",
-    "Engel parkuru için kutular, kitaplar veya karton duvarlar"
+    "Arduino UNO, breadboard, jumper kablolar",
+    "4x4 membran tuş takımı, 16x2 I2C LCD"
    ],
    "akis": [
     {
@@ -1017,43 +1039,45 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_17.pdf",
-   "mb": 0.7,
-   "sayfa": 7,
+   "dosya": "haftalar/tr/Hafta_17.pdf",
+   "mb": 0.5,
+   "sayfa": 5,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_17.pdf",
-     "mb": 0.8,
-     "sayfa": 6
+     "mb": 0.5,
+     "sayfa": 5
     },
     "en": {
      "dosya": "haftalar/en/Hafta_17.pdf",
-     "mb": 0.8,
-     "sayfa": 6
+     "mb": 0.5,
+     "sayfa": 5
     }
    },
    "detay": true
   },
   {
    "no": 18,
-   "konu": "Otonom Görev ve Robot Parkuru (Modlar ve Takım Çalışması)",
+   "konu": "YZ'den Arduino'ya: Model Arduino'yu Yönetiyor",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Araştırmalarının sonuçlarını kanıta dayandırır.",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde yenilikçi yöntemlerden istifade eder.",
    "etiketler": [
+    "Yapay Zekâ",
     "Arduino"
    ],
    "kazanimlar": [
-    "Kumandayla seçilen modlara göre çizgi izleyen ya da engelden kaçan bir robot programlar.",
-    "Farklı ayarları ölçerek karşılaştırır ve en iyi ayarı ölçüm sonuçlarına göre seçer."
+    "Tarayıcıda çalışan bir YZ modelinin sonucunu Web Serial ile Arduino'ya komut olarak gönderir.",
+    "Modelin güven skoru ve kararlılığına göre ne zaman komut gönderileceğine karar veren kurallar yazar.",
+    "Kendi eğittiği modeli kendi ürününün Arduino devresine bağlar."
    ],
    "materyaller": [
-    "IRremote kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları, kamera ve Chrome veya Edge tarayıcısı",
     "Projeksiyon veya akıllı tahta",
-    "Tamamlanmış araç: L298N ve motorlar, IR alıcı, HC-SR04, 2 çizgi sensörü. IR kumanda",
-    "Ortak parkur: siyah bant, bitiş için kalın yatay bant, çizginin üzerine konulacak bir kutu. Kronometre olarak telefon kullanılır.",
-    "Deneme no, hiz, donus, tur süresi ve çizgiden çıkıp çıkmadığı sütunlarını içeren ölçüm çizelgesi"
+    "14. haftadaki komut devresi ve kodu: LED, servo ve buzzer",
+    "5. haftada eğitilen Teachable Machine modelinin bağlantısı",
+    "Metin düzenleyici"
    ],
    "akis": [
     {
@@ -1074,86 +1098,27 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_18.pdf",
-   "mb": 0.8,
-   "sayfa": 7,
+   "dosya": "haftalar/tr/Hafta_18.pdf",
+   "mb": 0.5,
+   "sayfa": 4,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_18.pdf",
-     "mb": 0.9,
-     "sayfa": 7
+     "mb": 0.5,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_18.pdf",
-     "mb": 0.9,
-     "sayfa": 7
+     "mb": 0.5,
+     "sayfa": 4
     }
    },
    "detay": true
   },
   {
    "no": 19,
-   "konu": "Proje 10: Sensör Panosu: Verimi Web'de Görüyorum",
-   "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Öğrendikleri arasında bağlantı kurar.",
-   "etiketler": [
-    "Arduino",
-    "Web",
-    "Proje"
-   ],
-   "kazanimlar": [
-    "Arduino verisini virgülle ayrılmış satırlar gibi ayrıştırılabilir bir biçimde gönderir.",
-    "Tarayıcıda seri porttan parça parça gelen veriyi satırlara ayırıp işler.",
-    "Web modülünde öğrendiği DOM ve Flexbox becerileriyle canlı bir pano kurar."
-   ],
-   "materyaller": [
-    "Öğrenci bilgisayarları ve Arduino IDE",
-    "Projeksiyon veya akıllı tahta",
-    "12. haftadaki toprak nemi, DHT11 ve LDR içeren mini sera devresi",
-    "Metin düzenleyici ve Chrome veya Edge tarayıcı. Web Serial yalnızca bu tarayıcılarda çalışır."
-   ],
-   "akis": [
-    {
-     "baslik": "Giriş",
-     "dk": 10
-    },
-    {
-     "baslik": "Keşfetme",
-     "dk": 10
-    },
-    {
-     "baslik": "Geliştirme",
-     "dk": 15
-    },
-    {
-     "baslik": "Paylaşım ve Değerlendirme",
-     "dk": 5
-    }
-   ],
-   "araclar": [],
-   "dosya": "haftalar/Hafta_19.pdf",
-   "mb": 0.2,
-   "sayfa": 6,
-   "ck": [],
-   "web": {
-    "tr": {
-     "dosya": "haftalar/tr/Hafta_19.pdf",
-     "mb": 0.7,
-     "sayfa": 6
-    },
-    "en": {
-     "dosya": "haftalar/en/Hafta_19.pdf",
-     "mb": 0.7,
-     "sayfa": 6
-    }
-   },
-   "detay": true
-  },
-  {
-   "no": 20,
-   "konu": "Takım Projesi 1: Tasarım",
+   "konu": "Ürünüm 1: Tasarım",
    "sure": "40 Dakika",
    "erdem": "Girişimci",
    "gosterge": "Fikirlerini gerçekleştirmek için uygun hedef belirler.",
@@ -1191,29 +1156,29 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_20.pdf",
+   "dosya": "haftalar/tr/Hafta_19.pdf",
    "mb": 0.4,
-   "sayfa": 5,
+   "sayfa": 3,
    "ck": [
     1
    ],
    "web": {
     "tr": {
-     "dosya": "haftalar/tr/Hafta_20.pdf",
-     "mb": 0.3,
+     "dosya": "haftalar/tr/Hafta_19.pdf",
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
-     "dosya": "haftalar/en/Hafta_20.pdf",
-     "mb": 0.3,
+     "dosya": "haftalar/en/Hafta_19.pdf",
+     "mb": 0.4,
      "sayfa": 3
     }
    },
    "detay": true
   },
   {
-   "no": 21,
-   "konu": "Takım Projesi 2: Üretim ve Sunum",
+   "no": 20,
+   "konu": "Ürünüm 2: Üretim ve Test",
    "sure": "40 Dakika",
    "erdem": "Üretken",
    "gosterge": "Toplumsal sorunların çözümüne katkı sağlar.",
@@ -1253,33 +1218,37 @@
    "araclar": [
     {
      "ad": "Çıktı",
-     "link": null
+     "logo": null,
+     "aciklama": []
     },
     {
      "ad": "Aydınlatma hazır konuma geçer",
-     "link": null
+     "logo": null,
+     "aciklama": []
     },
     {
      "ad": "LED yanar, 10 sn sonra söner",
-     "link": null
+     "logo": null,
+     "aciklama": []
     },
     {
      "ad": "Servo ile kapak açılır",
-     "link": null
+     "logo": null,
+     "aciklama": []
     }
    ],
-   "dosya": "haftalar/Hafta_21.pdf",
-   "mb": 0.1,
+   "dosya": "haftalar/tr/Hafta_20.pdf",
+   "mb": 0.4,
    "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
-     "dosya": "haftalar/tr/Hafta_21.pdf",
-     "mb": 0.3,
+     "dosya": "haftalar/tr/Hafta_20.pdf",
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
-     "dosya": "haftalar/en/Hafta_21.pdf",
+     "dosya": "haftalar/en/Hafta_20.pdf",
      "mb": 0.3,
      "sayfa": 3
     }
@@ -1287,25 +1256,25 @@
    "detay": true
   },
   {
-   "no": 22,
-   "konu": "Yapay Zekâ Nedir? Kural Tabanlı Sistemden Öğrenen Sisteme",
+   "no": 21,
+   "konu": "GitHub ile Proje Takibi: Depo, README ve Görevler",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Eleştirel düşünür.",
+   "erdem": "Sorumluluk Sahibi",
+   "gosterge": "Sorumluluklarını zamanında yerine getirir.",
    "etiketler": [
-    "Yapay Zekâ",
-    "Arduino"
+    "GitHub",
+    "Proje"
    ],
    "kazanimlar": [
-    "Kural tabanlı sistem ile öğrenen sistem arasındaki farkı açıklar.",
-    "Yapay zekânın günlük hayattaki kullanım alanlarını örneklerle tanır.",
-    "Bir problemin kuralla mı yoksa öğrenmeyle mi çözülmesi gerektiğini değerlendirir."
+    "Projesi için bir GitHub deposu oluşturur ve dosyalarını commit ile yükler.",
+    "Projesini anlatan bir README dosyasını Markdown ile yazar.",
+    "Projenin kalan işlerini issue olarak yazıp takip eder."
    ],
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Öğrencilerin geçen haftadan Arduino projeleri",
-    "Tartışma için örnek görsel ve senaryolar"
+    "Öğrencilerin GitHub hesapları (okulun hesap politikasına uygun olarak önceden açılmış)",
+    "9. haftada hazırlanan Proje Kartı ve 20. haftada tamamlanan ürünün Arduino kodu"
    ],
    "akis": [
     {
@@ -1326,8 +1295,67 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_22.pdf",
-   "mb": 0.1,
+   "dosya": "haftalar/tr/Hafta_21.pdf",
+   "mb": 0.5,
+   "sayfa": 3,
+   "ck": [],
+   "web": {
+    "tr": {
+     "dosya": "haftalar/tr/Hafta_21.pdf",
+     "mb": 0.5,
+     "sayfa": 3
+    },
+    "en": {
+     "dosya": "haftalar/en/Hafta_21.pdf",
+     "mb": 0.4,
+     "sayfa": 3
+    }
+   },
+   "detay": true
+  },
+  {
+   "no": 22,
+   "konu": "Ürünümü Anlatmak: Hedef Kitle, Slogan ve YZ ile Metin Yazımı",
+   "sure": "40 Dakika",
+   "erdem": "Girişimci",
+   "gosterge": "Görüşlerini ikna edici bir dille ifade eder.",
+   "etiketler": [
+    "Yapay Zekâ",
+    "Web",
+    "Proje"
+   ],
+   "kazanimlar": [
+    "Ürününün hedef kitlesini ve bu kitleye sunduğu faydayı tanımlar.",
+    "Rol, bağlam, görev, biçim ve kısıtlardan oluşan açık istemler yazar.",
+    "YZ ile ürettiği metni doğruluk ve dürüstlük açısından düzenleyip kendi sözleriyle son hâline getirir."
+   ],
+   "materyaller": [
+    "Öğrenci bilgisayarları ve internet erişimi",
+    "Projeksiyon veya akıllı tahta",
+    "Okulun izin verdiği ücretsiz bir YZ sohbet aracı",
+    "21. haftada açılan GitHub proje deposu"
+   ],
+   "akis": [
+    {
+     "baslik": "Giriş",
+     "dk": 10
+    },
+    {
+     "baslik": "Keşfetme",
+     "dk": 10
+    },
+    {
+     "baslik": "Geliştirme",
+     "dk": 15
+    },
+    {
+     "baslik": "Paylaşım ve Değerlendirme",
+     "dk": 5
+    }
+   ],
+   "araclar": [],
+   "dosya": "haftalar/tr/Hafta_22.pdf",
+   "mb": 0.3,
    "sayfa": 3,
    "ck": [],
    "web": {
@@ -1346,23 +1374,22 @@
   },
   {
    "no": 23,
-   "konu": "Veri: Yapay Zekânın Yakıtı",
+   "konu": "İnternet Nasıl Çalışır ve HTML'e Giriş",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Doğru ve güvenilir bilgiyi ayırt eder.",
+   "erdem": "Bilinçli",
+   "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
    "etiketler": [
-    "Yapay Zekâ"
+    "Web"
    ],
    "kazanimlar": [
-    "Öğrenen bir sistemin veriye neden ihtiyaç duyduğunu açıklar.",
-    "İyi veri ile kötü verinin özelliklerini ayırt eder.",
-    "Küçük bir veri kümesi toplayıp etiketler."
+    "İstemci-sunucu ilişkisini ve web sayfasının nasıl görüntülendiğini açıklar.",
+    "Temel HTML etiketleriyle bir sayfa iskeleti oluşturur."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "Etiketleme çalışması için hazırlanmış örnek görsel ve metin kümeleri",
-    "Kâğıt ve kalem"
+    "VS Code veya Not Defteri gibi bir metin düzenleyici ve tarayıcı",
+    "İnternet erişimi"
    ],
    "akis": [
     {
@@ -1383,45 +1410,42 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_23.pdf",
-   "mb": 0.1,
+   "dosya": "haftalar/tr/Hafta_23.pdf",
+   "mb": 0.5,
    "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_23.pdf",
-     "mb": 0.3,
+     "mb": 0.5,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_23.pdf",
-     "mb": 0.3,
-     "sayfa": 3
+     "mb": 0.5,
+     "sayfa": 4
     }
    },
    "detay": true
   },
   {
    "no": 24,
-   "konu": "Bilgisayar Nasıl \"Görür\"? Görüntü Tanımanın Mantığı",
+   "konu": "CSS ile Sayfayı Biçimlendirme",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Problem çözme basamaklarını bilir.",
+   "erdem": "Üretken",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
    "etiketler": [
-    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "Bir görüntünün bilgisayarda sayılarla temsil edildiğini açıklar.",
-    "Piksel, çözünürlük ve renk kanalı kavramlarını tanır.",
-    "p5.js ile bir görüntünün piksel değerlerine erişip üzerinde işlem yapar."
+    "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
+    "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "editor.p5js.org adresindeki p5.js Web Editor",
-    "Öğrencilerin yükleyeceği, kendi çektikleri veya telif sorunu olmayan birer fotoğraf",
-    "Kareli kâğıt ve kalem"
+    "Metin düzenleyici ve tarayıcı",
+    "Öğrencilerin geçen haftadan HTML dosyaları"
    ],
    "akis": [
     {
@@ -1442,45 +1466,42 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_24.pdf",
-   "mb": 0.3,
-   "sayfa": 7,
+   "dosya": "haftalar/tr/Hafta_24.pdf",
+   "mb": 0.6,
+   "sayfa": 4,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_24.pdf",
-     "mb": 0.7,
-     "sayfa": 6
+     "mb": 0.6,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_24.pdf",
-     "mb": 0.7,
-     "sayfa": 6
+     "mb": 0.6,
+     "sayfa": 4
     }
    },
    "detay": true
   },
   {
    "no": 25,
-   "konu": "Hazır Yapay Zekâ Servislerini Uygulamaya Bağlamak",
+   "konu": "Duyarlı Tasarım ve Sayfa Düzeni",
    "sure": "40 Dakika",
-   "erdem": "Girişimci",
-   "gosterge": "Yeniliklere ve fırsatlara cesaretle yaklaşır.",
+   "erdem": "Üretken",
+   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
    "etiketler": [
-    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "Önceden eğitilmiş bir modelin kendi uygulamasında kullanılabileceğini açıklar.",
-    "ml5.js kütüphanesini p5.js projesine ekleyip kamera görüntüsünü sınıflandırır.",
-    "Modelin döndürdüğü tahmin ve güven skorunu yorumlar."
+    "Sayfa düzenini bölümlere ayırır.",
+    "Farklı ekran boyutlarına uyum sağlayan bir düzen kurar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları, internet erişimi ve kamerası olan cihazlar",
+    "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "editor.p5js.org adresindeki p5.js Web Editor",
-    "ml5.js kütüphanesi — projeye index.html dosyasından eklenecek",
-    "Test için sınıfa getirilen kalem, şişe, kupa, kitap, meyve ve oyuncak gibi çeşitli nesneler"
+    "Metin düzenleyici ve tarayıcı",
+    "Öğrencilerin geçen haftadan HTML ve CSS dosyaları"
    ],
    "akis": [
     {
@@ -1501,47 +1522,42 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_25.pdf",
-   "mb": 0.4,
-   "sayfa": 5,
+   "dosya": "haftalar/tr/Hafta_25.pdf",
+   "mb": 0.6,
+   "sayfa": 4,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_25.pdf",
-     "mb": 0.7,
-     "sayfa": 5
+     "mb": 0.6,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_25.pdf",
-     "mb": 0.7,
-     "sayfa": 5
+     "mb": 0.6,
+     "sayfa": 4
     }
    },
    "detay": true
   },
   {
    "no": 26,
-   "konu": "Metin ve Ses İşleyen Uygulamalar",
+   "konu": "JavaScript'e Giriş: Değişken, Koşul, Olay",
    "sure": "40 Dakika",
-   "erdem": "Merhametli",
-   "gosterge": "İhtiyaç duyanlara yardımcı olur.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
    "etiketler": [
-    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "Tarayıcının konuşma tanıma ve seslendirme araçlarını p5.js projesinde kullanır.",
-    "Metin üzerinde kelime sayısı, anahtar kelime ve eğilim gibi basit bir analiz yapar.",
-    "Bu teknolojilerin erişilebilirlik açısından değerini açıklar."
+    "JavaScript ile değişken tanımlar ve koşul yazar.",
+    "Bir düğmeye tıklandığında çalışan olay kodu yazar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları, internet erişimi ve mikrofonu olan cihazlar",
+    "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "editor.p5js.org adresindeki p5.js Web Editor",
-    "Web Speech API — tarayıcının kendi içinde hazır, ek kütüphane gerekmez",
-    "Kulaklık veya hoparlör",
-    "Tarayıcı: Chrome zorunludur, çünkü konuşma tanıma yalnızca Chrome tabanlı tarayıcılarda çalışır.",
-    "Test için hazırlanmış kısa metinler"
+    "Metin düzenleyici ve geliştirici konsolu olan tarayıcı",
+    "Öğrencilerin geçen haftadan web sayfaları"
    ],
    "akis": [
     {
@@ -1562,44 +1578,42 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_26.pdf",
-   "mb": 0.1,
-   "sayfa": 6,
+   "dosya": "haftalar/tr/Hafta_26.pdf",
+   "mb": 0.5,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_26.pdf",
-     "mb": 0.6,
-     "sayfa": 6
+     "mb": 0.5,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_26.pdf",
      "mb": 0.5,
-     "sayfa": 6
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 27,
-   "konu": "Yapay Zekâ Destekli Bir Ürün Tasarlıyorum",
+   "konu": "Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi",
    "sure": "40 Dakika",
-   "erdem": "Girişimci",
-   "gosterge": "Çevresindeki ihtiyaçları fark eder.",
+   "erdem": "Güvenilir",
+   "gosterge": "Başkalarının hakkına riayet eder.",
    "etiketler": [
-    "Yapay Zekâ"
+    "Web"
    ],
    "kazanimlar": [
-    "Gerçek bir ihtiyaca yönelik yapay zekâ destekli bir ürün tasarlar.",
-    "Ürününde hangi yapay zekâ bileşenini neden kullandığını gerekçelendirir.",
-    "Ürününü çalışır bir prototipe dönüştürür."
+    "Form öğeleriyle kullanıcıdan veri alır.",
+    "Alınan veriyi işleyip sayfada gösterir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve kamera ile mikrofon erişimi açık tarayıcı",
-    "Önceki haftaların kütüphaneleri ve kodları",
-    "Ürün planı için kâğıt ve kalem"
+    "Metin düzenleyici ve tarayıcı",
+    "Öğrencilerin geçen haftadan web sayfaları"
    ],
    "akis": [
     {
@@ -1620,19 +1634,19 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_27.pdf",
-   "mb": 0.1,
+   "dosya": "haftalar/tr/Hafta_27.pdf",
+   "mb": 0.4,
    "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_27.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_27.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -1640,23 +1654,24 @@
   },
   {
    "no": 28,
-   "konu": "Yapay Zekâda Yanlılık, Etik ve Sınırlar",
+   "konu": "DOM, Dizi ve Nesnelerle Dinamik İçerik",
    "sure": "40 Dakika",
-   "erdem": "Güvenilir",
-   "gosterge": "Kişiler ve olaylara yaklaşımında önyargıdan uzak durur.",
+   "erdem": "Bilinçli",
+   "gosterge": "Karar alırken seçenekleri değerlendirir.",
    "etiketler": [
-    "Yapay Zekâ"
+    "Web"
    ],
    "kazanimlar": [
-    "Yapay zekâ sistemlerinde yanlılığın nasıl ortaya çıktığını açıklar.",
-    "Bir sistemin kararının sonuçlarını ve sorumluluğunu değerlendirir.",
-    "Kendi ürününü etik açıdan gözden geçirir."
+    "JavaScript ile sayfadaki öğeleri seçer, içeriğini ve stilini değiştirir.",
+    "JavaScript'te dizi ve nesne yapılarını ayırt eder.",
+    "Verileri uygun yapıda saklayıp üzerinde işlem yapar.",
+    "Veriden yola çıkarak sayfa içeriğini otomatik oluşturur."
    ],
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Öğrencilerin geçen haftadan ürünleri",
-    "Tartışma senaryoları çalışma kâğıdı"
+    "Metin düzenleyici ve tarayıcı",
+    "Öğrencilerin ürün tanıtım sitesi dosyaları"
    ],
    "akis": [
     {
@@ -1677,47 +1692,45 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_28.pdf",
+   "dosya": "haftalar/tr/Hafta_28.pdf",
    "mb": 0.5,
-   "sayfa": 5,
-   "ck": [
-    2
-   ],
+   "sayfa": 4,
+   "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_28.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.5,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_28.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.5,
+     "sayfa": 4
     }
    },
    "detay": true
   },
   {
    "no": 29,
-   "konu": "Bitirme Projesi: Fikir Üretme ve Konu Belirleme",
+   "konu": "Sensör Panosu: Ürünümün Verisi Web'de",
    "sure": "40 Dakika",
-   "erdem": "Girişimci",
-   "gosterge": "Kendisi ve insanlığın faydası için hayaller kurar.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Öğrendikleri arasında bağlantı kurar.",
    "etiketler": [
-    "Yapay Zekâ",
     "Arduino",
+    "Web",
     "Proje"
    ],
    "kazanimlar": [
-    "Yıl boyunca öğrendiği alanlardan yola çıkarak özgün proje fikirleri üretir.",
-    "Fikirlerini ölçütlere göre değerlendirip birini seçer.",
-    "Seçtiği projenin amacını ve hedef kullanıcısını tanımlar."
+    "Arduino verisini virgülle ayrılmış satırlar gibi ayrıştırılabilir bir biçimde gönderir.",
+    "Tarayıcıda seri porttan parça parça gelen veriyi satırlara ayırıp işler.",
+    "Web modülünde öğrendiği DOM ve Flexbox becerileriyle canlı bir pano kurar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları ve Arduino IDE",
     "Projeksiyon veya akıllı tahta",
-    "Öğrencilerin yıl boyunca ürettiği tüm çalışmalar",
-    "Fikir çalışması için kâğıt ve kalem"
+    "12. haftadaki toprak nemi, DHT11 ve LDR içeren mini sera devresi",
+    "Metin düzenleyici ve Chrome veya Edge tarayıcı. Web Serial yalnızca bu tarayıcılarda çalışır."
    ],
    "akis": [
     {
@@ -1738,44 +1751,44 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_29.pdf",
-   "mb": 0.1,
-   "sayfa": 3,
+   "dosya": "haftalar/tr/Hafta_29.pdf",
+   "mb": 0.8,
+   "sayfa": 6,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_29.pdf",
-     "mb": 0.3,
-     "sayfa": 3
+     "mb": 0.8,
+     "sayfa": 6
     },
     "en": {
      "dosya": "haftalar/en/Hafta_29.pdf",
-     "mb": 0.3,
-     "sayfa": 3
+     "mb": 0.7,
+     "sayfa": 6
     }
    },
    "detay": true
   },
   {
    "no": 30,
-   "konu": "Bitirme Projesi: Kapsam ve Planlama",
+   "konu": "YZ Çıktısını Denetlemek: Doğruluk, Erişilebilirlik ve Telif",
    "sure": "40 Dakika",
-   "erdem": "Sorumluluk Sahibi",
-   "gosterge": "Yapacaklarını önem sırasına göre planlar.",
+   "erdem": "Güvenilir",
+   "gosterge": "Başkalarının hakkına riayet eder.",
    "etiketler": [
-    "Proje"
+    "Yapay Zekâ",
+    "Web"
    ],
    "kazanimlar": [
-    "Projesinin kapsamını gerçekçi biçimde belirler.",
-    "Yapılacak işleri önem sırasına koyarak bir çalışma takvimi oluşturur.",
-    "Olası zorlukları önceden öngörüp önlem planı hazırlar."
+    "YZ desteğiyle hazırlanan site içeriğini ve kodunu bir kontrol listesiyle denetler.",
+    "Sitesini erişilebilirlik açısından test eder ve bulduğu sorunları düzeltir.",
+    "Kullandığı görsel, yazı tipi ve kod kaynaklarını belirtir ve YZ kullanımını açıkça beyan eder."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları, internet erişimi ve Chrome veya Edge tarayıcısı",
     "Projeksiyon veya akıllı tahta",
-    "Öğrencilerin geçen haftadan proje fikirleri",
-    "\"Proje Planım\" çalışma kâğıdı",
-    "Malzeme listesi için kâğıt ve kalem"
+    "Öğrencilerin tanıtım siteleri ve prompt günlükleri",
+    "Yazdırılmış denetim listesi"
    ],
    "akis": [
     {
@@ -1796,21 +1809,19 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_30.pdf",
-   "mb": 0.3,
-   "sayfa": 4,
-   "ck": [
-    3
-   ],
+   "dosya": "haftalar/tr/Hafta_30.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
+   "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_30.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_30.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -1818,25 +1829,25 @@
   },
   {
    "no": 31,
-   "konu": "Bitirme Projesi: Geliştirme Atölyesi",
+   "konu": "Yayın ve Kullanıcı Testi: Ürün Sitem İnternette",
    "sure": "40 Dakika",
-   "erdem": "İlkeli",
-   "gosterge": "Başladığı işi bitirmede sebat eder.",
+   "erdem": "Girişimci",
+   "gosterge": "Fikirlerini gerçekleştirmek için uygun hedef belirler.",
    "etiketler": [
-    "Arduino",
+    "Web",
     "Proje"
    ],
    "kazanimlar": [
-    "Planladığı projeyi üretir ve karşılaştığı sorunları çözer.",
-    "Sorun çözme adımlarını sistemli biçimde uygular.",
-    "Aldığı geri bildirimle projesini iyileştirir."
+    "HTML, CSS ve JavaScript'i birleştirerek ürününü tanıtan web sitesini tamamlar.",
+    "Sayfasını çevrim içi olarak yayımlar.",
+    "Kullanıcı testinden aldığı geri bildirimle sitesini iyileştirir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları ve internet erişimi",
+    "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
-    "Öğrencilerin Arduino, sensörler ve kablolar gibi proje malzemeleri ve kodları",
-    "Geçen haftadan proje planları",
-    "Sorun kaydı için kâğıt ve kalem"
+    "Metin düzenleyici, tarayıcı ve internet erişimi",
+    "21. haftada açılan GitHub proje deposu",
+    "Öğrencilerin önceki haftalardan tüm dosyaları"
    ],
    "akis": [
     {
@@ -1857,27 +1868,27 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_31.pdf",
-   "mb": 0.1,
-   "sayfa": 2,
+   "dosya": "haftalar/tr/Hafta_31.pdf",
+   "mb": 0.6,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_31.pdf",
-     "mb": 0.3,
+     "mb": 0.6,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_31.pdf",
-     "mb": 0.3,
-     "sayfa": 3
+     "mb": 0.6,
+     "sayfa": 4
     }
    },
    "detay": true
   },
   {
    "no": 32,
-   "konu": "Teknoloji Fuarı: Proje Sunumları",
+   "konu": "Teknoloji Fuarı: Ürün ve Site Sunumu",
    "sure": "40 Dakika",
    "erdem": "Güvenilir",
    "gosterge": "Davranışlarında samimidir.",
@@ -1893,7 +1904,7 @@
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Öğrencilerin devre, kod, web sayfası veya uygulama olarak tamamlanmış projeleri",
+    "Öğrencilerin çalışır durumdaki ürünleri, yayındaki tanıtım siteleri ve QR kodları",
     "Sergileme için masa düzeni ve uzatma kabloları",
     "Akran değerlendirme kâğıdı"
    ],
@@ -1916,16 +1927,16 @@
     }
    ],
    "araclar": [],
-   "dosya": "haftalar/Hafta_32.pdf",
-   "mb": 0.3,
-   "sayfa": 4,
+   "dosya": "haftalar/tr/Hafta_32.pdf",
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [
     4
    ],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_32.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
@@ -1941,15 +1952,15 @@
   {
    "en": {
     "dosya": "calisma_kagitlari/en/Worksheet_01.pdf",
-    "mb": 0.4,
+    "mb": 0.1,
     "gorsel": "onizleme/en/ck01.jpg",
     "gorsel_buyuk": "onizleme/en/ck01_b.jpg"
    },
    "no": 1,
    "baslik": "Takım proje planı",
-   "hafta": 20,
+   "hafta": 19,
    "dosya": "calisma_kagitlari/Calisma_Kagidi_01.pdf",
-   "mb": 0.4,
+   "mb": 0.1,
    "sayfa": 2,
    "gorsel": "onizleme/ck01.jpg",
    "gorsel_buyuk": "onizleme/ck01_b.jpg"
@@ -1957,15 +1968,15 @@
   {
    "en": {
     "dosya": "calisma_kagitlari/en/Worksheet_02.pdf",
-    "mb": 0.4,
+    "mb": 0.1,
     "gorsel": "onizleme/en/ck02.jpg",
     "gorsel_buyuk": "onizleme/en/ck02_b.jpg"
    },
    "no": 2,
    "baslik": "Tartışma senaryoları",
-   "hafta": 28,
+   "hafta": 8,
    "dosya": "calisma_kagitlari/Calisma_Kagidi_02.pdf",
-   "mb": 0.4,
+   "mb": 0.1,
    "sayfa": 2,
    "gorsel": "onizleme/ck02.jpg",
    "gorsel_buyuk": "onizleme/ck02_b.jpg"
@@ -1973,15 +1984,15 @@
   {
    "en": {
     "dosya": "calisma_kagitlari/en/Worksheet_03.pdf",
-    "mb": 0.2,
+    "mb": 0.1,
     "gorsel": "onizleme/en/ck03.jpg",
     "gorsel_buyuk": "onizleme/en/ck03_b.jpg"
    },
    "no": 3,
-   "baslik": "Proje planım",
-   "hafta": 30,
+   "baslik": "Proje Kartım",
+   "hafta": 9,
    "dosya": "calisma_kagitlari/Calisma_Kagidi_03.pdf",
-   "mb": 0.2,
+   "mb": 0.1,
    "sayfa": 1,
    "gorsel": "onizleme/ck03.jpg",
    "gorsel_buyuk": "onizleme/ck03_b.jpg"
@@ -1989,7 +2000,7 @@
   {
    "en": {
     "dosya": "calisma_kagitlari/en/Worksheet_04.pdf",
-    "mb": 0.3,
+    "mb": 0.1,
     "gorsel": "onizleme/en/ck04.jpg",
     "gorsel_buyuk": "onizleme/en/ck04_b.jpg"
    },
@@ -1997,7 +2008,7 @@
    "baslik": "Akran değerlendirme kâğıdı",
    "hafta": 32,
    "dosya": "calisma_kagitlari/Calisma_Kagidi_04.pdf",
-   "mb": 0.3,
+   "mb": 0.1,
    "sayfa": 1,
    "gorsel": "onizleme/ck04.jpg",
    "gorsel_buyuk": "onizleme/ck04_b.jpg"

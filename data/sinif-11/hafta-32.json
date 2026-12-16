@@ -1,7 +1,7 @@
 {
  "no": 32,
  "meta": {
-  "Konu": "Teknoloji Fuarı: Proje Sunumları",
+  "Konu": "Teknoloji Fuarı: Ürün ve Site Sunumu",
   "Süre": "40 Dakika",
   "Erdemli İnsan Nitelikleri": "Güvenilir",
   "Davranış Göstergesi": "Davranışlarında samimidir."
@@ -14,7 +14,7 @@
  "materyal": [
   "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Öğrencilerin devre, kod, web sayfası veya uygulama olarak tamamlanmış projeleri",
+  "Öğrencilerin çalışır durumdaki ürünleri, yayındaki tanıtım siteleri ve QR kodları",
   "Sergileme için masa düzeni ve uzatma kabloları",
   "Akran değerlendirme kâğıdı"
  ],
@@ -129,6 +129,11 @@
     },
     {
      "t": "li",
+     "h": "Masasına sitesinin ve proje deposunun QR kodlarını koyar. Ziyaretçiler ürünü denerken siteyi telefonlarından açabilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
      "h": "Ziyaretçilere sunum planındaki beş başlığı kısaca anlatır.",
      "lv": 1
     },
@@ -175,7 +180,7 @@
     },
     {
      "t": "li",
-     "h": "Yıl boyunca çalışılan üç alan kısaca özetlenir: internetin nasıl çalıştığından kendi web uygulamasını yayımlamaya, refleks oyunundan kumandalı araca ve takım projelerine, yapay zekânın ne olduğundan kendi yapay zekâ destekli ürününü kurmaya kadar geniş bir yol katedildiği belirtilir.",
+     "h": "Yılın yolculuğu kısaca özetlenir: yapay zekânın ne olduğunu öğrenmekten kendi modelini eğitmeye, refleks oyunundan YZ ile yönetilen bir ürüne, ilk HTML sayfasından internette yayında olan bir tanıtım sitesine kadar geniş bir yol katedildiği belirtilir.",
      "lv": 0
     },
     {

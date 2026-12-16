@@ -1,21 +1,21 @@
 {
  "no": 29,
  "meta": {
-  "Konu": "Bitirme Projesi: Fikir Üretme ve Konu Belirleme",
+  "Konu": "Sensör Panosu: Ürünümün Verisi Web'de",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Girişimci",
-  "Davranış Göstergesi": "Kendisi ve insanlığın faydası için hayaller kurar."
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Öğrendikleri arasında bağlantı kurar."
  },
  "kazanim": [
-  "Yıl boyunca öğrendiği alanlardan yola çıkarak özgün proje fikirleri üretir.",
-  "Fikirlerini ölçütlere göre değerlendirip birini seçer.",
-  "Seçtiği projenin amacını ve hedef kullanıcısını tanımlar."
+  "Arduino verisini virgülle ayrılmış satırlar gibi ayrıştırılabilir bir biçimde gönderir.",
+  "Tarayıcıda seri porttan parça parça gelen veriyi satırlara ayırıp işler.",
+  "Web modülünde öğrendiği DOM ve Flexbox becerileriyle canlı bir pano kurar."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrenci bilgisayarları ve Arduino IDE",
   "Projeksiyon veya akıllı tahta",
-  "Öğrencilerin yıl boyunca ürettiği tüm çalışmalar",
-  "Fikir çalışması için kâğıt ve kalem"
+  "12. haftadaki toprak nemi, DHT11 ve LDR içeren mini sera devresi",
+  "Metin düzenleyici ve Chrome veya Edge tarayıcı. Web Serial yalnızca bu tarayıcılarda çalışır."
  ],
  "araclar": [],
  "baglanti": null,
@@ -26,22 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Yılın son dört haftasına gelindiği ve bu sürenin tamamen bitirme projesine ayrıldığı belirtilerek derse başlanır. Bu haftanın kod yazma değil, fikir üretme haftası olduğu vurgulanır.",
+     "h": "İki ekran yan yana açılarak derse başlanır: Seri Port Ekranı&#x27;nda akan sayılar ve web modülünde yapılmış bir sayfa. Sınıfa sorulur: &quot;Seranın sahibi hangisine bakmak ister?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Yıl boyunca çalışılan üç alan hatırlatılır: web uygulamaları, Arduino ile fiziksel sistemler, yapay zekâ destekli ürünler. Öğrencilerin bunlardan birini seçebileceği ya da ikisini birleştirebileceği belirtilir.",
+     "h": "Seri Port Ekranı&#x27;nın geliştirici için, kendi tasarladığımız panonun ise kullanıcı için olduğu vurgulanır. Veri yolculuğu tahtaya çizilir: sensör → Arduino → USB kablo → tarayıcı → ekrandaki pano.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Fikir üretmenin kuralı söylenir: bu aşamada eleştiri yok. Önce çok sayıda fikir çıkarılır, seçim sonra yapılır. En iyi fikrin genellikle ilk akla gelen olmadığı belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir projenin &quot;ne yapabilirim&quot; sorusundan değil, &quot;ne işe yarayabilir&quot; sorusundan doğduğu belirtilir. Girişimci bireylerin kendisi ve insanlığın faydası için hayaller kurduğu açıklanır. Hayal kurmanın boş bir uğraş değil, üretimin ilk adımı olduğu, bugün kurulan hayalin önümüzdeki üç haftada gerçeğe dönüşeceği vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bu haftanın yeni bir parça değil, Arduino ve web modüllerinin birleştiği yer olduğu belirtilir. Araştırmacı bireylerin öğrendikleri arasında bağlantı kurduğu açıklanır. 28. haftadaki dizi ve DOM bilgisinin, 25. haftadaki Flexbox&#x27;ın ve 12. haftadaki sensörlerin tek bir üründe buluştuğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -52,78 +47,622 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "İyi bir bitirme projesi fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevredeki gerçek bir sorundan çıkar. &quot;Okulda, evde veya mahallede kim, hangi konuda zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
+     "h": "Nesnelerin İnterneti&#x27;nin ne olduğu anlatılır: Sensörlerin topladığı verinin bir ağ üzerinden ekrana veya buluta iletilmesine Nesnelerin İnterneti (IoT) denir. Bu hafta Arduino&#x27;nun ölçümleri bir web sayfasında canlı olarak gösterilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Fikrin değerlendirilmesi açıklanır: Fikir seçilirken üç soru sorulur: Bu sorun gerçekten var mı, eldeki malzeme ve sürede yapılabilir mi, bu yıl öğrenilen web, Arduino ve yapay zekâ bilgileri kullanılabiliyor mu?",
+     "h": "Web Serial&#x27;in rolü açıklanır: Web Serial, tarayıcının kullanıcı izniyle USB&#x27;deki Arduino&#x27;ya bağlanmasını sağlar. Güvenlik nedeniyle sayfa portu kendisi seçemez; kullanıcının seçmesi gerekir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: TEKNOFEST ve TÜBİTAK proje yarışmalarında ödül alan birçok öğrenci projesi, öğrencilerin kendi çevrelerinde gördükleri bir sorundan doğmuştur.",
+     "h": "Gerçek hayattan bir örnek verilir: Akıllı ev uygulamaları, enerji izleme panelleri ve fabrika kontrol ekranları sensör verisini bu hafta yapılan panoya benzer arayüzlerde gösterir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Fikir üretmenin üç kaynağı tanıtılır ve her biri için sınıfta örnek toplanır:",
+     "h": "Devre 12. haftadaki sera devresinin aynısıdır (Şekil 12a ve 12b). Servo, LED ve LCD takılı kalabilir. Arduino tarafında veri tek satırda, virgülle ayrılarak gönderilir. &quot;Toprak: 45, Sıcaklık: 24&quot; gibi süslü bir metin yerine &quot;45,24.0,612&quot; gibi sade bir satırın karşı tarafta kolayca bölünebildiği gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;DHT.h&gt;                    // DHT kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "DHT dht(4, DHT11);                  // DHT11 sensörü 4. pinde"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int NEM_PIN = A0;             // A0 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ISIK_PIN = A1;            // A1 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 12. haftada ölçtüğünüz değerler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KURU_DEGER = 1000;        // kuru toprak değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ISLAK_DEGER = 400;        // ıslak toprak değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  dht.begin();                      // sensörü başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int ham = analogRead(NEM_PIN);    // ham değeri okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yüzdeye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int nem = map(ham, KURU_DEGER, ISLAK_DEGER, 0, 100);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  nem = constrain(nem, 0, 100);     // 0-100 arasında tutar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float sicaklik = dht.readTemperature();  // sıcaklığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int isik = analogRead(ISIK_PIN);  // ışığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // tek satır, virgülle ayrılmış: nem,sicaklik,isik"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(nem);                // nem değerini yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;,&quot;);                // araya virgül koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(sicaklik, 1);        // sıcaklığı 1 basamakla gönderir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;,&quot;);                // araya virgül koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(isik);  // isik değerini yazar, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(2000);                      // 2 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Seri Port Ekranı&#x27;nda satırların aktığı kontrol edilir, sonra ekran mutlaka kapatılır: bir seri port aynı anda yalnızca bir programa açılabilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Kendi zorlukların:</b> günlük hayatında seni zorlayan ne var?",
-     "lv": 1
+     "h": "Web tarafının üç dosyası birlikte yazılır. Önce hafta29_pano.html adlı HTML dosyası:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;!DOCTYPE html&gt;  &lt;!-- HTML5 belgesi olduğunu bildirir --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;html lang=&quot;tr&quot;&gt;                    &lt;!-- sayfanın dili Türkçe --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;!-- telefonda doğru ölçeklenir --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;title&gt;Sera Panosu&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;!-- CSS dosyasını bağlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;link rel=&quot;stylesheet&quot; href=&quot;pano.css&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/head&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;body&gt;                              &lt;!-- görünen içerik başlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;h1&gt;Mini Sera Panosu&lt;/h1&gt;         &lt;!-- ana başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;button id=&quot;baglan&quot;&gt;Arduino&#x27;ya bağlan&lt;/button&gt;  &lt;!-- düğme --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;p id=&quot;durum&quot;&gt;Bağlı değil&lt;/p&gt;     &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;main class=&quot;kartlar&quot;&gt;            &lt;!-- ana içerik --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;section class=&quot;kart&quot; id=&quot;gosterge&quot;&gt;  &lt;!-- bir bölüm --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;h2&gt;Sıcaklık&lt;/h2&gt;             &lt;!-- alt başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;p id=&quot;sicaklik&quot;&gt;--&lt;/p&gt;       &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/section&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;section class=&quot;kart&quot;&gt;          &lt;!-- bir bölüm --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;h2&gt;Toprak nemi&lt;/h2&gt;          &lt;!-- alt başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;p id=&quot;nem&quot;&gt;--&lt;/p&gt;            &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;!-- kutu --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;div class=&quot;cubuk&quot;&gt;&lt;div id=&quot;nemCubugu&quot;&gt;&lt;/div&gt;&lt;/div&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/section&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;section class=&quot;kart&quot;&gt;          &lt;!-- bir bölüm --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;h2&gt;Işık&lt;/h2&gt;                 &lt;!-- alt başlık --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &lt;p id=&quot;isik&quot;&gt;--&lt;/p&gt;           &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;/section&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;/main&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;script src=&quot;pano.js&quot;&gt;&lt;/script&gt;  &lt;!-- JavaScript dosyasını bağlar --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/body&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/html&gt;"
     },
     {
      "t": "li",
-     "h": "<b>Başkasının zorlukları:</b> ailenden, arkadaşlarından, okuldan gözlediğin bir sorun",
-     "lv": 1
+     "h": "Ardından pano.css adlı CSS dosyası. Kartlar 25. haftadaki gibi Flexbox ile dizilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "/* sayfa stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "body { font-family: Arial, sans-serif; background: #f4f6f8;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "       padding: 20px; }             /* iç boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "/* kartlar yan yana */"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".kartlar { display: flex; flex-wrap: wrap; gap: 16px; }"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".kart { flex: 1 1 200px; background: white;  /* kart stili */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        border-radius: 8px; padding: 16px; }  /* köşe ve boşluk */"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".kart p { font-size: 32px; margin: 8px 0; }  /* büyük değer yazısı */"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".sicak { background: #fde2e2; }     /* sıcakta kırmızımsı */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "/* nem çubuğu zemini */"
+    },
+    {
+     "t": "kodsatir",
+     "h": ".cubuk { background: #e5e7eb; height: 12px; border-radius: 6px; }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "/* çubuğun dolu kısmı */"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#nemCubugu { background: #2a9d8f; height: 12px;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "              border-radius: 6px; width: 0; }  /* başta genişlik 0 */"
     },
     {
      "t": "li",
-     "h": "<b>Toplumsal konular:</b> çevre, enerji, erişilebilirlik, güvenlik, eğitim",
-     "lv": 1
+     "h": "Son olarak pano.js adlı JavaScript dosyası:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// durum yazısını bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const durum = document.getElementById(&quot;durum&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "let tampon = &quot;&quot;;   // parça parça gelen metin burada birikir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "async function baglan() {           // Arduino&#x27;ya bağlanan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!(&quot;serial&quot; in navigator)) {   // tarayıcı destekliyor mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum.textContent =             // uyarı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // uyarı metni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &quot;Bu tarayıcı seri portu desteklemiyor. Chrome/Edge kullanın.&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return;                         // fonksiyondan çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  try {                             // hata çıkabilecek bölüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // kullanıcı portu seçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // port seçme penceresi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const port = await navigator.serial.requestPort();"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    await port.open({ baudRate: 9600 });  // portu 9600 hızında açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum.textContent = &quot;Bağlandı&quot;;  // durumu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const okuyucu = port.readable   // porttan okuyucu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      .pipeThrough(new TextDecoderStream())  // baytları yazıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      .getReader();                 // okuyucuyu alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    while (true) {                  // sürekli okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // yeni parçayı bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      const { value, done } = await okuyucu.read();"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      if (done) break;              // bağlantı kapandıysa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      tampon += value;              // parçayı tampona ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // tampondaki her tam satırı ayır ve işle"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      let satirSonu = tampon.indexOf(&quot;\\n&quot;);  // satır sonunu arar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      while (satirSonu &gt;= 0) {      // tam satır varken"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        // satırı ayırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        const satir = tampon.slice(0, satirSonu).trim();"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        tampon = tampon.slice(satirSonu + 1);  // tampondan çıkarır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        if (satir !== &quot;&quot;) isle(satir);  // satırı işler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        satirSonu = tampon.indexOf(&quot;\\n&quot;);  // sonraki satırı arar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } catch (hata) {                  // hata olursa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    durum.textContent =             // uyarı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      // hata metni"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      &quot;Bağlanılamadı: Seri Port Ekranı açıksa kapatıp tekrar deneyin.&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    console.error(hata);            // hatayı konsola yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function isle(satir) {              // satırı işleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const parcalar = satir.split(&quot;,&quot;);  // virgülden böler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (parcalar.length !== 3) return;          // eksik satır: atla"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const nem = Number(parcalar[0]);  // nem değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const sicaklik = Number(parcalar[1]);  // sıcaklık değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const isik = Number(parcalar[2]);  // ışık değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (isNaN(nem) || isNaN(isik)) return;      // bozuk satır: atla"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // nemi yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  document.getElementById(&quot;nem&quot;).textContent = &quot;%&quot; + nem;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // çubuğu uzatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  document.getElementById(&quot;nemCubugu&quot;).style.width = nem + &quot;%&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  document.getElementById(&quot;isik&quot;).textContent = isik;  // ışığı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // sıcaklık kartını bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const kutu = document.getElementById(&quot;gosterge&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (isNaN(sicaklik)) {            // sıcaklık okunamadı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // uyarı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    document.getElementById(&quot;sicaklik&quot;).textContent = &quot;okunamadı&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kutu.classList.remove(&quot;sicak&quot;);  // kırmızıyı kaldırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // sıcaklığı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    document.getElementById(&quot;sicaklik&quot;).textContent = sicaklik + &quot; °C&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (sicaklik &gt; 28) kutu.classList.add(&quot;sicak&quot;);  // sıcaksa kırmızı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else kutu.classList.remove(&quot;sicak&quot;);  // değilse normal"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// düğmeye bağlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "document.getElementById(&quot;baglan&quot;).addEventListener(&quot;click&quot;, baglan);"
     },
     {
      "t": "li",
-     "h": "Beyin fırtınası tahtada yapılır ve fikirler alan gözetmeksizin yazılır. En az 15 fikir çıkması hedeflenir.",
+     "h": "En önemli ayrıntı tahtada örnekle gösterilir: Veri tarayıcıya satır satır değil, parça parça gelir. &quot;45,24.0,612&quot; satırı önce &quot;4&quot;, sonra &quot;5,2&quot;, sonra &quot;4.0,612&quot; gibi parçalar hâlinde gelebilir. Bu yüzden parçalar tampon değişkeninde birikir ve \\n ile gösterilen satır sonu görüldükçe tam satır kesilip işlenir. Eksik veya bozuk satırlar atlanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Fikirleri değerlendirme ölçütleri belirlenir:",
+     "h": "Güvenlik notu verilir: tarayıcı, sayfanın seri porta erişmesi için kullanıcıdan port seçmesini ister. Hiçbir sayfa izinsiz porta bağlanamaz.",
      "lv": 0
     },
     {
-     "t": "li",
-     "h": "<b>Gerçekten bir işe yarıyor mu?</b> Kime, ne faydası var?",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Yapılabilir mi?</b> Elimizdeki malzeme ve becerilerle üç haftada bitirilir mi?",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Özgün mü?</b> Hazır bir çözümün birebir kopyası mı?",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Gösterilebilir mi?</b> Fuarda çalışır hâlde sunulabilir mi?",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Bir uyarı yapılır: iddialı ama yarım kalan bir proje, sade ama çalışan bir projeden daha az değerlidir. Kapsamı baştan gerçekçi tutmanın önemi vurgulanır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Örnek proje yönleri paylaşılır: enerji tasarrufu sağlayan akıllı sınıf sistemi, görme engelliler için nesne tanıyan sesli yardımcı, okul kulübü için etkileşimli tanıtım sitesi, sera veya bitki takip sistemi, ders çalışma takip uygulaması, atık ayrıştırmayı öğreten tanıma uygulaması.",
-     "lv": 0
+     "t": "img",
+     "src": "gorseller/img032.jpg",
+     "cap": "<b>Şekil 29a: </b>Sensör panosu örnek veriyle: sıcaklık 28 °C&#x27;yi geçtiği için kart kırmızılaşmış, nem çubuğu %35 dolmuştur. Gerçek bağlantıda düğmeye basınca Chrome port seçme penceresini açar."
     }
    ]
   },
@@ -138,48 +677,28 @@
     },
     {
      "t": "li",
-     "h": "Beş dakika boyunca hiç eleştirmeden en az sekiz proje fikri yazar.",
+     "h": "Arduino kodunu yükler, Seri Port Ekranı&#x27;nda satırları kontrol eder ve ekranı kapatır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Fikirlerini faydalı, yapılabilir, özgün ve gösterilebilir olma ölçütlerine göre puanlar.",
+     "h": "Üç web dosyasını aynı klasörde oluşturur ve hafta29_pano.html dosyasını Chrome veya Edge ile açar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "En yüksek puanlı üç fikri belirleyip her birini birer cümleyle açıklar.",
+     "h": "&quot;Arduino&#x27;ya bağlan&quot; düğmesine basıp Arduino&#x27;nun portunu seçer ve değerlerin aktığını görür.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Bu üçünü bir arkadaşına anlatıp hangisinin daha anlaşılır ve gerekli göründüğünü sorar.",
+     "h": "DHT11&#x27;i avucunda ısıtma, LDR&#x27;yi kapatma ve çubuğu suya batırma gibi yollarla sensörlere müdahale ederek panonun anında güncellendiğini test eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Aldığı geri bildirimle birlikte bir fikri seçer.",
+     "h": "Dosyalarını hafta29_pano.html, pano.css, pano.js ve hafta29_pano.ino adlarıyla kaydeder.",
      "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Seçtiği proje için şu üç soruyu yanıtlar:",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Bu proje hangi sorunu çözüyor?",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Kim kullanacak?",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bittiğinde elimde ne olacak? Çalışan bir devre, bir web sitesi veya bir uygulama olabilir.",
-     "lv": 2
     },
     {
      "t": "li",
@@ -188,7 +707,27 @@
     },
     {
      "t": "li",
-     "h": "Projesinin web, Arduino, yapay zekâ veya karma alanlarından hangisinde olduğunu belirtir.",
+     "h": "Panoyu kendi ürününün sensörlerine uyarlar: Arduino kodundaki Serial.print satırlarını ürünündeki değerlere, kart başlıklarını da bu değerlerin adlarına göre değiştirir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Işık değeri eşiğin altına düşünce ışık kartını koyu renge çeviren bir &quot;gece&quot; sınıfı ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Son verinin geldiği saati gösteren bir alan ekler (new Date().toLocaleTimeString()).",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Seri Port Ekranı açıkken bağlanmayı dener ve çıkan uyarıyı okur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> Pano dosyalarını sitenin canli-demo klasörüne koyup depoya yükler ve ana sayfadan bu sayfaya bir bağlantı verir.",
      "lv": 1
     }
    ]
@@ -199,29 +738,29 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Öğrenciler seçtikleri fikri birer cümleyle sınıfa duyurur. Benzer fikirler varsa farklılaştırma yolları kısaca konuşulur.",
+     "h": "Birkaç grup panosunu gösterir. Sensöre müdahale edildiğinde ekranın anlık değiştiği izlenir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: İlk aklına gelen fikir mi seçildi, yoksa sonradan çıkan bir fikir mi? Arkadaşının geri bildirimi seçimini değiştirdi mi? Projen bittiğinde kimin işine yarayacak?",
+     "h": "Ders şu sorularla değerlendirilir: Veriyi virgülle ayrılmış satırlar hâlinde göndermek neden gerekliydi? Tampon olmasaydı hangi hatalar oluşurdu? Bu projede web modülünden hangi bilgileri kullandın?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Öğrencilerden bir sonraki derse kadar projeleri için gereken malzemeyi düşünmeleri istenir.",
+     "h": "Panonun ürün sitesine &quot;Canlı demo&quot; bölümü olarak ekleneceği, fuarda ziyaretçilerin ürünün o anki verisini sitede göreceği belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta bu fikrin gerçekçi bir plana dönüştürüleceği Bitirme Projesi: Kapsam ve Planlama konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta sitedeki yapay zekâ katkılarını tek tek gözden geçireceğimiz YZ Çıktısını Denetlemek konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir üretmekte zorlanan öğrencilere her alandan üçer hazır proje seçeneği sunulur. Daha önce yaptıkları bir çalışmayı geliştirerek proje hâline getirmeleri de kabul edilir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden iki alanı birleştiren bir proje düşünmeleri, örneğin sensör verisini web panelinde gösteren ve yapay zekâ ile yorumlayan bir sistem, istenir. Ayrıca fikirlerini birer cümlelik &quot;tanıtım özeti&quot; hâline getirip en güçlü anlatımı seçebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere HTML ve CSS dosyaları hazır verilir. Yalnızca JavaScript dosyasını yazmaları ve tek bir değeri, örneğin sıcaklık, panoda göstermeleri yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden son 20 sıcaklık değerini bir dizide tutup sayfada basit bir çizgi grafiği çizmeleri istenir. Ayrıca port.writable ile panodan Arduino&#x27;ya komut göndererek bitki lambasını sayfadaki bir düğmeyle yakabilirler."
  ]
 }

@@ -1,22 +1,20 @@
 {
  "no": 27,
  "meta": {
-  "Konu": "Yapay Zekâ Destekli Bir Ürün Tasarlıyorum",
+  "Konu": "Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Girişimci",
-  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Başkalarının hakkına riayet eder."
  },
  "kazanim": [
-  "Gerçek bir ihtiyaca yönelik yapay zekâ destekli bir ürün tasarlar.",
-  "Ürününde hangi yapay zekâ bileşenini neden kullandığını gerekçelendirir.",
-  "Ürününü çalışır bir prototipe dönüştürür."
+  "Form öğeleriyle kullanıcıdan veri alır.",
+  "Alınan veriyi işleyip sayfada gösterir."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrenci bilgisayarları",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve kamera ile mikrofon erişimi açık tarayıcı",
-  "Önceki haftaların kütüphaneleri ve kodları",
-  "Ürün planı için kâğıt ve kalem"
+  "Metin düzenleyici ve tarayıcı",
+  "Öğrencilerin geçen haftadan web sayfaları"
  ],
  "araclar": [],
  "baglanti": null,
@@ -27,22 +25,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Bu haftanın modülün proje haftası olduğu, son beş haftada öğrenilen parçaların tek bir üründe birleştirileceği belirtilerek derse başlanır.",
+     "h": "Kayıt, anket ve sipariş gibi günlük hayatta doldurulan formlar hatırlatılarak derse başlanır. Bir formun aslında kullanıcıdan veri toplamanın yolu olduğu belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ancak konunun teknolojiden değil, ihtiyaçtan yola çıkarak seçileceği vurgulanır. Sınıfa sorulur: &quot;Çevrende kimin işi zor? Hangi küçük sorun herkesin alışıp fark etmediği bir sorun hâline gelmiş?&quot; Cevaplar tahtaya yazılır: küçük yazıları okuyamayan biri, ders notu tutmakta zorlanan bir arkadaş, geri dönüşüm kutusunu ayırt edemeyen kişiler, yabancı dilde metinle karşılaşan biri.",
+     "h": "Temel form öğeleri tanıtılır: metin kutusu, sayı kutusu, açılır liste, onay kutusu ve gönder düğmesi. JavaScript&#x27;in bu kutulardaki veriyi okuyup işleyebildiği açıklanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bir uyarı yapılır: &quot;yapay zekâ kullanmak için yapay zekâ kullanmak&quot; kötü bir tasarım kararıdır. Basit bir kuralla çözülebilecek bir sorunu modele havale etmenin gereksiz olduğu, 22. haftadaki ayrımın burada işe yaradığı hatırlatılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir ürünün havadan değil, fark edilen bir ihtiyaçtan doğduğu belirtilir. Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. Bir geliştiricinin en değerli becerisinin, herkesin alıştığı küçük bir zorluğu görüp ona çözüm üretmek olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir form doldurulduğunda kullanıcının kendi bilgisini geliştiriciye teslim ettiği belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Toplanan kişisel verinin yalnızca gerektiği kadar istenmesi, amacı dışında kullanılmaması ve korunması gerektiği, bunun bir tercih değil bir sorumluluk olduğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -53,87 +46,189 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Yapay zekâ destekli bir ürünün nasıl tasarlandığı anlatılır: Önce çözülecek problem ve kullanıcı belirlenir, sonra yapay zekânın bu problemde gerçekten gerekli olup olmadığı sorgulanır. Her ürüne yapay zekâ eklemek doğru değildir.",
+     "h": "Formların web&#x27;deki yeri anlatılır: Giriş yapmak, kayıt olmak, sipariş vermek ve anket doldurmak hep formlarla yapılır. Form, kullanıcıdan bilgi almanın standart yoludur.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Kullanıcıya dürüst olmanın önemi açıklanır: Yapay zekâ hata yapabilir. İyi bir ürün, modelin emin olmadığı durumları kullanıcıya gösterir ve son kararı gerektiğinde insana bırakır.",
+     "h": "Kullanıcı girdisinin neden kontrol edilmesi gerektiği açıklanır: Kullanıcı alanları boş bırakabilir veya yanlış türde bilgi girebilir. Program bilgiyi kullanmadan önce kontrol etmeli ve kullanıcıya neyin eksik olduğunu söylemelidir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Hastanelerde röntgen görüntülerini inceleyen yapay zekâ sistemleri doktorun yerine karar vermez; dikkat edilmesi gereken bölgeleri işaretleyerek doktora yardımcı olur.",
+     "h": "Gerçek hayattan bir örnek verilir: e-Devlet veya okul kayıt formlarında T.C. kimlik numarası eksik girildiğinde alanın kırmızıyla işaretlenmesi bu hafta yapılan kontrolün aynısıdır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ürün tasarımının adımları tanıtılır: ihtiyacı belirle → kullanıcıyı tanımla → hangi yapay zekâ bileşeninin gerektiğine karar ver → arayüzü tasarla → prototipi kur → test et.",
+     "h": "Form yapısı akıllı tahtada yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;label for=&quot;ad&quot;&gt;Adınız:&lt;/label&gt;     &lt;!-- kutunun etiketi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;!-- metin kutusu --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;input type=&quot;text&quot; id=&quot;ad&quot; placeholder=&quot;Adınızı girin&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;label for=&quot;yas&quot;&gt;Yaşınız:&lt;/label&gt;   &lt;!-- kutunun etiketi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;input type=&quot;number&quot; id=&quot;yas&quot;&gt;      &lt;!-- sayı kutusu --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;label for=&quot;ders&quot;&gt;Favori dersiniz:&lt;/label&gt;  &lt;!-- kutunun etiketi --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;select id=&quot;ders&quot;&gt;                  &lt;!-- açılır liste --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;option value=&quot;matematik&quot;&gt;Matematik&lt;/option&gt;  &lt;!-- seçenek --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;option value=&quot;kodlama&quot;&gt;Kodlama&lt;/option&gt;  &lt;!-- seçenek --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;option value=&quot;muzik&quot;&gt;Müzik&lt;/option&gt;  &lt;!-- seçenek --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/select&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;button id=&quot;gonder&quot;&gt;Gönder&lt;/button&gt;  &lt;!-- düğme --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;p id=&quot;sonuc&quot;&gt;&lt;/p&gt;                  &lt;!-- paragraf --&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Verinin JavaScript ile okunması ve işlenmesi gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// Gönder düğmesini bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const dugme = document.getElementById(&quot;gonder&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "dugme.addEventListener(&quot;click&quot;, function() {  // tıklanınca çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // kutudaki adı alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const ad = document.getElementById(&quot;ad&quot;).value;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yaşı metin olarak alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const yasMetni = document.getElementById(&quot;yas&quot;).value;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  const yas = Number(yasMetni);     // sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // seçilen dersi alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const ders = document.getElementById(&quot;ders&quot;).value;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // sonuç paragrafını bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    const sonuc = document.getElementById(&quot;sonuc&quot;);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // boş veya hatalı alan var mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (ad === &quot;&quot; || yasMetni === &quot;&quot; || isNaN(yas)) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        // uyarı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        sonuc.textContent = &quot;Lütfen tüm alanları doğru doldurun.&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        sonuc.style.color = &quot;red&quot;;  // kırmızı yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        return;                     // fonksiyondan çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // cevabı birleştirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sonuc.textContent = ad + &quot;, &quot; + yas + &quot; yaşındasın ve favori dersin &quot; +"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                        // cümlenin devamı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "                        ders + &quot;. Gelecek yıl &quot; + (yas + 1) + &quot; olacaksın.&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    sonuc.style.color = &quot;green&quot;;    // yeşil yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "});"
+    },
+    {
+     "t": "li",
+     "h": "İki nokta vurgulanır: .value kutudaki veriyi alır ve bu veri her zaman metindir. Sayı işlemi yapılacaksa Number() ile dönüştürülmelidir. Bunun 9. sınıftaki input() – int() ilişkisiyle aynı mantık olduğu hatırlatılır. Boş kutu için Number(&quot;&quot;) sonucunun NaN değil 0 olduğu, bu yüzden kutunun boş olup olmadığının yasMetni === &quot;&quot; koşuluyla ayrıca kontrol edildiği gösterilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Elde bulunan bileşenler tahtaya listelenir: kamerayla görüntü sınıflandırma, mikrofonla konuşmayı metne çevirme, metni sese çevirme, basit metin analizi, API&#x27;den veri çekme.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Örnek eşleştirmeler yapılır ve her biri için &quot;neden yapay zekâ gerekli?&quot; sorusu cevaplanır:",
-     "lv": 0
-    },
-    {
-     "t": "tablo",
-     "satirlar": [
-      [
-       "İhtiyaç",
-       "Kullanılacak bileşen",
-       "Neden kural yetmez?"
-      ],
-      [
-       "Atığı doğru kutuya atamama",
-       "Görüntü sınıflandırma",
-       "Her nesnenin görünümü farklı, kural yazılamaz"
-      ],
-      [
-       "Ders notu tutmakta zorlanma",
-       "Konuşmayı metne çevirme",
-       "Konuşma her seferinde farklı"
-      ],
-      [
-       "Uzun metni okuyamama",
-       "Metni sese çevirme + özet",
-       "Doğal dil kurala sığmaz"
-      ]
-     ]
-    },
-    {
-     "t": "li",
-     "h": "Proje için asgari ölçütler belirlenir:",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Bir ihtiyaca dayanması ve bunun bir cümleyle yazılmış olması",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "En az bir yapay zekâ bileşeni içermesi",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Düzenli ve anlaşılır bir arayüz",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Sonucun belirsiz olduğu durumda kullanıcıyı yanıltmayan bir davranış",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Öncelik belirleme hatırlatılır: önce çekirdek işlev çalıştırılır, süslemeler sonra eklenir.",
+     "h": "İngilizce adı validation olan doğrulama kavramı tanıtılır: Boş bırakılan veya hatalı girilen alanlarda kullanıcıya nazik bir uyarı gösterilir. Bunun 10. sınıfta Python&#x27;da try-except ile öğrenilen hata yakalamanın web&#x27;deki karşılığı olduğu belirtilir.",
      "lv": 0
     }
    ]
@@ -149,27 +244,37 @@
     },
     {
      "t": "li",
-     "h": "Fark ettiği ihtiyacı ve bu ihtiyacın kime ait olduğunu bir cümleyle yazar.",
+     "h": "Sayfasına en az üç öğeden oluşan bir form ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Hangi yapay zekâ bileşenini kullanacağına karar verir ve &quot;bu neden kuralla çözülemez?&quot; sorusuna cevap yazar.",
+     "h": "Şu görevi tamamlar:",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Ürünün ekran taslağını kâğıda çizer.",
+     "h": "Ürünü için ad, e-posta ve adet alanlarından oluşan bir ön sipariş formu yapar. Form gönderilince kullanıcının adıyla bir teşekkür mesajı gösterir.",
+     "lv": 2
+    },
+    {
+     "t": "li",
+     "h": "<b>Yaz → Sor → Açıkla:</b> YZ aracından boş alanları ve geçersiz e-postayı yakalayan bir doğrulama kodu ister. Kodun her satırını okuyup ne yaptığını yorum satırıyla yazar. Anlamadığı bir satırı kullanmaz, önce sorar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Önceki haftaların kodlarından yararlanarak çekirdek işlevi kurar ve çalıştırır.",
+     "h": "Bu form bir gösterim formudur, veriyi bir sunucuya göndermez. Sitede gerçek kişisel veri toplanmayacağı, formun altına bunu belirten bir not yazılacağı vurgulanır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta27_urun.html ve kod.js adlarıyla kaydeder.",
+     "h": "Dosyalarını hafta27_index.html ve kod.js adlarıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> Formu depoya yükler.",
      "lv": 1
     },
     {
@@ -179,17 +284,17 @@
     },
     {
      "t": "li",
-     "h": "Arayüzü Flexbox ile düzenleyip okunur hâle getirir.",
+     "h": "Boş bırakılan veya hatalı girilen alanlar için uyarı veren doğrulama ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sistemin emin olmadığı durumlarda ne yapacağını programlar. Örneğin güven skoru düşükse uyarı verir, ses girişi hatalıysa tekrar ister.",
+     "h": "Vücut kitle indeksi, not ortalaması veya harçlık hesabı gibi kendi seçtiği küçük bir hesaplayıcı yapar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Ürününü en az üç farklı durumda test eder ve hangi durumda yanıldığını not eder.",
+     "h": "Formunda gerçekten gerekli olmayan bir alan, örneğin telefon numarası, olup olmadığını gözden geçirir ve gereksizse kaldırır.",
      "lv": 1
     }
    ]
@@ -200,29 +305,29 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Öğrenciler ürünlerini kısaca tanıtır: hangi ihtiyacı çözüyor, hangi bileşeni neden kullandı?",
+     "h": "Birkaç öğrenci ön sipariş formunu sınıfla paylaşır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Bu ihtiyacı nasıl fark ettin? Ürünün yanıldığında kullanıcıya ne oluyor? Aynı sorunu yapay zekâ olmadan çözebilir miydin?",
+     "h": "Ders şu sorularla değerlendirilir: .value ile alınan veri neden sayıya dönüştürüldü? Kullanıcı boş gönderdiğinde ne oldu? Formunuzda gerçekten gerekli olmayan bir bilgi istiyor muydunuz?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ürünlerin hepsinin yanılma ihtimali taşıdığı, bunun bir kusur değil, bu teknolojinin doğası olduğu belirtilir. Ancak yanılan bir sistemin gerçek hayatta kullanılması durumunda sonuçlarının olabileceği fark ettirilir.",
+     "h": "HTML, CSS ve JavaScript dillerinin artık bir arada kullanılabildiği belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta tam da bunu tartışacağımız Yapay Zekâda Yanlılık, Etik ve Sınırlar konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta ürün özelliklerini veriden üreteceğimiz DOM, Dizi ve Nesnelerle Dinamik İçerik konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan öğrencilere üç hazır ürün senaryosu ve ekran taslakları sunulur. Önceki haftaların kodundan birini alıp tek bir işlevle çalışır hâle getirmeleri yeterlidir.",
-  "İleri Seviyedeki Öğrenciler İçin: Hızlı tamamlayan öğrencilerden iki bileşeni birlikte kullanan bir ürün kurmaları, örneğin kamerayla tanınan nesnenin adını sesli söyleyen bir yardımcı, istenir. Ayrıca ürünlerini bir arkadaşına test ettirip geri bildirime göre iyileştirebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere formu hazır yazılmış bir şablon verilir. Yalnızca tek bir kutudan veri okuyup ekranda gösteren kodu tamamlamaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden girilen verileri bir listede toplayıp sayfada tablo hâlinde göstermeleri istenir. Ayrıca birden fazla alanı tek bir fonksiyonla doğrulayan bir yapı kurabilirler."
  ]
 }

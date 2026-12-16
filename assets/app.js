@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261216a";
+const SURUM = "?v=20261216b";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -311,6 +311,7 @@ async function haftaSayfasi() {
   // Web dilleri: HTML, CSS, JavaScript, p5.js, JSON
   const kodDili = (L) => {
     const t = L.join("\n");
+    if (L.some((l) => /^#{1,6}\s/.test(l)) && L.every((l) => !/[=(){};<>]/.test(l))) return "md";
     if (/^\s*[{\[]/.test(t) && L.every((l) => /^\s*([{}\[\],]+|"[^"]*"\s*:.*|-?[\d."].*)\s*$/.test(l))) return "json";
     if (L.some((l) => /^\s*<(!DOCTYPE|!--|html|head|body|div|p|h\d|ul|ol|li|button|script|meta|link|section|header|main|footer|form|input|label|canvas|img|a|span|table|style|nav|article|title)\b/i.test(l))) return "html";
     if (/\b(void\s+(setup|loop)|pinMode|#include|Serial\.)/.test(t)) return null;
@@ -331,7 +332,7 @@ async function haftaSayfasi() {
     // seri port / donanım isteyen Python kodu tarayıcıda çalışmaz
     const pyCalisir = python && !/^\s*import\s+serial\b|serial\.Serial\(/m.test(kod);
     kodNo++;
-    const UZ = { html: "html", css: "css", js: "js", p5: "js", json: "json" }, ETK = { html: "🌐 HTML", css: "🎨 CSS", js: "📜 JavaScript", p5: "🖌️ p5.js", json: "{ } JSON" };
+    const UZ = { html: "html", css: "css", js: "js", p5: "js", json: "json", md: "md" }, ETK = { html: "🌐 HTML", css: "🎨 CSS", js: "📜 JavaScript", p5: "🖌️ p5.js", json: "{ } JSON", md: "📝 Markdown" };
     const dosya = `${n}-sinif-hafta-${String(h).padStart(2, "0")}-kod-${kodNo}.${web ? UZ[web] : python ? "py" : arduino ? "ino" : "txt"}`;
     return `<div class="kodpencere${arduino ? " arduino" : ""}${web ? " web" : ""}" data-python="${python ? 1 : 0}"${web ? ` data-dil="${web}"` : ""}${onKod ? ` data-onkod="${esc(onKod)}"` : ""} data-dosya="${dosya}" data-kod="${esc(kod)}">
       <div class="kodbar"><span class="kodetiket">${web ? ETK[web] : python ? "🐍 Python" : arduino ? "♾️ Arduino" : ciktiMi ? "⚠️ " + t("cikti") : "🧩 Kodular"}</span>

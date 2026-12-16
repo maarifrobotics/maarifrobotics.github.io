@@ -1,22 +1,22 @@
 {
  "no": 31,
  "meta": {
-  "Konu": "Bitirme Projesi: Geliştirme Atölyesi",
+  "Konu": "Yayın ve Kullanıcı Testi: Ürün Sitem İnternette",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "İlkeli",
-  "Davranış Göstergesi": "Başladığı işi bitirmede sebat eder."
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
  },
  "kazanim": [
-  "Planladığı projeyi üretir ve karşılaştığı sorunları çözer.",
-  "Sorun çözme adımlarını sistemli biçimde uygular.",
-  "Aldığı geri bildirimle projesini iyileştirir."
+  "HTML, CSS ve JavaScript&#x27;i birleştirerek ürününü tanıtan web sitesini tamamlar.",
+  "Sayfasını çevrim içi olarak yayımlar.",
+  "Kullanıcı testinden aldığı geri bildirimle sitesini iyileştirir."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrenci bilgisayarları",
   "Projeksiyon veya akıllı tahta",
-  "Öğrencilerin Arduino, sensörler ve kablolar gibi proje malzemeleri ve kodları",
-  "Geçen haftadan proje planları",
-  "Sorun kaydı için kâğıt ve kalem"
+  "Metin düzenleyici, tarayıcı ve internet erişimi",
+  "21. haftada açılan GitHub proje deposu",
+  "Öğrencilerin önceki haftalardan tüm dosyaları"
  ],
  "araclar": [],
  "baglanti": null,
@@ -27,22 +27,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Bu haftanın tamamen üretime ayrıldığı, geçen haftaki planın çalışan bir ürüne dönüştürüleceği belirtilerek derse başlanır. Plandaki çekirdek işlevin bugün mutlaka çalışır hâle gelmesi gerektiği hatırlatılır.",
+     "h": "Ürün sitesinin bu hafta internete taşınacağı ve gerçek kullanıcılarla test edileceği belirtilerek derse başlanır. 22. haftadan beri adım adım kurulan site ilk kez herkesin açabileceği bir adrese kavuşacaktır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bir projede sorun çıkmasının olağan olduğu vurgulanır: kod hata verir, devre çalışmaz, model yanılır, tasarım bozulur. Asıl mesele sorunun çıkması değil, karşısında ne yapıldığıdır.",
+     "h": "Sınırlı sürede bitirilebilecek gerçekçi bir hedef belirlemenin önemi vurgulanır: her şeyi yapmaya çalışmak yerine, az sayıda bölümü iyi tamamlamak.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sorun çözmenin adımları tahtaya yazılır: sorunu tam olarak tarif et → en son neyi değiştirdiğini hatırla → parçaları tek tek test et → hata mesajını oku veya arat → çözemezsen arkadaşına ya da öğretmene sor.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir projenin en zor anının, işin ilk denemede olmadığı an olduğu belirtilir. İlkeli bireylerin başladığı işi yarıda bırakmadan sebatla bitirdiği açıklanır. Yıl boyunca çalışmayan devrelerin ve hata veren kodların çoğunun sabırla çözüldüğü hatırlatılarak, tıkanmanın projenin bittiği değil, öğrenmenin başladığı yer olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir fikri hayata geçirmenin, ona uygun ve ulaşılabilir bir hedef koymaktan geçtiği belirtilir. Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedef belirlediği açıklanır. Bu haftanın hedefinin &quot;yayımlanmış, çalışan tek sayfalık bir site&quot; gibi somut ve ölçülebilir bir çıktı olduğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -53,52 +48,82 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Prototip geliştirmenin adımları anlatılır: Sistem parça parça kurulur ve her parça ayrı ayrı test edilir. Bütün parçalar çalıştıktan sonra birleştirilir.",
+     "h": "Bir web sayfasının nasıl yayımlandığı anlatılır: Sayfayı herkesin görebilmesi için dosyaların sürekli açık duran bir sunucuya yüklenmesi ve sayfaya bir adres verilmesi gerekir. Buna barındırma (hosting) denir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Hata ayıklamanın yöntemi açıklanır: Sistem çalışmadığında rastgele değişiklik yapmak yerine sırayla kontrol edilir: kablolar, Arduino kodu, seri ekrandaki değerler, tarayıcı konsolundaki hatalar.",
+     "h": "Ücretsiz yayın araçları açıklanır: GitHub Pages ve Netlify gibi servisler, öğrencilerin HTML, CSS ve JavaScript dosyalarını ücretsiz olarak yayımlamasını sağlar. Yayımlanan sayfa birkaç dakika içinde dünyanın her yerinden açılabilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Otomobil firmaları yeni bir aracı seri üretime almadan önce onlarca prototip üretir ve her birini farklı koşullarda test eder.",
+     "h": "Gerçek hayattan bir örnek verilir: Girişimler yeni bir ürünü duyurmadan önce tanıtım sayfasını yayınlar ve ilk kullanıcıların sayfada nerede takıldığını izleyerek sayfayı düzeltir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Alan alan hızlı kontrol yolları hatırlatılır:",
+     "h": "İyi bir ürün sitesinin bölümleri hatırlatılır: slogan ve ürün görseli, sorun ve çözüm, nasıl çalışır, özellikler, canlı demo veya video, ön sipariş formu, sıkça sorulan sorular ve ekip.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Web:</b> F12 konsolunu aç, kırmızı hata satırını oku, dosya yollarını ve script konumunu kontrol et",
+     "h": "Bir sayfayı &quot;bitmiş&quot; gösteren detaylar hatırlatılır: tutarlı renk paleti, hizalı öğeler, çalışan bağlantılar, dar ekranda bozulmayan düzen.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yayınlama adımları akıllı tahtada GitHub Pages üzerinden gösterilir. Site dosyaları 21. haftada açılan proje deposunda zaten durmaktadır. Ana dosyanın adının index.html olduğu ve deponun ana klasöründe bulunduğu kontrol edilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Proje deposu açılır ve görünürlüğünün Public olduğu kontrol edilir. Değilse Settings → General sayfasının en altındaki Change visibility ile Public yapılır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Arduino:</b> önce kabloları, sonra ortak GND&#x27;yi, sonra pin numaralarını, en son kodu kontrol et. Seri portla değerleri izle",
+     "h": "Son değişiklikler Add file → Upload files ile yüklenir ve sayfanın altındaki Commit changes düğmesiyle kaydedilir.",
      "lv": 1
     },
     {
-     "t": "li",
-     "h": "<b>Yapay zekâ:</b> modelin yüklenip yüklenmediğini kontrol et, kamera/mikrofon iznini doğrula, güven skorunu ekrana yazdır",
-     "lv": 1
+     "t": "img",
+     "src": "gorseller/img007.jpg",
+     "cap": "<b>Şekil 31a: </b>Dosyalar sürüklenerek ya da choose your files ile seçilerek yüklenir. Ana sayfanın adı index.html olmalıdır. Ardından sayfanın altındaki Commit changes düğmesine basılır."
     },
     {
      "t": "li",
-     "h": "Yardım isteme yöntemi tanıtılır: sorunu &quot;çalışmıyor&quot; diye değil, &quot;şunu yaptım, şunu bekliyordum, şu oldu&quot; biçiminde tarif etmek. Bunun hem yardım isterken hem hatayı kendi başına ararken işi kolaylaştırdığı belirtilir.",
+     "h": "Settings → Pages bölümünde Branch olarak main, klasör olarak / (root) seçilip Save düğmesine basılır.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img008.jpg",
+     "cap": "<b>Şekil 31b: </b>Settings → Pages: Source: Deploy from a branch, Branch: main, klasör: / (root) seçilip Save&#x27;e basılır."
+    },
+    {
+     "t": "li",
+     "h": "Bir iki dakika sonra sayfanın üstünde sitenin adresi görünür ve bağlantı telefondan da açılarak test edilir.",
+     "lv": 1
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img009.jpg",
+     "cap": "<b>Şekil 31c: </b>Yayın tamamlanınca adres görünür: kullaniciadi.github.io/depo-adi. Visit site ile site açılır."
+    },
+    {
+     "t": "li",
+     "h": "Yayımlanan bir sayfanın herkese açık olduğu, bu yüzden adres, telefon gibi kişisel bilgilerin paylaşılmaması gerektiği hatırlatılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Zaman yönetimi hatırlatılır: bir noktada takılan öğrencinin oraya saplanıp kalmak yerine çekirdeğin diğer parçalarına geçmesi, sonra dönmesi önerilir.",
+     "h": "Kullanıcı testi tanıtılır: Siteyi yapan kişi her şeyi bildiği için takıldığı bir yer olmaz. Bu yüzden site, onu ilk kez gören birine verilir ve kişi sessizce izlenir. Kullanıcıya yardım edilmez, nerede duraksadığı not edilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sınıfta karşılıklı destek düzeni kurulur: aynı alanda çalışan öğrenciler yakın oturur, aynı sorunu yaşayanlar birbirine yardım eder.",
+     "h": "Kullanıcıya verilecek üç görev tahtaya yazılır: ürünün hangi sorunu çözdüğünü bul, ürünün çalıştığı videoyu izle, ön sipariş formunu doldur.",
      "lv": 0
     }
    ]
@@ -114,27 +139,27 @@
     },
     {
      "t": "li",
-     "h": "Planındaki çekirdek işlevi öncelikli olarak üretir ve çalışır hâle getirir.",
+     "h": "Sitesinde eksik kalan bölümleri listeler ve bu derste bitirilecek olanları seçer.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Karşılaştığı her sorunu kısaca yazar: ne yaptım, ne bekliyordum, ne oldu.",
+     "h": "HTML ile bölümleri oluşturur, CSS ile bütünlüklü bir görünüm verir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sorun çözme adımlarını sırayla uygular. Hangi adımda çözüldüğünü not eder.",
+     "h": "Son hâlini depoya yükler, GitHub Pages&#x27;i açar ve oluşan bağlantıyı telefonunda açarak test eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Çözemediği noktada arkadaşından veya öğretmenden yardım ister. Aldığı çözümü kaydeder.",
+     "h": "Bağlantıyı başka bir takımdan bir arkadaşına verir. Arkadaşı telefonunda üç görevi dener, takıldığı yerler not edilir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Ders sonunda projesinin hangi aşamada olduğunu ve gelecek haftaya neyin kaldığını yazar.",
+     "h": "En az iki geri bildirimi uygular ve depoya yükler. Commit mesajında hangi geri bildirimi uyguladığını yazar.",
      "lv": 1
     },
     {
@@ -144,18 +169,8 @@
     },
     {
      "t": "li",
-     "h": "Çekirdek işlev çalıştıktan sonra plandaki &quot;önemli&quot; maddelere geçer.",
+     "h": "Sayfayı dar ekranda test edip düzenini kontrol eder.",
      "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Projesini bir arkadaşına gösterip geri bildirim alır ve en az bir öneriyi uygular.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Öğretmen sınıfta dolaşarak tıkanan öğrencilere cevabı doğrudan vermek yerine sorunu daraltacak sorular yöneltir.",
-     "lv": 0
     }
    ]
   },
@@ -165,29 +180,29 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci bugün karşılaştığı bir sorunu ve onu nasıl çözdüğünü paylaşır. Çözüm yolları sınıfça not edilir.",
+     "h": "Öğrenciler yayımladıkları sayfaların bağlantılarını paylaşır. Birkaç sayfa akıllı tahtada açılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Bugün en çok nerede tıkandın ve nasıl devam ettin? Vazgeçmeyi düşündüğün bir an oldu mu? Aldığın geri bildirim projene ne kattı?",
+     "h": "Ders şu sorularla değerlendirilir: Kendine nasıl bir hedef koydun, tutturabildin mi? Sayfanı internette görmek nasıl bir duyguydu? Yayımlarken hangi bilgileri bilinçli olarak paylaşmadın?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta fuar yapılacağı, bu yüzden projenin çalışır hâlinin ve kısa bir anlatımın hazır olması gerektiği belirtilir. Eksik kalan işler için evde yapılabilecekler kısaca planlanır.",
+     "h": "Sitelerin artık yayında olduğu, gelecek hafta fuarda ürünle birlikte sunulacağı belirtilir. Eksik kalan işler için evde tamamlanması gerekenler not edilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta Teknoloji Fuarı: Proje Sunumları ile yılın tamamlanacağı belirtilerek ders bitirilir.",
+     "h": "Gelecek hafta Teknoloji Fuarı: Ürün ve Site Sunumu ile yılın tamamlanacağı belirtilerek ders bitirilir.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerin yanına öncelikli olarak gidilir. Projeleri en sade hâline indirilerek yalnızca çekirdek işlevin çalışması hedeflenir. Gerekirse daha önce yaptıkları bir çalışmayı geliştirmeleri kabul edilir. Sorun çözme adımları birlikte uygulanır.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Çekirdek işlevi erken tamamlayan öğrencilerden plandaki isteğe bağlı özelliklere geçmeleri ve projelerini kullanıcı deneyimi açısından iyileştirmeleri istenir. Ayrıca tıkanan arkadaşlarına rehberlik ederek destek verebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca slogan, ürün tanıtımı ve video bölümlerinden oluşan sade bir site yayınlamaları kabul edilir. Yayınlama adımı öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sayfalarına birden fazla bölüm arası yumuşak geçiş, bir menü ve karanlık tema düğmesi eklemeleri istenir. Ayrıca ikinci bir sayfa oluşturup siteyi çok sayfalı hâle getirebilirler."
  ]
 }
