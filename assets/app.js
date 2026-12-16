@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261215b";
+const SURUM = "?v=20261216a";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -381,7 +381,7 @@ async function haftaSayfasi() {
         else if (b.t === "devresim") o += `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "widget") o += `<figure class="simalan"><div class="widget" data-tip="${b.tip}" data-i="${simSpecler.push(b.spec || {}) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div>${YAZDIR ? "" : `<div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.spec.appsim ? `<div class="appsim" data-i="${sbSpecler.length - 1}"></div>` : ""}`}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
-        else if (b.t === "img") o += `<figure><img src="${kok + b.src}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "img") o += `<figure><img src="${kok + ((dil === "en" && b.src_en) || b.src)}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "tablo") o += `<div class="tkaydir"><table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
         else o += `<p>${c(b.h)}</p>`;
       }
@@ -419,7 +419,7 @@ async function haftaSayfasi() {
       if (b.t === "tablo") return `<table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
       if (YAZDIR && b.t === "devresim" && b.src) return `<figure><img src="${kok + b.src}">${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
       if (b.t === "devresim") return `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
-      if (b.t === "img") return `<figure><img src="${kok + b.src}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+      if (b.t === "img") return `<figure><img src="${kok + ((dil === "en" && b.src_en) || b.src)}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
       return `<p>${c(b.h)}</p>`;
     }).join("")}</section>` : "";
     const fark = det.farklilastirma.map(c).map((f, i) => {
