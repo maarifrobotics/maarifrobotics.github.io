@@ -298,9 +298,10 @@ async function haftaSayfasi() {
   document.title = `${n}. Sınıf · Hafta ${h} | Maarif Robotics`;
 
   const cozHtml = (s) => { const t = document.createElement("textarea"); t.innerHTML = s; return t.value; };
-  const kodSatir = (h) => {
+  // hazir: satırın İngilizce sürümü veride hazır (b.en), sözlükten çevrilmez
+  const kodSatir = (h, hazir) => {
     const bosluk = h.match(/^\s*/)[0];
-    let s = bosluk + c(h.trim());
+    let s = hazir ? h : bosluk + c(h.trim());
     const ham = cozHtml(s);
     const m = s.match(/(^|\s)(&lt;!--.*--&gt;)\s*$/) || s.match(/(^|\s|;|\{|\})(\/\*.*\*\/)\s*$/) || s.match(/(^|\s)(#\s.*)$/) || s.match(/(^|\s|;|\{|\))(\/\/.*)$/);
     if (m) s = s.slice(0, m.index + m[1].length) + `<span class="ym">${m[2]}</span>`;
@@ -360,8 +361,9 @@ async function haftaSayfasi() {
     for (const b of bl) {
       if (b.t === "kodsatir") {
         if (ul) { o += "</ul>"; ul = false; }
-        if (!ks) { ks = []; kh = []; ko = b.onkod || null; }
-        const [s, ham] = kodSatir(b.h);
+        const en = dil === "en" && b.en != null;
+        if (!ks) { ks = []; kh = []; ko = (dil === "en" && b.onkod_en) || b.onkod || null; }
+        const [s, ham] = kodSatir(en ? b.en : b.h, en);
         ks.push(s); kh.push(ham);
         continue;
       }
