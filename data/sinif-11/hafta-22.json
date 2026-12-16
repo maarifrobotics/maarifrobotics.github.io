@@ -143,6 +143,11 @@
     },
     {
      "t": "li",
+     "h": "Tanıtım metnini, sloganı, üç özelliği ve hedef kullanıcıyı tek bir <b>site özeti</b> hâlinde toplar. Özete sitenin nasıl hissettirmesi gerektiğini anlatan üç sıfat da ekler: örneğin güvenilir, eğlenceli, modern. Bu özet 23. haftada YZ&#x27;ye verilecek istemin temelidir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
      "h": "Son metni tanitim.md, kullandığı istemleri prompt-gunlugu.md dosyasına yazıp depoya yükler.",
      "lv": 1
     },
@@ -184,7 +189,7 @@
     },
     {
      "t": "li",
-     "h": "Gelecek hafta bu metinleri bir web sayfasına yerleştireceğimiz İnternet Nasıl Çalışır ve HTML&#x27;e Giriş konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta site özetini YZ&#x27;ye vererek ilk ürün sitemizi oluşturacağımız Prompt&#x27;tan Siteye: YZ ile İlk Ürün Sitem konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]

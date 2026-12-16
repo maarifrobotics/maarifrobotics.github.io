@@ -31,13 +31,13 @@
  "dosyalar": {
   "plan": {
    "dosya": "11_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
-   "mb": 13.1,
-   "sayfa": 136,
+   "mb": 12.4,
+   "sayfa": 135,
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_11_Weekly_Lesson_Plans.pdf",
-    "mb": 12.9,
-    "sayfa": 140,
+    "mb": 12.3,
+    "sayfa": 136,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -65,7 +65,7 @@
   },
   "zip": {
    "dosya": "11_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 30.7
+   "mb": 29.2
   }
  },
  "haftalar": [
@@ -1374,31 +1374,35 @@
   },
   {
    "no": 23,
-   "konu": "İnternet Nasıl Çalışır ve HTML'e Giriş",
+   "konu": "Prompt'tan Siteye: YZ ile İlk Ürün Sitem",
    "sure": "40 Dakika",
    "erdem": "Bilinçli",
    "gosterge": "Çağının teknolojik gelişmelerinin farkındadır.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ",
+    "Web",
+    "GitHub"
    ],
    "kazanimlar": [
-    "İstemci-sunucu ilişkisini ve web sayfasının nasıl görüntülendiğini açıklar.",
-    "Temel HTML etiketleriyle bir sayfa iskeleti oluşturur."
+    "Bir ürün tanıtım sayfasının bölümlerini ve her bölümün pazarlamadaki görevini açıklar.",
+    "Site özetinden ayrıntılı bir istem yazarak YZ'ye HTML, CSS ve JavaScript dosyalarından oluşan bir site ürettirir.",
+    "Siteyi GitHub deposuna yükleyip GitHub Pages ile yayına alır."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "VS Code veya Not Defteri gibi bir metin düzenleyici ve tarayıcı",
-    "İnternet erişimi"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "21. haftada açılan GitHub proje deposu ve 22. haftada yazılan site özeti",
+    "VS Code veya Not Defteri gibi bir metin düzenleyici"
    ],
    "akis": [
     {
      "baslik": "Giriş",
-     "dk": 10
+     "dk": 8
     },
     {
      "baslik": "Keşfetme",
-     "dk": 10
+     "dk": 14
     },
     {
      "baslik": "Geliştirme",
@@ -1406,23 +1410,23 @@
     },
     {
      "baslik": "Paylaşım ve Değerlendirme",
-     "dk": 5
+     "dk": 3
     }
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_23.pdf",
-   "mb": 0.5,
-   "sayfa": 3,
+   "mb": 0.6,
+   "sayfa": 4,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_23.pdf",
-     "mb": 0.5,
-     "sayfa": 3
+     "mb": 0.6,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_23.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -1430,22 +1434,24 @@
   },
   {
    "no": 24,
-   "konu": "CSS ile Sayfayı Biçimlendirme",
+   "konu": "YZ'nin Yazdığı Kodu Okumak: Sitenin Yapısı",
    "sure": "40 Dakika",
-   "erdem": "Üretken",
-   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
+   "erdem": "Araştırmacı",
+   "gosterge": "Neden sonuç ilişkisi kurar.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
-    "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
+    "Sitesindeki HTML yapısını, anlamsal etiketleri ve sınıf adlarını tanır.",
+    "Tarayıcının geliştirici araçlarıyla sayfadaki bir öğeyi koddaki karşılığıyla eşleştirir.",
+    "YZ'den kodu açıklamasını isteyerek sitesindeki metin, görsel ve bağlantıları kendisi değiştirir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları, Chrome veya Edge tarayıcısı",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan HTML dosyaları"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "Öğrencilerin 23. haftada yayına aldığı siteleri"
    ],
    "akis": [
     {
@@ -1467,41 +1473,43 @@
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_24.pdf",
-   "mb": 0.6,
-   "sayfa": 4,
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_24.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_24.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 25,
-   "konu": "Duyarlı Tasarım ve Sayfa Düzeni",
+   "konu": "Marka Kimliği: Renk, Yazı Tipi ve Tasarım Sistemi",
    "sure": "40 Dakika",
    "erdem": "Üretken",
-   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
+   "gosterge": "Ürettiklerinde estetik bakış açısını gözetir.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "Sayfa düzenini bölümlere ayırır.",
-    "Farklı ekran boyutlarına uyum sağlayan bir düzen kurar."
+    "Ürünü için renk paleti, yazı tipi ve görsel üsluptan oluşan bir marka kimliği belirler.",
+    "CSS değişkenleriyle sitesinin bütün renklerini ve yazı tiplerini tek yerden yönetir.",
+    "Tasarım isteğini YZ'ye ölçülebilir ve açık bir dille anlatarak sonucu adım adım iyileştirir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan HTML ve CSS dosyaları"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "fonts.google.com adresindeki Google Fonts"
    ],
    "akis": [
     {
@@ -1523,41 +1531,43 @@
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_25.pdf",
-   "mb": 0.6,
-   "sayfa": 4,
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_25.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_25.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true
   },
   {
    "no": 26,
-   "konu": "JavaScript'e Giriş: Değişken, Koşul, Olay",
+   "konu": "Her Ekranda Profesyonel: Duyarlı Tasarım ve Görseller",
    "sure": "40 Dakika",
-   "erdem": "Araştırmacı",
-   "gosterge": "Neden sonuç ilişkisi kurar.",
+   "erdem": "Üretken",
+   "gosterge": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "JavaScript ile değişken tanımlar ve koşul yazar.",
-    "Bir düğmeye tıklandığında çalışan olay kodu yazar."
+    "Sitesini geliştirici araçlarının cihaz görünümünde farklı ekran boyutlarında test eder.",
+    "Medya sorgusu, Flexbox ve Grid'in sayfa düzenindeki rolünü açıklar.",
+    "Sitesine kendi ürününün fotoğraflarını uygun boyutta ve açıklamalı olarak ekler."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları ve akıllı telefon",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve geliştirici konsolu olan tarayıcı",
-    "Öğrencilerin geçen haftadan web sayfaları"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "20. haftada çekilen ürün fotoğrafları ve videosu"
    ],
    "akis": [
     {
@@ -1579,18 +1589,18 @@
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_26.pdf",
-   "mb": 0.5,
+   "mb": 0.4,
    "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_26.pdf",
-     "mb": 0.5,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_26.pdf",
-     "mb": 0.5,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -1598,22 +1608,24 @@
   },
   {
    "no": 27,
-   "konu": "Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi",
+   "konu": "Sayfaya Hayat Vermek: JavaScript ile Etkileşim ve Animasyon",
    "sure": "40 Dakika",
-   "erdem": "Güvenilir",
-   "gosterge": "Başkalarının hakkına riayet eder.",
+   "erdem": "Bilinçli",
+   "gosterge": "Karar alırken seçenekleri değerlendirir.",
    "etiketler": [
+    "Yapay Zekâ",
     "Web"
    ],
    "kazanimlar": [
-    "Form öğeleriyle kullanıcıdan veri alır.",
-    "Alınan veriyi işleyip sayfada gösterir."
+    "Olay, seçici ve sınıf ekleyip çıkarma kavramlarıyla sitesindeki JavaScript kodunu açıklar.",
+    "YZ'den sitesine kaydırma animasyonu, açılır menü ve soru-cevap bölümü gibi etkileşimler ekletir.",
+    "Konsoldaki hata mesajını kullanarak YZ ile birlikte hata ayıklar."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları, Chrome veya Edge tarayıcısı",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin geçen haftadan web sayfaları"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "Öğrencilerin yayındaki siteleri"
    ],
    "akis": [
     {
@@ -1654,24 +1666,25 @@
   },
   {
    "no": 28,
-   "konu": "DOM, Dizi ve Nesnelerle Dinamik İçerik",
+   "konu": "Satışa Hazır: Paketler, Ön Sipariş Formu ve Güven Unsurları",
    "sure": "40 Dakika",
-   "erdem": "Bilinçli",
-   "gosterge": "Karar alırken seçenekleri değerlendirir.",
+   "erdem": "Güvenilir",
+   "gosterge": "Davranışlarında samimidir.",
    "etiketler": [
-    "Web"
+    "Yapay Zekâ",
+    "Web",
+    "Proje"
    ],
    "kazanimlar": [
-    "JavaScript ile sayfadaki öğeleri seçer, içeriğini ve stilini değiştirir.",
-    "JavaScript'te dizi ve nesne yapılarını ayırt eder.",
-    "Verileri uygun yapıda saklayıp üzerinde işlem yapar.",
-    "Veriden yola çıkarak sayfa içeriğini otomatik oluşturur."
+    "Ürünü için açık ve dürüst paket ve fiyat seçenekleri hazırlar.",
+    "Kullanıcı girdisini doğrulayan bir ön sipariş formunu sitesine ekler ve kodunu açıklar.",
+    "Yorum, sıkça sorulan sorular ve şeffaflık bilgileriyle sitesinde güven oluşturur."
    ],
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici ve tarayıcı",
-    "Öğrencilerin ürün tanıtım sitesi dosyaları"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "Öğrencilerin yayındaki siteleri ve 19. haftadaki parça listeleri"
    ],
    "akis": [
     {
@@ -1693,19 +1706,19 @@
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_28.pdf",
-   "mb": 0.5,
-   "sayfa": 4,
+   "mb": 0.4,
+   "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_28.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_28.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true
@@ -1763,7 +1776,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_29.pdf",
-     "mb": 0.7,
+     "mb": 0.8,
      "sayfa": 6
     }
    },
@@ -1829,25 +1842,25 @@
   },
   {
    "no": 31,
-   "konu": "Yayın ve Kullanıcı Testi: Ürün Sitem İnternette",
+   "konu": "Son Rötuşlar ve Kullanıcı Testi: Sitem Yayında",
    "sure": "40 Dakika",
    "erdem": "Girişimci",
    "gosterge": "Fikirlerini gerçekleştirmek için uygun hedef belirler.",
    "etiketler": [
     "Web",
-    "Proje"
+    "Proje",
+    "GitHub"
    ],
    "kazanimlar": [
-    "HTML, CSS ve JavaScript'i birleştirerek ürününü tanıtan web sitesini tamamlar.",
-    "Sayfasını çevrim içi olarak yayımlar.",
-    "Kullanıcı testinden aldığı geri bildirimle sitesini iyileştirir."
+    "Sitesini hız, erişilebilirlik ve arama motoru uyumu açısından ölçer ve iyileştirir.",
+    "Sitesinin paylaşıldığında düzgün görünmesi için başlık, açıklama ve sekme simgesi ekler.",
+    "Gerçek kullanıcılarla test yapar ve geri bildirimle sitesini iyileştirir."
    ],
    "materyaller": [
-    "Öğrenci bilgisayarları",
+    "Öğrenci bilgisayarları, Chrome veya Edge tarayıcısı ve akıllı telefon",
     "Projeksiyon veya akıllı tahta",
-    "Metin düzenleyici, tarayıcı ve internet erişimi",
-    "21. haftada açılan GitHub proje deposu",
-    "Öğrencilerin önceki haftalardan tüm dosyaları"
+    "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+    "Öğrencilerin yayındaki siteleri ve GitHub depoları"
    ],
    "akis": [
     {
@@ -1869,19 +1882,19 @@
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_31.pdf",
-   "mb": 0.6,
+   "mb": 0.3,
    "sayfa": 3,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_31.pdf",
-     "mb": 0.6,
+     "mb": 0.3,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_31.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.3,
+     "sayfa": 3
     }
    },
    "detay": true
@@ -1941,7 +1954,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_32.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },

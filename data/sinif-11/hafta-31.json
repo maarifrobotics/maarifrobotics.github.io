@@ -1,22 +1,21 @@
 {
  "no": 31,
  "meta": {
-  "Konu": "Yayın ve Kullanıcı Testi: Ürün Sitem İnternette",
+  "Konu": "Son Rötuşlar ve Kullanıcı Testi: Sitem Yayında",
   "Süre": "40 Dakika",
   "Erdemli İnsan Nitelikleri": "Girişimci",
   "Davranış Göstergesi": "Fikirlerini gerçekleştirmek için uygun hedef belirler."
  },
  "kazanim": [
-  "HTML, CSS ve JavaScript&#x27;i birleştirerek ürününü tanıtan web sitesini tamamlar.",
-  "Sayfasını çevrim içi olarak yayımlar.",
-  "Kullanıcı testinden aldığı geri bildirimle sitesini iyileştirir."
+  "Sitesini hız, erişilebilirlik ve arama motoru uyumu açısından ölçer ve iyileştirir.",
+  "Sitesinin paylaşıldığında düzgün görünmesi için başlık, açıklama ve sekme simgesi ekler.",
+  "Gerçek kullanıcılarla test yapar ve geri bildirimle sitesini iyileştirir."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları, Chrome veya Edge tarayıcısı ve akıllı telefon",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici, tarayıcı ve internet erişimi",
-  "21. haftada açılan GitHub proje deposu",
-  "Öğrencilerin önceki haftalardan tüm dosyaları"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "Öğrencilerin yayındaki siteleri ve GitHub depoları"
  ],
  "araclar": [],
  "baglanti": null,
@@ -27,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Ürün sitesinin bu hafta internete taşınacağı ve gerçek kullanıcılarla test edileceği belirtilerek derse başlanır. 22. haftadan beri adım adım kurulan site ilk kez herkesin açabileceği bir adrese kavuşacaktır.",
+     "h": "Sitelerin 23. haftadan beri yayında olduğu hatırlatılarak derse başlanır. Bu hafta sitenin fuara hazır son hâli verilecek ve site onu ilk kez gören kişilerle test edilecektir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sınırlı sürede bitirilebilecek gerçekçi bir hedef belirlemenin önemi vurgulanır: her şeyi yapmaya çalışmak yerine, az sayıda bölümü iyi tamamlamak.",
+     "h": "Sınırlı sürede bitirilebilecek gerçekçi bir hedef belirlemenin önemi vurgulanır: her şeyi yapmaya çalışmak yerine en önemli eksikleri iyi tamamlamak.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir fikri hayata geçirmenin, ona uygun ve ulaşılabilir bir hedef koymaktan geçtiği belirtilir. Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedef belirlediği açıklanır. Bu haftanın hedefinin &quot;yayımlanmış, çalışan tek sayfalık bir site&quot; gibi somut ve ölçülebilir bir çıktı olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir fikri hayata geçirmenin, ona uygun ve ulaşılabilir bir hedef koymaktan geçtiği belirtilir. Girişimci bireylerin fikirlerini gerçekleştirmek için uygun hedef belirlediği açıklanır.",
      "lv": 0
     }
    ]
@@ -48,82 +47,51 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Bir web sayfasının nasıl yayımlandığı anlatılır: Sayfayı herkesin görebilmesi için dosyaların sürekli açık duran bir sunucuya yüklenmesi ve sayfaya bir adres verilmesi gerekir. Buna barındırma (hosting) denir.",
+     "h": "Lighthouse raporu gösterilir: Geliştirici araçlarının Lighthouse sekmesinde Performance, Accessibility, Best Practices ve SEO seçilip Analyze page load düğmesine basılır. Her başlık 100 üzerinden puanlanır ve düzeltilecek maddeler listelenir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ücretsiz yayın araçları açıklanır: GitHub Pages ve Netlify gibi servisler, öğrencilerin HTML, CSS ve JavaScript dosyalarını ücretsiz olarak yayımlamasını sağlar. Yayımlanan sayfa birkaç dakika içinde dünyanın her yerinden açılabilir.",
+     "h": "Sitenin paylaşıldığında nasıl göründüğü konuşulur. Bağlantı bir mesajlaşma uygulamasında paylaşıldığında görünen başlık, açıklama ve görsel sayfanın head bölümündeki etiketlerden gelir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;title&gt;KALEMO · Kalemini göster, kalemlik açılsın&lt;/title&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;meta name=&quot;description&quot; content=&quot;Kameraya gösterdiğin kalemi tanıyıp kapağını açan akıllı kalemlik.&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;meta property=&quot;og:title&quot; content=&quot;KALEMO · Kalemini göster, kalemlik açılsın&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;meta property=&quot;og:image&quot; content=&quot;https://kullaniciadi.github.io/depo-adi/gorseller/kalemo-on.jpg&quot;&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;link rel=&quot;icon&quot; href=&quot;gorseller/simge.png&quot;&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Lighthouse raporunu YZ ile birlikte kullanmanın yolu gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemin Lighthouse raporunda şu uyarılar var:<br>[uyarıların başlıklarını buraya yapıştır]<br>Her uyarının ne anlama geldiğini kısaca açıkla ve önem sırasına göre listele. En önemli üçü için yalnızca değiştirmem gereken kod satırlarını ver."
+    },
+    {
+     "t": "li",
+     "h": "Kullanıcı testi tanıtılır: Siteyi yapan kişi her şeyi bildiği için takıldığı bir yer olmaz. Bu yüzden site, onu ilk kez gören birine verilir ve kişi sesli düşünerek siteyi kullanır. Siteyi yapan kişi yardım etmez, yalnızca not alır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Girişimler yeni bir ürünü duyurmadan önce tanıtım sayfasını yayınlar ve ilk kullanıcıların sayfada nerede takıldığını izleyerek sayfayı düzeltir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "İyi bir ürün sitesinin bölümleri hatırlatılır: slogan ve ürün görseli, sorun ve çözüm, nasıl çalışır, özellikler, canlı demo veya video, ön sipariş formu, sıkça sorulan sorular ve ekip.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Bir sayfayı &quot;bitmiş&quot; gösteren detaylar hatırlatılır: tutarlı renk paleti, hizalı öğeler, çalışan bağlantılar, dar ekranda bozulmayan düzen.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Yayınlama adımları akıllı tahtada GitHub Pages üzerinden gösterilir. Site dosyaları 21. haftada açılan proje deposunda zaten durmaktadır. Ana dosyanın adının index.html olduğu ve deponun ana klasöründe bulunduğu kontrol edilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Proje deposu açılır ve görünürlüğünün Public olduğu kontrol edilir. Değilse Settings → General sayfasının en altındaki Change visibility ile Public yapılır.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Son değişiklikler Add file → Upload files ile yüklenir ve sayfanın altındaki Commit changes düğmesiyle kaydedilir.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img007.jpg",
-     "cap": "<b>Şekil 31a: </b>Dosyalar sürüklenerek ya da choose your files ile seçilerek yüklenir. Ana sayfanın adı index.html olmalıdır. Ardından sayfanın altındaki Commit changes düğmesine basılır."
-    },
-    {
-     "t": "li",
-     "h": "Settings → Pages bölümünde Branch olarak main, klasör olarak / (root) seçilip Save düğmesine basılır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img008.jpg",
-     "cap": "<b>Şekil 31b: </b>Settings → Pages: Source: Deploy from a branch, Branch: main, klasör: / (root) seçilip Save&#x27;e basılır."
-    },
-    {
-     "t": "li",
-     "h": "Bir iki dakika sonra sayfanın üstünde sitenin adresi görünür ve bağlantı telefondan da açılarak test edilir.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img009.jpg",
-     "cap": "<b>Şekil 31c: </b>Yayın tamamlanınca adres görünür: kullaniciadi.github.io/depo-adi. Visit site ile site açılır."
-    },
-    {
-     "t": "li",
-     "h": "Yayımlanan bir sayfanın herkese açık olduğu, bu yüzden adres, telefon gibi kişisel bilgilerin paylaşılmaması gerektiği hatırlatılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Kullanıcı testi tanıtılır: Siteyi yapan kişi her şeyi bildiği için takıldığı bir yer olmaz. Bu yüzden site, onu ilk kez gören birine verilir ve kişi sessizce izlenir. Kullanıcıya yardım edilmez, nerede duraksadığı not edilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Kullanıcıya verilecek üç görev tahtaya yazılır: ürünün hangi sorunu çözdüğünü bul, ürünün çalıştığı videoyu izle, ön sipariş formunu doldur.",
+     "h": "Kullanıcıya verilecek üç görev tahtaya yazılır: ürünün hangi sorunu çözdüğünü bul, ürünün çalıştığı videoyu izle, ön sipariş formunu doldur. Test sonunda kullanıcıya siteyle ilgili bir cümlelik yorumunu ve bu yorumun sitede adıyla yayımlanmasına izin verip vermediği sorulur.",
      "lv": 0
     }
    ]
@@ -139,17 +107,12 @@
     },
     {
      "t": "li",
-     "h": "Sitesinde eksik kalan bölümleri listeler ve bu derste bitirilecek olanları seçer.",
+     "h": "Lighthouse raporunu çalıştırır, dört puanı not eder ve rapor istemiyle en önemli üç sorunu düzeltir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "HTML ile bölümleri oluşturur, CSS ile bütünlüklü bir görünüm verir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Son hâlini depoya yükler, GitHub Pages&#x27;i açar ve oluşan bağlantıyı telefonunda açarak test eder.",
+     "h": "Sitesine başlık, açıklama, paylaşım görseli ve sekme simgesi ekler. Bağlantıyı kendine bir mesajla göndererek önizlemeyi kontrol eder.",
      "lv": 1
     },
     {
@@ -159,7 +122,17 @@
     },
     {
      "t": "li",
-     "h": "En az iki geri bildirimi uygular ve depoya yükler. Commit mesajında hangi geri bildirimi uyguladığını yazar.",
+     "h": "En az iki geri bildirimi uygular. İzin alınan gerçek kullanıcı yorumlarını yalnızca adla yorumlar bölümüne ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın bölümü:</b> Yorumlar bölümündeki &quot;Yakında&quot; yazısını kullanıcı testinden izinle alınan gerçek yorumlarla değiştirir. Böylece sitenin bütün bölümleri tamamlanmış olur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> Son hâlini yükler. Commit mesajında hangi geri bildirimi uyguladığını yazar. README dosyasındaki site bağlantısının çalıştığını kontrol eder.",
      "lv": 1
     },
     {
@@ -169,7 +142,7 @@
     },
     {
      "t": "li",
-     "h": "Sayfayı dar ekranda test edip düzenini kontrol eder.",
+     "h": "Sitesi ve proje deposu için birer QR kod oluşturur. Chrome&#x27;da adres çubuğundaki paylaş simgesinden QR kodu oluştur seçeneği kullanılabilir. QR kodları fuar masası için yazdırır.",
      "lv": 1
     }
    ]
@@ -180,17 +153,12 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Öğrenciler yayımladıkları sayfaların bağlantılarını paylaşır. Birkaç sayfa akıllı tahtada açılır.",
+     "h": "Öğrenciler Lighthouse puanlarının önceki ve sonraki hâlini ve kullanıcı testinde en çok şaşırdıkları anı paylaşır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Kendine nasıl bir hedef koydun, tutturabildin mi? Sayfanı internette görmek nasıl bir duyguydu? Yayımlarken hangi bilgileri bilinçli olarak paylaşmadın?",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Sitelerin artık yayında olduğu, gelecek hafta fuarda ürünle birlikte sunulacağı belirtilir. Eksik kalan işler için evde tamamlanması gerekenler not edilir.",
+     "h": "Ders şu sorularla değerlendirilir: Kendine nasıl bir hedef koydun, tutturabildin mi? Kullanıcı nerede takıldı, sen bunu neden fark etmemiştin? YZ ile birlikte yaptığın bu sitenin hangi kısmıyla en çok gurur duyuyorsun?",
      "lv": 0
     },
     {
@@ -202,7 +170,7 @@
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca slogan, ürün tanıtımı ve video bölümlerinden oluşan sade bir site yayınlamaları kabul edilir. Yayınlama adımı öğretmenle birlikte yapılır.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sayfalarına birden fazla bölüm arası yumuşak geçiş, bir menü ve karanlık tema düğmesi eklemeleri istenir. Ayrıca ikinci bir sayfa oluşturup siteyi çok sayfalı hâle getirebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca başlık ve açıklama etiketlerini eklemeleri ve kullanıcı testini yapıp bir geri bildirimi uygulamaları istenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sitelerinin İngilizce bir sürümünü YZ ile hazırlayıp en/ klasörüne koymaları ve iki dil arasında geçiş bağlantısı eklemeleri istenir. Çeviriyi kendileri kontrol ederler."
  ]
 }

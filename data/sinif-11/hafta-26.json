@@ -1,20 +1,21 @@
 {
  "no": 26,
  "meta": {
-  "Konu": "JavaScript'e Giriş: Değişken, Koşul, Olay",
+  "Konu": "Her Ekranda Profesyonel: Duyarlı Tasarım ve Görseller",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Araştırmacı",
-  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
+  "Erdemli İnsan Nitelikleri": "Üretken",
+  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
  },
  "kazanim": [
-  "JavaScript ile değişken tanımlar ve koşul yazar.",
-  "Bir düğmeye tıklandığında çalışan olay kodu yazar."
+  "Sitesini geliştirici araçlarının cihaz görünümünde farklı ekran boyutlarında test eder.",
+  "Medya sorgusu, Flexbox ve Grid&#x27;in sayfa düzenindeki rolünü açıklar.",
+  "Sitesine kendi ürününün fotoğraflarını uygun boyutta ve açıklamalı olarak ekler."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları ve akıllı telefon",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve geliştirici konsolu olan tarayıcı",
-  "Öğrencilerin geçen haftadan web sayfaları"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "20. haftada çekilen ürün fotoğrafları ve videosu"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Şimdiye kadar yapılan sayfaların hiçbir şeye tepki vermediği fark ettirilerek derse başlanır. Bir düğmeye tıklandığında rengin değiştiği örnek bir sayfa gösterilir. Sınıfa sorulur: &quot;Bu sayfayı diğerlerinden ayıran ne?&quot;",
+     "h": "Öğrencilerden sitelerini telefonlarında açmaları istenerek derse başlanır. Taşan yazılar, üst üste binen kartlar ve küçük düğmeler not edilir. Sınıfa sorulur: &quot;Ziyaretçilerinizin çoğu sitenizi hangi cihazdan açacak?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Üç dilin görevi netleştirilir: HTML iskelet, CSS görünüm, JavaScript davranış. JavaScript&#x27;in sayfayı canlandıran, kullanıcı hareketine tepki veren dil olduğu belirtilir.",
+     "h": "Web sitelerinin çoğunun artık telefondan ziyaret edildiği, bu yüzden telefonda bozuk görünen bir sitenin müşteri kaybettirdiği belirtilir. Aynı sayfanın her ekrana uyum sağlamasına duyarlı tasarım dendiği açıklanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> JavaScript&#x27;te her tepkinin bir sebebe bağlı olduğu belirtilir: Sebep olarak kullanıcı bir şey yapar, sonuç olarak kod çalışır. Araştırmacı bireylerin olaylar arasında neden sonuç ilişkisi kurduğu açıklanır. Bir kodun neden çalıştığını ya da neden çalışmadığını anlamanın da bu ilişkiyi kurmaktan geçtiği vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir ürünün farklı cihazlar ve farklı ihtiyaçlar düşünülerek tasarlanması gerektiği belirtilir. Üretken bireylerin maddi ve manevi ihtiyaçlara yönelik ürün ürettiği açıklanır.",
      "lv": 0
     }
    ]
@@ -46,79 +47,41 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "JavaScript&#x27;in web sayfasındaki yeri anlatılır: HTML sayfanın iskeletini, CSS görünüşünü, JavaScript ise davranışını belirler. Düğmeye tıklanınca bir şey olması, formun kontrol edilmesi ve sayfanın kendini güncellemesi JavaScript ile yapılır.",
+     "h": "Cihaz görünümü gösterilir: Geliştirici araçları açıkken Ctrl+Shift+M tuşlarına basılır. Üstteki listeden farklı telefon ve tablet modelleri seçilerek sitenin her ekranda nasıl göründüğü test edilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Olay (event) kavramı açıklanır: Web sayfası kullanıcının yaptığı her şeyi bir olay olarak algılar: tıklama, tuşa basma, fareyi gezdirme. Program bu olayları dinler ve olay gerçekleşince ilgili kodu çalıştırır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Bir videonun beğen düğmesine basınca sayının hemen artması ve arama kutusuna yazarken önerilerin çıkması JavaScript&#x27;in olayları dinlemesiyle olur.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "JavaScript&#x27;in sayfaya nasıl eklendiği gösterilir ve temel yapılar Python&#x27;la karşılaştırılarak tanıtılır:",
+     "h": "Örnek sitedeki düzen kodu birlikte okunur:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "&lt;button id=&quot;btn&quot;&gt;Bana tıkla&lt;/button&gt;  &lt;!-- düğme --&gt;"
+     "h": ".izgara {"
     },
     {
      "t": "kodsatir",
-     "h": "&lt;p id=&quot;mesaj&quot;&gt;Henüz tıklamadın.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
+     "h": "  display: grid;                    /* kartları ızgaraya dizer */"
     },
     {
      "t": "kodsatir",
-     "h": "&lt;script src=&quot;kod.js&quot;&gt;&lt;/script&gt;  &lt;!-- JavaScript dosyasını bağlar --&gt;"
+     "h": "  grid-template-columns: repeat(3, 1fr);  /* yan yana 3 eşit sütun */"
     },
     {
      "t": "kodsatir",
-     "h": "// Değişken - Python&#x27;daki gibi ama &quot;let&quot; ile"
+     "h": "  gap: 22px;                        /* kartlar arası boşluk */"
     },
     {
      "t": "kodsatir",
-     "h": "let yas = 16;                       // değişebilen değişken"
+     "h": "}"
     },
     {
      "t": "kodsatir",
-     "h": "const isim = &quot;Ali&quot;;        // const: değişmez"
+     "h": "@media (max-width: 900px) {         /* ekran 900 pikselden darsa */"
     },
     {
      "t": "kodsatir",
-     "h": "// Koşul - Python&#x27;la aynı mantık, süslü parantezli"
-    },
-    {
-     "t": "kodsatir",
-     "h": "let not = 85;                       // not değişkeni"
-    },
-    {
-     "t": "kodsatir",
-     "h": "if (not &gt;= 85) {                    // 85 ve üstü mü?"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    console.log(&quot;Çok iyi&quot;);         // konsola yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "} else if (not &gt;= 60) {             // değilse 60 ve üstü mü?"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    console.log(&quot;Orta&quot;);            // konsola yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "} else {"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    console.log(&quot;Geliştirilmeli&quot;);  // konsola yazar"
+     "h": "  .izgara { grid-template-columns: 1fr; }  /* tek sütuna geç */"
     },
     {
      "t": "kodsatir",
@@ -126,76 +89,35 @@
     },
     {
      "t": "li",
-     "h": "Python ile fark vurgulanır: Satır sonunda noktalı virgül kullanılır, bloklar süslü parantezle yazılır, girinti zorunlu değildir. Bu ilk satırlar konsolda denenir. kod.js dosyasına yalnızca aşağıdaki olay kodu yazılır. Aynı dosyada bir değişken iki kez let ile tanımlanırsa &quot;already declared&quot; hatası alınır.",
+     "h": "Üç kavram açıklanır: <b>Grid</b> öğeleri satır ve sütunlardan oluşan bir ızgaraya dizer. <b>Flexbox</b> öğeleri tek bir sıra hâlinde hizalar, menüdeki bağlantılar gibi. <b>Medya sorgusu</b> belirli bir ekran genişliğinin altında farklı kuralların çalışmasını sağlar.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "3. haftada p5.js&#x27;te yazılan let, if ve function yapılarının da aynı JavaScript olduğu hatırlatılır. Öğrenciler bu dili yapay zekâ modülünden tanımaktadır, bu hafta onu web sayfasında kullanacaklardır.",
+     "h": "Bir sorunu YZ&#x27;ye iyi anlatmanın yolu gösterilir. Sorunun hangi ekranda, hangi bölümde ve nasıl göründüğü yazılır. İstenirse ekran görüntüsü de eklenir:",
      "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemi 390 piksel genişliğindeki telefon görünümünde test ettim. Şu sorunlar var:<br>1. [Paketler] bölümünde kartlar ekrandan taşıyor.<br>2. Üst menüdeki bağlantılar üst üste biniyor. Telefonda ☰ simgesiyle açılan bir menü olsun.<br>3. Giriş bölümündeki başlık çok büyük.<br>Yalnızca gereken CSS ve JavaScript satırlarını ver ve her değişikliğin hangi sorunu çözdüğünü açıkla.<br>[ilgili kodu buraya yapıştır]"
     },
     {
      "t": "li",
-     "h": "Sayfadaki bir öğeye erişim ve olay dinleyici tanıtılır:",
+     "h": "Görseller konuşulur: Ürünün gerçek fotoğrafı, YZ&#x27;nin çizdiği ya da internetten bulunan bir görselden daha güven vericidir. Fotoğraflar sade bir zemin önünde, iyi ışıkta çekilir. Telefon fotoğrafları çok büyük olduğu için siteye koymadan önce squoosh.app gibi ücretsiz bir araçla küçültülür. Her görsele, görmeyen kullanıcılar için ne gösterdiğini anlatan bir alt açıklaması yazılır.",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "const dugme = document.getElementById(&quot;btn&quot;);  // düğmeyi bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "// mesaj paragrafını bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const mesaj = document.getElementById(&quot;mesaj&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "let sayac = 0;                      // tıklama sayacı"
-    },
-    {
-     "t": "kodsatir",
-     "h": "dugme.addEventListener(&quot;click&quot;, function() {  // tıklanınca çalışır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    sayac = sayac + 1;              // sayacı artırır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // mesajı günceller"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    mesaj.textContent = &quot;Toplam &quot; + sayac + &quot; kez tıkladın.&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    if (sayac &gt;= 5) {               // 5 ve üstü mü?"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        mesaj.style.color = &quot;red&quot;;  // yazıyı kırmızı yapar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "});"
+     "h": "&lt;img src=&quot;gorseller/kalemo-on.jpg&quot; alt=&quot;Kapağı açık KALEMO ve içindeki kalemler&quot; width=&quot;600&quot;&gt;"
     },
     {
      "t": "li",
-     "h": "Üç adım vurgulanır: Önce öğe seçilir, sonra click gibi bir olay dinlenir, en son tepki yazılır. F12 ile açılan tarayıcının geliştirici konsolu tanıtılır: console.log() çıktılarının ve hata mesajlarının burada göründüğü gösterilir.",
+     "h": "Bu haftanın bölümü demo bölümüdür. Ürünün kendi fotoğrafları ve 20. haftada çekilen çalışma videosu bu bölüme konur:",
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img005.jpg",
-     "cap": "<b>Şekil 26a: </b>Konsoldaki kırmızı satır hatayı gösterir: document yanlış yazılıp documnet olduğu için tanımlı değildir. Sağdaki kod.js:2 bağlantısı hatanın 2. satırda olduğunu söyler. Tıklanınca o satır açılır."
+     "t": "istem",
+     "h": "Sitemin demo bölümünü yapmak istiyorum. Şu an index.html&#x27;de bu bölüm boş:<br>[boş bölümün kodunu buraya yapıştır]<br>İçerik: Solda ürün videom olsun: [YouTube bağlantısı ya da video dosyasının adı]. Sağda kısa bir başlık, iki cümlelik açıklama ve ürünün gerçekten yaptığı 3 şeyin listesi. Altında ürün fotoğraflarım yan yana dursun: [fotoğraf dosya adları]. Her fotoğrafa alt açıklaması yaz. Telefonda hepsi alt alta dizilsin.<br>Tasarım: sitemin :root içindeki renklerini, yazı tiplerini ve mevcut kart üslubunu kullan.<br>Yalnızca bu bölümün HTML kodunu ve style.css&#x27;e eklenecek CSS&#x27;i ver, mevcut kodu değiştirme. Kodun önemli satırlarını kısa yorumlarla açıkla."
     }
    ]
   },
@@ -210,37 +132,37 @@
     },
     {
      "t": "li",
-     "h": "Sayfasına bir düğme ekleyip kod.js dosyasını bağlar.",
+     "h": "Sitesini cihaz görünümünde üç farklı ekranda test eder ve sorunları bir listeye yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Konsolu (F12) açıp console.log() ile ilk çıktısını görür.",
+     "h": "<b>Sor → Dene → Açıkla:</b> Sorun listesini ve ilgili kodu YZ&#x27;ye verir. Gelen değişiklikleri uygulayıp aynı ekranlarda yeniden test eder. Düzelmeyen sorun için YZ&#x27;ye ne gördüğünü yeniden ve daha ayrıntılı anlatır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu görevi tamamlar:",
+     "h": "Ürününün en az iki fotoğrafını küçültüp depodaki gorseller klasörüne yükler ve sitede ürün görselinin yerine koyar. Her görsele alt açıklaması yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Tıklandıkça sayan bir sayaç düğmesi yapar ve sayıyı sayfada gösterir.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "<b>Yaz → Sor → Açıkla:</b> Kodunda bilerek bir hata bırakır, kodu YZ aracına yapıştırıp &quot;Bu kod neden çalışmıyor?&quot; diye sorar. YZ&#x27;nin açıklamasını konsoldaki kırmızı hata mesajıyla karşılaştırır. YZ&#x27;nin doğru söyleyip söylemediğine kendisi karar verir ve sonucu prompt günlüğüne yazar.",
+     "h": "Ürün videosunu YouTube&#x27;a liste dışı olarak yükleyip demo bölümüne yerleştirir ya da video dosyasını depoya ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta26_index.html ve kod.js adlarıyla kaydeder.",
+     "h": "Sitesini kendi telefonunda açıp son kez kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> Sitesine &quot;Nasıl çalışır?&quot; bölümünü açıp kapatan bir düğme ekler ve depoya yükler.",
+     "h": "<b>Haftanın bölümü:</b> Kendi ürününün videosu ve fotoğraflarıyla demo bölümünü sitesine ekler ve bölümü telefon görünümünde test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> Değişen dosyaları ve görselleri yükler.",
      "lv": 1
     },
     {
@@ -250,17 +172,7 @@
     },
     {
      "t": "li",
-     "h": "Tıklandığında sayfanın arka plan rengini değiştiren bir düğme yapar.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Sayaç belirli bir değeri geçtiğinde farklı bir mesaj gösteren koşul ekler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Bilerek bir yazım hatası yapıp konsoldaki hata mesajını okur ve neyi bozduğunu not eder.",
+     "h": "Görselleri modern WebP biçimine çevirip dosya boyutlarını karşılaştırır ve sayfanın ne kadar hızlandığını not eder.",
      "lv": 1
     }
    ]
@@ -271,24 +183,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Bir olay dinleyici kurmanın üç adımı neydi? Konsoldaki hata mesajı size ne söyledi? JavaScript ile Python arasında hangi farkları gördünüz?",
+     "h": "Birkaç öğrencinin sitesi tahtada cihaz görünümünde, telefon ve bilgisayar boyutunda yan yana gösterilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayfanın artık kullanıcıya tepki verdiği, ancak hâlâ kullanıcıdan bilgi almadığı fark ettirilir.",
+     "h": "Ders şu sorularla değerlendirilir: Medya sorgusu ne zaman devreye girer? Sorununuzu YZ&#x27;ye nasıl anlattığınızda doğru çözüm geldi? Gerçek ürün fotoğrafı sitenizi nasıl değiştirdi?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta kullanıcıdan veri almayı sağlayacak Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta sitemize hareket ve etkileşim katacağımız Sayfaya Hayat Vermek: JavaScript ile Etkileşim ve Animasyon konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere düğme ve bağlantısı hazır bir şablon verilir. Yalnızca tıklandığında bir metni değiştiren tek satırlık kodu yazmaları yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden birden fazla düğmeyi tek bir fonksiyonla yönetmeleri veya karanlık/aydınlık tema değiştiren bir düğme yapmaları istenir. Ayrıca setInterval() ile çalışan bir sayaç deneyebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca telefon görünümünü test etmeleri ve en belirgin iki sorunu YZ ile çözmeleri istenir. Fotoğraf küçültme adımı öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden aynı görselin ekran boyutuna göre farklı çözünürlükte yüklenmesini sağlayan srcset özelliğini YZ&#x27;ye sorarak sitelerine uygulamaları istenir."
  ]
 }

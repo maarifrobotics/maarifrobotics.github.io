@@ -106,6 +106,8 @@ window.alert=function(m){g("info",["alert: "+m])};})();<\/script>`;
       // p5 parçası: ne kendi setup/draw/olay fonksiyonu var ne de çalıştırılabilecek taban çizim
       if (d === "p5" && !/function\s+(setup|draw|preload|mousePressed|keyPressed|mouseMoved)\s*\(/.test(p.dataset.kod)) return;
       // sayfasız JS parçası: dış kütüphane, donanım (seri port), mikrofon ya da modül gerektiriyorsa önizleme anlamsız
+      // sayfası olmayan DOM parçası: aradığı öğe yok, çalıştırmak hata verir
+      if (d === "js" && !p._grup && !(p._onceki || []).length && /querySelector|getElementById|\bform\.addEventListener/.test(p.dataset.kod)) return;
       if (d === "js" && !p._grup && /tmImage\.|navigator\.serial|^\s*import\s|SpeechRecognition|Landmarker|\byazici\b|\bgonder\(|\bport\.(writable|readable)/m.test(p.dataset.kod + "\n" + (p._onceki || []).map((x) => x.dataset.kod).join("\n"))) return;
       const btn = document.createElement("button"); btn.className = "kb-calistir kb-web"; btn.type = "button"; btn.textContent = "▶ " + (d === "html" || d === "css" ? T.onizle : T.calistir);
       p.querySelector(".kodbtn").prepend(btn);

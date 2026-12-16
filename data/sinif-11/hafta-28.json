@@ -1,22 +1,21 @@
 {
  "no": 28,
  "meta": {
-  "Konu": "DOM, Dizi ve Nesnelerle Dinamik İçerik",
+  "Konu": "Satışa Hazır: Paketler, Ön Sipariş Formu ve Güven Unsurları",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Bilinçli",
-  "Davranış Göstergesi": "Karar alırken seçenekleri değerlendirir."
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Davranışlarında samimidir."
  },
  "kazanim": [
-  "JavaScript ile sayfadaki öğeleri seçer, içeriğini ve stilini değiştirir.",
-  "JavaScript&#x27;te dizi ve nesne yapılarını ayırt eder.",
-  "Verileri uygun yapıda saklayıp üzerinde işlem yapar.",
-  "Veriden yola çıkarak sayfa içeriğini otomatik oluşturur."
+  "Ürünü için açık ve dürüst paket ve fiyat seçenekleri hazırlar.",
+  "Kullanıcı girdisini doğrulayan bir ön sipariş formunu sitesine ekler ve kodunu açıklar.",
+  "Yorum, sıkça sorulan sorular ve şeffaflık bilgileriyle sitesinde güven oluşturur."
  ],
  "materyal": [
   "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin ürün tanıtım sitesi dosyaları"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "Öğrencilerin yayındaki siteleri ve 19. haftadaki parça listeleri"
  ],
  "araclar": [],
  "baglanti": null,
@@ -27,32 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Ürün sitelerindeki özellik kartları gösterilerek derse başlanır: her kart HTML&#x27;de tek tek elle yazılmıştır. Sınıfa sorulur: &quot;Yirmi kart olsaydı? Ya içerik her gün değişseydi?&quot;",
+     "h": "Sınıfa iki ön sipariş sayfası gösterilerek derse başlanır. Birincisinde &quot;Sadece bugün %90 indirim! Son 2 ürün!&quot; yazısı yanıp sönmektedir. İkincisinde fiyat, teslim tarihi ve iade bilgisi sade biçimde yazılmıştır. Hangisine daha çok güvenildiği sorulur.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "DOM kavramı tanıtılır: tarayıcı, HTML dosyasını okuduğunda onu bir ağaç yapısına çevirir. Her etiket bu ağaçta bir düğümdür ve JavaScript bu düğümlere erişip onları değiştirebilir. Yani JavaScript, HTML dosyasını değil, tarayıcının bellekteki temsilini değiştirir.",
+     "h": "Baskı kuran sahte aciliyet ve uydurma yorumların kısa vadede satış getirse de güveni yok ettiği belirtilir. Bu hafta sitenin en önemli bölümleri, yani ziyaretçinin karar verdiği yerler hazırlanacaktır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Konsoldan canlı bir deneme yapılır: document.body.style.backgroundColor = &quot;lightblue&quot; yazılıp sayfanın anında değiştiği gösterilir. Ardından sayfa yenilenip eski hâline döndüğü fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Buradan şu fikir fark ettirilir: içeriği HTML&#x27;e gömmek yerine veriyi ayrı tutup sayfayı bu veriden üretmek. Bu yaklaşımın modern web uygulamalarının temeli olduğu belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "İki yapı tanıtılır: array adı verilen dizi sıralı bir liste tutar. object adı verilen nesne ise bir varlığın farklı özelliklerini anahtar-değer olarak bir arada tutar. Bunun 10. sınıftaki Python liste ve sözlük yapılarının karşılığı olduğu hatırlatılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Aynı veriyi saklamanın birden fazla yolu olduğu belirtilir. Bilinçli bireylerin bir karar alırken elindeki seçenekleri amaca göre değerlendirdiği açıklanır. İyi bir geliştiricinin de &quot;hangi yapıyı kullanmalıyım?&quot; sorusunu rastgele değil, verinin ihtiyacına göre cevapladığı vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> YZ&#x27;nin sitelere sıkça uydurma yorumlar, sahte müşteri sayıları ve abartılı ifadeler eklediği belirtilir. Güvenilir bireylerin davranışlarında samimi olduğu açıklanır. Sitede yalnızca gerçek bilgilerin yer alacağı vurgulanır.",
      "lv": 0
     }
    ]
@@ -63,226 +47,57 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Öğe seçme yöntemleri akıllı tahtada tanıtılır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "// kimliğe göre bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const baslik  = document.getElementById(&quot;baslik&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const ilk     = document.querySelector(&quot;.kart&quot;);        // ilk eşleşen"
-    },
-    {
-     "t": "kodsatir",
-     "h": "// tüm eşleşenler"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const hepsi   = document.querySelectorAll(&quot;.kart&quot;);"
-    },
-    {
-     "t": "li",
-     "h": "querySelector içinde CSS seçicilerinin aynen kullanıldığı vurgulanır: #baslik.kart, ul li.",
+     "h": "Paket ve fiyat kartları açıklanır: Ziyaretçiye genellikle üç seçenek sunulur ve en uygun olanı öne çıkarılır. Fiyat, 19. haftadaki parça listesinin gerçek maliyetine dayanır ve sitede bunun tahmini bir okul projesi fiyatı olduğu belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Seçilen öğede yapılabilecekler gösterilir:",
+     "h": "Ön sipariş formunun kodu birlikte okunur. Form gönderilmeden önce girdiler kontrol edilir:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "baslik.textContent = &quot;Yeni Başlık&quot;;          // metni değiştir"
+     "h": "form.addEventListener(&quot;submit&quot;, (olay) =&gt; {"
     },
     {
      "t": "kodsatir",
-     "h": "baslik.style.color = &quot;crimson&quot;;              // stilini değiştir"
+     "h": "  olay.preventDefault();                    // sayfanın yenilenmesini engeller"
     },
     {
      "t": "kodsatir",
-     "h": "baslik.classList.add(&quot;vurgulu&quot;);             // sınıf ekle"
+     "h": "  const ad = form.ad.value.trim();          // baştaki ve sondaki boşlukları siler"
     },
     {
      "t": "kodsatir",
-     "h": "baslik.classList.toggle(&quot;gizli&quot;);            // varsa çıkar, yoksa ekle"
-    },
-    {
-     "t": "li",
-     "h": "Doğrudan style yazmak yerine classList kullanmanın daha düzenli olduğu belirtilir: görünüm CSS&#x27;te tanımlı kalır, JavaScript yalnızca sınıfı açıp kapatır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Verinin programda nasıl tutulduğu anlatılır: Dizi sıralı bir liste, nesne ise adlandırılmış bilgilerden oluşan bir kayıttır. Gerçek uygulamalarda veri çoğunlukla nesnelerden oluşan diziler hâlindedir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Veriden sayfa üretmenin mantığı açıklanır: Yüz ürünlük bir mağaza sayfası yüz kez elle yazılmaz. Ürünler bir dizide tutulur, JavaScript her ürün için aynı kart kalıbını doldurur.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Alışveriş sitelerindeki ürün listeleri, müzik uygulamalarındaki şarkı listeleri ve sosyal medya akışları veriden otomatik üretilen kartlardır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "İki yapı karşılaştırmalı olarak yazılır:",
-     "lv": 0
+     "h": "  const adet = Number(form.adet.value);     // yazıyı sayıya çevirir"
     },
     {
      "t": "kodsatir",
-     "h": "// DİZİ - sıralı liste"
+     "h": "  if (ad.length &lt; 2) {"
     },
     {
      "t": "kodsatir",
-     "h": "const renkler = [&quot;kırmızı&quot;, &quot;mavi&quot;, &quot;yeşil&quot;];  // dizi oluşturur"
+     "h": "    hata.textContent = &quot;Lütfen adını yaz.&quot;;"
     },
     {
      "t": "kodsatir",
-     "h": "renkler.push(&quot;sarı&quot;);            // sona ekle"
+     "h": "  } else if (!(adet &gt;= 1 &amp;&amp; adet &lt;= 30)) {"
     },
     {
      "t": "kodsatir",
-     "h": "console.log(renkler.length);     // 4"
+     "h": "    hata.textContent = &quot;Adet 1 ile 30 arasında olmalı.&quot;;"
     },
     {
      "t": "kodsatir",
-     "h": "console.log(renkler[0]);         // kırmızı"
+     "h": "  } else {"
     },
     {
      "t": "kodsatir",
-     "h": "// NESNE - anahtar : değer"
+     "h": "    form.classList.add(&quot;gonderildi&quot;);       // teşekkür mesajını gösterir"
     },
     {
      "t": "kodsatir",
-     "h": "// nesne oluşturur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const ogrenci = { ad: &quot;Ali&quot;, sinif: &quot;11-A&quot;, not: 85 };"
-    },
-    {
-     "t": "kodsatir",
-     "h": "console.log(ogrenci.ad);         // Ali"
-    },
-    {
-     "t": "kodsatir",
-     "h": "ogrenci.not = 90;                // güncelle"
-    },
-    {
-     "t": "kodsatir",
-     "h": "ogrenci.devamsizlik = 2;         // yeni anahtar"
-    },
-    {
-     "t": "li",
-     "h": "Gerçek verinin genellikle ikisinin birleşimi olduğu gösterilir: nesnelerden oluşan dizi.",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "const kitaplar = [                  // nesnelerden oluşan dizi"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  // bir kitap"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  { ad: &quot;Kuyucaklı Yusuf&quot;, yazar: &quot;Sabahattin Ali&quot;, sayfa: 220 },"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  // bir kitap"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  { ad: &quot;Tutunamayanlar&quot;,  yazar: &quot;Oğuz Atay&quot;,      sayfa: 724 },"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  // bir kitap"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  { ad: &quot;Çalıkuşu&quot;,        yazar: &quot;Reşat N. Güntekin&quot;, sayfa: 408 }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "];"
-    },
-    {
-     "t": "li",
-     "h": "Dizi metotları tanıtılır ve her birinin ne zaman kullanılacağı belirlenir:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "// hepsini gez"
-    },
-    {
-     "t": "kodsatir",
-     "h": "kitaplar.forEach(k =&gt; console.log(k.ad));"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const adlar  = kitaplar.map(k =&gt; k.ad);                    // dönüştür"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const uzunlar = kitaplar.filter(k =&gt; k.sayfa &gt; 300);       // süz"
-    },
-    {
-     "t": "kodsatir",
-     "h": "// tek tanesini bul"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const bul     = kitaplar.find(k =&gt; k.ad === &quot;Çalıkuşu&quot;);"
-    },
-    {
-     "t": "li",
-     "h": "Veriden sayfa üretme gösterilir. Bu haftanın asıl fikri budur:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "// kartların konacağı alan"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const alan = document.getElementById(&quot;liste&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "kitaplar.forEach(function (k) {     // her kitap için"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const kart = document.createElement(&quot;div&quot;);  // yeni kutu oluşturur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    kart.className = &quot;kart&quot;;        // kart sınıfını verir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // kartın içini doldurur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    kart.innerHTML = &quot;&lt;h3&gt;&quot; + k.ad + &quot;&lt;/h3&gt;&lt;p&gt;&quot; + k.yazar + &quot; — &quot; + k.sayfa + &quot; sayfa&lt;/p&gt;&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    alan.appendChild(kart);         // kartı sayfaya ekler"
+     "h": "  }"
     },
     {
      "t": "kodsatir",
@@ -290,8 +105,22 @@
     },
     {
      "t": "li",
-     "h": "Diziye yeni bir kitap eklenip kodun tekrar çalıştırılmasıyla HTML&#x27;e hiç dokunmadan yeni kartın oluştuğu canlı gösterilir.",
+     "h": "Üç ayrıntı vurgulanır: preventDefault() formun sayfayı yenilemesini engeller. Kullanıcıya hata mesajı yazdırılırken textContent kullanılır, innerHTML kullanılmaz. Bunun nedeni 30. haftada ayrıntılı ele alınacaktır. Bu formun bilgileri hiçbir yere göndermediği, yalnızca teşekkür mesajı gösterdiği belirtilir.",
      "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gizlilik kuralı açıklanır: Bir okul projesinin sitesi gerçek kişisel veri toplamaz. Formda e-posta, telefon ya da adres alanı bulunmaz. Gerçek veri toplamak, kişisel verilerin korunması mevzuatına uygun izin ve güvenli bir sunucu gerektirir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güven unsurları tahtaya yazılır: gerçek ürün fotoğrafları, çalışan ürünün videosu, sıkça sorulan sorular, &quot;Model yanılırsa ne olur?&quot; gibi dürüst cevaplar, kaynaklar ve gerçek kullanıcı yorumları. Yorumlar 31. haftadaki kullanıcı testinden, izin alınarak ve yalnızca ad ile eklenecektir. O zamana kadar yorum bölümü boş bırakılır ya da &quot;Yakında&quot; yazılır.",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sitemdeki boş paketler, ön sipariş ve yorumlar bölümlerini aşağıdaki bilgilere göre yap. Sitemin renklerini ve kart üslubunu kullan.<br>Paketler: [paket adları, içerikleri ve tahmini fiyatları]. Ortadaki paketi öne çıkar ve altına &quot;Fiyatlar tahminidir, okul projesidir&quot; notunu ekle.<br>Form: yalnızca ad, paket ve adet alanları olsun. JavaScript ile ad boş mu, adet 1-30 arasında mı kontrol et. Bilgileri hiçbir yere gönderme, teşekkür mesajı göster. Mesajları textContent ile yaz.<br>Yorumlar: bölüm şimdilik &quot;Yakında: kullanıcı testimizden yorumlar&quot; yazısını göstersin.<br>Uydurma yorum, sahte sayı, &quot;son ürünler&quot; gibi baskı kuran ifadeler ekleme."
     }
    ]
   },
@@ -306,32 +135,27 @@
     },
     {
      "t": "li",
-     "h": "Ürününün özelliklerini ad, açıklama ve simge alanları olan en az dört nesneden oluşan bir dizi olarak hazırlar.",
+     "h": "19. haftadaki parça listesine bakarak ürünü için üç paket ve tahmini fiyatlar belirler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "forEach ile bu diziden sayfada kartlar üretir.",
+     "h": "<b>Sor → Dene → Açıkla:</b> Satış istemini kendi bilgileriyle doldurup YZ&#x27;ye verir. Gelen formu boş ad, 0 adet ve 50 adet ile dener ve hata mesajlarını kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sıkça sorulan soruları da soru ve cevap alanları olan nesnelerden oluşan ikinci bir dizi olarak yazar ve sayfada listeler.",
+     "h": "Sitenin tamamını tarayarak YZ&#x27;nin eklediği uydurma yorum, sahte sayı ya da abartılı ifadeleri bulur ve siler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Yaz → Sor → Açıkla:</b> YZ aracından ürününe uygun beş sıkça sorulan soru önerisi ister. Önerileri ürününün gerçek özellikleriyle karşılaştırır, ürünün yapmadığı bir şeyi vaat eden soruları çıkarır.",
+     "h": "<b>Haftanın bölümü:</b> Paketler, ön sipariş ve yorumlar bölümlerini kendi ürününün gerçek maliyetine ve bilgilerine göre sitesine ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta28_index.html ve kod.js adlarıyla kaydeder.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> Değişen dosyaları depoya yükler.",
+     "h": "<b>Haftanın commit&#x27;i:</b> Değişiklikleri yükler ve 21. haftada açtığı ilgili issue&#x27;ları kapatır.",
      "lv": 1
     },
     {
@@ -341,22 +165,7 @@
     },
     {
      "t": "li",
-     "h": "Bir düğmeyle listeyi belirli bir ölçüte göre filtreler ve sonucu ekranda gösterir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "find kullanarak arama kutusuna yazılan öğeyi bulup gösteren bir bölüm ekler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Diziye yeni bir öğe ekleyip sayfanın kendiliğinden güncellendiğini gözlemler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Aynı veriyi dizi yerine ayrı ayrı değişkenlerde tutsaydı ne olacağını düşünüp bir cümleyle not eder.",
+     "h": "SSS bölümünü HTML&#x27;e tek tek yazmak yerine JavaScript&#x27;te bir nesne dizisinden oluşturur: her soru {soru, cevap} biçiminde bir nesnedir ve forEach ile sayfaya eklenir. YZ&#x27;den bu yöntemin avantajını açıklamasını ister.",
      "lv": 1
     }
    ]
@@ -367,29 +176,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci verisinden ürettiği listeyi ve süzme özelliğini gösterir.",
+     "h": "Takımlar paket kartlarını gösterir. Sınıf, hangi paketi neden seçeceğini ve kararını neyin etkilediğini söyler.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Dizi ile nesneyi hangi durumda seçtin? İçeriği HTML&#x27;e elle yazmakla veriden üretmek arasındaki fark ne oldu? filter ile find arasındaki fark neydi?",
+     "h": "Ders şu sorularla değerlendirilir: preventDefault() olmasaydı ne olurdu? YZ&#x27;nin sitenize eklediği hangi ifadeyi sildiniz, neden? Gerçek bir ürün sitesi kişisel veri toplasaydı nelere dikkat etmesi gerekirdi?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sitedeki verinin artık düzenli tutulduğu, ancak ürünün canlı verisinin hâlâ sitede görünmediği fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta ürünün sensör verisini siteye taşıyacağımız Sensör Panosu: Ürünümün Verisi Web&#x27;de konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta ürünümüzün canlı verisini sitede göstereceğimiz Sensör Panosu: Ürünümün Verisi Web&#x27;de konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere hazır bir veri dizisi verilir. Yalnızca forEach ile listeyi ekranda göstermeleri yeterlidir. Süzme ve arama adımları isteğe bağlı bırakılır.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sort ile listeyi bir ölçüte göre sıralamaları ve reduce ile toplam veya ortalama hesaplamaları istenir. Ayrıca birden fazla süzme ölçütünü birlikte çalıştıran bir yapı kurabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca ön sipariş formunu ve iki soruluk SSS bölümünü eklemeleri istenir. Paket kartları için hazır bir şablon verilir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden formda seçilen pakete ve adede göre toplam tutarı anlık hesaplayıp gösteren bir alan eklemeleri ve kodu açıklamaları istenir."
  ]
 }

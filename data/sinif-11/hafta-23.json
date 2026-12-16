@@ -1,198 +1,189 @@
 {
  "no": 23,
  "meta": {
-  "Konu": "İnternet Nasıl Çalışır ve HTML'e Giriş",
+  "Konu": "Prompt'tan Siteye: YZ ile İlk Ürün Sitem",
   "Süre": "40 Dakika",
   "Erdemli İnsan Nitelikleri": "Bilinçli",
   "Davranış Göstergesi": "Çağının teknolojik gelişmelerinin farkındadır."
  },
  "kazanim": [
-  "İstemci-sunucu ilişkisini ve web sayfasının nasıl görüntülendiğini açıklar.",
-  "Temel HTML etiketleriyle bir sayfa iskeleti oluşturur."
+  "Bir ürün tanıtım sayfasının bölümlerini ve her bölümün pazarlamadaki görevini açıklar.",
+  "Site özetinden ayrıntılı bir istem yazarak YZ&#x27;ye HTML, CSS ve JavaScript dosyalarından oluşan bir site ürettirir.",
+  "Siteyi GitHub deposuna yükleyip GitHub Pages ile yayına alır."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "VS Code veya Not Defteri gibi bir metin düzenleyici ve tarayıcı",
-  "İnternet erişimi"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "21. haftada açılan GitHub proje deposu ve 22. haftada yazılan site özeti",
+  "VS Code veya Not Defteri gibi bir metin düzenleyici"
  ],
  "araclar": [],
  "baglanti": null,
  "akis": [
   {
    "baslik": "Giriş",
-   "dk": 10,
+   "dk": 8,
    "bloklar": [
     {
      "t": "li",
-     "h": "Web modülünün hedefi duyurularak derse başlanır: Arduino ile yapılan ürün için bir tanıtım sitesi kurulacak ve bu site 31. haftada internette yayına girecektir. Geçen hafta yazılan slogan ve tanıtım metni bu sitenin içeriği olacaktır.",
+     "h": "Akıllı tahtada <a href=\"https://maarifrobotics.github.io/dosyalar/11-sinif/ornek-site/\" target=\"_blank\" rel=\"noopener\">KALEMO örnek sitesi</a> açılarak derse başlanır. Sayfa yavaşça aşağı kaydırılır ve sınıfa sorulur: &quot;Bu ürünü almak ister miydiniz? Sizi en çok hangi bölüm ikna etti? Sizce bu site kaç saatte yapıldı?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sınıfa bir soru yöneltilir: &quot;Tarayıcıya bir adres yazıp Enter&#x27;a bastığınızda ne oluyor?&quot; Cevaplar dinlendikten sonra süreç adım adım anlatılır: İstemci olan tarayıcı bir istek gönderir, sunucu bu isteğe dosyalarla cevap verir, tarayıcı gelen dosyaları yorumlayıp ekranda gösterir.",
+     "h": "Sitenin ilk sürümünün bir YZ sohbet aracıyla birkaç istemde üretildiği, sonra adım adım düzenlendiği açıklanır. Bu modülde öğrenciler kodu satır satır kendileri yazmayacak, sitelerinin yönetmeni olacaklar: YZ&#x27;ye ne istediklerini açıkça anlatacak, sonucu deneyecek, kodu anlayacak, düzeltecek ve GitHub&#x27;da yayınlayacaklar.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bir web sayfasının üç parçadan oluştuğu tanıtılır: iskeleti oluşturan HTML, görünümü belirleyen CSS ve davranışı sağlayan JavaScript. Web modülünde üçünün de öğrenileceği belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Her gün kullanılan internetin nasıl çalıştığını bilmenin, teknolojiyi bilinçli kullanmanın bir parçası olduğu belirtilir. Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Bir web sayfasını yalnızca tüketen değil, nasıl kurulduğunu bilen ve üretebilen kişi olmanın önemi vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün profesyonel yazılımcıların da kod yazarken YZ asistanları kullandığı belirtilir. Bilinçli bireylerin çağının teknolojik gelişmelerinin farkında olduğu açıklanır. Aynı zamanda YZ&#x27;nin yazdığı kodun sorumluluğunun onu yayınlayan kişide olduğu, bu yüzden her haftanın &quot;anlamak ve kontrol etmek&quot; adımıyla biteceği vurgulanır.",
      "lv": 0
     }
    ]
   },
   {
    "baslik": "Keşfetme",
-   "dk": 10,
+   "dk": 14,
    "bloklar": [
     {
      "t": "li",
-     "h": "İnternetin nasıl çalıştığı anlatılır: Tarayıcıya bir adres yazıldığında bilgisayar, o sitenin dosyalarını tutan sunucuya bir istek gönderir. Sunucu sayfanın dosyalarını geri yollar, tarayıcı da bu dosyaları okuyup ekranda bir sayfaya dönüştürür.",
+     "h": "Bir ürün tanıtım sayfasının (landing page) bölümleri örnek site üzerinde gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Bölüm",
+       "Görevi",
+       "KALEMO'daki örneği",
+       "Hangi hafta?"
+      ],
+      [
+       "Üst menü",
+       "Ziyaretçinin bölümler arasında gezinmesini sağlar",
+       "Nasıl çalışır?, Özellikler, Ön sipariş düğmesi",
+       "23"
+      ],
+      [
+       "Giriş bölümü (hero)",
+       "İlk 5 saniyede ürünün ne olduğunu ve faydasını anlatır",
+       "Slogan, kısa açıklama, ürün görseli, iki düğme",
+       "23"
+      ],
+      [
+       "Sorun ve çözüm",
+       "Ziyaretçinin kendi sorununu tanımasını sağlar",
+       "Masada kalem aramak",
+       "24"
+      ],
+      [
+       "Nasıl çalışır?",
+       "Ürünü üç adımda anlaşılır kılar",
+       "Göster, Tanısın, Açılsın",
+       "24"
+      ],
+      [
+       "Özellikler",
+       "Her özelliği bir faydayla anlatır",
+       "Altı özellik kartı",
+       "25"
+      ],
+      [
+       "Demo",
+       "Ürünün gerçekten çalıştığını gösterir",
+       "Video ve canlı veri panosu",
+       "26 ve 29"
+      ],
+      [
+       "Paketler",
+       "Seçenekleri ve fiyatı netleştirir",
+       "Üç paket kartı",
+       "28"
+      ],
+      [
+       "Yorumlar ve SSS",
+       "Güven oluşturur, soru işaretlerini giderir",
+       "Kullanıcı testinden yorumlar",
+       "SSS 27, yorumlar 31"
+      ],
+      [
+       "Ön sipariş formu",
+       "Ziyaretçiyi harekete geçirir",
+       "Ad, paket, adet",
+       "28"
+      ],
+      [
+       "Alt bilgi",
+       "Kaynakları ve iletişimi gösterir",
+       "Kaynaklar ve YZ beyanı"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "KALEMO yalnızca öğretmenin örneğidir. Her öğrenci bütün adımları <b>kendi ürününe</b> uygular: istemlerdeki köşeli parantezlere kendi ürününün adını, özelliklerini, fotoğraflarını, Arduino videosunu ve gerçek test sonuçlarını yazar.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "HTML&#x27;in görevi açıklanır: HTML bir programlama dili değil, işaretleme dilidir. Sayfadaki her parçanın ne olduğunu (başlık, paragraf, liste, resim) etiketlerle tarif eder; nasıl görüneceğine ise CSS karar verir.",
+     "h": "Site tek seferde değil, <b>bölüm bölüm</b> kurulur. Bu hafta YZ&#x27;den sitenin iskeleti, üst menü ve giriş bölümü istenir. Diğer bölümler şimdilik yalnızca başlığı olan boş kutular olarak durur. Sonraki her hafta tablodaki sırayla bir ya da iki bölüm YZ ile eklenir, denenir, kodu okunur ve commit edilir. Böylece öğrenci sitesindeki her bölümün kodunu tanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Bir haber sitesinde tarayıcıda sağ tıklayıp &quot;Sayfa kaynağını görüntüle&quot; seçildiğinde, her gün okunan sayfanın da bu hafta yazılan etiketlerden oluştuğu görülür.",
+     "h": "<b>Harekete geçirici düğme (CTA)</b> kavramı açıklanır: Sayfanın asıl amacı ziyaretçiyi tek bir eyleme yönlendirmektir. KALEMO&#x27;da bu eylem ön sipariştir ve bu düğme sayfada dört farklı yerde tekrar eder.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bilinen bir web sitesi tarayıcıda açılıp &quot;sayfa kaynağını görüntüle&quot; ile HTML kodu gösterilir. Görünen sayfanın arkasında etiketlerden oluşan bir metin dosyası bulunduğu fark ettirilir.",
+     "h": "İyi bir site isteminin parçaları gösterilir. 22. haftadaki beş parçalı istem burada büyür: rol, ürün bilgisi, hedef kitle, bölüm listesi, tasarım tarzı ve teknik kurallar. Ana istem birlikte okunur:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Sen deneyimli bir web tasarımcısı ve ön yüz geliştiricisisin. Bir ürün tanıtım sitesini bölüm bölüm birlikte yapacağız.<br>Ürünüm: [ürün adı]. [Ürün bir cümlede ne yapar?] Yapay zekâ modeli ve Arduino ile çalışıyor.<br>Hedef kullanıcı: [kim?]. Sitenin hissettirmesi gereken üç sıfat: [modern, güvenilir, eğlenceli].<br>Slogan: [slogan]. Kısa tanıtım: [site özetinden iki cümle]<br>Bugün yalnızca şunları yap: sitenin iskeleti, üst menü ve giriş (hero) bölümü. Giriş bölümünde slogan, kısa açıklama, ürün görseli için bir alan ve iki düğme (Ön sipariş ver, Nasıl çalışıyor?) olsun.<br>Şu bölümleri şimdilik boş bırak, yalnızca id&#x27;si ve başlığı olsun: sorun ve çözüm, nasıl çalışır, özellikler, demo, paketler, yorumlar, sıkça sorulan sorular, ön sipariş, alt bilgi. Menüdeki bağlantılar bu bölümlere gitsin.<br>Kurallar: Kodu üç ayrı dosya olarak ver: index.html, style.css, script.js. Kütüphane kullanma. Telefonda da düzgün görünsün, telefonda menü ☰ simgesiyle açılsın. Renkleri CSS değişkenleriyle tanımla. Türkçe yaz ve her bölümün başına kısa bir açıklama yorumu ekle. Ürünün yapamadığı bir şeyi yazma."
+    },
+    {
+     "t": "li",
+     "h": "İstemdeki köşeli parantezlerin öğrencinin kendi bilgileriyle doldurulacağı belirtilir. Kuralların neden yazıldığı tartışılır: üç ayrı dosya kodu anlamayı kolaylaştırır, kütüphanesiz kod GitHub Pages&#x27;te sorunsuz çalışır, açıklama yorumları kodu okumayı sağlar.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Temel HTML iskeleti akıllı tahtada birlikte yazılır:",
+     "h": "YZ&#x27;nin cevabından siteye giden yol gösterilir: Bilgisayarda proje adıyla bir klasör açılır. YZ&#x27;nin verdiği üç kod bloğu metin düzenleyiciye kopyalanıp aynı klasöre index.html, style.css ve script.js adlarıyla kaydedilir. index.html dosyasına çift tıklanınca site tarayıcıda açılır.",
      "lv": 0
     },
     {
-     "t": "kodsatir",
-     "h": "&lt;!DOCTYPE html&gt;  &lt;!-- HTML5 belgesi olduğunu bildirir --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;html lang=&quot;tr&quot;&gt;                    &lt;!-- sayfanın dili Türkçe --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;title&gt;İlk Sayfam&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/head&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;body&gt;                              &lt;!-- görünen içerik başlar --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;h1&gt;Merhaba, ben Ali&lt;/h1&gt;       &lt;!-- ana başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;p&gt;Bu benim ilk web sayfam.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;h2&gt;İlgi Alanlarım&lt;/h2&gt;         &lt;!-- alt başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;ul&gt;                            &lt;!-- madde işaretli liste --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;li&gt;Kodlama&lt;/li&gt;            &lt;!-- liste maddesi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;li&gt;Robotik&lt;/li&gt;            &lt;!-- liste maddesi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;li&gt;Müzik&lt;/li&gt;              &lt;!-- liste maddesi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/ul&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;h2&gt;Bu Yılki Hedeflerim&lt;/h2&gt;    &lt;!-- alt başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;ol&gt;                            &lt;!-- numaralı liste --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;li&gt;Kendi web sayfamı yayımlamak&lt;/li&gt;  &lt;!-- liste maddesi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;li&gt;Arduino ile bir proje yapmak&lt;/li&gt;  &lt;!-- liste maddesi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/ol&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;!-- resim ekler --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;img src=&quot;resim.jpg&quot; alt=&quot;Profil fotoğrafım&quot; width=&quot;200&quot;&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;!-- bağlantı ekler --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;a href=&quot;https://www.meb.gov.tr&quot;&gt;MEB Sitesi&lt;/a&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/body&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/html&gt;"
+     "t": "li",
+     "h": "Uzun cevaplarda YZ&#x27;nin kodu yarıda kesebileceği belirtilir. Bu durumda &quot;devam et&quot; yazılır ya da dosyalar tek tek istenir: &quot;Şimdi yalnızca style.css dosyasının tamamını ver.&quot;",
+     "lv": 0
     },
     {
      "t": "li",
-     "h": "Etiket mantığı açıklanır: Çoğu etiket &lt;p&gt; ... &lt;/p&gt; örneğindeki gibi açılır ve kapanır. &lt;img&gt; ve &lt;br&gt; gibi bazı etiketler ise tek başınadır. &lt;head&gt; sayfa hakkında bilgi, &lt;body&gt; görünen içerik barındırır. &lt;ul&gt; sırasız, yani madde işaretli liste, &lt;ol&gt; sıralı, yani numaralı liste oluşturur.",
+     "h": "Site çalışınca GitHub&#x27;a yüklenir: Proje deposunda Add file → Upload files ile üç dosya deponun ana klasörüne sürüklenir ve Commit changes ile kaydedilir. Ardından Settings → Pages bölümünde Branch olarak main, klasör olarak / (root) seçilip Save düğmesine basılır.",
      "lv": 0
     },
     {
      "t": "img",
-     "src": "gorseller/img001.jpg",
-     "cap": "<b>Şekil 23a: </b>Solda sayfanın tarayıcıdaki hâli, sağda aynı sayfanın kaynağı görülür. Kaynak, sağ tık → Sayfa kaynağını görüntüle yoluyla ya da Ctrl+U ile açılır. &lt;ul&gt; madde işaretli, &lt;ol&gt; numaralı liste oluşturur."
+     "src": "gorseller/img008.jpg",
+     "cap": "<b>Şekil 23a: </b>Settings → Pages: Source: Deploy from a branch, Branch: main, klasör: / (root) seçilip Save&#x27;e basılır."
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img009.jpg",
+     "cap": "<b>Şekil 23b: </b>Yayın tamamlanınca adres görünür: kullaniciadi.github.io/depo-adi. Bundan sonra depoya yüklenen her değişiklik bir iki dakika içinde siteye yansır."
     },
     {
      "t": "li",
-     "h": "Dosyanın .html uzantısıyla kaydedilip tarayıcıda açılması gösterilir.",
+     "h": "Yayımlanan sitenin herkese açık olduğu hatırlatılır: Sitede ad-soyad, telefon, adres ya da okul dışından fotoğraf gibi kişisel bilgiler yer almaz.",
      "lv": 0
-    }
+    },
+    [
+     "30",
+     "30"
+    ]
    ]
   },
   {
@@ -206,42 +197,37 @@
     },
     {
      "t": "li",
-     "h": "Metin düzenleyicide index.html adında bir dosya oluşturur ve temel iskeleti yazar.",
+     "h": "Ana istemi kendi site özetiyle doldurur ve YZ aracına verir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sayfayı tarayıcıda açarak sonucu görür.",
+     "h": "Gelen üç dosyayı proje klasörüne kaydeder ve siteyi tarayıcıda açar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu iki görevi tamamlar:",
+     "h": "<b>Sor → Dene → Açıkla:</b> Menüdeki her bağlantının doğru boş bölüme gittiğini ve giriş bölümünün telefonda da düzgün göründüğünü kontrol eder. Bozuk bir şey varsa YZ&#x27;ye neyin yanlış olduğunu açıkça yazarak düzeltmesini ister: &quot;Telefonda düğmeler üst üste biniyor, düzeltir misin?&quot; gibi.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Ürününün adını başlık, sloganını ve kısa tanıtımını paragraf olarak ekler.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Ürünün özelliklerini sırasız, kullanım adımlarını sıralı liste olarak yazar.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "<b>Yaz → Sor → Açıkla:</b> Sayfasını kendisi yazdıktan sonra YZ aracına kodunu yapıştırıp &quot;Bu HTML iskeletinde eksik ya da yanlış olan ne var?&quot; diye sorar. Önerilerden hangilerini aldığını ve neden aldığını kodunda yorum satırı olarak yazar. Kullandığı istemi prompt günlüğüne ekler.",
+     "h": "Giriş bölümündeki her iddiayı ürünüyle karşılaştırır. YZ&#x27;nin uydurduğu bir özellik ya da sayı varsa siler veya gerçek değerle değiştirir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sayfasını hafta23_index.html adıyla kaydeder.",
+     "h": "Üç dosyayı deponun ana klasörüne yükler, GitHub Pages&#x27;i açar ve sitenin bağlantısını telefonunda açarak dener.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> Sayfasını index.html adıyla proje deposunun ana klasörüne yükler ve commit mesajına &quot;Tanıtım sitesinin iskeleti&quot; yazar.",
+     "h": "Kullandığı istemi ve yaptığı düzeltmeleri prompt günlüğüne yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Haftanın commit&#x27;i:</b> Commit mesajına &quot;Site iskeleti, menü ve giriş bölümü&quot; yazar. README dosyasına sitenin bağlantısını ekler.",
      "lv": 1
     },
     {
@@ -251,40 +237,35 @@
     },
     {
      "t": "li",
-     "h": "Sayfaya bir görsel ve en az bir bağlantı ekler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Bir etiketi bilerek kapatmadan sonucu gözlemler ve etiket kapatmanın neden önemli olduğunu not eder.",
+     "h": "Aynı site özetiyle YZ&#x27;den bambaşka bir tasarım ister: &quot;Aynı içerikle koyu renkli, daha minimal bir tasarım yap.&quot; İki sürümü karşılaştırır ve hangisinin hedef kullanıcısına daha uygun olduğunu gerekçesiyle not eder.",
      "lv": 1
     }
    ]
   },
   {
    "baslik": "Paylaşım ve Değerlendirme",
-   "dk": 5,
+   "dk": 3,
    "bloklar": [
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Tarayıcıya adres yazdığınızda hangi adımlar gerçekleşiyor? Etiketi kapatmayı unutunca ne oldu? HTML sayfanın hangi kısmını belirliyor?",
+     "h": "Birkaç öğrenci yayındaki sitesinin bağlantısını paylaşır. Sınıf her siteye beş saniye bakıp ürünün ne olduğunu söylemeye çalışır. Söyleyebiliyorsa giriş bölümü işini yapıyordur.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayfanın çalıştığı ama görsel olarak sade kaldığı fark ettirilir. Bunun sebebinin henüz stil eklenmemiş olması olduğu belirtilir.",
+     "h": "Ders şu sorularla değerlendirilir: YZ&#x27;nin ürettiği sitede neyi değiştirmek zorunda kaldınız? İstemdeki hangi kural en çok işe yaradı? Bu site şu an tam olarak sizin mi, neden?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelecek hafta sayfaya renk, yazı tipi ve düzen kazandıracağımız CSS ile Sayfayı Biçimlendirme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta YZ&#x27;nin yazdığı kodu açıp her parçanın sayfada neye karşılık geldiğini bulacağımız YZ&#x27;nin Yazdığı Kodu Okumak: Sitenin Yapısı konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere temel iskeleti hazır bir HTML şablonu verilir. Yalnızca başlık, paragraf ve liste içeriklerini kendi bilgileriyle doldurmaları yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sayfalarına &lt;table&gt; etiketiyle tablo ve &lt;header&gt;, &lt;section&gt;, &lt;footer&gt; gibi bölüm etiketleri eklemeleri istenir. Ayrıca ikinci bir HTML sayfası oluşturup iki sayfayı bağlantıyla birbirine bağlayabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere istemin doldurulmuş bir örneği verilir. Yalnızca ürün adı, slogan ve özellikleri kendi ürünlerine göre değiştirmeleri yeterlidir. Yükleme ve yayın adımları öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden VS Code&#x27;a Live Server eklentisini kurmaları ve dosyayı kaydettikçe sayfanın kendiliğinden yenilenmesini sağlamaları istenir. Ayrıca istemi iki aşamaya bölmeyi deneyebilirler: önce YZ&#x27;den yalnızca sayfa planını, onaylayınca kodu isterler."
  ]
 }
