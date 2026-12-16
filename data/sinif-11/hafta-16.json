@@ -1,1 +1,337 @@
-{"no": 16, "meta": {"Konu": "Çizgi İzleyen Robot", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "İlkeli", "Davranış Göstergesi": "Değişen koşullar karşısında hedefinde istikrarlı davranır."}, "kazanim": ["Kızılötesi çizgi sensörlerinin siyah ve beyaz zemini nasıl ayırt ettiğini açıklar.", "İki sensörün durumuna göre yön değiştiren bir çizgi izleyen robot programlar."], "materyal": ["Öğrenci bilgisayarları ve Arduino IDE", "Projeksiyon veya akıllı tahta", "15. haftada kurulan, L298N, pil yuvası, Arduino UNO ve mini breadboard içeren iki motorlu araç", "2 adet kızılötesi çizgi sensörü modülü (TCRT5000), dişi-erkek jumper kablolar, küçük tornavida", "Parkur: Karton veya masa gibi beyaz bir zemine yapıştırılmış 2 cm genişliğinde siyah elektrik bandı. Düz kısımlar ve geniş kavisler"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Sınıfa bir soru yöneltilerek derse başlanır: &quot;Geçen hafta aracı kumandayla siz sürdünüz. Kumandayı elinizden alsak araç yolunu nasıl bulurdu?&quot; Cevaplar alındıktan sonra fabrikalarda ve depolarda yerdeki çizgiyi takip ederek parça taşıyan robotlar örnek verilir. Bu robotların karmaşık kameralar yerine çoğu zaman yere bakan basit sensörlerle çalıştığı belirtilir.", "lv": 0}, {"t": "li", "h": "Bugünün aracın ilk &quot;otonom&quot;, yani kendi kendine karar veren hâli olacağı duyurulur. Kumanda yerine sensör, sürücünün kararı yerine kodun kararı devreye girer.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Çizgi izleyen robotun işinin, viraj, ışık değişimi ya da zemindeki leke gibi değişen koşullara rağmen çizginin üzerinde kalmak olduğu belirtilir. İlkeli bireylerin değişen koşullar karşısında hedefinde istikrarlı davrandığı açıklanır. Robotun her an küçük düzeltmeler yaparak hedefinden sapmamasının, insanın da yolundan çıktığında vazgeçmeden kendini düzeltmesine benzediği vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Çizgi izleyen robotun nasıl çalıştığı anlatılır: Kızılötesi sensörler zemine ışık gönderir ve yansıyan ışığı ölçer. Siyah yüzey ışığı soğurur, beyaz yüzey yansıtır; robot bu farkla çizginin nerede olduğunu anlar.", "lv": 0}, {"t": "li", "h": "Karar tablosunun koda dönüşmesi açıklanır: İki sensörün dört olası durumu bir tabloya yazılır ve her duruma bir hareket atanır: düz git, sola dön, sağa dön, dur. Kod bu tablonun birebir karşılığıdır.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Fabrikalarda ve hastanelerde malzeme taşıyan bazı otonom robotlar yerdeki şeritleri veya işaretleri izleyerek ilerler.", "lv": 0}, {"t": "li", "h": "Çizgi sensörünün çalışma ilkesi anlatılır: Modülün üzerinde açık renkli bir kızılötesi verici ve koyu renkli bir alıcı bulunur. Beyaz zemin ışığı geri yansıtır, siyah bant ise ışığı emer. Modül bu farkı dijital bir sinyale çevirir: Çoğu modülde siyahta 1, beyazda 0 okunur. Modülün üzerindeki küçük potansiyometrenin hassasiyeti ayarladığı, sensörün yerden 1 ile 2 cm yüksekte olması gerektiği belirtilir.", "lv": 0}, {"t": "li", "h": "Sensör yerleşimi tahtaya çizilir: iki sensör aracın ön altına, siyah bandın iki yanına gelecek biçimde yerleştirilir. Araç düz giderken iki sensör de beyaz görür.", "lv": 0}, {"t": "li", "h": "Karar tablosu birlikte çıkarılır:", "lv": 0}, {"t": "li", "h": "Sol beyaz, sağ beyaz: çizgi ortada, düz git.", "lv": 1}, {"t": "li", "h": "Sol siyah, sağ beyaz: Çizgi sola kaçtı, sola dön. Bunun için sol teker geri, sağ teker ileri döner.", "lv": 1}, {"t": "li", "h": "Sol beyaz, sağ siyah: çizgi sağa kaçtı, sağa dön.", "lv": 1}, {"t": "li", "h": "İkisi de siyah: kalın bir yatay bant, yani bitiş çizgisi. Dur.", "lv": 1}, {"t": "li", "h": "Araca eklenen sensörlerin bağlantısı aşağıdaki şemada ve çizimde gösterilmiştir. Motor bağlantıları 15. haftadakiyle aynıdır. IR alıcı ve HC-SR04 araçta takılı kalabilir, bu haftanın kodunda kullanılmaz:", "lv": 0}, {"t": "img", "src": "gorseller/img026.jpg", "cap": "<b>Şekil 16a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img027.jpg", "cap": "<b>Şekil 16b: Breadboard üzerinde kurulum. </b>Çizimde çizgi sensörleri okunaklı olsun diye breadboard üzerinde gösterilmiştir. Gerçekte aracın ön altına, yerden 1–2 cm yükseğe sabitlenir ve dişi-erkek jumper kablolarla aynı noktalara bağlanır. Sensör kartlarının pin sırası üreticiye göre değişebilir. Kartın üzerindeki yazılara (VCC, GND, DO) bakılır. L298N, motorlar ve pil yuvası 15. haftadaki gibidir. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "l298n", "pinler": ["OUT1", "OUT2", "OUT3", "OUT4", "12V", "GND", "IN1", "IN2", "ENA", "IN3", "IN4", "ENB"], "bag": {"OUT1": null, "OUT2": null, "OUT3": null, "OUT4": null, "12V": null, "GND": null, "IN1": 8, "IN2": 7, "ENA": 9, "IN3": 12, "IN4": 13, "ENB": 10}}, {"tur": "modul", "tip": "motorA", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "motorB", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "pil", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 2}}, {"tur": "cizgi", "bacak": {"VCC": ["f", 16], "GND": ["f", 17], "DO": ["f", 18]}, "ad": "sol", "pin": 14}, {"tur": "cizgi", "bacak": {"VCC": ["f", 21], "GND": ["f", 22], "DO": ["f", 23]}, "ad": "sag", "pin": 15}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 16]}, "b": {"ray": "+", "sut": 16}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 17]}, "b": {"ray": "-", "sut": 17}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 21]}, "b": {"ray": "+", "sut": 21}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 22]}, "b": {"ray": "-", "sut": 22}}, {"tur": "kablo", "renk": "#eee", "a": {"ard": "A0"}, "b": {"d": ["j", 18]}}, {"tur": "kablo", "renk": "#555", "a": {"ard": "A1"}, "b": {"d": ["j", 23]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "l298n", "p": "GND"}, "b": {"ray": "-", "sut": 30}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "l298n", "p": "IN1"}, "b": {"ard": "8"}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "l298n", "p": "IN2"}, "b": {"ard": "7"}}, {"tur": "kablo", "renk": "#8e44ad", "a": {"mod": "l298n", "p": "ENA"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"mod": "l298n", "p": "IN3"}, "b": {"ard": "12"}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"mod": "l298n", "p": "IN4"}, "b": {"ard": "13"}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"mod": "l298n", "p": "ENB"}, "b": {"ard": "10"}}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"], ["3. sol çizgi sensörü", "VCC → f16, GND → f17, DO → f18"], ["4. sağ çizgi sensörü", "VCC → f21, GND → f22, DO → f23"], ["5. L298N", "ENA ve ENB üzerindeki köprü görevi gören küçük jumperlar çıkarılır. Bu pinlere Arduino ~9 ve ~10 bağlanır"], ["6. Kablo (kırmızı)", "breadboard j16 → breadboard alt + (kırmızı) şerit, 16. sütun"], ["7. Kablo (siyah)", "breadboard j17 → breadboard alt − (mavi) şerit, 17. sütun"], ["8. Kablo (kırmızı)", "breadboard j21 → breadboard alt + (kırmızı) şerit, 21. sütun"], ["9. Kablo (siyah)", "breadboard j22 → breadboard alt − (mavi) şerit, 22. sütun"], ["10. Kablo (beyaz)", "Arduino A0 → breadboard j18"], ["11. Kablo (gri)", "Arduino A1 → breadboard j23"], ["12. Kablo (kırmızı)", "L298N motor klemensleri OUT1 pini → sol motor + pini"], ["13. Kablo (siyah)", "L298N motor klemensleri OUT2 pini → sol motor − pini"], ["14. Kablo (kırmızı)", "L298N motor klemensleri OUT3 pini → sağ motor + pini"], ["15. Kablo (siyah)", "L298N motor klemensleri OUT4 pini → sağ motor − pini"], ["16. Kablo (kırmızı)", "Pil yuvası (7–9 V) + pini → L298N güç klemensi 12V pini"], ["17. Kablo (siyah)", "Pil yuvası (7–9 V) − pini → L298N güç klemensi GND pini"], ["18. Kablo (siyah)", "L298N güç klemensi GND pini → breadboard alt − (mavi) şerit, 30. sütun"], ["19. Kablo (sarı)", "L298N IN1 pini → Arduino 8"], ["20. Kablo (mavi)", "L298N IN2 pini → Arduino 7"], ["21. Kablo (mor)", "L298N ENA pini → Arduino ~9"], ["22. Kablo (turuncu)", "L298N IN3 pini → Arduino 12"], ["23. Kablo (yeşil)", "L298N IN4 pini → Arduino 13"], ["24. Kablo (pembe)", "L298N ENB pini → Arduino ~10"]]}, {"t": "li", "h": "Önce sensörler test edilir. Bu kod motorları çalıştırmaz. Aracı elle bandın üzerinde gezdirerek her sensörün siyahta ve beyazda ne okuduğu Seri Port Ekranında görülür:", "lv": 0}, {"t": "kodsatir", "h": "// Çizgi sensörlerini test eder: seri port ekranında"}, {"t": "kodsatir", "h": "// 1 = siyah görüyor, 0 = beyaz görüyor"}, {"t": "kodsatir", "h": "const int SOL_S = A0;               // sol çizgi sensörü"}, {"t": "kodsatir", "h": "const int SAG_S = A1;               // sağ çizgi sensörü"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  pinMode(SOL_S, INPUT);            // SOL_S pinini giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(SAG_S, INPUT);            // SAG_S pinini giriş yapar"}, {"t": "kodsatir", "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  Serial.print(&quot;Sol: &quot;);            // seri ekrana yazar"}, {"t": "kodsatir", "h": "  Serial.print(digitalRead(SOL_S));  // sol sensörü yazar"}, {"t": "kodsatir", "h": "  Serial.print(&quot;   Sag: &quot;);         // seri ekrana yazar"}, {"t": "kodsatir", "h": "  Serial.println(digitalRead(SAG_S));  // sağ sensörü yazar"}, {"t": "kodsatir", "h": "  delay(200);                       // 200 milisaniye bekler"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "Sensör siyahta 0 okuyorsa iki yol vardır: modüldeki potansiyometre tornavidayla çevrilerek ayar yapılır ya da koddaki SIYAH sabiti LOW yapılır. Programın geri kalanı bu sabite göre çalıştığı için başka hiçbir satır değişmez.", "lv": 0}, {"t": "li", "h": "Çizgi izleme kodu, karar tablosunun koda dönüşmüş hâlidir. motorlar() fonksiyonu 15. haftadakinin aynısıdır:", "lv": 0}, {"t": "kodsatir", "h": "// Çizgi izleyen robot: iki sensör çizginin iki yanında durur"}, {"t": "kodsatir", "h": "const int SOL_S = A0;               // sol çizgi sensörü"}, {"t": "kodsatir", "h": "const int SAG_S = A1;               // sağ çizgi sensörü"}, {"t": "kodsatir", "h": "// Siyahta 1 okuyan sensörler için HIGH."}, {"t": "kodsatir", "h": "// Sizinki siyahta 0 okuyorsa LOW yapın."}, {"t": "kodsatir", "h": "const int SIYAH = HIGH;             // siyahta okunan değer"}, {"t": "kodsatir", "h": "// sol motor (ENA hız: PWM)"}, {"t": "kodsatir", "h": "const int IN2 = 7, IN1 = 8, ENA = 9;  // sol motor pinleri"}, {"t": "kodsatir", "h": "// sağ motor (ENB hız: PWM)"}, {"t": "kodsatir", "h": "const int ENB = 10, IN3 = 12, IN4 = 13;  // sağ motor pinleri"}, {"t": "kodsatir", "h": "int hiz = 140;     // düz giderken (0-255)"}, {"t": "kodsatir", "h": "int donus = 90;    // dönüşte içteki tekerin geri hızı"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  pinMode(SOL_S, INPUT);            // SOL_S pinini giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(SAG_S, INPUT);            // SAG_S pinini giriş yapar"}, {"t": "kodsatir", "h": "  // bütün motor pinleri"}, {"t": "kodsatir", "h": "  int pinler[] = {IN1, IN2, ENA, IN3, IN4, ENB};"}, {"t": "kodsatir", "h": "  for (int p : pinler) pinMode(p, OUTPUT);  // hepsini çıkış yapar"}, {"t": "kodsatir", "h": "  delay(2000);     // robotu çizgiye koymak için süre"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  bool sol = digitalRead(SOL_S) == SIYAH;  // sol sensör çizgide mi?"}, {"t": "kodsatir", "h": "  bool sag = digitalRead(SAG_S) == SIYAH;  // sağ sensör çizgide mi?"}, {"t": "kodsatir", "h": "  if (!sol &amp;&amp; !sag) {               // ikisi de beyazda"}, {"t": "kodsatir", "h": "    motorlar(hiz, hiz);          // çizgi ortada: düz git"}, {"t": "kodsatir", "h": "  } else if (sol &amp;&amp; !sag) {         // sol çizgide"}, {"t": "kodsatir", "h": "    motorlar(-donus, hiz);       // çizgi solda: sola dön"}, {"t": "kodsatir", "h": "  } else if (!sol &amp;&amp; sag) {         // sağ çizgide"}, {"t": "kodsatir", "h": "    motorlar(hiz, -donus);       // çizgi sağda: sağa dön"}, {"t": "kodsatir", "h": "  } else {"}, {"t": "kodsatir", "h": "    motorlar(0, 0);              // ikisi de siyah: bitiş çizgisi"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "// pozitif değer ileri, negatif değer geri döndürür"}, {"t": "kodsatir", "h": "void motorlar(int sol, int sag) {   // iki motoru süren fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(IN1, sol &gt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN2, sol &lt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENA, abs(sol));       // sol motor hızı"}, {"t": "kodsatir", "h": "  digitalWrite(IN3, sag &gt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN4, sag &lt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENB, abs(sag));       // sağ motor hızı"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "hiz ve donus değerlerinin robotun davranışını nasıl değiştirdiği tartışılır: hız fazla olursa robot virajda çizgiyi kaçırır. Donus az olursa keskin virajları dönemez. Doğru değerlerin denenerek bulunacağı belirtilir.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "Sensörleri aracın ön altına bant veya vidayla sabitler ve kablolarını bağlar.", "lv": 1}, {"t": "li", "h": "Test kodunu yükler. Aracı elle bandın üzerinde gezdirerek iki sensörün de siyahta 1, beyazda 0 okuduğunu doğrular, gerekirse potansiyometreyle ayarlar.", "lv": 1}, {"t": "li", "h": "Çizgi izleme kodunu yükler, aracı düz bir bant parçasının üzerine koyar ve izlediğini görür.", "lv": 1}, {"t": "li", "h": "Robot çizgiyi kaçırıyorsa önce hiz değerini düşürür, örneğin 110, sonra yeniden dener.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "Robotu kavisli parkurda dener ve donus değerini değiştirerek en az iki farklı ayarın sonucunu not eder.", "lv": 1}, {"t": "li", "h": "Tur süresini ölçer: millis() ile başlangıç zamanını kaydeder, bitiş çizgisinde geçen süreyi Seri Port Ekranına yazdırır. Bu ölçüm, USB kablosu takılıyken kısa bir parkurda yapılır.", "lv": 1}, {"t": "li", "h": "Robot çizgiyi tamamen kaybettiğinde, yani iki sensör de uzun süre beyaz gördüğünde son dönüş yönünde aramaya devam etmesini sağlayan bir değişken ekler.", "lv": 1}, {"t": "li", "h": "Kodunu hafta16_cizgi.ino adıyla kaydeder.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Gruplar robotlarını ortak parkurda sırayla çalıştırır.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: Robotunuz en çok nerede zorlandı ve neden? Hızı artırınca ne değişti? Neden iki sensör kullandık. Tek sensörle çizgi izlenebilir miydi?", "lv": 0}, {"t": "li", "h": "Gelecek hafta robota önünü görmeyi öğreteceğimiz Proje 8: Engelden Kaçan Robot konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca test kodunu çalıştırıp sensörleri ayarlamaları ve çizgi izleme kodunu hiç değiştirmeden düz bir bant üzerinde denemeleri yeterlidir. Sensör montajında öğretmen veya akran desteği verilir.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden ortaya üçüncü bir sensör ekleyerek (A2) robotun çizgiden yalnızca biraz kaydığında hafif, çok kaydığında keskin dönmesini sağlamaları istenir. Ayrıca parkura bir kavşak ekleyip robotun orada belirlenen yöne sapmasını programlayabilirler."]}
+{
+ "no": 16,
+ "meta": {
+  "Konu": "Hareketi Algılamak: İvmeölçer ile Eğme, Sallama ve Düşme",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Elde ettiği bilgileri sorgular."
+ },
+ "kazanim": [
+  "İvmeölçerden üç eksendeki ivme değerlerini I2C ile okur.",
+  "Ölçülen değerlerden eğim açısını hesaplar.",
+  "Eşik değerleriyle sallama ve düşme gibi hareketleri algılayan bir program yazar."
+ ],
+ "materyal": [
+  "Öğrenci bilgisayarları ve Arduino IDE",
+  "Projeksiyon veya akıllı tahta",
+  "Arduino UNO, breadboard, jumper kablolar",
+  "GY-521 (MPU6050) ivmeölçer-jiroskop modülü, SG90 servo, LED ve 220 Ω direnç, pasif buzzer"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Telefon yan çevrilince ekranın da dönmesi, oyunlarda telefonu eğerek araba sürmek ve akıllı saatlerin düşmeyi algılayıp yardım çağırması gösterilerek derse başlanır. Sınıfa sorulur: &quot;Telefon yan çevrildiğini nereden biliyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cevap verilir: içinde bir ivmeölçer vardır. İvmeölçer, yer çekiminin hangi yöne çektiğini ölçer. Cihaz eğildikçe yer çekimi farklı eksenlere dağılır ve cihaz nasıl durduğunu bu dağılımdan anlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sensörden gelen sayıların her zaman doğru ve sabit olmadığı, masa sallandığında bile değiştiği belirtilir. Araştırmacı bireylerin elde ettiği bilgileri sorguladığı açıklanır. Bu derste bir eşik koymadan önce değerleri gözlemleyip &quot;bu sayıya güvenebilir miyim?&quot; diye sorulması istenir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Üç eksen bir kutu üzerinde gösterilir: x sağa-sola, y ileri-geri, z yukarı-aşağı. Modül masada düz dururken yer çekimi yalnızca z eksenindedir, değer yaklaşık 1 g&#x27;dir. Modül yana yatırılınca bu 1 g x eksenine geçer.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre: GY-521 modülünün VCC ucu 5V&#x27;a, GND ucu GND&#x27;ye, SDA ucu A4&#x27;e, SCL ucu A5&#x27;e bağlanır. Servo sinyal → ~6. LED ve 220 Ω direnç → 4. Pasif buzzer → 8. LCD de aynı A4 ve A5 hattına bağlanabilir, çünkü I2C&#x27;de her cihazın ayrı bir adresi vardır: LCD 0x27, ivmeölçer 0x68.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kod birlikte yazılır. Ek kütüphane gerekmez, Wire kütüphanesiyle doğrudan sensörün kayıtları okunur:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Wire.h&gt;                   // I2C kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int MPU = 0x68;               // ivmeölçerin I2C adresi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int LED = 4;                  // uyarı LED&#x27;i"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int BUZZER = 8;               // pasif buzzer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo kol;                          // eğime göre dönecek servo"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.begin();                     // I2C hattını başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.beginTransmission(MPU);      // sensörle konuşmaya başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.write(0x6B);                 // güç yönetimi kaydını seçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.write(0);                    // sensörü uykudan uyandırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.endTransmission();           // konuşmayı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(LED, OUTPUT);             // LED pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kol.attach(6);                    // servoyu 6 numaralı pine bağlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int16_t eksenOku() {                // iki baytı birleştirip bir eksen değeri yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  byte yuksek = Wire.read();        // önce yüksek bayt gelir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  byte dusuk = Wire.read();         // sonra düşük bayt gelir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return (int16_t)word(yuksek, dusuk);  // işaretli sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.beginTransmission(MPU);      // sensörle konuşmaya başlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.write(0x3B);                 // ivme verisinin başladığı kayıt"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.endTransmission(false);      // hattı bırakmadan bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Wire.requestFrom(MPU, 6);         // 6 bayt ister: x, y ve z"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float gx = eksenOku() / 16384.0;  // x eksenini g birimine çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float gy = eksenOku() / 16384.0;  // y eksenini g birimine çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float gz = eksenOku() / 16384.0;  // z eksenini g birimine çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float egim = atan2(gy, gz) * 180.0 / PI;  // yana eğim açısı (derece)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float toplam = sqrt(gx * gx + gy * gy + gz * gz);  // toplam ivme"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(egim);               // eğimi yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;,&quot;);                // araya virgül koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(toplam);           // toplam ivmeyi yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kol.write(map(constrain(egim, -90, 90), -90, 90, 0, 180));  // servo eğimi izler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (toplam &gt; 1.8) {               // ani sarsıntı var mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    tone(BUZZER, 880, 200);         // sallama uyarısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (toplam &lt; 0.3) {               // ağırlıksız gibi mi? (düşüyor)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(LED, HIGH);        // düşme uyarısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(LED, LOW);         // normal durum"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(50);                        // saniyede yaklaşık 20 ölçüm"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Dört ayrıntı vurgulanır: Sensör ham değer verir. ±2 g ayarında 16384 ham değer 1 g&#x27;ye eşittir, bu yüzden bölme yapılır. Eğim, iki eksendeki yer çekimi oranından atan2() ile hesaplanır. Durgun dururken toplam ivme yaklaşık 1 g&#x27;dir. Sallamada 1 g&#x27;nin çok üstüne çıkar, serbest düşüşte ise sıfıra yaklaşır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Araçlar → Seri Çizici açılarak eğim ve toplam ivme grafik olarak izlenir. Modül masadayken bile çizginin titrediği gösterilir. Eşik değerlerinin bu titreşimin dışında seçilmesi gerektiği vurgulanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güvenlik notu verilir: Düşme denemesi modülü yumuşak bir yüzeye, örneğin bir yastığa birkaç santimetreden bırakarak yapılır. Arduino ve kablolar düşürülmez.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devreyi kurar ve kodu yükler. Seri Çizici&#x27;de modül düzken eğimin yaklaşık 0, toplam ivmenin yaklaşık 1 olduğunu görür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modülü sağa ve sola eğerek servonun eğimi izlediğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Modülü sallayarak ve yastığa bırakarak uyarıları dener. Gereksiz uyarı varsa eşikleri Seri Çizici&#x27;deki değerlere bakarak ayarlar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürününde hareket algılamanın nasıl bir işe yarayabileceğini bir cümleyle yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu hafta16_hareket.ino adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İleri-geri eğimi de hesaplar: atan2(-gx, sqrt(gy * gy + gz * gz)) ile ikinci açıyı bulur ve iki açıyı birlikte yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Titreşimi azaltmak için son beş eğim değerinin ortalamasını alır ve servonun daha sakin hareket ettiğini gözlemler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci eşik değerlerini ve bunları nasıl seçtiğini paylaşır. Farklı modüllerde farklı eşiklerin çıkması tartışılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Modül düz dururken toplam ivme neden 0 değil de 1? Eşiği seçmeden önce neden değerleri izledik? Ürününüzde eğme ya da sallama ne işe yarayabilir?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta ürünün kullanıcıdan ayar almasını sağlayacağımız Tuş Takımıyla Menü Sistemi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca eğim değerini Seri Port Ekranı&#x27;nda izlemeleri ve servoyu eğime bağlamaları istenir. Sallama ve düşme uyarıları öğretmenle birlikte eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden modülü bir kalem gibi tutup havada sağa ya da sola sallama hareketini ayırt eden bir program yazmaları istenir. Bu hareketleri 14. haftadaki komut harflerine çevirerek hareketle kumanda edilen bir sistem kurabilirler."
+ ]
+}

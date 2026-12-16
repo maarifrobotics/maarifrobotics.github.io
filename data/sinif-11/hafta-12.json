@@ -1,1 +1,1044 @@
-{"no": 12, "meta": {"Konu": "Akıllı Saksı / Mini Sera", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "Bilinçli", "Davranış Göstergesi": "Olaylar/durumlar arasında kıyaslama yapar."}, "kazanim": ["Toprak nemi, sıcaklık-nem ve ışık olmak üzere üç farklı sensörü tek bir projede birleştirir.", "Her işi ayrı bir fonksiyona taşıyarak okunur ve düzenli kod yazar.", "Sensör değerlerini ölçüp karşılaştırarak eşik değerlerini belirler. Bu işleme kalibrasyon denir."], "materyal": ["DHT sensor library kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları", "Projeksiyon veya akıllı tahta", "Arduino UNO, breadboard, jumper kablolar", "Kart ve çubuktan oluşan toprak nemi sensörü, DHT11, LDR ve 10 kΩ direnç, SG90 servo, LED ve 220 Ω direnç, 16x2 I2C LCD", "Bir saksı veya bardakta kuru toprak, bir bardak su"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Sınıfa sorulur: &quot;Bir bitkinin iyi olup olmadığını nasıl anlarız?&quot; Cevaplardan üç ölçüt çıkarılır: toprağın nemi, havanın sıcaklığı ve ışık. Bir sera görevlisinin bu üçüne bakarak sulama, havalandırma ve aydınlatma kararı verdiği belirtilir.", "lv": 0}, {"t": "li", "h": "Bu haftanın projesinin aynı işi yapan bir mini sera olduğu duyurulur: toprak kuruyunca uyarı verir, hava ısınınca kapağı açar, karanlıkta bitki lambasını yakar.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sensörün verdiği sayının tek başına anlamsız olduğu belirtilir: 600 değeri kuru mu, ıslak mı? Bilinçli bireylerin olaylar ve durumlar arasında kıyaslama yaptığı açıklanır. Kuru ve ıslak toprak değerleri ölçülüp karşılaştırılmadan &quot;toprak kuru&quot; denemeyeceği, kalibrasyonun tam olarak bu kıyaslama olduğu vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Kontrollü tarımın ne olduğu anlatılır: Sera içinde bitkinin ihtiyaç duyduğu nem, sıcaklık ve ışık sensörlerle ölçülür ve otomatik olarak ayarlanır. Böylece bitki dış hava koşullarından bağımsız olarak büyütülebilir.", "lv": 0}, {"t": "li", "h": "Histerezisin (çift eşik) neden gerektiği açıklanır: Sıcaklık eşiğin hemen etrafında dolaşırsa kapak sürekli açılıp kapanır. Açma ve kapama için birbirinden biraz farklı iki eşik kullanmak bu titremeyi önler.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Antalya ve Mersin&#x27;deki modern seralarda sulama, havalandırma ve gölgeleme otomatik sistemlerle yönetilir. Evlerdeki kombi termostatları da aynı çift eşik mantığıyla çalışır.", "lv": 0}, {"t": "li", "h": "Devre: toprak nemi AO → A0. LDR ile 10 kΩ gerilim bölücünün orta noktası → A1. DHT11 DATA → 4. Servo → ~9. Bitki lambası LED → 8. LCD A4/A5.", "lv": 0}, {"t": "img", "src": "gorseller/img017.jpg", "cap": "<b>Şekil 12a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img018.jpg", "cap": "<b>Şekil 12b: Breadboard üzerinde kurulum. </b>LCD, toprak nemi kartı ve servo breadboard dışında durur. 4 bacaklı DHT11 için 10 kΩ pull-up direnç takılır. 3 bacaklı modülde direnç kartın üzerindedir. LDR ile 10 kΩ direnç gerilim bölücü oluşturur. Orta noktaları A1&#x27;e gider. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "lcd", "pinler": ["GND", "VCC", "SDA", "SCL"], "bag": {"GND": null, "VCC": null, "SDA": 18, "SCL": 19}}, {"tur": "modul", "tip": "toprak", "pinler": ["VCC", "GND", "AO"], "bag": {"VCC": null, "GND": null, "AO": 14}, "pin": 14}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 1}}, {"tur": "ldr", "bacak": [["g", 2], ["g", 4]], "pin": 15}, {"tur": "direnc", "deger": "10 kΩ", "a": ["h", 4], "b": ["h", 7]}, {"tur": "dht11", "bacak": {"VCC": ["f", 13], "DATA": ["f", 14], "NC": ["f", 15], "GND": ["f", 16]}, "pin": 4}, {"tur": "direnc", "deger": "10 kΩ", "a": ["h", 14], "b": ["h", 10]}, {"tur": "direnc", "deger": "220 Ω", "a": ["h", 19], "b": ["h", 22]}, {"tur": "led", "renk": "#34c759", "arti": ["g", 22], "eksi": ["g", 23], "pin": 8}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 2]}, "b": {"ray": "+", "sut": 2}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 7]}, "b": {"ray": "-", "sut": 7}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 13]}, "b": {"ray": "+", "sut": 13}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 10]}, "b": {"ray": "+", "sut": 10}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 16]}, "b": {"ray": "-", "sut": 16}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 23]}, "b": {"ray": "-", "sut": 23}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"ard": "A1"}, "b": {"d": ["j", 4]}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"ard": "4"}, "b": {"d": ["j", 14]}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"ard": "8"}, "b": {"d": ["j", 19]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "lcd", "p": "GND"}, "b": {"ray": "-", "sut": 28}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"mod": "lcd", "p": "VCC"}, "b": {"ray": "+", "sut": 29}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "lcd", "p": "SDA"}, "b": {"ard": "A4"}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "lcd", "p": "SCL"}, "b": {"ard": "A5"}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"mod": "toprak", "p": "VCC"}, "b": {"ray": "+", "sut": 25}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "toprak", "p": "GND"}, "b": {"ray": "-", "sut": 26}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"mod": "toprak", "p": "AO"}, "b": {"ard": "A0"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"servo": "turuncu"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"servo": "kırmızı"}, "b": {"ray": "+", "sut": 30}}, {"tur": "kablo", "renk": "#7b4a26", "a": {"servo": "kahverengi"}, "b": {"ray": "-", "sut": 30}}, {"tur": "servo", "pin": 9}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 1. sütun"], ["3. LDR", "bir bacak → g2, diğer bacak → g4"], ["4. 10 kΩ direnç", "bir ucu → h4, diğer ucu → h7"], ["5. DHT11 sensörü", "VCC → f13, DATA → f14, NC → f15, GND → f16"], ["6. 10 kΩ direnç", "bir ucu → h14, diğer ucu → h10"], ["7. 220 Ω direnç", "bir ucu → h19, diğer ucu → h22"], ["8. LED (yeşil)", "uzun bacak (+) → g22, kısa bacak (−) → g23"], ["9. LCD", "Breadboard dışında durur. 4 kablosu dişi-erkek jumper ile bağlanır"], ["10. Toprak nemi kartı", "DO ucu boş kalır. Nem çubuğu kartın öbür ucundaki 2 pinli sokete takılır"], ["11. Kablo (kırmızı)", "breadboard j2 → breadboard alt + (kırmızı) şerit, 2. sütun"], ["12. Kablo (siyah)", "breadboard j7 → breadboard alt − (mavi) şerit, 7. sütun"], ["13. Kablo (kırmızı)", "breadboard j13 → breadboard alt + (kırmızı) şerit, 13. sütun"], ["14. Kablo (kırmızı)", "breadboard j10 → breadboard alt + (kırmızı) şerit, 10. sütun"], ["15. Kablo (siyah)", "breadboard j16 → breadboard alt − (mavi) şerit, 16. sütun"], ["16. Kablo (siyah)", "breadboard j23 → breadboard alt − (mavi) şerit, 23. sütun"], ["17. Kablo (turuncu)", "Arduino A1 → breadboard j4"], ["18. Kablo (yeşil)", "Arduino 4 → breadboard j14"], ["19. Kablo (mavi)", "Arduino 8 → breadboard j19"], ["20. Kablo (siyah)", "LCD GND pini → breadboard alt − (mavi) şerit, 28. sütun"], ["21. Kablo (kırmızı)", "LCD VCC pini → breadboard alt + (kırmızı) şerit, 29. sütun"], ["22. Kablo (mavi)", "LCD SDA pini → Arduino A4"], ["23. Kablo (sarı)", "LCD SCL pini → Arduino A5"], ["24. Kablo (kırmızı)", "Toprak nemi kartı VCC pini → breadboard alt + (kırmızı) şerit, 25. sütun"], ["25. Kablo (siyah)", "Toprak nemi kartı GND pini → breadboard alt − (mavi) şerit, 26. sütun"], ["26. Kablo (yeşil)", "Toprak nemi kartı AO pini → Arduino A0"], ["27. Kablo (turuncu)", "servo turuncu kablo → Arduino ~9"], ["28. Kablo (kırmızı)", "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 30. sütun"], ["29. Kablo (kahverengi)", "servo kahverengi kablo → breadboard alt − (mavi) şerit, 30. sütun"]]}, {"t": "li", "h": "Kütüphane kurulumu yapılır: Kütüphane Yöneticisinde Adafruit yapımı &quot;DHT sensor library&quot; aranıp kurulur. IDE &quot;Adafruit Unified Sensor&quot; kütüphanesini de kurmak isteyip istemediğinizi sorduğunda TÜMÜNÜ KUR seçilir.", "lv": 0}, {"t": "img", "src": "gorseller/img019.jpg", "cap": "<b>Şekil 12c: </b>DHT sensor library&#x27;nin KUR düğmesine basılınca IDE eksik Adafruit Unified Sensor kütüphanesini de kurmayı önerir. TÜMÜNÜ KUR seçilir."}, {"t": "li", "h": "Kodun düzeni incelenir: loop() yalnızca altı satırdır ve bir içindekiler sayfası gibi okunur. nemOku, isikOku, sicaklikOku, lambaAyarla, kapakAyarla ve ekranGuncelle gibi her iş kendi fonksiyonundadır. Bunun 9. sınıfta Python&#x27;da öğrenilen fonksiyonlarla aynı fikir olduğu hatırlatılır.", "lv": 0}, {"t": "kodsatir", "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"}, {"t": "kodsatir", "h": "// LiquidCrystal_I2C kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;LiquidCrystal_I2C.h&gt;"}, {"t": "kodsatir", "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;DHT.h&gt;                    // DHT kütüphanesini ekler"}, {"t": "kodsatir", "h": "LiquidCrystal_I2C lcd(0x27, 16, 2);  // adres 0x27, 16x2 ekran"}, {"t": "kodsatir", "h": "Servo kapak;                        // servo nesnesi oluşturur"}, {"t": "kodsatir", "h": "DHT dht(4, DHT11);                    // DATA ucu 4 numaralı pinde"}, {"t": "kodsatir", "h": "const int NEM_PIN = A0;               // toprak nemi kartının AO ucu"}, {"t": "kodsatir", "h": "// LDR gerilim bölücüsünün orta noktası"}, {"t": "kodsatir", "h": "const int ISIK_PIN = A1;            // A1 analog pini"}, {"t": "kodsatir", "h": "const int LAMBA = 8;                  // bitki lambası (LED)"}, {"t": "kodsatir", "h": "const int SERVO_PIN = 9;              // havalandırma kapağı"}, {"t": "kodsatir", "h": "// ---- kalibrasyon: kendi ölçtüğünüz değerleri yazın ----"}, {"t": "kodsatir", "h": "// çubuk havadayken okunan değer (%0 nem)"}, {"t": "kodsatir", "h": "const int KURU_DEGER = 1000;        // kuru toprak değeri"}, {"t": "kodsatir", "h": "// çubuk suya batırılınca okunan değer (%100 nem)"}, {"t": "kodsatir", "h": "const int ISLAK_DEGER = 400;        // ıslak toprak değeri"}, {"t": "kodsatir", "h": "const int NEM_ESIGI = 30;             // % : bunun altı &quot;kuru&quot;"}, {"t": "kodsatir", "h": "const int ISIK_ESIGI = 300;           // bunun altı &quot;karanlık&quot;"}, {"t": "kodsatir", "h": "// °C : bunun üstünde kapak açılır"}, {"t": "kodsatir", "h": "const float SICAKLIK_ESIGI = 28.0;  // kapak açma sıcaklığı"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"}, {"t": "kodsatir", "h": "  pinMode(LAMBA, OUTPUT);           // LAMBA pinini çıkış yapar"}, {"t": "kodsatir", "h": "  kapak.attach(SERVO_PIN);          // servoyu pine bağlar"}, {"t": "kodsatir", "h": "  kapak.write(0);                   // servoyu 0 dereceye çevirir"}, {"t": "kodsatir", "h": "  dht.begin();                      // sensörü başlatır"}, {"t": "kodsatir", "h": "  lcd.init();                       // ekranı başlatır"}, {"t": "kodsatir", "h": "  lcd.backlight();                  // arka ışığı açar"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  int nem = nemOku();               // nemi okur"}, {"t": "kodsatir", "h": "  int isik = isikOku();             // ışığı okur"}, {"t": "kodsatir", "h": "  float sicaklik = sicaklikOku();   // sıcaklığı okur"}, {"t": "kodsatir", "h": "  lambaAyarla(isik);                // lambayı ayarlar"}, {"t": "kodsatir", "h": "  kapakAyarla(sicaklik);            // kapağı ayarlar"}, {"t": "kodsatir", "h": "  ekranGuncelle(nem, sicaklik);     // ekranı günceller"}, {"t": "kodsatir", "h": "  // kalibrasyon için ham değerler seri port ekranına yazılır"}, {"t": "kodsatir", "h": "  Serial.print(&quot;Toprak ham: &quot;);     // seri ekrana yazar"}, {"t": "kodsatir", "h": "  Serial.print(analogRead(NEM_PIN));  // ham nem değerini yazar"}, {"t": "kodsatir", "h": "  Serial.print(&quot;  Isik ham: &quot;);     // seri ekrana yazar"}, {"t": "kodsatir", "h": "  Serial.println(isik);  // isik değerini yazar, satırı bitirir"}, {"t": "kodsatir", "h": "  // DHT11 iki saniyede bir okunur"}, {"t": "kodsatir", "h": "  delay(2000);                      // 2 saniye bekler"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "int nemOku() {                      // nemi yüzde olarak bulur"}, {"t": "kodsatir", "h": "  int ham = analogRead(NEM_PIN);    // ham değeri okur"}, {"t": "kodsatir", "h": "  // yüzdeye çevirir"}, {"t": "kodsatir", "h": "  int yuzde = map(ham, KURU_DEGER, ISLAK_DEGER, 0, 100);"}, {"t": "kodsatir", "h": "  return constrain(yuzde, 0, 100);    // 0-100 dışına taşmasın"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "int isikOku() {                     // ışığı okuyan fonksiyon"}, {"t": "kodsatir", "h": "  // aydınlıkta büyük, karanlıkta küçük"}, {"t": "kodsatir", "h": "  return analogRead(ISIK_PIN);      // ışık değerini döndürür"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "float sicaklikOku() {               // sıcaklığı okuyan fonksiyon"}, {"t": "kodsatir", "h": "  return dht.readTemperature();       // okunamazsa NAN döner"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void lambaAyarla(int isik) {        // lambayı ayarlayan fonksiyon"}, {"t": "kodsatir", "h": "  // karanlıksa lambayı yakar"}, {"t": "kodsatir", "h": "  if (isik &lt; ISIK_ESIGI) digitalWrite(LAMBA, HIGH);"}, {"t": "kodsatir", "h": "  else digitalWrite(LAMBA, LOW);    // aydınlıksa söndürür"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void kapakAyarla(float sicaklik) {  // kapağı ayarlayan fonksiyon"}, {"t": "kodsatir", "h": "  // sensör okunamadıysa kapağa dokunma"}, {"t": "kodsatir", "h": "  if (isnan(sicaklik)) return;      // okunamadıysa çıkar"}, {"t": "kodsatir", "h": "  if (sicaklik &gt; SICAKLIK_ESIGI) {  // sıcak mı?"}, {"t": "kodsatir", "h": "    kapak.write(90);                // servoyu 90 dereceye çevirir"}, {"t": "kodsatir", "h": "  } else if (sicaklik &lt; SICAKLIK_ESIGI - 1) {  // yeterince soğudu mu?"}, {"t": "kodsatir", "h": "    // 1 derecelik pay: kapak sürekli açılıp kapanmaz"}, {"t": "kodsatir", "h": "    kapak.write(0);                 // servoyu 0 dereceye çevirir"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "// ekranı güncelleyen fonksiyon"}, {"t": "kodsatir", "h": "void ekranGuncelle(int nem, float sicaklik) {"}, {"t": "kodsatir", "h": "  lcd.clear();                      // ekranı temizler"}, {"t": "kodsatir", "h": "  lcd.print(&quot;Nem:%&quot;);               // ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.print(nem);                   // nem değerini ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.print(&quot; T:&quot;);                 // ekrana yazar"}, {"t": "kodsatir", "h": "  if (isnan(sicaklik)) lcd.print(&quot;--&quot;);  // okunamadıysa çizgi"}, {"t": "kodsatir", "h": "  else lcd.print((int)sicaklik);    // sıcaklığı tam sayı yazar"}, {"t": "kodsatir", "h": "  lcd.print(&quot;C&quot;);                   // ekrana yazar"}, {"t": "kodsatir", "h": "  lcd.setCursor(0, 1);              // 2. satırın başına gider"}, {"t": "kodsatir", "h": "  if (nem &lt; NEM_ESIGI) lcd.print(&quot;SULAMA GEREKLI&quot;);  // kuruysa uyarı"}, {"t": "kodsatir", "h": "  else lcd.print(&quot;Bitki iyi&quot;);      // değilse iyi"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "Kalibrasyon canlı yapılır: çubuk havadayken ve suya batırılınca Seri Port Ekranı&#x27;ndaki ham değer tahtaya yazılır. map() bu iki değeri 0-100 aralığına çevirir. constrain() sonucun bu aralığın dışına taşmasını engeller.", "lv": 0}, {"t": "li", "h": "Kapaktaki &quot;1 derecelik pay&quot; açıklanır: kapak 28 °C&#x27;nin üstünde açılır ama ancak 27 °C&#x27;nin altına düşünce kapanır. Pay olmasaydı sıcaklık 28 civarında gidip gelirken kapak sürekli açılıp kapanırdı. Evlerdeki kombi termostatlarının da bu yöntemi kullandığı belirtilir.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "Devreyi kurar ve DHT kütüphanesini yükler.", "lv": 1}, {"t": "li", "h": "Kalibrasyon yapar: çubuğu havada ve suda tutup ham değerleri KURU_DEGER ve ISLAK_DEGER&#x27;e yazar. LDR&#x27;yi eliyle kapatıp açarak ISIK_ESIGI&#x27;ni belirler.", "lv": 1}, {"t": "li", "h": "Programı yükler. Çubuğu kuru ve ıslak toprağa batırarak LCD&#x27;deki yüzdeyi ve uyarıyı gözlemler.", "lv": 1}, {"t": "li", "h": "Kodunu hafta12_sera.ino adıyla kaydeder ve 19. haftada yeniden kullanılacak kalibrasyon değerlerini not eder.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "Test için SICAKLIK_ESIGI&#x27;ni oda sıcaklığının 1-2 derece üstüne ayarlar, DHT11&#x27;i avucunda ısıtır ve kapağın açıldığını görür.", "lv": 1}, {"t": "li", "h": "LDR&#x27;yi kapatarak bitki lambasının yandığını test eder.", "lv": 1}, {"t": "li", "h": "ekranGuncelle() fonksiyonuna ışık durumunu &quot;Gunduz&quot; veya &quot;Gece&quot; olarak gösteren bir bölüm ekler.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Grupların kalibrasyon değerleri tahtada karşılaştırılır.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: Kuru ve ıslak değerler neden her grupta farklı çıktı? Kodu fonksiyonlara bölmek okumayı ve hata aramayı nasıl etkiledi? 1 derecelik pay olmasaydı kapak ne yapardı?", "lv": 0}, {"t": "li", "h": "Şimdiye kadarki projelerin herkesin kullanabildiği sistemler olduğu, oysa bazı sistemlerin yalnızca yetkili kişilere çalışması gerektiği fark ettirilir.", "lv": 0}, {"t": "li", "h": "Gelecek hafta kimlik ve yetkiyle çalışan Kartlı Kapı ve Alarm Sistemi konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca toprak nemi sensörü ve LCD ile nem yüzdesini gösteren temel sürümü kurmaları yeterlidir. Kalibrasyon öğretmenle birlikte yapılır.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden millis kullanarak LCD&#x27;de üç sensörün değerini 3 saniyede bir sırayla gösteren bir ekran yazmaları istenir. Ayrıca toprak kuru kaldıkça geçen süreyi sayıp &quot;2 saattir kuru&quot; gibi bir uyarı gösterebilirler."]}
+{
+ "no": 12,
+ "meta": {
+  "Konu": "Akıllı Saksı / Mini Sera",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Olaylar/durumlar arasında kıyaslama yapar."
+ },
+ "kazanim": [
+  "Toprak nemi, sıcaklık-nem ve ışık olmak üzere üç farklı sensörü tek bir projede birleştirir.",
+  "Her işi ayrı bir fonksiyona taşıyarak okunur ve düzenli kod yazar.",
+  "Sensör değerlerini ölçüp karşılaştırarak eşik değerlerini belirler. Bu işleme kalibrasyon denir."
+ ],
+ "materyal": [
+  "DHT sensor library kütüphanesi kurulu Arduino IDE ve öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Arduino UNO, breadboard, jumper kablolar",
+  "Kart ve çubuktan oluşan toprak nemi sensörü, DHT11, LDR ve 10 kΩ direnç, SG90 servo, LED ve 220 Ω direnç, 16x2 I2C LCD",
+  "Bir saksı veya bardakta kuru toprak, bir bardak su"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Sınıfa sorulur: &quot;Bir bitkinin iyi olup olmadığını nasıl anlarız?&quot; Cevaplardan üç ölçüt çıkarılır: toprağın nemi, havanın sıcaklığı ve ışık. Bir sera görevlisinin bu üçüne bakarak sulama, havalandırma ve aydınlatma kararı verdiği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu haftanın projesinin aynı işi yapan bir mini sera olduğu duyurulur: toprak kuruyunca uyarı verir, hava ısınınca kapağı açar, karanlıkta bitki lambasını yakar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sensörün verdiği sayının tek başına anlamsız olduğu belirtilir: 600 değeri kuru mu, ıslak mı? Bilinçli bireylerin olaylar ve durumlar arasında kıyaslama yaptığı açıklanır. Kuru ve ıslak toprak değerleri ölçülüp karşılaştırılmadan &quot;toprak kuru&quot; denemeyeceği, kalibrasyonun tam olarak bu kıyaslama olduğu vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Kontrollü tarımın ne olduğu anlatılır: Sera içinde bitkinin ihtiyaç duyduğu nem, sıcaklık ve ışık sensörlerle ölçülür ve otomatik olarak ayarlanır. Böylece bitki dış hava koşullarından bağımsız olarak büyütülebilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Histerezisin (çift eşik) neden gerektiği açıklanır: Sıcaklık eşiğin hemen etrafında dolaşırsa kapak sürekli açılıp kapanır. Açma ve kapama için birbirinden biraz farklı iki eşik kullanmak bu titremeyi önler.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Antalya ve Mersin&#x27;deki modern seralarda sulama, havalandırma ve gölgeleme otomatik sistemlerle yönetilir. Evlerdeki kombi termostatları da aynı çift eşik mantığıyla çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre: toprak nemi AO → A0. LDR ile 10 kΩ gerilim bölücünün orta noktası → A1. DHT11 DATA → 4. Servo → ~9. Bitki lambası LED → 8. LCD A4/A5.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img017.jpg",
+     "cap": "<b>Şekil 12a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."
+    },
+    {
+     "t": "widget",
+     "tip": "ardbb",
+     "src": "gorseller/img018.jpg",
+     "cap": "<b>Şekil 12b: Breadboard üzerinde kurulum. </b>LCD, toprak nemi kartı ve servo breadboard dışında durur. 4 bacaklı DHT11 için 10 kΩ pull-up direnç takılır. 3 bacaklı modülde direnç kartın üzerindedir. LDR ile 10 kΩ direnç gerilim bölücü oluşturur. Orta noktaları A1&#x27;e gider. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.",
+     "spec": {
+      "ogeler": [
+       {
+        "tur": "modul",
+        "tip": "lcd",
+        "pinler": [
+         "GND",
+         "VCC",
+         "SDA",
+         "SCL"
+        ],
+        "bag": {
+         "GND": null,
+         "VCC": null,
+         "SDA": 18,
+         "SCL": 19
+        }
+       },
+       {
+        "tur": "modul",
+        "tip": "toprak",
+        "pinler": [
+         "VCC",
+         "GND",
+         "AO"
+        ],
+        "bag": {
+         "VCC": null,
+         "GND": null,
+         "AO": 14
+        },
+        "pin": 14
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "ard": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 1
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "ard": "5V"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 1
+        }
+       },
+       {
+        "tur": "ldr",
+        "bacak": [
+         [
+          "g",
+          2
+         ],
+         [
+          "g",
+          4
+         ]
+        ],
+        "pin": 15
+       },
+       {
+        "tur": "direnc",
+        "deger": "10 kΩ",
+        "a": [
+         "h",
+         4
+        ],
+        "b": [
+         "h",
+         7
+        ]
+       },
+       {
+        "tur": "dht11",
+        "bacak": {
+         "VCC": [
+          "f",
+          13
+         ],
+         "DATA": [
+          "f",
+          14
+         ],
+         "NC": [
+          "f",
+          15
+         ],
+         "GND": [
+          "f",
+          16
+         ]
+        },
+        "pin": 4
+       },
+       {
+        "tur": "direnc",
+        "deger": "10 kΩ",
+        "a": [
+         "h",
+         14
+        ],
+        "b": [
+         "h",
+         10
+        ]
+       },
+       {
+        "tur": "direnc",
+        "deger": "220 Ω",
+        "a": [
+         "h",
+         19
+        ],
+        "b": [
+         "h",
+         22
+        ]
+       },
+       {
+        "tur": "led",
+        "renk": "#34c759",
+        "arti": [
+         "g",
+         22
+        ],
+        "eksi": [
+         "g",
+         23
+        ],
+        "pin": 8
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "d": [
+          "j",
+          2
+         ]
+        },
+        "b": {
+         "ray": "+",
+         "sut": 2
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          7
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 7
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "d": [
+          "j",
+          13
+         ]
+        },
+        "b": {
+         "ray": "+",
+         "sut": 13
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "d": [
+          "j",
+          10
+         ]
+        },
+        "b": {
+         "ray": "+",
+         "sut": 10
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          16
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 16
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          23
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 23
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "ard": "A1"
+        },
+        "b": {
+         "d": [
+          "j",
+          4
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2e9e4f",
+        "a": {
+         "ard": "4"
+        },
+        "b": {
+         "d": [
+          "j",
+          14
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2f6fdb",
+        "a": {
+         "ard": "8"
+        },
+        "b": {
+         "d": [
+          "j",
+          19
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "mod": "lcd",
+         "p": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 28
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "mod": "lcd",
+         "p": "VCC"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 29
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2f6fdb",
+        "a": {
+         "mod": "lcd",
+         "p": "SDA"
+        },
+        "b": {
+         "ard": "A4"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f2b705",
+        "a": {
+         "mod": "lcd",
+         "p": "SCL"
+        },
+        "b": {
+         "ard": "A5"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "mod": "toprak",
+         "p": "VCC"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 25
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "mod": "toprak",
+         "p": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 26
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2e9e4f",
+        "a": {
+         "mod": "toprak",
+         "p": "AO"
+        },
+        "b": {
+         "ard": "A0"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "servo": "turuncu"
+        },
+        "b": {
+         "ard": "9"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "servo": "kırmızı"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 30
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#7b4a26",
+        "a": {
+         "servo": "kahverengi"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 30
+        }
+       },
+       {
+        "tur": "servo",
+        "pin": 9
+       }
+      ]
+     }
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. Kablo (kırmızı)",
+       "Arduino 5V → breadboard alt + (kırmızı) şerit, 1. sütun"
+      ],
+      [
+       "3. LDR",
+       "bir bacak → g2, diğer bacak → g4"
+      ],
+      [
+       "4. 10 kΩ direnç",
+       "bir ucu → h4, diğer ucu → h7"
+      ],
+      [
+       "5. DHT11 sensörü",
+       "VCC → f13, DATA → f14, NC → f15, GND → f16"
+      ],
+      [
+       "6. 10 kΩ direnç",
+       "bir ucu → h14, diğer ucu → h10"
+      ],
+      [
+       "7. 220 Ω direnç",
+       "bir ucu → h19, diğer ucu → h22"
+      ],
+      [
+       "8. LED (yeşil)",
+       "uzun bacak (+) → g22, kısa bacak (−) → g23"
+      ],
+      [
+       "9. LCD",
+       "Breadboard dışında durur. 4 kablosu dişi-erkek jumper ile bağlanır"
+      ],
+      [
+       "10. Toprak nemi kartı",
+       "DO ucu boş kalır. Nem çubuğu kartın öbür ucundaki 2 pinli sokete takılır"
+      ],
+      [
+       "11. Kablo (kırmızı)",
+       "breadboard j2 → breadboard alt + (kırmızı) şerit, 2. sütun"
+      ],
+      [
+       "12. Kablo (siyah)",
+       "breadboard j7 → breadboard alt − (mavi) şerit, 7. sütun"
+      ],
+      [
+       "13. Kablo (kırmızı)",
+       "breadboard j13 → breadboard alt + (kırmızı) şerit, 13. sütun"
+      ],
+      [
+       "14. Kablo (kırmızı)",
+       "breadboard j10 → breadboard alt + (kırmızı) şerit, 10. sütun"
+      ],
+      [
+       "15. Kablo (siyah)",
+       "breadboard j16 → breadboard alt − (mavi) şerit, 16. sütun"
+      ],
+      [
+       "16. Kablo (siyah)",
+       "breadboard j23 → breadboard alt − (mavi) şerit, 23. sütun"
+      ],
+      [
+       "17. Kablo (turuncu)",
+       "Arduino A1 → breadboard j4"
+      ],
+      [
+       "18. Kablo (yeşil)",
+       "Arduino 4 → breadboard j14"
+      ],
+      [
+       "19. Kablo (mavi)",
+       "Arduino 8 → breadboard j19"
+      ],
+      [
+       "20. Kablo (siyah)",
+       "LCD GND pini → breadboard alt − (mavi) şerit, 28. sütun"
+      ],
+      [
+       "21. Kablo (kırmızı)",
+       "LCD VCC pini → breadboard alt + (kırmızı) şerit, 29. sütun"
+      ],
+      [
+       "22. Kablo (mavi)",
+       "LCD SDA pini → Arduino A4"
+      ],
+      [
+       "23. Kablo (sarı)",
+       "LCD SCL pini → Arduino A5"
+      ],
+      [
+       "24. Kablo (kırmızı)",
+       "Toprak nemi kartı VCC pini → breadboard alt + (kırmızı) şerit, 25. sütun"
+      ],
+      [
+       "25. Kablo (siyah)",
+       "Toprak nemi kartı GND pini → breadboard alt − (mavi) şerit, 26. sütun"
+      ],
+      [
+       "26. Kablo (yeşil)",
+       "Toprak nemi kartı AO pini → Arduino A0"
+      ],
+      [
+       "27. Kablo (turuncu)",
+       "servo turuncu kablo → Arduino ~9"
+      ],
+      [
+       "28. Kablo (kırmızı)",
+       "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 30. sütun"
+      ],
+      [
+       "29. Kablo (kahverengi)",
+       "servo kahverengi kablo → breadboard alt − (mavi) şerit, 30. sütun"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kütüphane kurulumu yapılır: Kütüphane Yöneticisinde Adafruit yapımı &quot;DHT sensor library&quot; aranıp kurulur. IDE &quot;Adafruit Unified Sensor&quot; kütüphanesini de kurmak isteyip istemediğinizi sorduğunda TÜMÜNÜ KUR seçilir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img019.jpg",
+     "cap": "<b>Şekil 12c: </b>DHT sensor library&#x27;nin KUR düğmesine basılınca IDE eksik Adafruit Unified Sensor kütüphanesini de kurmayı önerir. TÜMÜNÜ KUR seçilir."
+    },
+    {
+     "t": "li",
+     "h": "Kodun düzeni incelenir: loop() yalnızca altı satırdır ve bir içindekiler sayfası gibi okunur. nemOku, isikOku, sicaklikOku, lambaAyarla, kapakAyarla ve ekranGuncelle gibi her iş kendi fonksiyonundadır. Bunun 9. sınıfta Python&#x27;da öğrenilen fonksiyonlarla aynı fikir olduğu hatırlatılır.",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// LiquidCrystal_I2C kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;DHT.h&gt;                    // DHT kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "LiquidCrystal_I2C lcd(0x27, 16, 2);  // adres 0x27, 16x2 ekran"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo kapak;                        // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "DHT dht(4, DHT11);                    // DATA ucu 4 numaralı pinde"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int NEM_PIN = A0;               // toprak nemi kartının AO ucu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// LDR gerilim bölücüsünün orta noktası"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ISIK_PIN = A1;            // A1 analog pini"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int LAMBA = 8;                  // bitki lambası (LED)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int SERVO_PIN = 9;              // havalandırma kapağı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// ---- kalibrasyon: kendi ölçtüğünüz değerleri yazın ----"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// çubuk havadayken okunan değer (%0 nem)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KURU_DEGER = 1000;        // kuru toprak değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// çubuk suya batırılınca okunan değer (%100 nem)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ISLAK_DEGER = 400;        // ıslak toprak değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int NEM_ESIGI = 30;             // % : bunun altı &quot;kuru&quot;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ISIK_ESIGI = 300;           // bunun altı &quot;karanlık&quot;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// °C : bunun üstünde kapak açılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const float SICAKLIK_ESIGI = 28.0;  // kapak açma sıcaklığı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(LAMBA, OUTPUT);           // LAMBA pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kapak.attach(SERVO_PIN);          // servoyu pine bağlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kapak.write(0);                   // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  dht.begin();                      // sensörü başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.init();                       // ekranı başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.backlight();                  // arka ışığı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int nem = nemOku();               // nemi okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int isik = isikOku();             // ışığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  float sicaklik = sicaklikOku();   // sıcaklığı okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lambaAyarla(isik);                // lambayı ayarlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kapakAyarla(sicaklik);            // kapağı ayarlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  ekranGuncelle(nem, sicaklik);     // ekranı günceller"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // kalibrasyon için ham değerler seri port ekranına yazılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;Toprak ham: &quot;);     // seri ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(analogRead(NEM_PIN));  // ham nem değerini yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.print(&quot;  Isik ham: &quot;);     // seri ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(isik);  // isik değerini yazar, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // DHT11 iki saniyede bir okunur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(2000);                      // 2 saniye bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int nemOku() {                      // nemi yüzde olarak bulur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int ham = analogRead(NEM_PIN);    // ham değeri okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yüzdeye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int yuzde = map(ham, KURU_DEGER, ISLAK_DEGER, 0, 100);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return constrain(yuzde, 0, 100);    // 0-100 dışına taşmasın"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int isikOku() {                     // ışığı okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // aydınlıkta büyük, karanlıkta küçük"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return analogRead(ISIK_PIN);      // ışık değerini döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "float sicaklikOku() {               // sıcaklığı okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return dht.readTemperature();       // okunamazsa NAN döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void lambaAyarla(int isik) {        // lambayı ayarlayan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // karanlıksa lambayı yakar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (isik &lt; ISIK_ESIGI) digitalWrite(LAMBA, HIGH);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else digitalWrite(LAMBA, LOW);    // aydınlıksa söndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kapakAyarla(float sicaklik) {  // kapağı ayarlayan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // sensör okunamadıysa kapağa dokunma"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (isnan(sicaklik)) return;      // okunamadıysa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (sicaklik &gt; SICAKLIK_ESIGI) {  // sıcak mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kapak.write(90);                // servoyu 90 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (sicaklik &lt; SICAKLIK_ESIGI - 1) {  // yeterince soğudu mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // 1 derecelik pay: kapak sürekli açılıp kapanmaz"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kapak.write(0);                 // servoyu 0 dereceye çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// ekranı güncelleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void ekranGuncelle(int nem, float sicaklik) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.clear();                      // ekranı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(&quot;Nem:%&quot;);               // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(nem);                   // nem değerini ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(&quot; T:&quot;);                 // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (isnan(sicaklik)) lcd.print(&quot;--&quot;);  // okunamadıysa çizgi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else lcd.print((int)sicaklik);    // sıcaklığı tam sayı yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(&quot;C&quot;);                   // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.setCursor(0, 1);              // 2. satırın başına gider"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (nem &lt; NEM_ESIGI) lcd.print(&quot;SULAMA GEREKLI&quot;);  // kuruysa uyarı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else lcd.print(&quot;Bitki iyi&quot;);      // değilse iyi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kalibrasyon canlı yapılır: çubuk havadayken ve suya batırılınca Seri Port Ekranı&#x27;ndaki ham değer tahtaya yazılır. map() bu iki değeri 0-100 aralığına çevirir. constrain() sonucun bu aralığın dışına taşmasını engeller.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kapaktaki &quot;1 derecelik pay&quot; açıklanır: kapak 28 °C&#x27;nin üstünde açılır ama ancak 27 °C&#x27;nin altına düşünce kapanır. Pay olmasaydı sıcaklık 28 civarında gidip gelirken kapak sürekli açılıp kapanırdı. Evlerdeki kombi termostatlarının da bu yöntemi kullandığı belirtilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devreyi kurar ve DHT kütüphanesini yükler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kalibrasyon yapar: çubuğu havada ve suda tutup ham değerleri KURU_DEGER ve ISLAK_DEGER&#x27;e yazar. LDR&#x27;yi eliyle kapatıp açarak ISIK_ESIGI&#x27;ni belirler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Programı yükler. Çubuğu kuru ve ıslak toprağa batırarak LCD&#x27;deki yüzdeyi ve uyarıyı gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu hafta12_sera.ino adıyla kaydeder ve 29. haftada yeniden kullanılacak kalibrasyon değerlerini not eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Test için SICAKLIK_ESIGI&#x27;ni oda sıcaklığının 1-2 derece üstüne ayarlar, DHT11&#x27;i avucunda ısıtır ve kapağın açıldığını görür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "LDR&#x27;yi kapatarak bitki lambasının yandığını test eder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "ekranGuncelle() fonksiyonuna ışık durumunu &quot;Gunduz&quot; veya &quot;Gece&quot; olarak gösteren bir bölüm ekler.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Grupların kalibrasyon değerleri tahtada karşılaştırılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kuru ve ıslak değerler neden her grupta farklı çıktı? Kodu fonksiyonlara bölmek okumayı ve hata aramayı nasıl etkiledi? 1 derecelik pay olmasaydı kapak ne yapardı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Şimdiye kadarki projelerin herkesin kullanabildiği sistemler olduğu, oysa bazı sistemlerin yalnızca yetkili kişilere çalışması gerektiği fark ettirilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta kimlik, yetki ve öncelikle çalışan Güvenlik Sistemi: Kartlı Kapı ve Tehlike Uyarısı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca toprak nemi sensörü ve LCD ile nem yüzdesini gösteren temel sürümü kurmaları yeterlidir. Kalibrasyon öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden millis kullanarak LCD&#x27;de üç sensörün değerini 3 saniyede bir sırayla gösteren bir ekran yazmaları istenir. Ayrıca toprak kuru kaldıkça geçen süreyi sayıp &quot;2 saattir kuru&quot; gibi bir uyarı gösterebilirler."
+ ]
+}

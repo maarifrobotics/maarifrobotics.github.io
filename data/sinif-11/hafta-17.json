@@ -1,1 +1,486 @@
-{"no": 17, "meta": {"Konu": "Engelden Kaçan Robot", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "Girişimci", "Davranış Göstergesi": "Olası sorunları öngörür."}, "kazanim": ["Mesafe sensöründen gelen bilgiye göre hareketini değiştiren bir robot programlar.", "Algıla, karar ver, uygula döngüsünü bir robot üzerinde açıklar."], "materyal": ["Öğrenci bilgisayarları ve Arduino IDE", "Projeksiyon veya akıllı tahta", "15. haftada kurulan iki motorlu araç. HC-SR04 aracın önüne, ileri bakacak biçimde sabitlenmiş", "Engel parkuru için kutular, kitaplar veya karton duvarlar"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Robot süpürgelerin evin içinde nasıl dolaştığı sorularak derse başlanır: &quot;Kimse onu yönetmiyor. Bir duvara gelince ne yapıyor?&quot; Öğrencilerin gözlemleri alınır: durur, biraz geri gider, döner ve yeniden ilerler.", "lv": 0}, {"t": "li", "h": "Bütün otonom robotların aynı döngüyle çalıştığı tahtaya yazılır: Önce sensörden okuyarak algıla, sonra kodun hangi hareketin yapılacağını seçtiği karar ver adımına geç, en son motorlara komut vererek uygula. Bu döngü saniyede onlarca kez tekrarlanır. Geçen haftaki çizgi izleyen robotun da aynı döngüyle çalıştığı, değişenin yalnızca sensör olduğu gösterilir.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bugün robotu yola çıkarmadan önce &quot;başına ne gelebilir?&quot; sorusunu soracakları belirtilir: köşeye sıkışmak, sensörün göremediği alçak bir engel, aynı yöne dönüp durmak. Girişimci bireylerin olası sorunları öngördüğü açıklanır. İyi bir mühendisin sorun çıkmadan önce onu tahmin edip koduna önlem eklediği vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Engelden kaçmanın mantığı anlatılır: Robot önündeki mesafeyi sürekli ölçer. Engel belirli bir mesafeden yakınsa durur, biraz geri gider, döner ve yoluna devam eder.", "lv": 0}, {"t": "li", "h": "Tek sensörün sınırları açıklanır: Ultrasonik sensör yalnızca önünü görür; yumuşak yüzeyler sesi soğurduğu için bazen algılanmaz. Gerçek robotlar bu yüzden birden fazla sensörü birlikte kullanır.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Robot süpürgeler duvara ve mobilyalara çarpmamak için benzer sensörler kullanır. Arabalardaki acil fren sistemleri de önündeki engele olan mesafeyi sürekli ölçer.", "lv": 0}, {"t": "li", "h": "HC-SR04&#x27;ün çalışması hatırlatılır: ses dalgası gönderir, yankının dönüş süresinden mesafeyi hesaplar. mesafeOlc() fonksiyonu 15. haftadakinin aynısıdır. Yankı gelmezse 999 döndürür, yani önü açık kabul edilir.", "lv": 0}, {"t": "li", "h": "Bu haftanın bağlantıları aşağıdadır. Motorlar ve HC-SR04 15. haftadaki gibi bağlı kalır. Çizgi sensörleri takılı kalabilir, bu haftanın kodunda kullanılmaz:", "lv": 0}, {"t": "img", "src": "gorseller/img028.jpg", "cap": "<b>Şekil 17a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img029.jpg", "cap": "<b>Şekil 17b: Breadboard üzerinde kurulum. </b>L298N, motorlar ve pil yuvası 15. haftadaki gibidir. HC-SR04 aracın önüne, ileri bakacak biçimde sabitlenir. Çizimde breadboard üzerinde gösterilmiştir. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "l298n", "pinler": ["OUT1", "OUT2", "OUT3", "OUT4", "12V", "GND", "IN1", "IN2", "ENA", "IN3", "IN4", "ENB"], "bag": {"OUT1": null, "OUT2": null, "OUT3": null, "OUT4": null, "12V": null, "GND": null, "IN1": 8, "IN2": 7, "ENA": 9, "IN3": 12, "IN4": 13, "ENB": 10}}, {"tur": "modul", "tip": "motorA", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "motorB", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "modul", "tip": "pil", "pinler": ["+", "−"], "bag": {"+": null, "−": null}}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 2}}, {"tur": "hcsr04", "bacak": {"VCC": ["f", 9], "Trig": ["f", 10], "Echo": ["f", 11], "GND": ["f", 12]}, "trig": 4, "echo": 5}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 9]}, "b": {"ray": "+", "sut": 9}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 12]}, "b": {"ray": "-", "sut": 12}}, {"tur": "kablo", "renk": "#7b4a26", "a": {"ard": "4"}, "b": {"d": ["j", 10]}}, {"tur": "kablo", "renk": "#17b3c1", "a": {"ard": "5"}, "b": {"d": ["j", 11]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "l298n", "p": "GND"}, "b": {"ray": "-", "sut": 30}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "l298n", "p": "IN1"}, "b": {"ard": "8"}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "l298n", "p": "IN2"}, "b": {"ard": "7"}}, {"tur": "kablo", "renk": "#8e44ad", "a": {"mod": "l298n", "p": "ENA"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"mod": "l298n", "p": "IN3"}, "b": {"ard": "12"}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"mod": "l298n", "p": "IN4"}, "b": {"ard": "13"}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"mod": "l298n", "p": "ENB"}, "b": {"ard": "10"}}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"], ["3. HC-SR04 sensörü", "VCC → f9, Trig → f10, Echo → f11, GND → f12"], ["4. L298N", "ENA ve ENB üzerindeki köprü görevi gören küçük jumperlar çıkarılır. Bu pinlere Arduino ~9 ve ~10 bağlanır"], ["5. Kablo (kırmızı)", "breadboard j9 → breadboard alt + (kırmızı) şerit, 9. sütun"], ["6. Kablo (siyah)", "breadboard j12 → breadboard alt − (mavi) şerit, 12. sütun"], ["7. Kablo (kahverengi)", "Arduino 4 → breadboard j10"], ["8. Kablo (turkuaz)", "Arduino ~5 → breadboard j11"], ["9. Kablo (kırmızı)", "L298N motor klemensleri OUT1 pini → sol motor + pini"], ["10. Kablo (siyah)", "L298N motor klemensleri OUT2 pini → sol motor − pini"], ["11. Kablo (kırmızı)", "L298N motor klemensleri OUT3 pini → sağ motor + pini"], ["12. Kablo (siyah)", "L298N motor klemensleri OUT4 pini → sağ motor − pini"], ["13. Kablo (kırmızı)", "Pil yuvası (7–9 V) + pini → L298N güç klemensi 12V pini"], ["14. Kablo (siyah)", "Pil yuvası (7–9 V) − pini → L298N güç klemensi GND pini"], ["15. Kablo (siyah)", "L298N güç klemensi GND pini → breadboard alt − (mavi) şerit, 30. sütun"], ["16. Kablo (sarı)", "L298N IN1 pini → Arduino 8"], ["17. Kablo (mavi)", "L298N IN2 pini → Arduino 7"], ["18. Kablo (mor)", "L298N ENA pini → Arduino ~9"], ["19. Kablo (turuncu)", "L298N IN3 pini → Arduino 12"], ["20. Kablo (yeşil)", "L298N IN4 pini → Arduino 13"], ["21. Kablo (pembe)", "L298N ENB pini → Arduino ~10"]]}, {"t": "li", "h": "Kaçış hareketi adımlara ayrılır: dur, biraz geri git, olduğu yerde dön, yeniden ölç. Kod bu adımları kacis() fonksiyonunda toplar:", "lv": 0}, {"t": "kodsatir", "h": "// Engelden kaçan robot"}, {"t": "kodsatir", "h": "const int TRIG = 4;                 // 4 numaralı pin"}, {"t": "kodsatir", "h": "const int ECHO = 5;                 // 5 numaralı pin"}, {"t": "kodsatir", "h": "// sol motor (ENA hız: PWM)"}, {"t": "kodsatir", "h": "const int IN2 = 7, IN1 = 8, ENA = 9;  // sol motor pinleri"}, {"t": "kodsatir", "h": "// sağ motor (ENB hız: PWM)"}, {"t": "kodsatir", "h": "const int ENB = 10, IN3 = 12, IN4 = 13;  // sağ motor pinleri"}, {"t": "kodsatir", "h": "const int ENGEL_MESAFE = 20;   // cm"}, {"t": "kodsatir", "h": "int hiz = 150;                      // motor hızı"}, {"t": "kodsatir", "h": "bool sagaDon = true;           // dönüş yönü sırayla değişir"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"}, {"t": "kodsatir", "h": "  pinMode(TRIG, OUTPUT);            // TRIG pinini çıkış yapar"}, {"t": "kodsatir", "h": "  pinMode(ECHO, INPUT);             // ECHO pinini giriş yapar"}, {"t": "kodsatir", "h": "  // bütün motor pinleri"}, {"t": "kodsatir", "h": "  int pinler[] = {IN1, IN2, ENA, IN3, IN4, ENB};"}, {"t": "kodsatir", "h": "  for (int p : pinler) pinMode(p, OUTPUT);  // hepsini çıkış yapar"}, {"t": "kodsatir", "h": "  delay(2000);                      // 2 saniye bekler"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  int mesafe = mesafeOlc();         // mesafeyi ölçer"}, {"t": "kodsatir", "h": "  Serial.println(mesafe);  // mesafe değerini yazar, satırı bitirir"}, {"t": "kodsatir", "h": "  if (mesafe &gt; ENGEL_MESAFE) {      // önü boş mu?"}, {"t": "kodsatir", "h": "    motorlar(hiz, hiz);           // yol açık: ileri"}, {"t": "kodsatir", "h": "  } else {"}, {"t": "kodsatir", "h": "    kacis();                      // engel var: kaçış hareketi"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  delay(50);                        // 50 milisaniye bekler"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void kacis() {                      // engelden kaçan fonksiyon"}, {"t": "kodsatir", "h": "  motorlar(0, 0);                 // 1) dur"}, {"t": "kodsatir", "h": "  delay(200);                       // 200 milisaniye bekler"}, {"t": "kodsatir", "h": "  motorlar(-hiz, -hiz);           // 2) biraz geri"}, {"t": "kodsatir", "h": "  delay(400);                       // 400 milisaniye bekler"}, {"t": "kodsatir", "h": "  if (sagaDon) motorlar(hiz, -hiz);   // 3) olduğu yerde dön"}, {"t": "kodsatir", "h": "  else motorlar(-hiz, hiz);         // sola döner"}, {"t": "kodsatir", "h": "  delay(450);                       // 450 milisaniye bekler"}, {"t": "kodsatir", "h": "  motorlar(0, 0);                   // iki motoru durdurur"}, {"t": "kodsatir", "h": "  // bir sonraki engelde diğer yöne dönülür"}, {"t": "kodsatir", "h": "  sagaDon = !sagaDon;               // dönüş yönünü değiştirir"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "// pozitif değer ileri, negatif değer geri döndürür"}, {"t": "kodsatir", "h": "void motorlar(int sol, int sag) {   // iki motoru süren fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(IN1, sol &gt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN2, sol &lt; 0);       // sol motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENA, abs(sol));       // sol motor hızı"}, {"t": "kodsatir", "h": "  digitalWrite(IN3, sag &gt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  digitalWrite(IN4, sag &lt; 0);       // sağ motor yönü"}, {"t": "kodsatir", "h": "  analogWrite(ENB, abs(sag));       // sağ motor hızı"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "int mesafeOlc() {                   // mesafe ölçen fonksiyon"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  delayMicroseconds(2);             // 2 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, HIGH);         // TRIG pinini açar (HIGH)"}, {"t": "kodsatir", "h": "  delayMicroseconds(10);            // 10 mikrosaniye bekler"}, {"t": "kodsatir", "h": "  digitalWrite(TRIG, LOW);          // TRIG pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  long sure = pulseIn(ECHO, HIGH, 25000);  // yankı süresini ölçer"}, {"t": "kodsatir", "h": "  // yankı gelmediyse önü açık kabul edilir"}, {"t": "kodsatir", "h": "  if (sure == 0) return 999;        // yankı yoksa çok uzak say"}, {"t": "kodsatir", "h": "  return sure * 0.034 / 2;          // süreyi cm&#x27;ye çevirir"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "sagaDon değişkeninin görevi tartışılır: robot hep aynı yöne dönseydi bir köşede sağa dön, duvara çarp, yine sağa dön döngüsüne girebilirdi. Her engelde yön değiştirmek bu olası sorunu azaltır.", "lv": 0}, {"t": "li", "h": "Bu kodda delay kullanıldığı, kaçış sırasında robotun sensörü okumadığı belirtilir. Kısa süreli hareketler için bunun kabul edilebilir olduğu, ancak 11. haftadaki durum makinesi yönteminin daha iyi bir çözüm olduğu hatırlatılır. Bu çözüm Ek Etkinlik bölümünde görev olarak verilmiştir.", "lv": 0}, {"t": "li", "h": "Güvenlik notu verilir: robot ilk denemelerde masa üzerinde değil yerde çalıştırılır. Masadan düşebilir. Pil anahtarı her denemeden sonra kapatılır.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "HC-SR04&#x27;ün araca düz ve ileri bakacak biçimde sabitlendiğini kontrol eder.", "lv": 1}, {"t": "li", "h": "Kodu yükler. USB takılıyken aracı havada tutup elini sensöre yaklaştırarak Seri Port Ekranında mesafenin değiştiğini ve tekerleklerin kaçış hareketini yaptığını görür.", "lv": 1}, {"t": "li", "h": "Aracı yere koyar ve kutularla kurulan parkurda dener.", "lv": 1}, {"t": "li", "h": "ENGEL_MESAFE değerini 10 ve 30 yaparak iki deneme daha yapar. Hangisinin daha iyi çalıştığını not eder.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "Olası sorunları listeler: dar bir köşe, alçak bir engel, eğik bir duvar. Her biri için robotun ne yaptığını gözlemler.", "lv": 1}, {"t": "li", "h": "Köşe sorunu için bir önlem ekler: üst üste üç kaçış hareketi yapılırsa robotun yaklaşık 180 derece dönmesini sağlayan bir sayaç yazar.", "lv": 1}, {"t": "li", "h": "kacis() fonksiyonunu delay kullanmadan, 11. haftadaki gibi ILERI, GERI ve DON durumları ile millis() kullanarak yeniden yazar.", "lv": 1}, {"t": "li", "h": "Kodunu hafta17_engel.ino adıyla kaydeder.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Gruplar robotlarını aynı engel parkurunda çalıştırır. Hangi robotun takılmadan en uzun süre dolaştığı gözlemlenir.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: Robotunuz hangi durumda takıldı ve bunu önceden tahmin edebilir miydiniz? Algıla, karar ver, uygula döngüsünün kodunuzdaki karşılığı hangi satırlar? Tek bir mesafe sensörü robotun nerelerini göremiyor?", "lv": 0}, {"t": "li", "h": "Gelecek hafta çizgi izleme ve engelden kaçmayı tek bir robotta birleştireceğimiz Proje 9: Otonom Görev ve Robot Parkuru konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden kacis() fonksiyonunu yalnızca &quot;dur ve sağa dön&quot; adımlarıyla kullanmaları ve robotu tek bir kutunun önünde denemeleri yeterlidir. Mesafe değerlerini Seri Port Ekranında okumaya odaklanılır.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden HC-SR04&#x27;ü bir servonun üzerine takarak robotun engel görünce önce sola ve sağa bakmasını, daha açık olan tarafa dönmesini sağlamaları istenir. Ayrıca engele yaklaştıkça hızı kademeli düşüren bir kural ekleyebilirler."]}
+{
+ "no": 17,
+ "meta": {
+  "Konu": "Tuş Takımıyla Menü Sistemi",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Çalışmalarını planlayarak gerçekleştirir."
+ },
+ "kazanim": [
+  "4x4 tuş takımından basılan tuşu okur.",
+  "LCD üzerinde ekranlar arasında gezilebilen bir menü tasarlar ve durum makinesiyle kodlar.",
+  "Kullanıcıdan alınan sayıyı doğrulayıp bir ayar olarak kaydeder."
+ ],
+ "materyal": [
+  "Keypad ve LiquidCrystal_I2C kütüphaneleri kurulu Arduino IDE ve öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Arduino UNO, breadboard, jumper kablolar",
+  "4x4 membran tuş takımı, 16x2 I2C LCD"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Bir çamaşır makinesinin, mikrodalganın ya da okul zilinin ayar ekranı hatırlatılarak derse başlanır. Bu cihazlarda birkaç tuşla çok sayıda ayar yapılabildiği fark ettirilir. Sınıfa sorulur: &quot;Dört tuşla nasıl on ayar yapılabiliyor?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Cevap: menü. Aynı tuş, hangi ekranda olunduğuna göre farklı bir iş yapar. Bunun 11. haftadaki durum makinesinin aynısı olduğu belirtilir: her ekran bir durumdur, tuşlar durumlar arasında geçişi sağlar.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir menünün kod yazmadan önce kâğıtta planlandığı belirtilir. Sorumluluk sahibi bireylerin çalışmalarını planlayarak gerçekleştirdiği açıklanır. Bu derste önce menü haritası çizilecek, sonra kodlanacaktır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Tuş takımının çalışma mantığı anlatılır: 16 tuş, 4 satır ve 4 sütundan oluşan bir ızgaraya dizilmiştir. Bir tuşa basılınca bir satır kablosu ile bir sütun kablosu birleşir. Arduino satırları sırayla tarayıp hangi sütunun cevap verdiğine bakarak basılan tuşu bulur. Böylece 16 tuş için 16 değil, 8 pin yeterlidir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Devre: Tuş takımının 8 ucu soldan sağa satır uçları 9, 8, 7, 6 ve sütun uçları 5, 4, 3, 2 numaralı pinlere bağlanır. LCD A4/A5.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Menü haritası tahtaya çizilir:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Ekran",
+       "LCD'de görünen",
+       "Tuşlar"
+      ],
+      [
+       "ANA (ana menü)",
+       "Mod:Oto  E:50 / A:Mod  B:Esik",
+       "A → MOD_SEC, B → ESIK_GIR"
+      ],
+      [
+       "MOD_SEC (mod seçimi)",
+       "1:Otomatik / 2:Elle  D:Geri",
+       "1 veya 2 → kaydet ve ANA, D → ANA"
+      ],
+      [
+       "ESIK_GIR (eşik girişi)",
+       "Esik #:Ok *:Sil / > yazılan sayı",
+       "0–9 → yaz, * → sil, # → onayla, D → ANA"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kod birlikte yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Keypad.h&gt;                 // Keypad kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;LiquidCrystal_I2C.h&gt;      // LCD kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "LiquidCrystal_I2C lcd(0x27, 16, 2); // adres 0x27, 16x2 ekran"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const byte SATIR = 4;               // 4 satır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const byte SUTUN = 4;               // 4 sütun"
+    },
+    {
+     "t": "kodsatir",
+     "h": "char tuslar[SATIR][SUTUN] = {       // tuşların yerleşimi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  {&#x27;1&#x27;, &#x27;2&#x27;, &#x27;3&#x27;, &#x27;A&#x27;},"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  {&#x27;4&#x27;, &#x27;5&#x27;, &#x27;6&#x27;, &#x27;B&#x27;},"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  {&#x27;7&#x27;, &#x27;8&#x27;, &#x27;9&#x27;, &#x27;C&#x27;},"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  {&#x27;*&#x27;, &#x27;0&#x27;, &#x27;#&#x27;, &#x27;D&#x27;}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "};"
+    },
+    {
+     "t": "kodsatir",
+     "h": "byte satirPinleri[SATIR] = {9, 8, 7, 6};  // satır uçları"
+    },
+    {
+     "t": "kodsatir",
+     "h": "byte sutunPinleri[SUTUN] = {5, 4, 3, 2};  // sütun uçları"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Keypad tusTakimi = Keypad(makeKeymap(tuslar), satirPinleri, sutunPinleri, SATIR, SUTUN);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ANA = 0;                  // ekran 0: ana menü"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int MOD_SEC = 1;              // ekran 1: mod seçimi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ESIK_GIR = 2;             // ekran 2: eşik girişi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int ekran = ANA;                    // şu anki ekran"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int mod = 1;                        // 1: otomatik, 2: elle"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int esik = 50;                      // kayıtlı eşik değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "String girilen = &quot;&quot;;                // yazılmakta olan sayı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.init();                       // ekranı başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.backlight();                  // arka ışığı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  ekraniCiz();                      // ilk ekranı çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  char tus = tusTakimi.getKey();    // basılan tuşu alır, yoksa 0 döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!tus) return;                 // tuş yoksa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (tus == &#x27;D&#x27;) ekran = ANA;      // D her ekranda ana menüye döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (ekran == ANA) {          // ana menüdeyken"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (tus == &#x27;A&#x27;) ekran = MOD_SEC;  // A: mod seçimine geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (tus == &#x27;B&#x27;) {               // B: eşik girişine geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      girilen = &quot;&quot;;                 // eski yazılanı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      ekran = ESIK_GIR;             // ekranı değiştirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (ekran == MOD_SEC) {    // mod seçimindeyken"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (tus == &#x27;1&#x27; || tus == &#x27;2&#x27;) { // yalnızca 1 ve 2 kabul edilir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      mod = tus - &#x27;0&#x27;;              // &#x27;1&#x27; karakterini 1 sayısına çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      ekran = ANA;                  // ana menüye döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (ekran == ESIK_GIR) {   // eşik girişindeyken"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (tus &gt;= &#x27;0&#x27; &amp;&amp; tus &lt;= &#x27;9&#x27; &amp;&amp; girilen.length() &lt; 3) girilen += tus;  // rakam ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else if (tus == &#x27;*&#x27;) girilen = &quot;&quot;;  // *: siler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    else if (tus == &#x27;#&#x27;) {          // #: onaylar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      int deger = girilen.toInt();  // yazılanı sayıya çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      if (girilen.length() &gt; 0 &amp;&amp; deger &lt;= 100) {  // geçerli mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        esik = deger;               // eşiği kaydeder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        ekran = ANA;                // ana menüye döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "        girilen = &quot;&quot;;               // geçersizse temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  ekraniCiz();                      // her tuştan sonra ekranı yeniler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void ekraniCiz() {                  // şu anki ekranı LCD&#x27;ye çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.clear();                      // ekranı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (ekran == ANA) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(mod == 1 ? &quot;Mod:Oto &quot; : &quot;Mod:Elle&quot;);  // modu yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;  E:&quot;);              // eşik etiketi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(esik);                // eşik değeri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.setCursor(0, 1);            // 2. satıra geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;A:Mod  B:Esik&quot;);     // seçenekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else if (ekran == MOD_SEC) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;1:Otomatik&quot;);        // seçenek 1"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.setCursor(0, 1);            // 2. satıra geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;2:Elle  D:Geri&quot;);    // seçenek 2 ve geri"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;Esik #:Ok *:Sil&quot;);   // eşik ekranı başlığı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.setCursor(0, 1);            // 2. satıra geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;&gt; &quot;);                // giriş işareti"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(girilen);             // yazılan sayı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Üç ayrıntı vurgulanır: getKey() tuşa basılmadıysa 0 döndürür, bu yüzden kod yalnızca bir tuşa basıldığında çalışır. tus - &#x27;0&#x27; işlemi rakam karakterini sayıya çevirir, çünkü &#x27;0&#x27;–&#x27;9&#x27; karakterleri ardışık sıralanmıştır. Kullanıcının girdisi kaydedilmeden önce doğrulanır: boş ya da 100&#x27;den büyük bir değer kabul edilmez. Bunun 27. haftada web formlarında yapılacak doğrulamayla aynı fikir olduğu belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Tuş takımında bir tuşa basılıp LCD&#x27;de hiçbir şey olmuyorsa önce Seri Port Ekranı&#x27;na tus değeri yazdırılarak tuşun okunup okunmadığı kontrol edilir. Yanlış tuş geliyorsa satır ve sütun uçlarının sırası kontrol edilir.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kendi ürünü için ayarlanabilmesi gereken bir değeri seçer ve menü haritasına yazar: örneğin güven eşiği, kapak açık kalma süresi ya da ses düzeyi.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Devreyi kurar, kodu yükler ve üç ekran arasında gezer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Eşik ekranında 150 ve boş giriş deneyerek doğrulamanın çalıştığını görür.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Menüdeki eşik değerinin bir işe yaraması için kodun başına bir LED ekler: Otomatik moddayken potansiyometre ya da ışık sensörü değeri eşiği geçince LED yanar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu hafta17_menu.ino adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "C tuşuyla açılan dört haneli bir şifre ekranı ekler. Doğru şifre girilmeden ayarların değiştirilmesine izin vermez.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "EEPROM kütüphanesiyle eşik değerini kalıcı olarak kaydeder, Arduino yeniden başlatıldığında değerin korunduğunu gösterir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç öğrenci kendi menü haritasını ve ürününde ayarlanacak değeri gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Menü ile durum makinesi arasındaki benzerlik ne? Kullanıcı yanlış bir değer girdiğinde ürününüz ne yapmalı? Menüyü kodlamadan önce kâğıtta çizmek ne kazandırdı?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta bu modülün en önemli bağlantısını kuracağımız YZ&#x27;den Arduino&#x27;ya: Model Arduino&#x27;yu Yönetiyor konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca ANA ve MOD_SEC ekranlarını kurmaları istenir. Eşik girişi ekranı öğretmenle birlikte eklenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden menüye bir alt menü eklemeleri ve LCD&#x27;nin ikinci satırında hangi menüde olunduğunu gösteren bir &quot;yol&quot; yazısı göstermeleri istenir. Ayrıca bir süre tuşa basılmazsa ana ekrana dönen bir zaman aşımı ekleyebilirler."
+ ]
+}

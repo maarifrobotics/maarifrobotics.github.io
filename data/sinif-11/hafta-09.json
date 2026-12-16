@@ -1,21 +1,21 @@
 {
  "no": 9,
  "meta": {
-  "Konu": "Dış Kaynaktan Veri Çekmek: API ve JSON",
+  "Konu": "Yıl Projesi Fikri: Yapay Zekâ Destekli Bir Ürün Tasarlıyorum",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Araştırmacı",
-  "Davranış Göstergesi": "Bilgi kaynaklarının güvenilirliğini sorgular."
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Çevresindeki ihtiyaçları fark eder."
  },
  "kazanim": [
-  "API kavramını ve uygulamalar arası veri alışverişini açıklar.",
-  "JSON biçimindeki veriyi okur ve yorumlar.",
-  "Bir API&#x27;den veri çekip sayfasında gösterir."
+  "Çevresindeki gerçek bir ihtiyaçtan yola çıkarak yapay zekâ ve Arduino kullanan ürün fikirleri üretir.",
+  "Fikirlerini ölçütlere göre değerlendirip birini seçer.",
+  "Seçtiği ürünün sorununu, kullanıcısını, yapay zekâ bileşenini ve Arduino parçalarını bir proje kartında tanımlar."
  ],
  "materyal": [
   "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Anahtar ve üyelik gerektirmeyen açık bir API: open-meteo.com adresindeki Open-Meteo hava durumu servisi"
+  "&quot;Proje Kartım&quot; çalışma kâğıdı",
+  "Fikir çalışması için kâğıt ve kalem"
  ],
  "araclar": [],
  "baglanti": null,
@@ -26,22 +26,22 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Sınıfa bir soru yöneltilerek derse başlanır: &quot;Hava durumu uygulaması sıcaklığı nereden biliyor? Kendi termometresi mi var?&quot; Cevaplardan yola çıkarak uygulamaların birbirinden veri aldığı fark ettirilir.",
+     "h": "Yapay zekâ modülünün son haftasında yılın projesine başlandığı belirtilerek derse başlanır. Bu haftanın kod yazma değil, fikir üretme ve seçme haftası olduğu açıklanır. Seçilen fikir 10–20. haftalarda Arduino ile ürüne, 21–32. haftalarda bir tanıtım sitesine dönüşecektir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "API kavramı tanıtılır: bir sistemin, verisini başka programların kullanabilmesi için açtığı düzenli bir kapı. Restoran benzetmesi kullanılır — mutfağa giremezsiniz ama menüden sipariş verirsiniz. API o menüdür.",
+     "h": "Ancak konunun teknolojiden değil, ihtiyaçtan yola çıkarak seçileceği vurgulanır. Sınıfa sorulur: &quot;Çevrende kimin işi zor? Hangi küçük sorun herkesin alışıp fark etmediği bir sorun hâline gelmiş?&quot; Cevaplar tahtaya yazılır: küçük yazıları okuyamayan biri, ders notu tutmakta zorlanan bir arkadaş, geri dönüşüm kutusunu ayırt edemeyen kişiler, yabancı dilde metinle karşılaşan biri.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "JSON tanıtılır: verinin uygulamalar arasında taşınırken kullandığı ortak biçim. JavaScript nesnelerine çok benzediği belirtilir.",
+     "h": "Bir uyarı yapılır: &quot;yapay zekâ kullanmak için yapay zekâ kullanmak&quot; kötü bir tasarım kararıdır. Basit bir kuralla çözülebilecek bir sorunu modele havale etmenin gereksiz olduğu, 1. haftadaki ayrımın burada işe yaradığı hatırlatılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İnternetten gelen her verinin doğru olmadığı belirtilir. Araştırmacı bireylerin bilgi kaynaklarının güvenilirliğini sorguladığı açıklanır. Bir API kullanmadan önce onu kimin sağladığını, verinin ne zaman güncellendiğini ve ne kadar güvenilir olduğunu sormanın geliştiricinin sorumluluğu olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir ürünün havadan değil, fark edilen bir ihtiyaçtan doğduğu belirtilir. Girişimci bireylerin çevresindeki ihtiyaçları fark ettiği açıklanır. Bir geliştiricinin en değerli becerisinin, herkesin alıştığı küçük bir zorluğu görüp ona çözüm üretmek olduğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -52,213 +52,107 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "API&#x27;nin ne olduğu anlatılır: API, bir programın başka bir programdan veri istemesini sağlayan kapıdır. Sayfa bir adrese istek gönderir, servis de veriyi genellikle JSON biçiminde geri yollar.",
+     "h": "İyi bir ürün fikrinin nereden geldiği anlatılır: İyi fikirler genellikle çevredeki gerçek bir sorundan çıkar. &quot;Okulda, evde veya mahallede kim, hangi konuda zorlanıyor?&quot; sorusu iyi bir başlangıçtır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Asenkron çalışmanın neden gerektiği açıklanır: İnternetten veri gelmesi zaman alır. Sayfanın bu sürede donmaması için istek arka planda yapılır; veri gelince ilgili kod çalışır.",
+     "h": "Yapay zekâ destekli bir ürünün nasıl tasarlandığı anlatılır: Önce çözülecek problem ve kullanıcı belirlenir, sonra yapay zekânın bu problemde gerçekten gerekli olup olmadığı sorgulanır. Her ürüne yapay zekâ eklemek doğru değildir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Hava durumu, döviz kuru, harita ve maç skoru gösteren siteler bu bilgileri kendileri üretmez; her açılışta ilgili servisin API&#x27;sinden çeker.",
+     "h": "Fikir üretmenin üç kaynağı tanıtılır ve her biri için sınıfta örnek toplanır:",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Open-Meteo servisinin adresi doğrudan tarayıcıda açılır: <a href=\"https://api.open-meteo.com/v1/forecast?latitude=41.01&amp;longitude=28.97&amp;current=temperature_2m,wind_speed_10m\" target=\"_blank\">https://api.open-meteo.com/v1/forecast?latitude=41.01&amp;longitude=28.97&amp;current=temperature_2m,wind_speed_10m</a>. Dönen ham JSON gösterilir. Öğrenciler ilk kez &quot;işlenmemiş veri&quot;yi görür. Sadeleştirilmiş hâli:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "{"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  &quot;latitude&quot;: 41.0,"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  &quot;longitude&quot;: 28.98,"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  &quot;current_units&quot;: {"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &quot;temperature_2m&quot;: &quot;°C&quot;,"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &quot;wind_speed_10m&quot;: &quot;km/h&quot;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  },"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  &quot;current&quot;: {"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &quot;time&quot;: &quot;2026-11-12T10:00&quot;,"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &quot;temperature_2m&quot;: 14.2,"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &quot;wind_speed_10m&quot;: 9.8"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img011.jpg",
-     "cap": "<b>Şekil 9a: </b>Open-Meteo adresi tarayıcıda açıldığında gelen gerçek JSON yanıtı. Görselde Okunaklı hale getir seçeneği işaretlidir. Anlık değerler current anahtarının içindedir."
+     "h": "<b>Kendi zorlukların:</b> günlük hayatında seni zorlayan ne var?",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "JSON&#x27;un kuralları belirtilir: anahtarlar çift tırnak içinde yazılır, değer metin, sayı, mantıksal değer, dizi veya nesne olabilir. Geçen haftaki JSON.parse ve JSON.stringify ile ilişkisi hatırlatılır.",
+     "h": "<b>Başkasının zorlukları:</b> ailenden, arkadaşlarından, okuldan gözlediğin bir sorun",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Toplumsal konular:</b> çevre, enerji, erişilebilirlik, güvenlik, eğitim",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Ürünün üç parçası tahtaya çizilir: <b>YZ modeli</b> kamera ya da mikrofonla neyi tanıyacak? <b>Arduino</b> tanınan şeye göre ne yapacak: LED, servo, motor, ses? <b>Web sitesi</b> ürünü kime, nasıl anlatacak?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Veri çekme kodu birlikte yazılır:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "// hava durumu servisinin adresi"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const ADRES = &quot;https://api.open-meteo.com/v1/forecast&quot; +"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  &quot;?latitude=41.01&amp;longitude=28.97&quot; +  // konum: İstanbul"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  &quot;&amp;current=temperature_2m,wind_speed_10m&quot;;  // istenen bilgiler"
-    },
-    {
-     "t": "kodsatir",
-     "h": "async function veriGetir() {        // veriyi çeken fonksiyon"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  // durum yazısını bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  const durum = document.getElementById(&quot;durum&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  durum.textContent = &quot;Yükleniyor...&quot;;  // bekleme mesajı"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  try {                             // hata çıkabilecek bölüm"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const cevap = await fetch(ADRES);  // servise istek gönderir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    if (!cevap.ok) {                // cevap başarısız mı?"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      // hata oluşturur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      throw new Error(&quot;Sunucu hatası: &quot; + cevap.status);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const veri = await cevap.json();  // JSON&#x27;u nesneye çevirir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    durum.textContent = &quot;&quot;;         // mesajı temizler"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    document.getElementById(&quot;sonuc&quot;).textContent =  // sonucu yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      // sıcaklık bilgisi"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      &quot;Sıcaklık: &quot; + veri.current.temperature_2m + &quot; °C, rüzgâr: &quot; +"
-    },
-    {
-     "t": "kodsatir",
-     "h": "      veri.current.wind_speed_10m + &quot; km/sa&quot;;  // rüzgâr bilgisi"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  } catch (hata) {                  // hata olursa"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // uyarı yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    durum.textContent = &quot;Veri alınamadı. Bağlantınızı kontrol edin.&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    console.error(hata);            // hatayı konsola yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "li",
-     "h": "Üç nokta vurgulanır: veri gelmesi zaman aldığı için await beklenir, bu sırada kullanıcıya &quot;Yükleniyor&quot; gösterilir. İnternet kesik olabileceği için try-catch şarttır. cevap.ok kontrolü sunucunun hata döndürdüğü durumları yakalar.",
+     "h": "Elde bulunan bileşenler tahtaya listelenir: kamerayla görüntü sınıflandırma, mikrofonla konuşmayı metne çevirme, metni sese çevirme, basit metin analizi.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "veri.current.temperature_2m yazımı açıklanır: İç içe nesnede önce current anahtarına, sonra onun içindeki temperature_2m anahtarına inilir. Bu, 8. haftada öğrenilen nesne bilgisinin uygulamasıdır. Verinin kaynağının sayfada &quot;Veri: Open-Meteo&quot; biçiminde belirtilmesi istenir.",
+     "h": "Arduino tarafında 10–18. haftalarda öğrenilecek parçalar da listelenir: LCD ekran, servo, RGB LED, buzzer, ivmeölçer, tuş takımı, RFID kart okuyucu, mesafe, ışık, nem ve gaz sensörleri.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gelen veriden liste üretmek için 8. haftadaki forEach yönteminin aynen kullanıldığı gösterilir.",
+     "h": "Örnek eşleştirmeler yapılır ve her biri için &quot;neden yapay zekâ gerekli?&quot; sorusu cevaplanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "İhtiyaç",
+       "Kullanılacak bileşen",
+       "Neden kural yetmez?"
+      ],
+      [
+       "Atığı doğru kutuya atamama",
+       "Görüntü sınıflandırma",
+       "Her nesnenin görünümü farklı, kural yazılamaz"
+      ],
+      [
+       "Ders notu tutmakta zorlanma",
+       "Konuşmayı metne çevirme",
+       "Konuşma her seferinde farklı"
+      ],
+      [
+       "Uzun metni okuyamama",
+       "Metni sese çevirme + özet",
+       "Doğal dil kurala sığmaz"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Fikirleri değerlendirme ölçütleri belirlenir:",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bir API&#x27;yi değerlendirme ölçütleri tahtaya yazılır: kaynağı kim sağlıyor, veri ne sıklıkla güncelleniyor, belgelenmiş mi, ücretsiz kullanım sınırı ne, kişisel veri istiyor mu?",
+     "h": "<b>Gerçekten bir işe yarıyor mu?</b> Kime, ne faydası var?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Yapılabilir mi?</b> Elimizdeki malzeme ve becerilerle üç haftada bitirilir mi?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Özgün mü?</b> Hazır bir çözümün birebir kopyası mı?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Gösterilebilir mi?</b> Fuarda çalışır hâlde sunulabilir mi?",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Takım kuralı açıklanır: Ürün tek başına ya da en fazla üç kişilik bir takımla yapılabilir. Takım bu haftadan yıl sonundaki fuara kadar aynı kalır.",
      "lv": 0
     }
    ]
@@ -274,22 +168,37 @@
     },
     {
      "t": "li",
-     "h": "Verilen API adreslerinden birini tarayıcıda açıp dönen JSON&#x27;u inceler. Hangi anahtarların bulunduğunu kâğıda not eder.",
+     "h": "Beş dakika boyunca hiç eleştirmeden en az sekiz proje fikri yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "fetch ile veriyi çekip sayfada bir alanda gösterir.",
+     "h": "Fikirlerini faydalı, yapılabilir, özgün ve gösterilebilir olma ölçütlerine göre puanlar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Veri beklenirken &quot;Yükleniyor&quot; mesajı, hata durumunda ise anlaşılır bir uyarı gösteren yapıyı kurar.",
+     "h": "En yüksek puanlı üç fikri belirleyip her birini birer cümleyle açıklar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta9_index.html ve kod.js adlarıyla kaydeder.",
+     "h": "Bu üçünü bir arkadaşına anlatıp hangisinin daha anlaşılır ve gerekli göründüğünü sorar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Aldığı geri bildirimle birlikte bir fikri seçer.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Seçtiği fikir için &quot;Proje Kartım&quot; çalışma kâğıdını doldurur: ürünün adı, çözdüğü sorun, kullanıcısı, YZ modelinin tanıyacağı sınıflar, Arduino&#x27;nun yapacağı iş, gereken parçalar ve &quot;bu neden kuralla çözülemez?&quot; sorusunun cevabı.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kartı saklar. Kart 19. haftada ürün tasarımına, 21. haftada proje deposunun README dosyasına dönüşecektir.",
      "lv": 1
     },
     {
@@ -299,17 +208,12 @@
     },
     {
      "t": "li",
-     "h": "Kullandığı API&#x27;nin sağlayıcısını ve güncellenme sıklığını araştırıp kısaca yazar.",
+     "h": "Teachable Machine&#x27;de ürünü için ilk deneme modelini eğitir ve sınıfların ayırt edilip edilemediğini dener.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Gelen veri bir dizi içeriyorsa forEach ile kartlar hâlinde listeler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "İnternet bağlantısını kısa süreliğine kesip hata mesajının çalıştığını test eder.",
+     "h": "Ürününün YZ yanıldığında ne yapacağını karta ekler: örneğin güven düşükse hiçbir şey yapmaz ve LCD&#x27;de &quot;Emin değilim&quot; yazar.",
      "lv": 1
     }
    ]
@@ -320,29 +224,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci çektiği veriyi ve kullandığı kaynağı paylaşır. Kaynağın güvenilirliği birlikte tartışılır.",
+     "h": "Öğrenciler seçtikleri fikri birer cümleyle sınıfa duyurur. Benzer fikirler varsa farklılaştırma yolları kısaca konuşulur.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Kullandığın API&#x27;nin verisi ne kadar güvenilir, nasıl karar verdin? Adresi bilerek bozunca uygulaman ne yaptı? Bir API kullanmadan önce hangi soruları sormalısın?",
+     "h": "Ders şu sorularla değerlendirilir: Bu ihtiyacı nasıl fark ettin? Ürününde yapay zekânın yaptığı iş tam olarak ne? Model yanılırsa Arduino ne yapacak?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Web modülünde öğrenilen HTML, CSS, JavaScript, DOM, dizi ve nesneler ile API konularının artık tamamlandığı belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta Arduino modülüne geçileceği, bu yıl 9. ve 10. sınıfta tanınan parçaların her hafta bir projede birleştirileceği ve ilk projenin Refleks Ölçer Oyunu olacağı söylenerek ders tamamlanır.",
+     "h": "Gelecek hafta ürün için gereken becerileri toplamaya başlayacağımız Arduino modülüne, Refleks Ölçer Oyunu konusuyla geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere tek ve basit bir alan döndüren hazır bir API adresi ve fetch iskeleti verilir. Yalnızca gelen veriden bir değeri ekranda göstermeleri yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden kullanıcının girdiği şehir adı veya arama kelimesi gibi bir değere göre API adresini değiştirip sonuç getirmeleri istenir. Ayrıca birden fazla şehrin verisini bir dizide toplayıp karşılaştırmalı bir tablo hâlinde gösterebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Fikir bulmakta zorlanan öğrencilere üç hazır ürün senaryosu verilir: atığı tanıyıp doğru kutuyu açan geri dönüşüm kutusu, el işaretiyle yanan akıllı lamba, tanıdığı nesnenin adını LCD&#x27;de yazan yardımcı. Öğrenci birini seçip kendi kullanıcısına göre uyarlar.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden ürünlerinde iki yapay zekâ bileşenini birlikte kullanmayı düşünmeleri istenir, örneğin görüntü tanıma ile sesli uyarı. Ayrıca benzer bir ürünün piyasada olup olmadığını araştırıp kendi ürünlerinin farkını bir cümleyle yazabilirler."
  ]
 }

@@ -1,20 +1,21 @@
 {
  "no": 3,
  "meta": {
-  "Konu": "Duyarlı Tasarım ve Sayfa Düzeni",
+  "Konu": "p5.js'e İlk Adım: Çizim, Değişken ve Olay",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Üretken",
-  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Merak eder."
  },
  "kazanim": [
-  "Sayfa düzenini bölümlere ayırır.",
-  "Farklı ekran boyutlarına uyum sağlayan bir düzen kurar."
+  "p5.js Web Editor&#x27;da tuval oluşturur ve temel şekiller çizer.",
+  "Değişken ve koşul kullanarak çizimin davranışını değiştirir.",
+  "Fare ve klavye olaylarına tepki veren bir program yazar."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin geçen haftadan HTML ve CSS dosyaları"
+  "editor.p5js.org adresindeki p5.js Web Editor",
+  "Kareli kâğıt ve kalem"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Geçen haftaki sayfa tarayıcıda açılıp pencere daraltılarak derse başlanır. Düzenin bozulduğu, yazıların taştığı gösterilir. Sınıfa sorulur: &quot;Bu sayfayı telefondan açan biri onu rahat kullanabilir mi?&quot;",
+     "h": "Geçen haftalarda yapay zekânın veriden öğrendiği konuşuldu. Bu haftadan itibaren yapay zekâ uygulamalarını tarayıcıda kendimiz yazacağız. Bunun için önce bir çizim ortamı tanıyacağımız belirtilerek derse başlanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "İngilizce adı responsive olan duyarlı tasarım kavramı tanıtılır: Sayfa, açıldığı ekranın boyutuna göre düzenini kendiliğinden ayarlar. Bugün insanların internete çoğunlukla telefondan bağlandığı belirtilir.",
+     "h": "Sınıfa ekranda fareyi izleyen renkli bir daire gösterilir ve sorulur: &quot;Bunu yapmak için bilgisayara hangi bilgileri vermemiz gerekir?&quot; Cevaplardan üç bilgi çıkarılır: dairenin nerede olacağı, ne büyüklükte olacağı ve hangi renkte olacağı.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir web sayfasının yalnızca geliştiricinin ekranında değil, kullanıcının elindeki her cihazda çalışması gerektiği belirtilir. Üretken bireylerin insanların gerçek ihtiyaçlarına yönelik ürünler ürettiği açıklanır. Telefonda okunmayan bir sayfanın, ne kadar güzel görünürse görünsün ihtiyacı karşılamadığı vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Yeni bir aracı tanırken &quot;bu neyi değiştirirse ne olur?&quot; diye merak etmenin en iyi öğrenme yolu olduğu belirtilir. Araştırmacı bireylerin merak ettiği açıklanır. Bu derste her öğrencinin en az bir sayıyı değiştirip sonucu kendi gözüyle görmesi istenir.",
      "lv": 0
     }
    ]
@@ -46,113 +47,36 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Duyarlı tasarımın ne olduğu anlatılır: Bir sitenin telefon, tablet ve bilgisayarda ayrı ayrı yapılması yerine, aynı sayfa ekran genişliğine göre kendini düzenler. Buna duyarlı (responsive) tasarım denir.",
+     "h": "p5.js tanıtılır: Çizim ve etkileşim için hazırlanmış, ücretsiz bir JavaScript kütüphanesidir. editor.p5js.org adresindeki Web Editor tarayıcıda açılır ve kurulum istemez. Sol tarafta kod, sağ tarafta sonuç görünür. Çalıştırmak için ▶ düğmesine basılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bunun neden önemli olduğu açıklanır: Bugün internet trafiğinin büyük kısmı cep telefonlarından gelir. Telefonda düzgün görünmeyen bir site, kullanıcılarının çoğunu kaybeder.",
+     "h": "<b>Sürüm notu:</b> p5.js Web Editor yeni projeleri p5.js 2 sürümüyle açar. Bu modüldeki kodlar p5.js 1 sürümüne göre yazılmıştır, çünkü 6. haftada kullanılacak ml5.js 0.12.2 yalnızca p5.js 1 ile çalışır. Her yeni projede sağ üstteki dişli simgeli Ayarlar → Library Management → p5.js Version listesinden 1.11.13 seçilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Okulun veya bir haber sitesinin sayfası bilgisayarda yan yana sütunlar hâlinde, telefonda ise alt alta kartlar hâlinde görünür. İki görünümün de aynı sayfa olduğu tarayıcı penceresi daraltılarak gösterilebilir.",
+     "h": "Her p5.js programının iki ana fonksiyonu olduğu anlatılır: setup() başlangıçta bir kez çalışır, draw() ise saniyede yaklaşık 60 kez tekrar eder. Bunun Arduino&#x27;daki setup() ve loop() ile aynı mantık olduğu hatırlatılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Önce sayfanın telefonda doğru ölçeklenmesini sağlayan etiket tanıtılır:",
+     "h": "Koordinat sistemi kareli kâğıtta çizilerek açıklanır: Tuvalin sol üst köşesi (0, 0) noktasıdır. x sağa, y aşağıya doğru büyür. Matematikteki koordinat sisteminden farkı, y&#x27;nin aşağı doğru artmasıdır.",
      "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;!-- telefonda doğru ölçeklenir --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;"
     },
     {
      "t": "li",
-     "h": "Sayfa bölümlere ayrılır ve anlamlı etiketler tanıtılır:",
+     "h": "İlk program birlikte yazılır:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "&lt;body&gt;                              &lt;!-- görünen içerik başlar --&gt;"
+     "h": "function setup() {               // başlangıçta bir kez çalışır"
     },
     {
      "t": "kodsatir",
-     "h": "    &lt;header&gt;                        &lt;!-- sayfanın üst bölümü --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;h1&gt;Site Başlığım&lt;/h1&gt;      &lt;!-- ana başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/header&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;main&gt;                          &lt;!-- ana içerik --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 1&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 2&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 3&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/main&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;footer&gt;                        &lt;!-- sayfanın alt bölümü --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;p&gt;2026 - Tüm hakları saklıdır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/footer&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/body&gt;"
-    },
-    {
-     "t": "li",
-     "h": "Esnek düzen için Flexbox gösterilir:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "main {                              /* main öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    display: flex;                  /* esnek düzen: kutular yan yana */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    flex-wrap: wrap;        /* sığmayınca alt satıra geçer */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    gap: 20px;                      /* kutular arası boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    justify-content: center;        /* yatay hizalama */"
+     "h": "  createCanvas(400, 400);        // 400x400 piksel tuval oluşturur"
     },
     {
      "t": "kodsatir",
@@ -160,39 +84,19 @@
     },
     {
      "t": "kodsatir",
-     "h": ".kart {                             /* kart sınıfının stili */"
+     "h": "function draw() {                // saniyede yaklaşık 60 kez çalışır"
     },
     {
      "t": "kodsatir",
-     "h": "    background-color: #ffffff;      /* arka plan rengi */"
+     "h": "  background(240);               // zemini açık griye boyar"
     },
     {
      "t": "kodsatir",
-     "h": "    padding: 20px;                  /* iç boşluk */"
+     "h": "  fill(255, 120, 0);             // dolgu rengi: turuncu (kırmızı, yeşil, mavi)"
     },
     {
      "t": "kodsatir",
-     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    flex: 1 1 300px;        /* en az 300px, yer varsa büyür */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "img {                               /* img öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    max-width: 100%;        /* görsel taşmaz */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    height: auto;                   /* yükseklik */"
+     "h": "  circle(mouseX, mouseY, 50);    // farenin olduğu yere 50 piksellik daire"
     },
     {
      "t": "kodsatir",
@@ -200,48 +104,89 @@
     },
     {
      "t": "li",
-     "h": "İngilizce adı media query olan medya sorgusu tanıtılır: Belirli bir ekran genişliğinin altında farklı kurallar devreye girer.",
+     "h": "background() satırı silinip program yeniden çalıştırılır. Dairenin iz bıraktığı görülür. Bunun nedeni sorulur: draw() her seferinde ekranı temizlemezse eski çizimler yerinde kalır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Değişken, koşul ve olay eklenir. Daire tıklandıkça büyür, belli bir boyutu geçince küçülür, bir tuşa basılınca rengi değişir:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "@media (max-width: 600px) {  /* 600px ve daha dar ekranlar için */"
+     "h": "let boyut = 50;                  // dairenin çapı"
     },
     {
      "t": "kodsatir",
-     "h": "    main {                          /* main öğelerinin stili */"
+     "h": "let renk;                        // dairenin rengi"
     },
     {
      "t": "kodsatir",
-     "h": "        flex-direction: column;   /* kartlar alt alta */"
+     "h": "function setup() {               // başlangıçta bir kez çalışır"
     },
     {
      "t": "kodsatir",
-     "h": "    .kart {                         /* kart sınıfının stili */"
+     "h": "  createCanvas(400, 400);        // tuval oluşturur"
     },
     {
      "t": "kodsatir",
-     "h": "        flex-basis: auto;   /* yükseklik içerik kadar olur */"
+     "h": "  renk = color(255, 120, 0);     // başlangıç rengi turuncu"
     },
     {
      "t": "kodsatir",
-     "h": "    }"
+     "h": "}"
     },
     {
      "t": "kodsatir",
-     "h": "    }"
+     "h": "function draw() {                // sürekli çalışır"
     },
     {
      "t": "kodsatir",
-     "h": "    h1 {                            /* h1 öğelerinin stili */"
+     "h": "  background(240);               // zemini temizler"
     },
     {
      "t": "kodsatir",
-     "h": "        font-size: 24px;            /* yazı boyutu */"
+     "h": "  fill(renk);                    // dolgu rengini seçer"
     },
     {
      "t": "kodsatir",
-     "h": "    }"
+     "h": "  circle(mouseX, mouseY, boyut); // daireyi çizer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (boyut &gt; 150) {             // daire çok büyüdü mü?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    boyut = 50;                  // ilk boyuta döner"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function mousePressed() {        // fareye tıklanınca çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  boyut = boyut + 10;            // daire 10 piksel büyür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "function keyPressed() {          // bir tuşa basılınca çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  renk = color(random(255), random(255), random(255));  // rastgele renk"
     },
     {
      "t": "kodsatir",
@@ -249,18 +194,13 @@
     },
     {
      "t": "li",
-     "h": "Tarayıcı penceresi daraltılarak kartların alt alta geçtiği canlı olarak gösterilir. Pencereyi daraltmak yerine geliştirici araçlarındaki cihaz görünümü Ctrl+Shift+M ile açılarak bir telefon genişliği de seçilebilir. Kartlar alt alta geçince flex: 1 1 300px kuralındaki 300px artık genişliği değil yüksekliği belirler ve kartlar boş yere uzar. Bu yüzden medya sorgusunda .kart için flex-basis: auto yazılır.",
+     "h": "Python ile farklar tahtada gösterilir: değişken let ile tanımlanır, fonksiyon def yerine function ile yazılır, bloklar girinti yerine süslü parantezle açılıp kapanır. Olay fonksiyonları ise kendimiz çağırmadığımız, bir şey olduğunda tarayıcının çağırdığı fonksiyonlardır.",
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img003.jpg",
-     "cap": "<b>Şekil 3a: </b>Geniş ekranda kartlar Flexbox ile yan yana dizilir."
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img004.jpg",
-     "cap": "<b>Şekil 3b: </b>Ctrl+Shift+M ile açılan geliştirici araçları cihaz görünümünde 400 piksel genişlikte medya sorgusu devreye girer ve kartlar alt alta geçer."
+     "t": "li",
+     "h": "Hata bulma yöntemi gösterilir: Kodda bir parantez silinir ve alttaki konsolda çıkan kırmızı hata mesajı okunur. Mesajın hangi satırı gösterdiğine bakılır.",
+     "lv": 0
     }
    ]
   },
@@ -275,37 +215,27 @@
     },
     {
      "t": "li",
-     "h": "Sayfasına viewport etiketini ekler.",
+     "h": "editor.p5js.org adresinde yeni bir proje açar ve p5.js sürümünü 1.11.13 olarak ayarlar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "İçeriğini header, main ve footer bölümlerine ayırır.",
+     "h": "Fareyi izleyen daire programını yazıp çalıştırır, sonra background() satırını silip farkı gözlemler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu iki görevi tamamlar:",
+     "h": "Tıklamayla büyüyen, tuşla renk değiştiren sürümü yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "main içine section etiketiyle en az üç kart yerleştirip Flexbox ile yan yana dizer.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bir medya sorgusu yazarak dar ekranda kartların alt alta geçmesini sağlar.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Tarayıcı penceresini daraltıp genişleterek düzenin nasıl davrandığını test eder.",
+     "h": "Tuvalin sol yarısında daireyi mavi, sağ yarısında kırmızı gösteren bir koşul ekler (mouseX &lt; width / 2).",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta3_index.html ve stil.css adlarıyla kaydeder.",
+     "h": "Projesini hafta3_ilkadim adıyla kaydeder.",
      "lv": 1
     },
     {
@@ -315,7 +245,12 @@
     },
     {
      "t": "li",
-     "h": "Görsellerin taşmasını engelleyen max-width kuralını ekler.",
+     "h": "rect() ile tuvalin altına bir şerit çizip içine text() ile dairenin boyutunu yazdırır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Bir dizi kullanarak farenin son 20 konumunu tutar ve iz bırakan bir yılan çizer.",
      "lv": 1
     }
    ]
@@ -326,29 +261,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci sayfasını dar ve geniş ekranda göstererek düzenin nasıl değiştiğini paylaşır.",
+     "h": "Birkaç öğrenci çizimini gösterir ve kodda değiştirdiği bir sayının ne işe yaradığını anlatır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Medya sorgusu hangi genişlikte devreye girdi? flex-wrap olmasaydı ne olurdu? Sayfanızı telefonda kullanan biri için neyi değiştirdiniz?",
+     "h": "Ders şu sorularla değerlendirilir: setup() ile draw() arasındaki fark nedir? mousePressed() fonksiyonunu kim çağırıyor? y ekseni neden aşağı doğru büyüyor?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayfanın artık her cihazda okunur olduğu, ancak hâlâ tamamen durağan olduğu, kullanıcıyla etkileşime girmediği fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta sayfaya davranış kazandıracak JavaScript&#x27;e Giriş: Değişken, Koşul, Olay konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta bu ortamda bir fotoğrafın piksellerine ulaşacağımız Bilgisayar Nasıl &quot;Görür&quot;? Görüntü Tanımanın Mantığı konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere bölümleri hazır tanımlanmış bir HTML şablonu verilir. Yalnızca viewport etiketini eklemeleri ve max-width kuralıyla görselin taşmasını engellemeleri yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden dar ekranda açılıp kapanan bir menü tasarlamaları veya CSS Grid ile ikinci bir düzen kurmaları istenir. Ayrıca tarayıcının geliştirici araçlarındaki cihaz görünümünü kullanarak sayfayı farklı telefon boyutlarında test edebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere ilk program hazır verilir. Yalnızca sayıları değiştirip sonucu gözlemlemeleri ve tıklama olayını eklemeleri yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden ekranda zıplayan bir top yapmaları istenir: top kenara çarpınca yönü değişir. Ayrıca topa tıklandığında puan veren küçük bir oyun yazabilirler."
  ]
 }

@@ -80,7 +80,7 @@ window.alert=function(m){g("info",["alert: "+m])};})();<\/script>`;
     pencereler.forEach((p) => {
       const d = p.dataset.dil;
       if (d === "html" && /<(body|!DOCTYPE|html|div|p|h\d|button|label|input|section|main|ul)\b/i.test(p.dataset.kod)) { grup = { html: p.dataset.kod, uyeler: [p] }; p._grup = grup; }
-      else if (grup && d !== "json") { grup.uyeler.push(p); p._grup = grup; }
+      else if (grup && d !== "json" && d !== "md") { grup.uyeler.push(p); p._grup = grup; }
     });
     // Grubu olmayan JS/p5 parçaları: önceki pencerede tanımlanan adları kullanıyorsa o pencereler de çalıştırılır
     const tanimlar = (k) => new Set([...k.matchAll(/\b(?:const|let|var|function)\s+([A-Za-z_$][\w$]*)/g)].map((m) => m[1]));
@@ -100,7 +100,7 @@ window.alert=function(m){g("info",["alert: "+m])};})();<\/script>`;
     pencereler.forEach((p) => {
       if (p.dataset.webBagli) return; p.dataset.webBagli = "1";
       const d = p.dataset.dil;
-      if (d === "json") return;
+      if (d === "json" || d === "md") return;
       if (d === "html" && !/<(body|!DOCTYPE|html|div|p|h\d|button|label|input|section|main|ul|header)\b/i.test(p.dataset.kod)) return;
       if (d === "css" && !p._grup) return;
       // p5 parçası: ne kendi setup/draw/olay fonksiyonu var ne de çalıştırılabilecek taban çizim

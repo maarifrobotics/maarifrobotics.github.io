@@ -1,22 +1,21 @@
 {
  "no": 30,
  "meta": {
-  "Konu": "Bitirme Projesi: Kapsam ve Planlama",
+  "Konu": "YZ Çıktısını Denetlemek: Doğruluk, Erişilebilirlik ve Telif",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
-  "Davranış Göstergesi": "Yapacaklarını önem sırasına göre planlar."
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Başkalarının hakkına riayet eder."
  },
  "kazanim": [
-  "Projesinin kapsamını gerçekçi biçimde belirler.",
-  "Yapılacak işleri önem sırasına koyarak bir çalışma takvimi oluşturur.",
-  "Olası zorlukları önceden öngörüp önlem planı hazırlar."
+  "YZ desteğiyle hazırlanan site içeriğini ve kodunu bir kontrol listesiyle denetler.",
+  "Sitesini erişilebilirlik açısından test eder ve bulduğu sorunları düzeltir.",
+  "Kullandığı görsel, yazı tipi ve kod kaynaklarını belirtir ve YZ kullanımını açıkça beyan eder."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve internet erişimi",
+  "Öğrenci bilgisayarları, internet erişimi ve Chrome veya Edge tarayıcısı",
   "Projeksiyon veya akıllı tahta",
-  "Öğrencilerin geçen haftadan proje fikirleri",
-  "&quot;Proje Planım&quot; çalışma kâğıdı",
-  "Malzeme listesi için kâğıt ve kalem"
+  "Öğrencilerin tanıtım siteleri ve prompt günlükleri",
+  "Yazdırılmış denetim listesi"
  ],
  "araclar": [],
  "baglanti": null,
@@ -27,22 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Geçen haftaki fikirlerin bu hafta gerçekçi bir plana dönüştürüleceği belirtilerek derse başlanır. Elde yalnızca iki ders saati üretim zamanı kaldığı hatırlatılır.",
+     "h": "Sınıfa YZ ile hazırlanmış örnek bir tanıtım sayfası yansıtılarak derse başlanır. Sayfada üç gizli sorun vardır: ürünün yapamadığı &quot;su geçirmez&quot; iddiası, başka bir siteden izinsiz alınmış bir fotoğraf ve açıklaması olmayan görseller. Öğrencilerden sorunları bulmaları istenir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sınıfa bir soru sorulur: &quot;Bir proje neden yarım kalır?&quot; Cevaplar tahtaya yazılır: çok büyük tutulması, malzemenin eksik olması, zamanın kötü kullanılması, önce süslemeye başlanması.",
+     "h": "Bulunan sorunlar tartışılır: YZ çok hızlı içerik üretir, ama ürettiğinin doğru, adil ve herkes için kullanılabilir olduğunu kontrol etmek sitenin sahibinin işidir. Sitedeki her cümlenin ve her satırın sorumluluğu YZ&#x27;de değil, takımdadır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Kapsam belirleme kavramı tanıtılır: neyi yapacağına karar vermek kadar, neyi yapmayacağına karar vermek de plandır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Sınırlı sürede bir işi bitirmenin, yapılacakları önem sırasına koymaktan geçtiği belirtilir. Sorumluluk sahibi bireylerin yapacaklarını önem sırasına göre planladığı açıklanır. &quot;Olmazsa olmaz&quot; ile &quot;vakit kalırsa&quot; arasındaki ayrımı baştan yapmanın, projeyi zamanında bitirmenin anahtarı olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir fotoğrafın, bir yazının ya da bir kodun arkasında emeği olan biri bulunduğu belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Kaynak göstermenin hem bu emeğe saygı hem de sitenin güvenilirliği için gerekli olduğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -53,78 +47,112 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Kapsam belirlemenin önemi anlatılır: Projeler çoğunlukla fazla özellik eklenmeye çalışıldığı için bitmez. Önce mutlaka olması gereken özellikler, sonra zaman kalırsa eklenecekler ayrı ayrı yazılır.",
+     "h": "Denetim listesi dağıtılır ve her başlık bir örnekle açıklanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Başlık",
+       "Kontrol sorusu"
+      ],
+      [
+       "Doğruluk",
+       "Sitedeki her iddiayı ürün gerçekten yapıyor mu?"
+      ],
+      [
+       "Telif ve lisans",
+       "Her görselin, yazı tipinin ve kod parçasının kaynağı belli mi, kullanım izni var mı?"
+      ],
+      [
+       "Erişilebilirlik",
+       "Görsellerin alt açıklaması, form alanlarının etiketi var mı? Yazı okunur mu?"
+      ],
+      [
+       "Gizlilik",
+       "Form kişisel bilgi topluyor mu, buna gerçekten ihtiyaç var mı?"
+      ],
+      [
+       "Kod güvenliği",
+       "Kullanıcının yazdığı metin sayfaya innerHTML ile mi ekleniyor?"
+      ],
+      [
+       "Şeffaflık",
+       "Sitede YZ desteği kullanıldığı belirtiliyor mu?"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Kod güvenliği için YZ&#x27;nin sıkça önerdiği bir kod gösterilir. Formdan gelen isim sayfaya innerHTML ile yazılırsa, birinin isim yerine HTML kodu yazarak sayfayı bozabileceği canlı olarak gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "// YZ&#x27;nin önerisi: kullanıcı girdisi HTML olarak yorumlanır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "mesaj.innerHTML = &quot;Teşekkürler &quot; + isim.value + &quot;!&quot;;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// Güvenli hâli: girdi yalnızca düz metin olarak gösterilir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "mesaj.textContent = &quot;Teşekkürler &quot; + isim.value + &quot;!&quot;;"
+    },
+    {
+     "t": "li",
+     "h": "Erişilebilirlik testi gösterilir: Chrome&#x27;da sağ tık → İncele → Lighthouse sekmesinde yalnızca Accessibility seçilip Analyze page load düğmesine basılır. Rapor 100 üzerinden bir puan ve düzeltilmesi gereken maddeleri listeler. Ayrıca sayfa yalnızca Tab tuşuyla gezilerek klavyeyle kullanılabilirliği denenir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Planlamanın nasıl yapıldığı açıklanır: İş küçük görevlere bölünür, her göreve bir sorumlu ve bir tarih atanır. Böylece takım projenin hangi aşamada olduğunu her an görebilir.",
+     "h": "Sitenin altına eklenecek kaynaklar ve YZ beyanı bölümü birlikte yazılır:",
      "lv": 0
     },
     {
-     "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Yazılım şirketleri yeni bir uygulamayı önce en temel özellikleriyle çıkarır, kullanıcı geri bildirimlerine göre özellik ekler. Buna &quot;en küçük çalışan ürün&quot; yaklaşımı denir.",
-     "lv": 0
+     "t": "kodsatir",
+     "h": "&lt;footer&gt;                            &lt;!-- sayfanın alt bölümü --&gt;"
     },
     {
-     "t": "li",
-     "h": "Öncelik belirleme yöntemi tanıtılır. Yapılacaklar üçe ayrılır:",
-     "lv": 0
+     "t": "kodsatir",
+     "h": "  &lt;h2&gt;Kaynaklar&lt;/h2&gt;                &lt;!-- bölüm başlığı --&gt;"
     },
     {
-     "t": "li",
-     "h": "<b>Çekirdek:</b> bu olmazsa proje olmaz, örneğin sensörün okuması ve uyarı vermesi,",
-     "lv": 1
+     "t": "kodsatir",
+     "h": "  &lt;ul&gt;"
     },
     {
-     "t": "li",
-     "h": "<b>Önemli:</b> olursa proje güçlenir, örneğin ekranda gösterim, arayüz düzeni,",
-     "lv": 1
+     "t": "kodsatir",
+     "h": "    &lt;li&gt;Ürün fotoğrafları: takımımız&lt;/li&gt;"
     },
     {
-     "t": "li",
-     "h": "<b>İsteğe bağlı:</b> vakit kalırsa, örneğin kutu tasarımı, ek özellikler, animasyon,",
-     "lv": 1
+     "t": "kodsatir",
+     "h": "    &lt;li&gt;Yazı tipi: Google Fonts, Open Font License&lt;/li&gt;"
     },
     {
-     "t": "li",
-     "h": "Kural belirtilir: çekirdek tamamlanmadan diğerlerine geçilmez. Süslemeyle başlayıp işlevi yetiştiremeyen projelerin en sık yapılan hata olduğu vurgulanır.",
-     "lv": 0
+     "t": "kodsatir",
+     "h": "    &lt;li&gt;Simgeler: kaynak sitesi ve lisansı&lt;/li&gt;"
     },
     {
-     "t": "li",
-     "h": "Bir örnek proje tahtada bu üçe ayrılarak çözümlenir.",
-     "lv": 0
+     "t": "kodsatir",
+     "h": "  &lt;/ul&gt;"
     },
     {
-     "t": "li",
-     "h": "İki haftalık takvim örneği yazılır:",
-     "lv": 0
+     "t": "kodsatir",
+     "h": "  &lt;p&gt;Bu sitenin metinleri ve kodu yazılırken YZ aracından öneri alındı."
     },
     {
-     "t": "li",
-     "h": "<b>31. hafta:</b> çekirdek işlev çalışır hâle getirilir, test edilir",
-     "lv": 1
+     "t": "kodsatir",
+     "h": "     Bütün öneriler takımımız tarafından kontrol edildi ve düzenlendi.&lt;/p&gt;"
     },
     {
-     "t": "li",
-     "h": "<b>31. hafta sonu:</b> eksikler belirlenir, evde tamamlanacaklar not edilir",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>32. hafta:</b> son düzeltmeler, sunum hazırlığı ve fuar",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Risk planlama tanıtılır: &quot;ya olmazsa?&quot; sorusunun önceden sorulması. Malzeme gelmezse, kod çalışmazsa, sensör bozulursa ne yapılacağının B planı olarak yazılması istenir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Malzeme listesinin bugün kesinleştirilmesi gerektiği, eksik malzemenin gelecek haftaya kadar tamamlanacağı belirtilir.",
-     "lv": 0
+     "t": "kodsatir",
+     "h": "&lt;/footer&gt;"
     }
    ]
   },
@@ -134,37 +162,37 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Öğrenciler &quot;Proje Planım&quot; kâğıdında sırasıyla şu adımları tamamlar:",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Projesinin adını ve çözdüğü sorunu yazar.",
+     "h": "Prompt günlüğünü açar ve YZ&#x27;den alınan her öneri için sitede nerede kullanıldığını bulur.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Projenin somut çıktısını tanımlar. Örneğin &quot;Çalışan bir sera takip sistemi ve web paneli&quot; yazılabilir.",
+     "h": "Denetim listesindeki altı başlığı kendi sitesinde tek tek kontrol eder ve bulduğu her sorunu bir issue olarak yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Yapılacak tüm işleri madde madde listeler.",
+     "h": "Lighthouse erişilebilirlik testini çalıştırır, puanını not eder ve en az üç sorunu düzeltip testi yeniden çalıştırır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Bu maddeleri çekirdek, önemli ve isteğe bağlı olarak üçe ayırır.",
+     "h": "Kullanıcı girdisini sayfaya yazan her yerde innerHTML yerine textContent kullanıldığını kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "İhtiyaç duyacağı malzeme, sensör ve yazılımları listeler. Eksik olanları işaretler.",
+     "h": "Sitesine kaynaklar ve YZ beyanı bölümünü ekler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "İki haftalık çalışma takvimini yazar. Hangi işin hangi derste yapılacağını belirler.",
+     "h": "<b>Haftanın commit&#x27;i:</b> Düzeltmeleri yükler, her düzeltmenin commit mesajında ilgili issue&#x27;yu Closes #numara ile kapatır.",
      "lv": 1
     },
     {
@@ -174,12 +202,12 @@
     },
     {
      "t": "li",
-     "h": "Öngördüğü en az iki zorluğu ve bunlara karşı B planını not eder.",
+     "h": "validator.w3.org adresindeki HTML doğrulayıcıya sitesinin bağlantısını ya da kodunu verir ve çıkan hataları düzeltir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Planını bir arkadaşına gösterip &quot;bu iki haftada biter mi?&quot; diye sorar ve gerekiyorsa kapsamı daraltır.",
+     "h": "Bir takım arkadaşıyla siteleri değiştirerek birbirlerinin sitesini denetim listesine göre denetler.",
      "lv": 1
     }
    ]
@@ -190,29 +218,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci planını paylaşır. Kapsamın gerçekçi olup olmadığı sınıfça değerlendirilir. Fazla iddialı planlar birlikte sadeleştirilir.",
+     "h": "Birkaç öğrenci Lighthouse puanının düzeltmelerden önceki ve sonraki hâlini paylaşır ve en çok neyi düzelttiğini anlatır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Projenin çekirdek işlevi nedir? Planından neyi çıkarmak zorunda kaldın? Öngördüğün en büyük risk ne ve B planın var mı?",
+     "h": "Ders şu sorularla değerlendirilir: YZ&#x27;nin önerisinde bulduğunuz en ciddi sorun neydi? Kaynak göstermek neden hem etik hem de güvenilirlik meselesi? Sitenizi görme engelli bir kullanıcı nasıl kullanır?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Eksik malzemesi olan öğrencilerin gelecek haftaya kadar tamamlaması gerektiği hatırlatılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta planın hayata geçirileceği Bitirme Projesi: Geliştirme Atölyesi konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta denetlenmiş sitenin yayına gireceği Yayın ve Kullanıcı Testi: Ürün Sitem İnternette konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere yapılacak işleri bölünmüş hâlde içeren bir plan şablonu verilir. Yalnızca çekirdek işlevi belirlemeleri ve malzeme listesini çıkarmaları yeterlidir. Kapsam öğretmenle birlikte sadeleştirilir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden projelerini alt görevlere bölüp her birine süre tahmini yazmaları istenir. Ayrıca projelerini nasıl test edeceklerini gösteren bir test listesi hazırlayabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden denetim listesindeki doğruluk, erişilebilirlik ve şeffaflık başlıklarını kontrol etmeleri ve kaynaklar bölümünü eklemeleri istenir. Lighthouse testi öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sitelerini ekran okuyucuyla, örneğin Windows&#x27;taki Ekran Okuyucu ya da NVDA ile dinlemeleri ve anlaşılmayan yerleri düzeltmeleri istenir. Ayrıca sitelerinin mobil görünümünde Lighthouse performans puanını da inceleyebilirler."
  ]
 }

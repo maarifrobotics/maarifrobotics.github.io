@@ -1,21 +1,21 @@
 {
  "no": 22,
  "meta": {
-  "Konu": "Yapay Zekâ Nedir? Kural Tabanlı Sistemden Öğrenen Sisteme",
+  "Konu": "Ürünümü Anlatmak: Hedef Kitle, Slogan ve YZ ile Metin Yazımı",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Araştırmacı",
-  "Davranış Göstergesi": "Eleştirel düşünür."
+  "Erdemli İnsan Nitelikleri": "Girişimci",
+  "Davranış Göstergesi": "Görüşlerini ikna edici bir dille ifade eder."
  },
  "kazanim": [
-  "Kural tabanlı sistem ile öğrenen sistem arasındaki farkı açıklar.",
-  "Yapay zekânın günlük hayattaki kullanım alanlarını örneklerle tanır.",
-  "Bir problemin kuralla mı yoksa öğrenmeyle mi çözülmesi gerektiğini değerlendirir."
+  "Ürününün hedef kitlesini ve bu kitleye sunduğu faydayı tanımlar.",
+  "Rol, bağlam, görev, biçim ve kısıtlardan oluşan açık istemler yazar.",
+  "YZ ile ürettiği metni doğruluk ve dürüstlük açısından düzenleyip kendi sözleriyle son hâline getirir."
  ],
  "materyal": [
   "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Öğrencilerin geçen haftadan Arduino projeleri",
-  "Tartışma için örnek görsel ve senaryolar"
+  "Okulun izin verdiği ücretsiz bir YZ sohbet aracı",
+  "21. haftada açılan GitHub proje deposu"
  ],
  "araclar": [],
  "baglanti": null,
@@ -26,22 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Arduino modülünde kurulan projeler hatırlatılarak derse başlanır. 12. haftadaki akıllı saksının kodu tahtaya yansıtılır ve if (isik &lt; ISIK_ESIGI) satırı gösterilir. Sınıfa sorulur: &quot;Bu eşiği kim belirledi?&quot; Cevap nettir: öğrenciler ölçerek belirledi.",
+     "h": "Sınıfa iki tanıtım cümlesi gösterilerek derse başlanır: &quot;Bu kalemlik Arduino, servo ve görüntü sınıflandırma modeli içerir.&quot; ve &quot;Kalemini göster, kalemlik açılsın.&quot; Hangisinin bir müşteriyi daha çok etkileyeceği sorulur.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ardından zorlayıcı bir soru sorulur: &quot;Peki bir fotoğrafta kedi mi köpek mi olduğunu anlayan bir sistem yazsaydık, eşiği neye göre koyardık? Kediyi kediden yapan sayı hangisi?&quot;",
+     "h": "Farkın, ilk cümlenin ürünün ne olduğunu, ikincisinin ise kullanıcıya ne kazandırdığını anlatması olduğu ortaya çıkarılır. Bu hafta web sitesinin içeriği, yani sitede ne söyleneceği hazırlanacaktır. Kod 23. haftada başlayacaktır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sınıf birkaç dakika bunu tartışır. Kural yazmanın imkânsızlaştığı noktada yapay zekâ kavramı tanıtılır: kuralı insanın yazmadığı, sistemin çok sayıda örneğe bakarak kuralı kendisinin çıkardığı yaklaşım.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Yapay zekâ hakkında çok konuşulduğu, ancak söylenenlerin bir kısmının abartı, bir kısmının yanlış olduğu belirtilir. Araştırmacı bireylerin eleştirel düşündüğü açıklanır. Bu modülün amacının yapay zekâya hayranlık duymak ya da korkmak değil, ne yapabildiğini ve ne yapamadığını ayırt edebilmek olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> İyi bir tanıtımın abartı ya da yalan değil, ürünün gerçek faydasını açık ve etkileyici biçimde anlatmak olduğu belirtilir. Girişimci bireylerin görüşlerini ikna edici bir dille ifade ettiği açıklanır. İkna etmenin dürüstlükle birlikte değerli olduğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -52,77 +47,67 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Yapay zekânın ne olduğu anlatılır: Geleneksel programlarda kuralları insan yazar. Makine öğrenmesinde ise insan örnekler verir, bilgisayar bu örneklerden kuralları kendisi çıkarır.",
+     "h": "Hedef kitle kavramı açıklanır: Ürünü kim kullanacak, hangi sorunu yaşıyor, ürün ona ne kazandırıyor? Her takım hedef kullanıcısını tek bir kişi gibi tarif eder: yaşı, günü nasıl geçiyor, ürünü nerede kullanacak.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Hangi problemlerde yapay zekânın gerektiği açıklanır: Kuralı kolayca yazılabilen işler (&quot;sıcaklık 28&#x27;i geçerse kapağı aç&quot;) için yapay zekâya gerek yoktur. Bir fotoğrafta kedi olup olmadığını anlamak gibi kuralı yazılamayan işlerde öğrenen sistemler kullanılır.",
+     "h": "Sitenin içeriği için üç parça birlikte tanımlanır: <b>Slogan:</b> en fazla altı kelimelik akılda kalan cümle. <b>Tanıtım metni:</b> sorun, çözüm ve fayda sırasıyla üç ya da dört cümle. <b>Özellikler:</b> her biri kullanıcıya bir fayda anlatan üç madde.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: E-posta servislerinin istenmeyen postaları ayırması, kullanıcıların &quot;spam&quot; diye işaretlediği milyonlarca örnekten öğrenen modellerle yapılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "İki yaklaşım tahtada karşılaştırılır:",
+     "h": "İyi bir istemin parçaları tabloyla gösterilir:",
      "lv": 0
     },
     {
      "t": "tablo",
      "satirlar": [
       [
-       "",
-       "Kural tabanlı sistem",
-       "Öğrenen sistem"
+       "Parça",
+       "Soru",
+       "Örnek"
       ],
       [
-       "Kuralı kim yazar?",
-       "İnsan",
-       "Sistem, veriden çıkarır"
+       "Rol",
+       "YZ kim gibi davranmalı?",
+       "Sen bir ürün tanıtım yazarısın."
       ],
       [
-       "Neye ihtiyaç duyar?",
-       "Net bir mantık",
-       "Çok sayıda örnek, yani veri"
+       "Bağlam",
+       "Ürün ne, kim için?",
+       "Ürünüm, kameraya gösterilen kalemi tanıyıp kapağını açan bir kalemlik. Kullanıcılar ortaokul öğrencileri."
       ],
       [
-       "Ne zaman uygun?",
-       "Kural açıkça yazılabiliyorsa",
-       "Kural yazılamayacak kadar karmaşıksa"
+       "Görev",
+       "Ne istiyorum?",
+       "Bu ürün için 5 farklı slogan öner."
       ],
       [
-       "Sonucu",
-       "Her zaman aynı, öngörülebilir",
-       "Olasılığa dayalı, yanılabilir"
+       "Biçim",
+       "Cevap nasıl görünmeli?",
+       "Her slogan en fazla 6 kelime, numaralı liste."
       ],
       [
-       "Örnek",
-       "Karanlıkta yanan lamba",
-       "Fotoğraftaki nesneyi tanıma"
+       "Kısıtlar",
+       "Neye dikkat etmeli?",
+       "Ürünün yapamadığı bir şeyi vaat etme. Türkçe yaz."
       ]
      ]
     },
     {
      "t": "li",
-     "h": "Önemli bir nokta vurgulanır: öğrenen sistem &quot;kesin cevap&quot; değil, &quot;en olası cevap&quot; üretir. Bu yüzden %100 doğruluk beklenemez, yanılabilir.",
+     "h": "Aynı görev önce tek cümlelik kısa bir istemle, sonra beş parçalı istemle YZ aracına sorulur. İki cevap yan yana yansıtılarak karşılaştırılır. Açık istemin daha kullanılabilir sonuç verdiği gösterilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Yapay zekânın günlük hayattaki örnekleri sınıfça bulunur ve tahtaya yazılır: telefon kilidini açan yüz tanıma, sesli asistanlar, çeviri uygulamaları, video ve müzik önerileri, e-posta spam filtresi, banka dolandırıcılık tespiti.",
+     "h": "Prompt günlüğü tanıtılır. Web modülü boyunca YZ&#x27;ye sorulan her önemli istem depodaki prompt-gunlugu.md dosyasına şu başlıklarla yazılacaktır: tarih, istem, YZ&#x27;nin önerisi (kısaca), ne aldım ve neden, ne değiştirdim. 30. haftada sitenin YZ çıktıları bu günlük üzerinden denetlenecektir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Her örnek için &quot;bu neden kuralla yazılamazdı?&quot; sorusu tartışılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Bir ayrım daha yapılır: her otomatik sistem yapay zekâ değildir. Bir çamaşır makinesi programı, bir trafik lambası zamanlayıcısı ya da geçen haftaki projeler otomasyondur, yapay zekâ değildir. Bu ayrımın çoğu haberde karıştırıldığı belirtilir.",
+     "h": "YZ ile metin yazmanın üç kuralı tahtaya yazılır: Kişisel bilgi, takım arkadaşlarının adı ya da fotoğrafı YZ aracına yazılmaz. YZ&#x27;nin ürüne eklediği, ürünün gerçekte yapamadığı özellikler silinir. Son metin kopyalanmaz, takımın kendi sözleriyle yeniden yazılır.",
      "lv": 0
     }
    ]
@@ -138,57 +123,32 @@
     },
     {
      "t": "li",
-     "h": "Kendi Arduino projesini inceleyip kaç tane insan tarafından yazılmış kural içerdiğini sayar.",
+     "h": "Hedef kullanıcısını üç cümleyle tarif eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Verilen sekiz senaryoyu &quot;kuralla çözülür&quot; ve &quot;öğrenmeyle çözülür&quot; diye sınıflandırır ve her biri için tek cümlelik gerekçe yazar:",
+     "h": "Beş parçalı istemle YZ aracından slogan önerileri ister. Önerilerden birini seçer ya da önerilerden yola çıkarak kendi sloganını yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sıcaklık 30 dereceyi geçince fan çalıştırmak",
-     "lv": 2
+     "h": "Tanıtım metnini ve üç özelliği önce kendisi yazar, sonra YZ aracından metnini daha akıcı ve ikna edici hâle getirmek için öneri ister.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Bir sesin hangi şarkıya ait olduğunu bulmak",
-     "lv": 2
+     "h": "YZ&#x27;nin metne eklediği her iddiayı ürünüyle karşılaştırır. Ürünün yapamadığı bir şey varsa siler.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Asansörü çağrılan kata göndermek",
-     "lv": 2
+     "h": "Son metni tanitim.md, kullandığı istemleri prompt-gunlugu.md dosyasına yazıp depoya yükler.",
+     "lv": 1
     },
     {
      "t": "li",
-     "h": "Bir e-postanın spam olup olmadığına karar vermek",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "El yazısıyla yazılmış bir rakamı okumak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Şifre doğruysa kapıyı açmak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bir metnin hangi dilde yazıldığını anlamak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Öğrencinin notunu ortalamaya göre hesaplamak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Günlük hayatında kullandığı bir uygulamayı seçip içindeki yapay zekâ özelliğini bulur ve nasıl çalışıyor olabileceğini tahmin eder.",
+     "h": "<b>Haftanın commit&#x27;i:</b> 21. haftada açtığı &quot;Slogan ve tanıtım metni&quot; issue&#x27;sunu kapatır.",
      "lv": 1
     },
     {
@@ -198,12 +158,12 @@
     },
     {
      "t": "li",
-     "h": "Bu sistemin hangi durumda yanılabileceğini düşünüp bir örnek yazar.",
+     "h": "Sitede yer alacak, kullanıcının aklına gelebilecek üç soru ve cevaptan oluşan bir Sıkça Sorulan Sorular bölümü hazırlar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "&quot;Yapay zekânın yapamadığı bir şey&quot; başlığı altında en az bir madde yazar ve gerekçelendirir.",
+     "h": "Aynı tanıtım metnini farklı bir hedef kitle için, örneğin öğretmenler için yeniden yazar ve iki metin arasındaki farkları not eder.",
      "lv": 1
     }
    ]
@@ -214,29 +174,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Öğrenciler sınıflandırmalarını paylaşır. Tartışmalı çıkan senaryolar birlikte değerlendirilir. Bazı problemlerin her iki yolla da çözülebildiği, ancak birinin daha verimli olduğu fark ettirilir.",
+     "h": "Takımlar sloganlarını okur. Sınıf her sloganı dinleyip ürünün ne yaptığını tahmin eder. Tahmin doğruysa slogan işini yapmıştır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Kuralla çözülebilecek bir problemi yapay zekâya bırakmak mantıklı mı, neden? Yapay zekânın yanıldığı bir anla karşılaştın mı? Otomasyon ile yapay zekâyı nasıl ayırt edersin?",
+     "h": "Ders şu sorularla değerlendirilir: Kısa istem ile beş parçalı istem arasındaki fark neydi? YZ&#x27;nin önerisinde neyi değiştirmek zorunda kaldınız, neden? İkna edici olmak ile abartmak arasındaki çizgi nerede?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Öğrenen bir sistemin kuralı veriden çıkardığı, dolayısıyla en kritik unsurun veri olduğu belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta bu sistemlerin yakıtını inceleyeceğimiz Veri: Yapay Zekânın Yakıtı konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta bu metinleri bir web sayfasına yerleştireceğimiz İnternet Nasıl Çalışır ve HTML&#x27;e Giriş konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere sekiz senaryo yerine dört net senaryo verilir. Yalnızca &quot;bunu bir insan kuralla yazabilir mi?&quot; tek sorusuna odaklanmaları yeterlidir. Gerekçeyi sözlü olarak ifade edebilirler.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden hem kuralla hem öğrenmeyle çözülebilecek bir problem bulup iki yaklaşımın avantaj ve dezavantajlarını karşılaştırmaları istenir. Ayrıca yapay zekâ, makine öğrenmesi ve derin öğrenme kavramları arasındaki ilişkiyi araştırıp sınıfa kısaca aktarabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere istem tablosu boşluklu bir şablon olarak verilir. Yalnızca bağlam ve görev satırlarını kendi ürünlerine göre doldurmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden YZ aracına ürünlerini eleştiren bir müşteri rolü vermeleri istenir: &quot;Bu ürünü almak istemeyen bir veli gibi düşün, üç itiraz yaz.&quot; Bu itirazlara cevap veren cümleleri tanıtım metnine ekleyebilirler."
  ]
 }

@@ -1,1 +1,1306 @@
-{"no": 13, "meta": {"Konu": "Kartlı Kapı ve Alarm Sistemi", "Süre": "40 Dakika", "Erdemli İnsan Nitelikleri": "Güvenilir", "Davranış Göstergesi": "Başkalarının hakkına riayet eder."}, "kazanim": ["RFID okuyucu, PIR sensörü, IR kumanda, servo, buzzer ve LCD&#x27;yi tek bir güvenlik sisteminde birleştirir.", "Sistemi kapalı, kurulu, alarm ve kilitli gibi modlarla yönetir.", "Kimin hangi işlemi yapabileceğini belirleyen yetki kurallarını tasarlar."], "materyal": ["MFRC522 ve IRremote kütüphaneleri 10. sınıftan kurulu Arduino IDE ve öğrenci bilgisayarları", "Projeksiyon veya akıllı tahta", "Arduino UNO, breadboard, jumper kablolar", "RC522 RFID okuyucu ve kart/anahtarlık, HC-SR501 PIR, IR alıcı ve kumanda, SG90 servo, aktif buzzer, 16x2 I2C LCD"], "araclar": [], "baglanti": null, "akis": [{"baslik": "Giriş", "dk": 10, "bloklar": [{"t": "li", "h": "Okul veya apartman girişlerindeki kartlı kapılar hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Alarmı kumandası olan herkes kapatabilseydi güvenli olur muydu? Biri yanlış kartla 100 kez denese ne olmalı?&quot;", "lv": 0}, {"t": "li", "h": "Bu sorulardan yetki kavramı çıkarılır: bir sistemde her işlemi herkes yapamaz. Bu projede kumandanın yalnızca alarmı kurabileceği, kapatmanın ise yalnızca yetkili kartla mümkün olacağı belirtilir.", "lv": 0}, {"t": "li", "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir güvenlik sisteminin, başkalarının evini, eşyasını ve mahremiyetini korumak için kurulduğu belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Kart numaralarının da kişisel bilgi olduğu, başkasının kartını izinsiz okutmanın, kopyalamaya çalışmanın veya sistemi denemek için zorlamanın kabul edilemeyeceği vurgulanır.", "lv": 0}]}, {"baslik": "Keşfetme", "dk": 10, "bloklar": [{"t": "li", "h": "Güvenlik sistemlerinin katmanları anlatılır: İyi bir güvenlik sistemi birden fazla katmandan oluşur: kimlik doğrulama (kart), algılama (hareket sensörü) ve uyarı (siren). Bir katman aşılsa bile diğeri çalışır.", "lv": 0}, {"t": "li", "h": "Deneme sınırının neden konduğu açıklanır: Yanlış kart veya şifre denemesi sınırsız olursa biri bütün olasılıkları sırayla deneyebilir. Birkaç yanlış denemeden sonra sistemi bir süre kilitlemek bu saldırıyı zorlaştırır.", "lv": 0}, {"t": "li", "h": "Gerçek hayattan bir örnek verilir: Telefonlar art arda yanlış şifre girilince bir süre kilitlenir. Bina giriş sistemleri de kart, kamera ve alarmı birlikte kullanır.", "lv": 0}, {"t": "li", "h": "Sistemin dört modu tahtaya yazılır:", "lv": 0}, {"t": "li", "h": "KAPALI: alarm devre dışıdır. Yetkili kart okutulunca kapı 3 saniye açılır.", "lv": 1}, {"t": "li", "h": "KURULU: kumandanın &quot;1&quot; tuşuyla kurulur. PIR hareket algılarsa ALARM moduna geçilir.", "lv": 1}, {"t": "li", "h": "ALARM: siren çalar. Yalnızca yetkili kart alarmı kapatır.", "lv": 1}, {"t": "li", "h": "KILITLI: üst üste 3 yanlış kart okutulursa sistem 30 saniye hiçbir kartı kabul etmez.", "lv": 1}, {"t": "li", "h": "Devre: RC522 SPI pinleri 10–13, RST 9, besleme 3.3V. PIR OUT → 2. IR alıcı OUT → ~3. Servo → ~6. Aktif buzzer → 8. LCD A4/A5. Pin planı notu: IRremote kütüphanesi tone() ile aynı zamanlayıcıyı kullandığı için bu projede pasif buzzer yerine digitalWrite ile öten aktif buzzer kullanılır. Bu durum 10. sınıfın 24. haftasında da görülmüştü.", "lv": 0}, {"t": "img", "src": "gorseller/img020.jpg", "cap": "<b>Şekil 13a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."}, {"t": "widget", "tip": "ardbb", "src": "gorseller/img021.jpg", "cap": "<b>Şekil 13b: Breadboard üzerinde kurulum. </b>RC522 3.3V ile beslenir. 5V&#x27;a bağlanırsa zarar görebilir. Buzzer aktif tiptir. VS1838B alıcının bacak sırası, yuvarlak çıkıntı size bakarken soldan sağa OUT, GND, VCC&#x27;dir. PIR&#x27;ın uç sırası üreticiye göre değişebilir. Kartın üzerindeki yazılara bakılır. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.", "spec": {"ogeler": [{"tur": "modul", "tip": "lcd", "pinler": ["GND", "VCC", "SDA", "SCL"], "bag": {"GND": null, "VCC": null, "SDA": 18, "SCL": 19}}, {"tur": "modul", "tip": "rc522", "pinler": ["SDA", "SCK", "MOSI", "MISO", "RST", "GND", "3.3V"], "bag": {"SDA": 10, "SCK": 13, "MOSI": 11, "MISO": 12, "RST": 9, "GND": null, "3.3V": null}}, {"tur": "modul", "tip": "pir", "pinler": ["VCC", "GND", "OUT"], "bag": {"VCC": null, "GND": null, "OUT": 2}, "pin": 2}, {"tur": "kablo", "renk": "#222", "a": {"ard": "GND"}, "b": {"ray": "-", "sut": 1}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"ard": "5V"}, "b": {"ray": "+", "sut": 2}}, {"tur": "buzzer", "arti": ["g", 3], "eksi": ["g", 6], "pin": 8}, {"tur": "ir", "bacak": {"OUT": ["f", 9], "GND": ["f", 10], "VCC": ["f", 11]}, "pin": 3}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 6]}, "b": {"ray": "-", "sut": 6}}, {"tur": "kablo", "renk": "#222", "a": {"d": ["j", 10]}, "b": {"ray": "-", "sut": 10}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"d": ["j", 11]}, "b": {"ray": "+", "sut": 11}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"ard": "8"}, "b": {"d": ["j", 3]}}, {"tur": "kablo", "renk": "#f2b705", "a": {"ard": "3"}, "b": {"d": ["j", 9]}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "lcd", "p": "GND"}, "b": {"ray": "-", "sut": 29}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"mod": "lcd", "p": "VCC"}, "b": {"ray": "+", "sut": 30}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "lcd", "p": "SDA"}, "b": {"ard": "A4"}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "lcd", "p": "SCL"}, "b": {"ard": "A5"}}, {"tur": "kablo", "renk": "#f2b705", "a": {"mod": "rc522", "p": "SDA"}, "b": {"ard": "10"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"mod": "rc522", "p": "SCK"}, "b": {"ard": "13"}}, {"tur": "kablo", "renk": "#2f6fdb", "a": {"mod": "rc522", "p": "MOSI"}, "b": {"ard": "11"}}, {"tur": "kablo", "renk": "#8e44ad", "a": {"mod": "rc522", "p": "MISO"}, "b": {"ard": "12"}}, {"tur": "kablo", "renk": "#555", "a": {"mod": "rc522", "p": "RST"}, "b": {"ard": "9"}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "rc522", "p": "GND"}, "b": {"ray": "-", "sut": 27}}, {"tur": "kablo", "renk": "#e75a9b", "a": {"mod": "rc522", "p": "3.3V"}, "b": {"ard": "3.3V"}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"mod": "pir", "p": "VCC"}, "b": {"ray": "+", "sut": 22}}, {"tur": "kablo", "renk": "#222", "a": {"mod": "pir", "p": "GND"}, "b": {"ray": "-", "sut": 23}}, {"tur": "kablo", "renk": "#2e9e4f", "a": {"mod": "pir", "p": "OUT"}, "b": {"ard": "2"}}, {"tur": "kablo", "renk": "#f07c1e", "a": {"servo": "turuncu"}, "b": {"ard": "6"}}, {"tur": "kablo", "renk": "#d32f2f", "a": {"servo": "kırmızı"}, "b": {"ray": "+", "sut": 25}}, {"tur": "kablo", "renk": "#7b4a26", "a": {"servo": "kahverengi"}, "b": {"ray": "-", "sut": 26}}, {"tur": "servo", "pin": 6}]}}, {"t": "tablo", "satirlar": [["Sıra / Parça", "Nereye takılır"], ["1. Kablo (siyah)", "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"], ["2. Kablo (kırmızı)", "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"], ["3. Buzzer", "+ bacak → g3, − bacak → g6"], ["4. IR alıcı (VS1838B)", "OUT → f9, GND → f10, VCC → f11"], ["5. LCD", "Breadboard dışında durur. 4 kablosu dişi-erkek jumper ile bağlanır"], ["6. RC522", "Kartın altındaki yazıya bakın. 3.3V ucu 5V'a DEĞİL 3.3V'a bağlanır, IRQ boş kalır"], ["7. PIR", "Kartın altındaki yazıya bakarak VCC, OUT, GND uçlarını bulun. Dişi-erkek jumper ile bağlayın"], ["8. Kablo (siyah)", "breadboard j6 → breadboard alt − (mavi) şerit, 6. sütun"], ["9. Kablo (siyah)", "breadboard j10 → breadboard alt − (mavi) şerit, 10. sütun"], ["10. Kablo (kırmızı)", "breadboard j11 → breadboard alt + (kırmızı) şerit, 11. sütun"], ["11. Kablo (turuncu)", "Arduino 8 → breadboard j3"], ["12. Kablo (sarı)", "Arduino ~3 → breadboard j9"], ["13. Kablo (siyah)", "LCD GND pini → breadboard alt − (mavi) şerit, 29. sütun"], ["14. Kablo (kırmızı)", "LCD VCC pini → breadboard alt + (kırmızı) şerit, 30. sütun"], ["15. Kablo (mavi)", "LCD SDA pini → Arduino A4"], ["16. Kablo (sarı)", "LCD SCL pini → Arduino A5"], ["17. Kablo (sarı)", "RC522 SDA pini → Arduino ~10"], ["18. Kablo (turuncu)", "RC522 SCK pini → Arduino 13"], ["19. Kablo (mavi)", "RC522 MOSI pini → Arduino ~11"], ["20. Kablo (mor)", "RC522 MISO pini → Arduino 12"], ["21. Kablo (gri)", "RC522 RST pini → Arduino ~9"], ["22. Kablo (siyah)", "RC522 GND pini → breadboard alt − (mavi) şerit, 27. sütun"], ["23. Kablo (pembe)", "RC522 3.3V pini → Arduino 3.3V"], ["24. Kablo (kırmızı)", "PIR VCC pini → breadboard alt + (kırmızı) şerit, 22. sütun"], ["25. Kablo (siyah)", "PIR GND pini → breadboard alt − (mavi) şerit, 23. sütun"], ["26. Kablo (yeşil)", "PIR OUT pini → Arduino 2"], ["27. Kablo (turuncu)", "servo turuncu kablo → Arduino ~6"], ["28. Kablo (kırmızı)", "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 25. sütun"], ["29. Kablo (kahverengi)", "servo kahverengi kablo → breadboard alt − (mavi) şerit, 26. sütun"]]}, {"t": "kodsatir", "h": "#include &lt;SPI.h&gt;                    // SPI kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;MFRC522.h&gt;                // MFRC522 kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"}, {"t": "kodsatir", "h": "// LiquidCrystal_I2C kütüphanesini ekler"}, {"t": "kodsatir", "h": "#include &lt;LiquidCrystal_I2C.h&gt;"}, {"t": "kodsatir", "h": "#include &lt;IRremote.hpp&gt;             // IRremote kütüphanesini ekler"}, {"t": "kodsatir", "h": "MFRC522 rfid(10, 9);                  // SDA(SS) = 10, RST = 9"}, {"t": "kodsatir", "h": "Servo kilit;                        // servo nesnesi oluşturur"}, {"t": "kodsatir", "h": "LiquidCrystal_I2C lcd(0x27, 16, 2);  // adres 0x27, 16x2 ekran"}, {"t": "kodsatir", "h": "const int PIR = 2;                  // 2 numaralı pin"}, {"t": "kodsatir", "h": "const int IR_PIN = 3;               // 3 numaralı pin"}, {"t": "kodsatir", "h": "const int SERVO_PIN = 6;            // 6 numaralı pin"}, {"t": "kodsatir", "h": "// aktif buzzer (IRremote ile tone() birlikte kullanılamaz)"}, {"t": "kodsatir", "h": "const int BUZZER = 8;               // 8 numaralı pin"}, {"t": "kodsatir", "h": "// kendi kartınızın numarasını yazın"}, {"t": "kodsatir", "h": "const String YETKILI_KART = &quot;A1 B2 C3 D4&quot;;  // yetkili kart numarası"}, {"t": "kodsatir", "h": "// kumandada &quot;1&quot; tuşu (kendi kumandanızla kontrol edin)"}, {"t": "kodsatir", "h": "const uint8_t TUS_KUR = 0x45;       // alarmı kuran tuşun kodu"}, {"t": "kodsatir", "h": "// sistem modları"}, {"t": "kodsatir", "h": "// alarm devre dışı, kartla kapı açılır"}, {"t": "kodsatir", "h": "const int KAPALI = 0;               // mod 0"}, {"t": "kodsatir", "h": "// alarm kurulu, hareket beklenir"}, {"t": "kodsatir", "h": "const int KURULU = 1;               // mod 1"}, {"t": "kodsatir", "h": "// hareket algılandı, siren çalıyor"}, {"t": "kodsatir", "h": "const int ALARM = 2;                // mod 2"}, {"t": "kodsatir", "h": "// 3 yanlış kart: sistem 30 saniye kilitli"}, {"t": "kodsatir", "h": "const int KILITLI = 3;              // mod 3"}, {"t": "kodsatir", "h": "int mod = KAPALI;                   // başlangıç modu"}, {"t": "kodsatir", "h": "int yanlisSayisi = 0;               // yanlış kart sayısı"}, {"t": "kodsatir", "h": "unsigned long kilitBasi = 0;        // kilitlenme zamanı"}, {"t": "kodsatir", "h": "void setup() {                      // başlangıçta bir kez çalışır"}, {"t": "kodsatir", "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"}, {"t": "kodsatir", "h": "  SPI.begin();                      // SPI haberleşmesini başlatır"}, {"t": "kodsatir", "h": "  rfid.PCD_Init();                  // kart okuyucuyu başlatır"}, {"t": "kodsatir", "h": "  // IR alıcıyı başlatır"}, {"t": "kodsatir", "h": "  IrReceiver.begin(IR_PIN, DISABLE_LED_FEEDBACK);"}, {"t": "kodsatir", "h": "  pinMode(PIR, INPUT);              // PIR pinini giriş yapar"}, {"t": "kodsatir", "h": "  pinMode(BUZZER, OUTPUT);          // BUZZER pinini çıkış yapar"}, {"t": "kodsatir", "h": "  kilit.attach(SERVO_PIN);          // servoyu pine bağlar"}, {"t": "kodsatir", "h": "  kilit.write(0);                     // 0 derece = kilitli"}, {"t": "kodsatir", "h": "  lcd.init();                       // ekranı başlatır"}, {"t": "kodsatir", "h": "  lcd.backlight();                  // arka ışığı açar"}, {"t": "kodsatir", "h": "  modaGec(KAPALI);                  // kapalı moda geçer"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void loop() {                       // sürekli tekrar eder"}, {"t": "kodsatir", "h": "  kartKontrol();                    // kartı kontrol eder"}, {"t": "kodsatir", "h": "  kumandaKontrol();                 // kumandayı dinler"}, {"t": "kodsatir", "h": "  // kuruluyken hareket var mı?"}, {"t": "kodsatir", "h": "  if (mod == KURULU &amp;&amp; digitalRead(PIR) == HIGH) {"}, {"t": "kodsatir", "h": "    modaGec(ALARM);                 // alarm moduna geçer"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  if (mod == ALARM) {               // alarm modundaysa"}, {"t": "kodsatir", "h": "    // çeyrek saniyede bir aç-kapa: siren"}, {"t": "kodsatir", "h": "    digitalWrite(BUZZER, (millis() / 250) % 2);  // siren gibi aç-kapa"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  // 30 saniye doldu mu?"}, {"t": "kodsatir", "h": "  if (mod == KILITLI &amp;&amp; millis() - kilitBasi &gt; 30000) {"}, {"t": "kodsatir", "h": "    yanlisSayisi = 0;               // sayacı sıfırlar"}, {"t": "kodsatir", "h": "    modaGec(KAPALI);                // kapalı moda geçer"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void kartKontrol() {                // kartı kontrol eden fonksiyon"}, {"t": "kodsatir", "h": "  if (!rfid.PICC_IsNewCardPresent()) return;  // kart yoksa çıkar"}, {"t": "kodsatir", "h": "  if (!rfid.PICC_ReadCardSerial()) return;  // okunamazsa çıkar"}, {"t": "kodsatir", "h": "  String uid = kartNumarasi();      // kart numarasını alır"}, {"t": "kodsatir", "h": "  // yeni kartın numarasını öğrenmek için"}, {"t": "kodsatir", "h": "  Serial.println(uid);  // uid değerini yazar, satırı bitirir"}, {"t": "kodsatir", "h": "  rfid.PICC_HaltA();                // kartla iletişimi bitirir"}, {"t": "kodsatir", "h": "  if (mod == KILITLI) return;         // kilitliyken kart okunmaz"}, {"t": "kodsatir", "h": "  if (uid == YETKILI_KART) {        // kart yetkili mi?"}, {"t": "kodsatir", "h": "    yanlisSayisi = 0;               // sayacı sıfırlar"}, {"t": "kodsatir", "h": "    // alarm yalnızca kartla kapatılır"}, {"t": "kodsatir", "h": "    if (mod != KAPALI) modaGec(KAPALI);  // alarmı kapatır"}, {"t": "kodsatir", "h": "    kapiyiAc();                     // kapıyı açar"}, {"t": "kodsatir", "h": "  } else {"}, {"t": "kodsatir", "h": "    yanlisSayisi++;                 // yanlış sayısını artırır"}, {"t": "kodsatir", "h": "    lcd.setCursor(0, 1);            // 2. satırın başına gider"}, {"t": "kodsatir", "h": "    lcd.print(&quot;Yanlis kart: &quot;);     // ekrana yazar"}, {"t": "kodsatir", "h": "    lcd.print(yanlisSayisi);  // yanlisSayisi değerini ekrana yazar"}, {"t": "kodsatir", "h": "    bip(600);                       // uzun bip"}, {"t": "kodsatir", "h": "    if (yanlisSayisi &gt;= 3) {        // 3 yanlış oldu mu?"}, {"t": "kodsatir", "h": "      kilitBasi = millis();         // kilit zamanını kaydeder"}, {"t": "kodsatir", "h": "      modaGec(KILITLI);             // kilitli moda geçer"}, {"t": "kodsatir", "h": "    }"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void kumandaKontrol() {             // kumandayı dinleyen fonksiyon"}, {"t": "kodsatir", "h": "  if (!IrReceiver.decode()) return;  // sinyal yoksa çıkar"}, {"t": "kodsatir", "h": "  uint8_t komut = IrReceiver.decodedIRData.command;  // tuş kodu"}, {"t": "kodsatir", "h": "  // sinyal bayrakları"}, {"t": "kodsatir", "h": "  uint16_t bayrak = IrReceiver.decodedIRData.flags;"}, {"t": "kodsatir", "h": "  bool tekrar = bayrak &amp; IRDATA_FLAGS_IS_REPEAT;  // tekrar sinyali mi?"}, {"t": "kodsatir", "h": "  IrReceiver.resume();              // yeni sinyali bekler"}, {"t": "kodsatir", "h": "  // kumanda yalnızca alarmı KURAR; kapatmak için kart gerekir"}, {"t": "kodsatir", "h": "  // kur tuşuna basıldı mı?"}, {"t": "kodsatir", "h": "  if (!tekrar &amp;&amp; komut == TUS_KUR &amp;&amp; mod == KAPALI) {"}, {"t": "kodsatir", "h": "    modaGec(KURULU);                // alarmı kurar"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void modaGec(int yeni) {            // mod değiştiren fonksiyon"}, {"t": "kodsatir", "h": "  mod = yeni;                       // yeni modu kaydeder"}, {"t": "kodsatir", "h": "  digitalWrite(BUZZER, LOW);        // BUZZER pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "  lcd.clear();                      // ekranı temizler"}, {"t": "kodsatir", "h": "  if (mod == KAPALI) lcd.print(&quot;Kart okutun&quot;);  // moda göre yazı"}, {"t": "kodsatir", "h": "  else if (mod == KURULU) lcd.print(&quot;ALARM KURULU&quot;);  // moda göre yazı"}, {"t": "kodsatir", "h": "  else if (mod == ALARM) lcd.print(&quot;!!! ALARM !!!&quot;);  // moda göre yazı"}, {"t": "kodsatir", "h": "  else lcd.print(&quot;Kilitli: 30 sn&quot;);  // moda göre yazı"}, {"t": "kodsatir", "h": "  if (mod == KURULU) bip(100);      // kurulunca kısa bip"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void kapiyiAc() {                   // kapıyı açan fonksiyon"}, {"t": "kodsatir", "h": "  lcd.clear();                      // ekranı temizler"}, {"t": "kodsatir", "h": "  lcd.print(&quot;Kapi acik&quot;);           // ekrana yazar"}, {"t": "kodsatir", "h": "  bip(100);                         // kısa bip"}, {"t": "kodsatir", "h": "  kilit.write(90);                  // servoyu 90 açısına çevirir"}, {"t": "kodsatir", "h": "  delay(3000);                        // kapı 3 saniye açık kalır"}, {"t": "kodsatir", "h": "  kilit.write(0);                   // servoyu 0 açısına çevirir"}, {"t": "kodsatir", "h": "  modaGec(KAPALI);                  // kapalı moda geçer"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "void bip(int sure) {                // bip sesi fonksiyonu"}, {"t": "kodsatir", "h": "  digitalWrite(BUZZER, HIGH);       // BUZZER pinini açar (HIGH)"}, {"t": "kodsatir", "h": "  delay(sure);                      // verilen süre bekler"}, {"t": "kodsatir", "h": "  digitalWrite(BUZZER, LOW);        // BUZZER pinini kapatır (LOW)"}, {"t": "kodsatir", "h": "}"}, {"t": "kodsatir", "h": "String kartNumarasi() {             // kart numarasını okuyan fonksiyon"}, {"t": "kodsatir", "h": "  String uid = &quot;&quot;;                  // boş numara"}, {"t": "kodsatir", "h": "  for (byte i = 0; i &lt; rfid.uid.size; i++) {  // her bayt için"}, {"t": "kodsatir", "h": "    if (i &gt; 0) uid += &quot; &quot;;          // araya boşluk koyar"}, {"t": "kodsatir", "h": "    if (rfid.uid.uidByte[i] &lt; 0x10) uid += &quot;0&quot;;  // tek haneye 0 ekler"}, {"t": "kodsatir", "h": "    uid += String(rfid.uid.uidByte[i], HEX);  // baytı onaltılık ekler"}, {"t": "kodsatir", "h": "  }"}, {"t": "kodsatir", "h": "  uid.toUpperCase();                // büyük harfe çevirir"}, {"t": "kodsatir", "h": "  return uid;                       // numarayı döndürür"}, {"t": "kodsatir", "h": "}"}, {"t": "li", "h": "Kodda yetki kuralının nerede olduğu bulunur: kumandaKontrol() yalnızca KAPALI moddan KURULU moda geçirir. kartKontrol() ise her modu KAPALI&#x27;ya döndürebilir. Kumanda sinyalinin kopyalanması kolaydır, kart ise daha güçlü bir kimliktir.", "lv": 0}, {"t": "li", "h": "İki hazırlık vurgulanır: kendi kartının numarası Seri Port Ekranı&#x27;ndan okunup YETKILI_KART satırına yazılır. TUS_KUR değeri 10. sınıftaki okuma koduyla kendi kumandanızdan alınır. PIR sensörünün açıldıktan sonra 30-60 saniye ısındığı, bu sürede yanlış alarm verebileceği belirtilir.", "lv": 0}]}, {"baslik": "Geliştirme", "dk": 15, "bloklar": [{"t": "li", "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.", "lv": 0}, {"t": "li", "h": "Önce RFID ve LCD&#x27;yi bağlar. Programı yükleyip kendi kartının numarasını Seri Port Ekranı&#x27;ndan öğrenir ve koda yazar.", "lv": 1}, {"t": "li", "h": "Servo, PIR, IR alıcı ve buzzeri ekler.", "lv": 1}, {"t": "li", "h": "Senaryoları sırayla test eder: doğru kart → kapı açılır. 3 yanlış kart → sistem kilitlenir. Kumanda &quot;1&quot; → alarm kurulur. Hareket → siren. Doğru kart → alarm susar.", "lv": 1}, {"t": "li", "h": "Kodunu hafta13_kapi.ino adıyla kaydeder.", "lv": 1}, {"t": "li", "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.", "lv": 0}, {"t": "li", "h": "Kumandanın başka bir tuşuyla alarmı kapatmayı dener ve bunun neden mümkün olmadığını koddan bulup açıklar.", "lv": 1}, {"t": "li", "h": "|| ile iki kartı da kabul eden bir koşul yazarak ikinci bir yetkili kart ekler.", "lv": 1}, {"t": "li", "h": "millis ile kurma gecikmesi ekler: Alarm kurulduktan sonra 10 saniye boyunca PIR&#x27;e bakılmaz, böylece kişi odadan çıkabilir.", "lv": 1}]}, {"baslik": "Paylaşım ve Değerlendirme", "dk": 5, "bloklar": [{"t": "li", "h": "Birkaç grup senaryolarını sırayla çalıştırarak gösterir.", "lv": 0}, {"t": "li", "h": "Ders şu sorularla değerlendirilir: Kumanda neden yalnızca alarmı kurabiliyor? 3 yanlış kart kuralı hangi saldırıyı zorlaştırır? Kurma gecikmesi olmasaydı ne olurdu?", "lv": 0}, {"t": "li", "h": "Bu sistemin izinsiz giriş gibi tek bir tehlikeyle ilgilendiği, bir evde ise aynı anda birden fazla tehlike olabileceği fark ettirilir.", "lv": 0}, {"t": "li", "h": "Gelecek hafta iki tehlikeyi aynı anda izleyen Proje 5: Ev Güvenlik Merkezi konusuna geçileceği belirtilerek ders tamamlanır.", "lv": 0}]}], "farklilastirma": ["<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca RFID, servo ve LCD ile kartlı kapıyı kurmaları yeterlidir. Alarm modu isteğe bağlı bırakılır. Kart numarasını okuma adımı öğretmenle birlikte yapılır.", "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden LCD&#x27;de kart numarasının yalnızca son iki hanesini gösteren bir gizlilik özelliği eklemeleri istenir. Ayrıca alarmın kaç kez çaldığını ve son alarmdan bu yana geçen süreyi tutabilirler."]}
+{
+ "no": 13,
+ "meta": {
+  "Konu": "Güvenlik Sistemi: Kartlı Kapı ve Tehlike Uyarısı",
+  "Süre": "40 Dakika",
+  "Erdemli İnsan Nitelikleri": "Güvenilir",
+  "Davranış Göstergesi": "Başkalarının hakkına riayet eder."
+ },
+ "kazanim": [
+  "RFID okuyucu, PIR sensörü, IR kumanda, servo, buzzer ve LCD&#x27;yi tek bir güvenlik sisteminde birleştirir.",
+  "Sistemi kapalı, kurulu, alarm ve kilitli gibi modlarla yönetir.",
+  "Kimin hangi işlemi yapabileceğini belirleyen yetki kurallarını tasarlar.",
+  "Çelişen kurallar arasında öncelik sırası belirleyerek karar veren bir program yazar."
+ ],
+ "materyal": [
+  "MFRC522 ve IRremote kütüphaneleri 10. sınıftan kurulu Arduino IDE ve öğrenci bilgisayarları",
+  "Projeksiyon veya akıllı tahta",
+  "Arduino UNO, breadboard, jumper kablolar",
+  "RC522 RFID okuyucu ve kart/anahtarlık, HC-SR501 PIR, IR alıcı ve kumanda, SG90 servo, aktif buzzer, 16x2 I2C LCD, MQ-2 gaz sensörü, gaz testi için alkollü mendil"
+ ],
+ "araclar": [],
+ "baglanti": null,
+ "akis": [
+  {
+   "baslik": "Giriş",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Okul veya apartman girişlerindeki kartlı kapılar hatırlatılarak derse başlanır. Sınıfa sorulur: &quot;Alarmı kumandası olan herkes kapatabilseydi güvenli olur muydu? Biri yanlış kartla 100 kez denese ne olmalı?&quot;",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Bu sorulardan yetki kavramı çıkarılır: bir sistemde her işlemi herkes yapamaz. Bu projede kumandanın yalnızca alarmı kurabileceği, kapatmanın ise yalnızca yetkili kartla mümkün olacağı belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir güvenlik sisteminin, başkalarının evini, eşyasını ve mahremiyetini korumak için kurulduğu belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Kart numaralarının da kişisel bilgi olduğu, başkasının kartını izinsiz okutmanın, kopyalamaya çalışmanın veya sistemi denemek için zorlamanın kabul edilemeyeceği vurgulanır.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Keşfetme",
+   "dk": 10,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Güvenlik sistemlerinin katmanları anlatılır: İyi bir güvenlik sistemi birden fazla katmandan oluşur: kimlik doğrulama (kart), algılama (hareket sensörü) ve uyarı (siren). Bir katman aşılsa bile diğeri çalışır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Deneme sınırının neden konduğu açıklanır: Yanlış kart veya şifre denemesi sınırsız olursa biri bütün olasılıkları sırayla deneyebilir. Birkaç yanlış denemeden sonra sistemi bir süre kilitlemek bu saldırıyı zorlaştırır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gerçek hayattan bir örnek verilir: Telefonlar art arda yanlış şifre girilince bir süre kilitlenir. Bina giriş sistemleri de kart, kamera ve alarmı birlikte kullanır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sistemin dört modu tahtaya yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "KAPALI: alarm devre dışıdır. Yetkili kart okutulunca kapı 3 saniye açılır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "KURULU: kumandanın &quot;1&quot; tuşuyla kurulur. PIR hareket algılarsa ALARM moduna geçilir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "ALARM: siren çalar. Yalnızca yetkili kart alarmı kapatır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "KILITLI: üst üste 3 yanlış kart okutulursa sistem 30 saniye hiçbir kartı kabul etmez.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Devre: RC522 SPI pinleri 10–13, RST 9, besleme 3.3V. PIR OUT → 2. IR alıcı OUT → ~3. Servo → ~6. Aktif buzzer → 8. LCD A4/A5. MQ-2 AO → A0. Pin planı notu: IRremote kütüphanesi tone() ile aynı zamanlayıcıyı kullandığı için bu projede pasif buzzer yerine digitalWrite ile öten aktif buzzer kullanılır. Bu durum 10. sınıfın 24. haftasında da görülmüştü.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img020.jpg",
+     "cap": "<b>Şekil 13a: Devre bağlantılarının devre şeması. </b>Her parça ayrı bir şema olarak çizilmiştir. Hepsinin GND uçları aynı GND hattında birleşir."
+    },
+    {
+     "t": "widget",
+     "tip": "ardbb",
+     "src": "gorseller/img021.jpg",
+     "cap": "<b>Şekil 13b: Breadboard üzerinde kurulum. </b>RC522 3.3V ile beslenir. 5V&#x27;a bağlanırsa zarar görebilir. Buzzer aktif tiptir. VS1838B alıcının bacak sırası, yuvarlak çıkıntı size bakarken soldan sağa OUT, GND, VCC&#x27;dir. PIR&#x27;ın uç sırası üreticiye göre değişebilir. Kartın üzerindeki yazılara bakılır. Delik adları breadboard kenarındaki satırı gösteren harf ile sütunu gösteren rakamdan oluşur: örneğin j5, j satırının 5. sütunudur. Kablo renkleri öneridir. Farklı renk kullanmak devreyi değiştirmez. Aşağıdaki tablo, montajın yapılacağı sırayı verir.",
+     "spec": {
+      "ogeler": [
+       {
+        "tur": "modul",
+        "tip": "lcd",
+        "pinler": [
+         "GND",
+         "VCC",
+         "SDA",
+         "SCL"
+        ],
+        "bag": {
+         "GND": null,
+         "VCC": null,
+         "SDA": 18,
+         "SCL": 19
+        }
+       },
+       {
+        "tur": "modul",
+        "tip": "rc522",
+        "pinler": [
+         "SDA",
+         "SCK",
+         "MOSI",
+         "MISO",
+         "RST",
+         "GND",
+         "3.3V"
+        ],
+        "bag": {
+         "SDA": 10,
+         "SCK": 13,
+         "MOSI": 11,
+         "MISO": 12,
+         "RST": 9,
+         "GND": null,
+         "3.3V": null
+        }
+       },
+       {
+        "tur": "modul",
+        "tip": "pir",
+        "pinler": [
+         "VCC",
+         "GND",
+         "OUT"
+        ],
+        "bag": {
+         "VCC": null,
+         "GND": null,
+         "OUT": 2
+        },
+        "pin": 2
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "ard": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 1
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "ard": "5V"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 2
+        }
+       },
+       {
+        "tur": "buzzer",
+        "arti": [
+         "g",
+         3
+        ],
+        "eksi": [
+         "g",
+         6
+        ],
+        "pin": 8
+       },
+       {
+        "tur": "ir",
+        "bacak": {
+         "OUT": [
+          "f",
+          9
+         ],
+         "GND": [
+          "f",
+          10
+         ],
+         "VCC": [
+          "f",
+          11
+         ]
+        },
+        "pin": 3
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          6
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 6
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "d": [
+          "j",
+          10
+         ]
+        },
+        "b": {
+         "ray": "-",
+         "sut": 10
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "d": [
+          "j",
+          11
+         ]
+        },
+        "b": {
+         "ray": "+",
+         "sut": 11
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "ard": "8"
+        },
+        "b": {
+         "d": [
+          "j",
+          3
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f2b705",
+        "a": {
+         "ard": "3"
+        },
+        "b": {
+         "d": [
+          "j",
+          9
+         ]
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "mod": "lcd",
+         "p": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 29
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "mod": "lcd",
+         "p": "VCC"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 30
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2f6fdb",
+        "a": {
+         "mod": "lcd",
+         "p": "SDA"
+        },
+        "b": {
+         "ard": "A4"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f2b705",
+        "a": {
+         "mod": "lcd",
+         "p": "SCL"
+        },
+        "b": {
+         "ard": "A5"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f2b705",
+        "a": {
+         "mod": "rc522",
+         "p": "SDA"
+        },
+        "b": {
+         "ard": "10"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "mod": "rc522",
+         "p": "SCK"
+        },
+        "b": {
+         "ard": "13"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2f6fdb",
+        "a": {
+         "mod": "rc522",
+         "p": "MOSI"
+        },
+        "b": {
+         "ard": "11"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#8e44ad",
+        "a": {
+         "mod": "rc522",
+         "p": "MISO"
+        },
+        "b": {
+         "ard": "12"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#555",
+        "a": {
+         "mod": "rc522",
+         "p": "RST"
+        },
+        "b": {
+         "ard": "9"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "mod": "rc522",
+         "p": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 27
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#e75a9b",
+        "a": {
+         "mod": "rc522",
+         "p": "3.3V"
+        },
+        "b": {
+         "ard": "3.3V"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "mod": "pir",
+         "p": "VCC"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 22
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#222",
+        "a": {
+         "mod": "pir",
+         "p": "GND"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 23
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#2e9e4f",
+        "a": {
+         "mod": "pir",
+         "p": "OUT"
+        },
+        "b": {
+         "ard": "2"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#f07c1e",
+        "a": {
+         "servo": "turuncu"
+        },
+        "b": {
+         "ard": "6"
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#d32f2f",
+        "a": {
+         "servo": "kırmızı"
+        },
+        "b": {
+         "ray": "+",
+         "sut": 25
+        }
+       },
+       {
+        "tur": "kablo",
+        "renk": "#7b4a26",
+        "a": {
+         "servo": "kahverengi"
+        },
+        "b": {
+         "ray": "-",
+         "sut": 26
+        }
+       },
+       {
+        "tur": "servo",
+        "pin": 6
+       }
+      ]
+     }
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Sıra / Parça",
+       "Nereye takılır"
+      ],
+      [
+       "1. Kablo (siyah)",
+       "Arduino GND → breadboard alt − (mavi) şerit, 1. sütun"
+      ],
+      [
+       "2. Kablo (kırmızı)",
+       "Arduino 5V → breadboard alt + (kırmızı) şerit, 2. sütun"
+      ],
+      [
+       "3. Buzzer",
+       "+ bacak → g3, − bacak → g6"
+      ],
+      [
+       "4. IR alıcı (VS1838B)",
+       "OUT → f9, GND → f10, VCC → f11"
+      ],
+      [
+       "5. LCD",
+       "Breadboard dışında durur. 4 kablosu dişi-erkek jumper ile bağlanır"
+      ],
+      [
+       "6. RC522",
+       "Kartın altındaki yazıya bakın. 3.3V ucu 5V'a DEĞİL 3.3V'a bağlanır, IRQ boş kalır"
+      ],
+      [
+       "7. PIR",
+       "Kartın altındaki yazıya bakarak VCC, OUT, GND uçlarını bulun. Dişi-erkek jumper ile bağlayın"
+      ],
+      [
+       "8. Kablo (siyah)",
+       "breadboard j6 → breadboard alt − (mavi) şerit, 6. sütun"
+      ],
+      [
+       "9. Kablo (siyah)",
+       "breadboard j10 → breadboard alt − (mavi) şerit, 10. sütun"
+      ],
+      [
+       "10. Kablo (kırmızı)",
+       "breadboard j11 → breadboard alt + (kırmızı) şerit, 11. sütun"
+      ],
+      [
+       "11. Kablo (turuncu)",
+       "Arduino 8 → breadboard j3"
+      ],
+      [
+       "12. Kablo (sarı)",
+       "Arduino ~3 → breadboard j9"
+      ],
+      [
+       "13. Kablo (siyah)",
+       "LCD GND pini → breadboard alt − (mavi) şerit, 29. sütun"
+      ],
+      [
+       "14. Kablo (kırmızı)",
+       "LCD VCC pini → breadboard alt + (kırmızı) şerit, 30. sütun"
+      ],
+      [
+       "15. Kablo (mavi)",
+       "LCD SDA pini → Arduino A4"
+      ],
+      [
+       "16. Kablo (sarı)",
+       "LCD SCL pini → Arduino A5"
+      ],
+      [
+       "17. Kablo (sarı)",
+       "RC522 SDA pini → Arduino ~10"
+      ],
+      [
+       "18. Kablo (turuncu)",
+       "RC522 SCK pini → Arduino 13"
+      ],
+      [
+       "19. Kablo (mavi)",
+       "RC522 MOSI pini → Arduino ~11"
+      ],
+      [
+       "20. Kablo (mor)",
+       "RC522 MISO pini → Arduino 12"
+      ],
+      [
+       "21. Kablo (gri)",
+       "RC522 RST pini → Arduino ~9"
+      ],
+      [
+       "22. Kablo (siyah)",
+       "RC522 GND pini → breadboard alt − (mavi) şerit, 27. sütun"
+      ],
+      [
+       "23. Kablo (pembe)",
+       "RC522 3.3V pini → Arduino 3.3V"
+      ],
+      [
+       "24. Kablo (kırmızı)",
+       "PIR VCC pini → breadboard alt + (kırmızı) şerit, 22. sütun"
+      ],
+      [
+       "25. Kablo (siyah)",
+       "PIR GND pini → breadboard alt − (mavi) şerit, 23. sütun"
+      ],
+      [
+       "26. Kablo (yeşil)",
+       "PIR OUT pini → Arduino 2"
+      ],
+      [
+       "27. Kablo (turuncu)",
+       "servo turuncu kablo → Arduino ~6"
+      ],
+      [
+       "28. Kablo (kırmızı)",
+       "servo kırmızı kablo → breadboard alt + (kırmızı) şerit, 25. sütun"
+      ],
+      [
+       "29. Kablo (kahverengi)",
+       "servo kahverengi kablo → breadboard alt − (mavi) şerit, 26. sütun"
+      ]
+     ]
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;SPI.h&gt;                    // SPI kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;MFRC522.h&gt;                // MFRC522 kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;Wire.h&gt;                   // Wire kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// LiquidCrystal_I2C kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "#include &lt;IRremote.hpp&gt;             // IRremote kütüphanesini ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "MFRC522 rfid(10, 9);                  // SDA(SS) = 10, RST = 9"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Servo kilit;                        // servo nesnesi oluşturur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "LiquidCrystal_I2C lcd(0x27, 16, 2);  // adres 0x27, 16x2 ekran"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int PIR = 2;                  // 2 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int IR_PIN = 3;               // 3 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int SERVO_PIN = 6;            // 6 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// aktif buzzer (IRremote ile tone() birlikte kullanılamaz)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int BUZZER = 8;               // 8 numaralı pin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// kendi kartınızın numarasını yazın"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const String YETKILI_KART = &quot;A1 B2 C3 D4&quot;;  // yetkili kart numarası"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// kumandada &quot;1&quot; tuşu (kendi kumandanızla kontrol edin)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const uint8_t TUS_KUR = 0x45;       // alarmı kuran tuşun kodu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// sistem modları"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// alarm devre dışı, kartla kapı açılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KAPALI = 0;               // mod 0"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// alarm kurulu, hareket beklenir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KURULU = 1;               // mod 1"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// hareket algılandı, siren çalıyor"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int ALARM = 2;                // mod 2"
+    },
+    {
+     "t": "kodsatir",
+     "h": "// 3 yanlış kart: sistem 30 saniye kilitli"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int KILITLI = 3;              // mod 3"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int mod = KAPALI;                   // başlangıç modu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "int yanlisSayisi = 0;               // yanlış kart sayısı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "unsigned long kilitBasi = 0;        // kilitlenme zamanı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.begin(9600);               // seri haberleşmeyi başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  SPI.begin();                      // SPI haberleşmesini başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  rfid.PCD_Init();                  // kart okuyucuyu başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // IR alıcıyı başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  IrReceiver.begin(IR_PIN, DISABLE_LED_FEEDBACK);"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(PIR, INPUT);              // PIR pinini giriş yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  pinMode(BUZZER, OUTPUT);          // BUZZER pinini çıkış yapar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kilit.attach(SERVO_PIN);          // servoyu pine bağlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kilit.write(0);                     // 0 derece = kilitli"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.init();                       // ekranı başlatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.backlight();                  // arka ışığı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  modaGec(KAPALI);                  // kapalı moda geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void loop() {                       // sürekli tekrar eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kartKontrol();                    // kartı kontrol eder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kumandaKontrol();                 // kumandayı dinler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // kuruluyken hareket var mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == KURULU &amp;&amp; digitalRead(PIR) == HIGH) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    modaGec(ALARM);                 // alarm moduna geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == ALARM) {               // alarm modundaysa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // çeyrek saniyede bir aç-kapa: siren"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(BUZZER, (millis() / 250) % 2);  // siren gibi aç-kapa"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // 30 saniye doldu mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == KILITLI &amp;&amp; millis() - kilitBasi &gt; 30000) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yanlisSayisi = 0;               // sayacı sıfırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    modaGec(KAPALI);                // kapalı moda geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kartKontrol() {                // kartı kontrol eden fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!rfid.PICC_IsNewCardPresent()) return;  // kart yoksa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!rfid.PICC_ReadCardSerial()) return;  // okunamazsa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  String uid = kartNumarasi();      // kart numarasını alır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // yeni kartın numarasını öğrenmek için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  Serial.println(uid);  // uid değerini yazar, satırı bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  rfid.PICC_HaltA();                // kartla iletişimi bitirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == KILITLI) return;         // kilitliyken kart okunmaz"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (uid == YETKILI_KART) {        // kart yetkili mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yanlisSayisi = 0;               // sayacı sıfırlar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    // alarm yalnızca kartla kapatılır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (mod != KAPALI) modaGec(KAPALI);  // alarmı kapatır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    kapiyiAc();                     // kapıyı açar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  } else {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    yanlisSayisi++;                 // yanlış sayısını artırır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.setCursor(0, 1);            // 2. satırın başına gider"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(&quot;Yanlis kart: &quot;);     // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    lcd.print(yanlisSayisi);  // yanlisSayisi değerini ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    bip(600);                       // uzun bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (yanlisSayisi &gt;= 3) {        // 3 yanlış oldu mu?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      kilitBasi = millis();         // kilit zamanını kaydeder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "      modaGec(KILITLI);             // kilitli moda geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kumandaKontrol() {             // kumandayı dinleyen fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!IrReceiver.decode()) return;  // sinyal yoksa çıkar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  uint8_t komut = IrReceiver.decodedIRData.command;  // tuş kodu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // sinyal bayrakları"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  uint16_t bayrak = IrReceiver.decodedIRData.flags;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bool tekrar = bayrak &amp; IRDATA_FLAGS_IS_REPEAT;  // tekrar sinyali mi?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  IrReceiver.resume();              // yeni sinyali bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // kumanda yalnızca alarmı KURAR; kapatmak için kart gerekir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  // kur tuşuna basıldı mı?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (!tekrar &amp;&amp; komut == TUS_KUR &amp;&amp; mod == KAPALI) {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    modaGec(KURULU);                // alarmı kurar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void modaGec(int yeni) {            // mod değiştiren fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  mod = yeni;                       // yeni modu kaydeder"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(BUZZER, LOW);        // BUZZER pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.clear();                      // ekranı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == KAPALI) lcd.print(&quot;Kart okutun&quot;);  // moda göre yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (mod == KURULU) lcd.print(&quot;ALARM KURULU&quot;);  // moda göre yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (mod == ALARM) lcd.print(&quot;!!! ALARM !!!&quot;);  // moda göre yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else lcd.print(&quot;Kilitli: 30 sn&quot;);  // moda göre yazı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == KURULU) bip(100);      // kurulunca kısa bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void kapiyiAc() {                   // kapıyı açan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.clear();                      // ekranı temizler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  lcd.print(&quot;Kapi acik&quot;);           // ekrana yazar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  bip(100);                         // kısa bip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kilit.write(90);                  // servoyu 90 açısına çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(3000);                        // kapı 3 saniye açık kalır"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  kilit.write(0);                   // servoyu 0 açısına çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  modaGec(KAPALI);                  // kapalı moda geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "void bip(int sure) {                // bip sesi fonksiyonu"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(BUZZER, HIGH);       // BUZZER pinini açar (HIGH)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  delay(sure);                      // verilen süre bekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  digitalWrite(BUZZER, LOW);        // BUZZER pinini kapatır (LOW)"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "kodsatir",
+     "h": "String kartNumarasi() {             // kart numarasını okuyan fonksiyon"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  String uid = &quot;&quot;;                  // boş numara"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  for (byte i = 0; i &lt; rfid.uid.size; i++) {  // her bayt için"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (i &gt; 0) uid += &quot; &quot;;          // araya boşluk koyar"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (rfid.uid.uidByte[i] &lt; 0x10) uid += &quot;0&quot;;  // tek haneye 0 ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    uid += String(rfid.uid.uidByte[i], HEX);  // baytı onaltılık ekler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  uid.toUpperCase();                // büyük harfe çevirir"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  return uid;                       // numarayı döndürür"
+    },
+    {
+     "t": "kodsatir",
+     "h": "}"
+    },
+    {
+     "t": "li",
+     "h": "Kodda yetki kuralının nerede olduğu bulunur: kumandaKontrol() yalnızca KAPALI moddan KURULU moda geçirir. kartKontrol() ise her modu KAPALI&#x27;ya döndürebilir. Kumanda sinyalinin kopyalanması kolaydır, kart ise daha güçlü bir kimliktir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "İki hazırlık vurgulanır: kendi kartının numarası Seri Port Ekranı&#x27;ndan okunup YETKILI_KART satırına yazılır. TUS_KUR değeri 10. sınıftaki okuma koduyla kendi kumandanızdan alınır. PIR sensörünün açıldıktan sonra 30-60 saniye ısındığı, bu sürede yanlış alarm verebileceği belirtilir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Öncelik kavramı tanıtılır: çelişen kurallar varsa hangisinin önce geleceğine tasarımcı karar verir. Islanan bir halı ile gaz zehirlenmesi aynı ağırlıkta değildir. Gaz önce gelir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sisteme ikinci bir tehlike eklenir: gaz kaçağı. Gaz, hırsızlık alarmından da önemlidir. Bu yüzden gaz kontrolü loop()&#x27;un en üstüne yazılır ve gaz varken diğer kontrollere hiç bakılmaz. Önce yeni sabitler eklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int GAZ_PIN = A0;             // MQ-2 analog çıkışı"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int GAZ_ESIK = 400;           // temiz havada ölçüp belirleyin"
+    },
+    {
+     "t": "kodsatir",
+     "h": "const int GAZ = 4;                  // mod 4: gaz tehlikesi"
+    },
+    {
+     "t": "li",
+     "h": "Ardından loop() fonksiyonunun en başına şu satırlar yazılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "  int gaz = analogRead(GAZ_PIN);    // gaz değerini okur"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (gaz &gt; GAZ_ESIK) {             // en yüksek öncelik: gaz"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (mod != GAZ) modaGec(GAZ);   // gaz moduna geçer"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    digitalWrite(BUZZER, (millis() / 100) % 2);  // hızlı siren"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    return;                         // diğer kontrollere bakılmaz"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  }"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  if (mod == GAZ) modaGec(KAPALI);  // gaz bitti: kapalı moda döner"
+    },
+    {
+     "t": "li",
+     "h": "Son olarak modaGec() fonksiyonunda else satırının hemen üstüne gaz moduna ait yazı eklenir:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "  else if (mod == GAZ) lcd.print(&quot;GAZ! Havalandir&quot;);  // gaz yazısı"
+    },
+    {
+     "t": "li",
+     "h": "return komutunun anlamı vurgulanır: gaz varken fonksiyon orada biter, kart ve kumanda kontrolleri o turda çalışmaz. Önceliği belirleyen, kontrollerin sırasıdır. MQ-2 ilk çalıştığında birkaç dakika ısınır. Eşik, sensör ısındıktan sonra temiz havada ölçülen değerin biraz üstüne konur.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Güvenlik uyarısı yapılır: bu proje bir öğrenme maketidir, gerçek bir gaz alarm cihazının yerini tutmaz. Gaz testi yalnızca öğretmen gözetiminde, alkollü mendille yapılır. Çakmak gazı ve açık alev kullanılmaz.",
+     "lv": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Geliştirme",
+   "dk": 15,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Önce RFID ve LCD&#x27;yi bağlar. Programı yükleyip kendi kartının numarasını Seri Port Ekranı&#x27;ndan öğrenir ve koda yazar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Servo, PIR, IR alıcı ve buzzeri ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Senaryoları sırayla test eder: doğru kart → kapı açılır. 3 yanlış kart → sistem kilitlenir. Kumanda &quot;1&quot; → alarm kurulur. Hareket → siren. Doğru kart → alarm susar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "MQ-2&#x27;yi ekler ve gaz kodunu yazar. Alarm kuruluyken öğretmen gözetiminde alkollü mendili sensöre yaklaştırır ve gaz uyarısının her şeyin önüne geçtiğini gözlemler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Kodunu hafta13_kapi.ino adıyla kaydeder.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kumandanın başka bir tuşuyla alarmı kapatmayı dener ve bunun neden mümkün olmadığını koddan bulup açıklar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "|| ile iki kartı da kabul eden bir koşul yazarak ikinci bir yetkili kart ekler.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "millis ile kurma gecikmesi ekler: Alarm kurulduktan sonra 10 saniye boyunca PIR&#x27;e bakılmaz, böylece kişi odadan çıkabilir.",
+     "lv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Paylaşım ve Değerlendirme",
+   "dk": 5,
+   "bloklar": [
+    {
+     "t": "li",
+     "h": "Birkaç grup senaryolarını sırayla çalıştırarak gösterir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Ders şu sorularla değerlendirilir: Kumanda neden yalnızca alarmı kurabiliyor? 3 yanlış kart kuralı hangi saldırıyı zorlaştırır? Kurma gecikmesi olmasaydı ne olurdu? Gaz kontrolü neden loop()&#x27;un en üstünde?",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Gelecek hafta Arduino&#x27;yu bilgisayardan gelen komutlarla yöneteceğimiz Bilgisayarla Konuşan Arduino: Seri Haberleşme ve Komutlar konusuna geçileceği belirtilerek ders tamamlanır.",
+     "lv": 0
+    }
+   ]
+  }
+ ],
+ "farklilastirma": [
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca RFID, servo ve LCD ile kartlı kapıyı kurmaları yeterlidir. Alarm modu isteğe bağlı bırakılır. Kart numarasını okuma adımı öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden LCD&#x27;de kart numarasının yalnızca son iki hanesini gösteren bir gizlilik özelliği eklemeleri istenir. Ayrıca alarmın kaç kez çaldığını ve son alarmdan bu yana geçen süreyi tutabilirler."
+ ]
+}

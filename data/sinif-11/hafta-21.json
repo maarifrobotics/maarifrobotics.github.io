@@ -1,44 +1,23 @@
 {
  "no": 21,
  "meta": {
-  "Konu": "Takım Projesi 2: Üretim ve Sunum",
+  "Konu": "GitHub ile Proje Takibi: Depo, README ve Görevler",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Üretken",
-  "Davranış Göstergesi": "Toplumsal sorunların çözümüne katkı sağlar."
+  "Erdemli İnsan Nitelikleri": "Sorumluluk Sahibi",
+  "Davranış Göstergesi": "Sorumluluklarını zamanında yerine getirir."
  },
  "kazanim": [
-  "Tasarladığı sistemi parça parça test ederek kurar ve birleştirir.",
-  "Eşik değerlerini gerçek ortamda ölçerek ayarlar.",
-  "Sisteminin hangi sorunu nasıl çözdüğünü kısa ve açık biçimde tanıtır."
+  "Projesi için bir GitHub deposu oluşturur ve dosyalarını commit ile yükler.",
+  "Projesini anlatan bir README dosyasını Markdown ile yazar.",
+  "Projenin kalan işlerini issue olarak yazıp takip eder."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları ve Arduino IDE",
+  "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Ders öncesi her takımın kutusunda hazır bulunan proje parçaları",
-  "Geçen haftaki &quot;Takım Proje Planı&quot; ve test kontrol listesi"
+  "Öğrencilerin GitHub hesapları (okulun hesap politikasına uygun olarak önceden açılmış)",
+  "9. haftada hazırlanan Proje Kartı ve 20. haftada tamamlanan ürünün Arduino kodu"
  ],
- "araclar": [
-  {
-   "ad": "Çıktı",
-   "logo": null,
-   "aciklama": []
-  },
-  {
-   "ad": "Aydınlatma hazır konuma geçer",
-   "logo": null,
-   "aciklama": []
-  },
-  {
-   "ad": "LED yanar, 10 sn sonra söner",
-   "logo": null,
-   "aciklama": []
-  },
-  {
-   "ad": "Servo ile kapak açılır",
-   "logo": null,
-   "aciklama": []
-  }
- ],
+ "araclar": [],
  "baglanti": null,
  "akis": [
   {
@@ -47,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Bu dersin akışı açıklanarak derse başlanır: üretim için 25 dakika, tanıtım için 5 dakika ayrılmıştır. Takımlar geçen haftaki planlarını ve görev dağılımlarını hızla gözden geçirir.",
+     "h": "Tahtaya bir klasör ekranı yansıtılarak derse başlanır: urunum.ino, urunum_yeni.ino, urunum_son.ino, urunum_son_GERCEK.ino. Sınıfa sorulur: &quot;Hangisi çalışan sürüm? Dün ne değişti? Takım arkadaşın aynı dosyayı değiştirirse ne olur?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "En önemli kural tahtaya yazılır: &quot;Her şeyi bir kerede bağlayıp çalıştırmayın.&quot; En sık yapılan hatanın tüm devreyi kurup kodu yükledikten sonra neyin çalışmadığını bulamamak olduğu belirtilir.",
+     "h": "Bu sorunun yazılımcıların her gün yaşadığı bir sorun olduğu ve çözümünün sürüm kontrolü olduğu belirtilir. Bu haftadan itibaren ürünün bütün dosyaları, Arduino kodu ve tanıtım sitesi tek bir yerde, değişiklik geçmişiyle birlikte tutulacaktır: GitHub.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir projenin değerinin kaç parça içerdiğiyle değil, gerçek bir soruna ne kadar çözüm ürettiğiyle ölçüldüğü belirtilir. Üretken bireylerin toplumsal sorunların çözümüne katkı sağladığı açıklanır. Okulda, evde veya mahallede fark edilen küçük bir sorunun çözümünün de gerçek bir katkı olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> GitHub&#x27;daki her commit&#x27;in tarihli bir iz bıraktığı, kimin neyi ne zaman yaptığının görülebildiği belirtilir. Sorumluluk sahibi bireylerin sorumluluklarını zamanında yerine getirdiği açıklanır. Bu yıl her hafta en az bir commit yapılarak projenin düzenli ilerlediğinin gösterileceği vurgulanır.",
      "lv": 0
     }
    ]
@@ -68,52 +47,120 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Üretim aşamasında dikkat edilecekler anlatılır: Parçalar önce ayrı ayrı çalıştırılır, sonra adım adım birleştirilir. Her birleştirmeden sonra sistem yeniden test edilir.",
+     "h": "Dört kavram tahtaya yazılır ve günlük hayattan örneklerle açıklanır:",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Kavram",
+       "Ne demek?",
+       "Benzetme"
+      ],
+      [
+       "Depo (repository)",
+       "Projenin bütün dosyalarının ve geçmişinin durduğu yer",
+       "Projenin klasörü"
+      ],
+      [
+       "Commit",
+       "Dosyalardaki bir değişikliğin açıklamayla birlikte kaydedilmesi",
+       "Oyunda kayıt noktası"
+      ],
+      [
+       "README",
+       "Depoyu açan herkesin ilk gördüğü tanıtım sayfası",
+       "Kutunun üzerindeki etiket"
+      ],
+      [
+       "Issue",
+       "Yapılacak bir iş, bir hata ya da bir fikir kaydı",
+       "Yapışkan not"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "GitHub hesabı için bir e-posta adresi gerekir ve hesap 13 yaşından büyüklere açıktır. Hesapların okulun ve ailelerin onayıyla, okulun hesap politikasına uygun biçimde ders öncesinde açılmış olması gerekir. Kullanıcı adında ad-soyad yerine takma ad kullanılabilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sunumun nasıl yapılacağı açıklanır: Sunumda önce çözülen problem, sonra çözümün nasıl çalıştığı ve canlı gösterim anlatılır. Sistemin sınırlarını ve bir sonraki adımda neyin geliştirilebileceğini söylemek projeyi güçlendirir.",
+     "h": "Depo oluşturma adımları akıllı tahtada gösterilir: Sağ üstteki + → New repository seçilir. Depo adı kısa, Türkçe karakter ve boşluk içermeyen bir ad olur, örneğin akilli-kalemlik. Görünürlük Public bırakılır ve Add a README file kutusu işaretlenir.",
+     "lv": 0
+    },
+    {
+     "t": "img",
+     "src": "gorseller/img006.jpg",
+     "cap": "<b>Şekil 21a: </b>New repository ekranı: depo adı yazılır, görünürlük Public kalır. Ücretsiz hesapta GitHub Pages yalnızca herkese açık depolarda çalışır, 31. haftada site bu depodan yayınlanacaktır."
+    },
+    {
+     "t": "li",
+     "h": "README dosyası Markdown ile yazılır. Markdown&#x27;da # büyük başlık, ## alt başlık, - madde işareti demektir. Proje Kartı&#x27;ndaki bilgiler README&#x27;ye aktarılır:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "# Akıllı Kalemlik"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Kameraya gösterilen kalemi tanıyıp kapağını kendisi açan kalemlik."
+    },
+    {
+     "t": "kodsatir",
+     "h": "## Hangi sorunu çözüyor?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "Masada kalem ararken zaman kaybediliyor."
+    },
+    {
+     "t": "kodsatir",
+     "h": "## Nasıl çalışıyor?"
+    },
+    {
+     "t": "kodsatir",
+     "h": "- Tarayıcıdaki YZ modeli kalemi tanır."
+    },
+    {
+     "t": "kodsatir",
+     "h": "- Model, Web Serial ile Arduino&#x27;ya komut gönderir."
+    },
+    {
+     "t": "kodsatir",
+     "h": "- Arduino servo ile kapağı açar."
+    },
+    {
+     "t": "kodsatir",
+     "h": "## Malzemeler"
+    },
+    {
+     "t": "kodsatir",
+     "h": "- Arduino UNO, SG90 servo, NeoPixel şerit"
+    },
+    {
+     "t": "kodsatir",
+     "h": "## Ekip"
+    },
+    {
+     "t": "kodsatir",
+     "h": "- Takım adı ve takım üyelerinin takma adları"
+    },
+    {
+     "t": "li",
+     "h": "Arduino kodu yüklenir: Add file → Upload files ile urunum.ino dosyası sürüklenir. Klasör oluşturmak için Add file → Create new file ekranında ad kutusuna arduino/ yazılınca bir klasör açılır. Arduino dosyaları arduino klasörüne, tanıtım sitesinin dosyaları ise 23. haftadan itibaren deponun ana klasörüne konacaktır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Teknoloji girişimleri yatırımcılara ürünlerini birkaç dakikalık sunumlarla anlatır. İyi sunumlar problemle başlar, teknik ayrıntıya ancak sonra girer.",
+     "h": "İyi bir commit mesajının ne olduğu tartışılır: &quot;güncelleme&quot; ya da &quot;asdf&quot; değil, &quot;Kapak açılma açısı 90&#x27;dan 70&#x27;e düşürüldü&quot; gibi neyin değiştiğini söyleyen kısa bir cümle.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Kurma sırası anlatılır:",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Her parça, önceki haftalardaki kodlardan alınan kısa bir test koduyla tek başına denenir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Parçalar ikişer ikişer birleştirilir ve yeniden denenir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Son olarak tüm sistem birleştirilir ve karar kuralları eklenir.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Hata ayıklama sırası hatırlatılır: önce kablolar, sonra ortak GND, sonra pin planı ile koddaki pin numaralarının uyumu, en son kodun mantığı. Seri Port Ekranı&#x27;na ara değerleri yazdırmanın hatayı bulmanın en hızlı yolu olduğu vurgulanır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Eşiklerin sınıfta değil, sistemin kullanılacağı ortamda ölçülerek ayarlanması gerektiği 12. haftadaki kalibrasyon çalışması örnek verilerek hatırlatılır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Bir dakikalık tanıtımın planı verilir: 1 cümleyle çözülen sorun, 2-3 cümleyle girdi-karar-çıktı, canlı gösterim, en çok zorlanılan yer ve nasıl çözüldüğü.",
+     "h": "Issues sekmesi gösterilir: New issue ile yapılacak her iş ayrı bir kayıt olarak yazılır. Bir iş bitince issue Close issue ile kapatılır. Böylece projenin kalan işleri her zaman tek bir listede görünür.",
      "lv": 0
     }
    ]
@@ -124,32 +171,32 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır. Takımlar sırasıyla şu adımları tamamlar:",
+     "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Her parçayı tek başına test eder ve test kontrol listesine işaret koyar.",
+     "h": "Kendi ürünü için bir depo oluşturur ve README dosyasını Proje Kartı&#x27;ndaki bilgilerle yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Parçaları kademeli olarak birleştirip her adımda yeniden dener.",
+     "h": "Arduino kodunu arduino klasörüne yükler ve anlamlı bir commit mesajı yazar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Karar kurallarını yazar ve sistemi bütün olarak çalıştırır.",
+     "h": "Tanıtım sitesi için kalan işleri en az üç issue olarak yazar: örneğin &quot;Slogan ve tanıtım metni&quot;, &quot;Ana sayfa iskeleti&quot;, &quot;Ürün videosu ekle&quot;.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Eşik değerlerini gerçek koşulda ölçerek ayarlar. Gereksiz tetiklenme varsa düzeltir.",
+     "h": "Commits sayfasını açarak kendi değişiklik geçmişini inceler.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Kodunu takim_projesi.ino adıyla kaydeder ve tanıtımı hazırlar.",
+     "h": "Depo bağlantısını öğretmenin paylaştığı listeye ekler.",
      "lv": 1
     },
     {
@@ -159,12 +206,12 @@
     },
     {
      "t": "li",
-     "h": "Karşılaştığı her sorunu &quot;ne yaptık, ne bekliyorduk, ne oldu&quot; biçiminde kısaca not eder.",
+     "h": "README&#x27;ye ürünün bir fotoğrafını ekler: fotoğrafı depoya yükleyip README&#x27;de ![Ürün fotoğrafı](urun.jpg) satırıyla gösterir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Çekirdek sürüm çalıştıktan sonra plandaki &quot;önemli&quot; maddelere geçer.",
+     "h": "Takım arkadaşını Settings → Collaborators bölümünden depoya ekler ve ikisinin commit&#x27;lerinin geçmişte ayrı ayrı göründüğünü gösterir.",
      "lv": 1
     }
    ]
@@ -175,29 +222,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Her takım sistemini bir dakikada tanıtır ve canlı olarak çalıştırır. Çalışmayan bir kısım varsa bunu açıkça söyler.",
+     "h": "Birkaç öğrenci deposunu açarak README&#x27;sini ve issue listesini gösterir. Sınıf, README&#x27;yi okuyan birinin ürünü anlayıp anlamadığını değerlendirir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Parça parça test etmek size ne kazandırdı? En çok hangi hatayla uğraştınız? Sisteminiz gerçek hayatta kimin işini kolaylaştırır?",
+     "h": "Ders şu sorularla değerlendirilir: Commit mesajı neden önemli? Bir hata çıktığında geçmiş sürüme dönebilmek ne kazandırır? Issue listesi takımın işini nasıl kolaylaştırır?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Arduino modülünün tamamlandığı belirtilir. Kurulan sistemlerin hepsinin &quot;eğer şu olursa şunu yap&quot; biçiminde, önceden yazılmış kurallarla çalıştığı fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta kural yazmadan öğrenen sistemlere geçeceğimiz Yapay Zekâ Nedir? Kural Tabanlı Sistemden Öğrenen Sisteme konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Bu yıl her haftanın sonunda yapılan işin depoya commit edileceği hatırlatılır. Gelecek hafta sitenin içeriğini hazırlayacağımız Ürünümü Anlatmak: Hedef Kitle, Slogan ve YZ ile Metin Yazımı konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerin takımlarının yanına öncelikli olarak gidilir. Proje en sade hâline indirilerek yalnızca çekirdek işlevin çalışması hedeflenir. Hazır test kodları verilir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Çekirdek işlevi erken tamamlayan takımlardan sistemlerine web panosu veya durum diyagramına uygun yeni bir mod eklemeleri istenir. Ayrıca tıkanan takımlara rehberlik ederek destek verebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden README için hazır bir şablonu kendi ürünlerinin bilgileriyle doldurmaları istenir. İlk commit öğretmenle birlikte yapılır.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden bilgisayarlarına GitHub Desktop kurup depoyu bilgisayarlarına klonlamaları ve değişiklikleri buradan commit edip göndermeleri istenir. Ayrıca bir issue&#x27;yu commit mesajında Closes #1 yazarak otomatik kapatmayı deneyebilirler."
  ]
 }
