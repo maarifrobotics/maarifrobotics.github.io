@@ -1,20 +1,21 @@
 {
  "no": 25,
  "meta": {
-  "Konu": "Duyarlı Tasarım ve Sayfa Düzeni",
+  "Konu": "Marka Kimliği: Renk, Yazı Tipi ve Tasarım Sistemi",
   "Süre": "40 Dakika",
   "Erdemli İnsan Nitelikleri": "Üretken",
-  "Davranış Göstergesi": "Maddi ve manevi ihtiyaçlara yönelik ürün üretir."
+  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
  },
  "kazanim": [
-  "Sayfa düzenini bölümlere ayırır.",
-  "Farklı ekran boyutlarına uyum sağlayan bir düzen kurar."
+  "Ürünü için renk paleti, yazı tipi ve görsel üsluptan oluşan bir marka kimliği belirler.",
+  "CSS değişkenleriyle sitesinin bütün renklerini ve yazı tiplerini tek yerden yönetir.",
+  "Tasarım isteğini YZ&#x27;ye ölçülebilir ve açık bir dille anlatarak sonucu adım adım iyileştirir."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları ve internet erişimi",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin geçen haftadan HTML ve CSS dosyaları"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "fonts.google.com adresindeki Google Fonts"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Geçen haftaki sayfa tarayıcıda açılıp pencere daraltılarak derse başlanır. Düzenin bozulduğu, yazıların taştığı gösterilir. Sınıfa sorulur: &quot;Bu sayfayı telefondan açan biri onu rahat kullanabilir mi?&quot;",
+     "h": "Tahtaya tanınmış üç markanın yalnızca renkleri gösterilerek derse başlanır. Sınıfın markaları renklerinden tanıması istenir. Ardından sorulur: &quot;Sizin ürününüzün rengi ne? Siteniz başka bir ürünün sitesine benziyor mu?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "İngilizce adı responsive olan duyarlı tasarım kavramı tanıtılır: Sayfa, açıldığı ekranın boyutuna göre düzenini kendiliğinden ayarlar. Bugün insanların internete çoğunlukla telefondan bağlandığı belirtilir.",
+     "h": "YZ&#x27;nin ilk denemede çoğu zaman birbirine benzeyen siteler ürettiği fark ettirilir. Bir siteyi profesyonel yapan şeyin rastgele güzel renkler değil, ürünle uyumlu ve tutarlı bir tasarım sistemi olduğu belirtilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir web sayfasının yalnızca geliştiricinin ekranında değil, kullanıcının elindeki her cihazda çalışması gerektiği belirtilir. Üretken bireylerin insanların gerçek ihtiyaçlarına yönelik ürünler ürettiği açıklanır. Telefonda okunmayan bir sayfanın, ne kadar güzel görünürse görünsün ihtiyacı karşılamadığı vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Estetiğin yalnızca güzel görünmek değil, düzen, uyum ve okunurluk olduğu belirtilir. Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır.",
      "lv": 0
     }
    ]
@@ -46,113 +47,41 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Duyarlı tasarımın ne olduğu anlatılır: Bir sitenin telefon, tablet ve bilgisayarda ayrı ayrı yapılması yerine, aynı sayfa ekran genişliğine göre kendini düzenler. Buna duyarlı (responsive) tasarım denir.",
+     "h": "Marka kimliğinin üç parçası açıklanır: <b>Renk paleti:</b> bir ana renk, bir vurgu rengi ve nötr renkler (zemin, metin). Vurgu rengi yalnızca önemli düğmelerde kullanılır. <b>Yazı tipi:</b> en fazla iki yazı tipi, biri başlıklar biri metin için. <b>Üslup:</b> köşe yuvarlaklığı, gölge ve boşluk miktarı bütün sitede aynıdır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Bunun neden önemli olduğu açıklanır: Bugün internet trafiğinin büyük kısmı cep telefonlarından gelir. Telefonda düzgün görünmeyen bir site, kullanıcılarının çoğunu kaybeder.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Okulun veya bir haber sitesinin sayfası bilgisayarda yan yana sütunlar hâlinde, telefonda ise alt alta kartlar hâlinde görünür. İki görünümün de aynı sayfa olduğu tarayıcı penceresi daraltılarak gösterilebilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Önce sayfanın telefonda doğru ölçeklenmesini sağlayan etiket tanıtılır:",
+     "h": "Örnek sitenin style.css dosyasının ilk satırları gösterilir:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "&lt;!-- telefonda doğru ölçeklenir --&gt;"
+     "h": ":root {"
     },
     {
      "t": "kodsatir",
-     "h": "&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;"
-    },
-    {
-     "t": "li",
-     "h": "Sayfa bölümlere ayrılır ve anlamlı etiketler tanıtılır:",
-     "lv": 0
+     "h": "  --lacivert: #161A3A;              /* ana renk */"
     },
     {
      "t": "kodsatir",
-     "h": "&lt;body&gt;                              &lt;!-- görünen içerik başlar --&gt;"
+     "h": "  --mercan: #FF6B4A;                /* vurgu rengi: yalnızca önemli düğmeler */"
     },
     {
      "t": "kodsatir",
-     "h": "    &lt;header&gt;                        &lt;!-- sayfanın üst bölümü --&gt;"
+     "h": "  --nane: #34D399;                  /* başarı ve onay işaretleri */"
     },
     {
      "t": "kodsatir",
-     "h": "        &lt;h1&gt;Site Başlığım&lt;/h1&gt;      &lt;!-- ana başlık --&gt;"
+     "h": "  --zemin: #F6F7FB;                 /* açık bölüm zemini */"
     },
     {
      "t": "kodsatir",
-     "h": "    &lt;/header&gt;"
+     "h": "  --metin: #1F2340;                 /* yazı rengi */"
     },
     {
      "t": "kodsatir",
-     "h": "    &lt;main&gt;                          &lt;!-- ana içerik --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 1&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 2&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;section class=&quot;kart&quot;&gt;İçerik 3&lt;/section&gt;  &lt;!-- bir bölüm --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/main&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;footer&gt;                        &lt;!-- sayfanın alt bölümü --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        &lt;p&gt;2026 - Tüm hakları saklıdır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;/footer&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/body&gt;"
-    },
-    {
-     "t": "li",
-     "h": "Esnek düzen için Flexbox gösterilir:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "main {                              /* main öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    display: flex;                  /* esnek düzen: kutular yan yana */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    flex-wrap: wrap;        /* sığmayınca alt satıra geçer */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    gap: 20px;                      /* kutular arası boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    justify-content: center;        /* yatay hizalama */"
+     "h": "  --yaricap: 20px;                  /* bütün kartlarda aynı köşe */"
     },
     {
      "t": "kodsatir",
@@ -160,107 +89,31 @@
     },
     {
      "t": "kodsatir",
-     "h": ".kart {                             /* kart sınıfının stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #ffffff;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 20px;                  /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    flex: 1 1 300px;        /* en az 300px, yer varsa büyür */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "img {                               /* img öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    max-width: 100%;        /* görsel taşmaz */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    height: auto;                   /* yükseklik */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
+     "h": ".dugme.ana { background: var(--mercan); color: #fff; }"
     },
     {
      "t": "li",
-     "h": "İngilizce adı media query olan medya sorgusu tanıtılır: Belirli bir ekran genişliğinin altında farklı kurallar devreye girer.",
+     "h": "CSS değişkenlerinin gücü canlı gösterilir: --mercan değeri geliştirici araçlarında değiştirilince sitedeki bütün vurgulu düğmelerin aynı anda renk değiştirdiği görülür. Marka rengini değiştirmek için tek satır yeterlidir.",
      "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "@media (max-width: 600px) {  /* 600px ve daha dar ekranlar için */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    main {                          /* main öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        flex-direction: column;   /* kartlar alt alta */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    .kart {                         /* kart sınıfının stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        flex-basis: auto;   /* yükseklik içerik kadar olur */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    h1 {                            /* h1 öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        font-size: 24px;            /* yazı boyutu */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
     },
     {
      "t": "li",
-     "h": "Tarayıcı penceresi daraltılarak kartların alt alta geçtiği canlı olarak gösterilir. Pencereyi daraltmak yerine geliştirici araçlarındaki cihaz görünümü Ctrl+Shift+M ile açılarak bir telefon genişliği de seçilebilir. Kartlar alt alta geçince flex: 1 1 300px kuralındaki 300px artık genişliği değil yüksekliği belirler ve kartlar boş yere uzar. Bu yüzden medya sorgusunda .kart için flex-basis: auto yazılır.",
+     "h": "Belirsiz istek ile açık istek karşılaştırılır. &quot;Siteyi daha güzel yap&quot; istemine YZ&#x27;nin rastgele değişikliklerle cevap verdiği, açık istemin ise ölçülebilir sonuç verdiği gösterilir:",
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img003.jpg",
-     "cap": "<b>Şekil 25a: </b>Geniş ekranda kartlar Flexbox ile yan yana dizilir."
+     "t": "istem",
+     "h": "Sitemin marka kimliğini değiştirmek istiyorum. Sadece style.css dosyasını değiştir.<br>Ana renk: [#renk kodu], vurgu rengi: [#renk kodu]. Vurgu rengi yalnızca ön sipariş düğmelerinde kullanılsın.<br>Başlıklar için [yazı tipi], metin için [yazı tipi] kullan (Google Fonts). index.html&#x27;e eklemem gereken link satırını ayrıca ver.<br>Bütün kartlarda köşe yuvarlaklığı 16px ve aynı gölge olsun. Bölümler arasında daha fazla boşluk bırak.<br>Bütün renkleri :root içinde değişken olarak tanımla. Yazı ile zemin arasındaki kontrastın okunur olduğundan emin ol."
     },
     {
-     "t": "img",
-     "src": "gorseller/img004.jpg",
-     "cap": "<b>Şekil 25b: </b>Ctrl+Shift+M ile açılan geliştirici araçları cihaz görünümünde 400 piksel genişlikte medya sorgusu devreye girer ve kartlar alt alta geçer."
+     "t": "li",
+     "h": "Gerçek ürün sitelerinden ilham almanın yolu gösterilir: Beğenilen iki ürün sitesi açılır ve neden beğenildiği tek tek yazılır: büyük ve kısa başlıklar, bol boşluk, tek bir vurgu rengi, kaliteli ürün görselleri. Bu gözlemler istemde kullanılır. Başka bir sitenin kodu, logosu ya da görselleri kopyalanmaz.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Kontrast kontrolü gösterilir: Geliştirici araçlarında bir yazının renk kutusuna tıklandığında kontrast oranı görünür. Oranın yanında iki onay işareti varsa yazı herkes için okunurdur.",
+     "lv": 0
     }
    ]
   },
@@ -275,47 +128,27 @@
     },
     {
      "t": "li",
-     "h": "Sayfasına viewport etiketini ekler.",
+     "h": "Ürününe uygun bir marka kartı hazırlar: ürün adı ve logo yazısı, bir ana renk, bir vurgu rengi, iki yazı tipi ve sitenin hissettirmesi gereken üç sıfat.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "İçeriğini header, main ve footer bölümlerine ayırır.",
+     "h": "Marka istemini kendi marka kartıyla doldurup YZ&#x27;ye verir ve yeni style.css dosyasını sitesine uygular.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu iki görevi tamamlar:",
+     "h": "<b>Sor → Dene → Açıkla:</b> Sonucu beğenmediği her nokta için YZ&#x27;ye ölçülebilir bir düzeltme yazar: &quot;Başlıklar çok küçük, 48px yap&quot; gibi. &quot;Daha güzel yap&quot; gibi belirsiz istekler kullanmaz.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "main içine section etiketiyle en az üç kart yerleştirip Flexbox ile yan yana dizer.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bir medya sorgusu yazarak dar ekranda kartların alt alta geçmesini sağlar.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Tarayıcı penceresini daraltıp genişleterek düzenin nasıl davrandığını test eder.",
+     "h": "Geliştirici araçlarıyla en az üç yazının kontrastını kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Yaz → Sor → Açıkla:</b> Kendi medya sorgusunu yazdıktan sonra YZ aracından sayfa düzenini iyileştirecek bir öneri ister. Öneriyi uygulamadan önce ne yaptığını açıklar, uyguladıktan sonra sayfayı geliştirici araçlarının telefon görünümünde ve kendi telefonunda dener. Bozulan bir yer varsa YZ&#x27;ye sormadan önce kendisi bulmaya çalışır.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Dosyalarını hafta25_index.html ve stil.css adlarıyla kaydeder.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> Değişen dosyaları depoya yükler.",
+     "h": "<b>Haftanın commit&#x27;i:</b> Yeni tasarımı yükler. Marka kartını README dosyasına ekler.",
      "lv": 1
     },
     {
@@ -325,7 +158,7 @@
     },
     {
      "t": "li",
-     "h": "Görsellerin taşmasını engelleyen max-width kuralını ekler.",
+     "h": "YZ&#x27;den ürünü için yalnızca yazıdan oluşan bir logo tasarımını SVG kodu olarak ister ve sitenin menüsüne yerleştirir.",
      "lv": 1
     }
    ]
@@ -336,29 +169,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci sayfasını dar ve geniş ekranda göstererek düzenin nasıl değiştiğini paylaşır.",
+     "h": "Siteler tahtada yan yana açılır. Sınıf her sitenin marka kartındaki üç sıfatı tahmin etmeye çalışır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: Medya sorgusu hangi genişlikte devreye girdi? flex-wrap olmasaydı ne olurdu? Sayfanızı telefonda kullanan biri için neyi değiştirdiniz?",
+     "h": "Ders şu sorularla değerlendirilir: CSS değişkenleri ne kazandırdı? Belirsiz istek ile ölçülebilir istek arasında ne fark gördünüz? Siteniz artık başka bir sitenin kopyası gibi mi, kendi ürününüz gibi mi görünüyor?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayfanın artık her cihazda okunur olduğu, ancak hâlâ tamamen durağan olduğu, kullanıcıyla etkileşime girmediği fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta sayfaya davranış kazandıracak JavaScript&#x27;e Giriş: Değişken, Koşul, Olay konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta sitemizin telefonda da kusursuz görünmesini sağlayacağımız Her Ekranda Profesyonel: Duyarlı Tasarım ve Görseller konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere bölümleri hazır tanımlanmış bir HTML şablonu verilir. Yalnızca viewport etiketini eklemeleri ve max-width kuralıyla görselin taşmasını engellemeleri yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden dar ekranda açılıp kapanan bir menü tasarlamaları veya CSS Grid ile ikinci bir düzen kurmaları istenir. Ayrıca tarayıcının geliştirici araçlarındaki cihaz görünümünü kullanarak sayfayı farklı telefon boyutlarında test edebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere hazır üç renk paleti ve yazı tipi ikilisi verilir. Birini seçip istemde kullanmaları yeterlidir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sitelerine açık ve koyu tema arasında geçiş yapan bir düğme eklemeleri istenir. Bunun CSS değişkenleri sayesinde birkaç satırla yapılabildiğini YZ&#x27;nin açıklamasıyla inceleyebilirler."
  ]
 }

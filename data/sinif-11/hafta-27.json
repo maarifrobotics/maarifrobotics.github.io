@@ -1,20 +1,21 @@
 {
  "no": 27,
  "meta": {
-  "Konu": "Etkileşimli Web Sayfası: Form ve Kullanıcı Girdisi",
+  "Konu": "Sayfaya Hayat Vermek: JavaScript ile Etkileşim ve Animasyon",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Güvenilir",
-  "Davranış Göstergesi": "Başkalarının hakkına riayet eder."
+  "Erdemli İnsan Nitelikleri": "Bilinçli",
+  "Davranış Göstergesi": "Karar alırken seçenekleri değerlendirir."
  },
  "kazanim": [
-  "Form öğeleriyle kullanıcıdan veri alır.",
-  "Alınan veriyi işleyip sayfada gösterir."
+  "Olay, seçici ve sınıf ekleyip çıkarma kavramlarıyla sitesindeki JavaScript kodunu açıklar.",
+  "YZ&#x27;den sitesine kaydırma animasyonu, açılır menü ve soru-cevap bölümü gibi etkileşimler ekletir.",
+  "Konsoldaki hata mesajını kullanarak YZ ile birlikte hata ayıklar."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları, Chrome veya Edge tarayıcısı",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin geçen haftadan web sayfaları"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "Öğrencilerin yayındaki siteleri"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Kayıt, anket ve sipariş gibi günlük hayatta doldurulan formlar hatırlatılarak derse başlanır. Bir formun aslında kullanıcıdan veri toplamanın yolu olduğu belirtilir.",
+     "h": "<a href=\"https://maarifrobotics.github.io/dosyalar/11-sinif/ornek-site/\" target=\"_blank\" rel=\"noopener\">KALEMO örnek sitesi</a> yeniden açılır. Bu kez sayfa kaydırılırken nelerin hareket ettiğine bakılır: üst menünün koyulaşması, kartların aşağıdan belirmesi, soruların tıklanınca açılması. Sınıfa sorulur: &quot;Bu hareketler olmasaydı site nasıl görünürdü? Hangileri gerçekten işe yarıyor?&quot;",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Temel form öğeleri tanıtılır: metin kutusu, sayı kutusu, açılır liste, onay kutusu ve gönder düğmesi. JavaScript&#x27;in bu kutulardaki veriyi okuyup işleyebildiği açıklanır.",
+     "h": "İyi bir animasyonun ziyaretçinin dikkatini doğru yere yönlendirdiği, kötü bir animasyonun ise yorduğu ve sayfayı yavaşlattığı belirtilir. Bu hafta her etkileşim için &quot;Bu, ziyaretçiye ne kazandırıyor?&quot; sorusu sorulacaktır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir form doldurulduğunda kullanıcının kendi bilgisini geliştiriciye teslim ettiği belirtilir. Güvenilir bireylerin başkalarının hakkına riayet ettiği açıklanır. Toplanan kişisel verinin yalnızca gerektiği kadar istenmesi, amacı dışında kullanılmaması ve korunması gerektiği, bunun bir tercih değil bir sorumluluk olduğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> YZ&#x27;nin her isteğe yeni bir özellik ekleyebileceği, ama her özelliğin siteye değer katmadığı belirtilir. Bilinçli bireylerin karar alırken seçenekleri değerlendirdiği açıklanır.",
      "lv": 0
     }
    ]
@@ -46,176 +47,20 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Formların web&#x27;deki yeri anlatılır: Giriş yapmak, kayıt olmak, sipariş vermek ve anket doldurmak hep formlarla yapılır. Form, kullanıcıdan bilgi almanın standart yoludur.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Kullanıcı girdisinin neden kontrol edilmesi gerektiği açıklanır: Kullanıcı alanları boş bırakabilir veya yanlış türde bilgi girebilir. Program bilgiyi kullanmadan önce kontrol etmeli ve kullanıcıya neyin eksik olduğunu söylemelidir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: e-Devlet veya okul kayıt formlarında T.C. kimlik numarası eksik girildiğinde alanın kırmızıyla işaretlenmesi bu hafta yapılan kontrolün aynısıdır.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Form yapısı akıllı tahtada yazılır:",
+     "h": "Örnek sitedeki iki JavaScript parçası birlikte okunur. İlki, sayfa kaydırılınca üst menüye sınıf ekler:",
      "lv": 0
     },
     {
      "t": "kodsatir",
-     "h": "&lt;label for=&quot;ad&quot;&gt;Adınız:&lt;/label&gt;     &lt;!-- kutunun etiketi --&gt;"
+     "h": "const ust = document.querySelector(&quot;.ust&quot;);   // üst menüyü bulur"
     },
     {
      "t": "kodsatir",
-     "h": "&lt;!-- metin kutusu --&gt;"
+     "h": "window.addEventListener(&quot;scroll&quot;, () =&gt; {    // sayfa her kaydırıldığında"
     },
     {
      "t": "kodsatir",
-     "h": "&lt;input type=&quot;text&quot; id=&quot;ad&quot; placeholder=&quot;Adınızı girin&quot;&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;label for=&quot;yas&quot;&gt;Yaşınız:&lt;/label&gt;   &lt;!-- kutunun etiketi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;input type=&quot;number&quot; id=&quot;yas&quot;&gt;      &lt;!-- sayı kutusu --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;label for=&quot;ders&quot;&gt;Favori dersiniz:&lt;/label&gt;  &lt;!-- kutunun etiketi --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;select id=&quot;ders&quot;&gt;                  &lt;!-- açılır liste --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;option value=&quot;matematik&quot;&gt;Matematik&lt;/option&gt;  &lt;!-- seçenek --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;option value=&quot;kodlama&quot;&gt;Kodlama&lt;/option&gt;  &lt;!-- seçenek --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;option value=&quot;muzik&quot;&gt;Müzik&lt;/option&gt;  &lt;!-- seçenek --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/select&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;button id=&quot;gonder&quot;&gt;Gönder&lt;/button&gt;  &lt;!-- düğme --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;p id=&quot;sonuc&quot;&gt;&lt;/p&gt;                  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "li",
-     "h": "Verinin JavaScript ile okunması ve işlenmesi gösterilir:",
-     "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "// Gönder düğmesini bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "const dugme = document.getElementById(&quot;gonder&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "dugme.addEventListener(&quot;click&quot;, function() {  // tıklanınca çalışır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // kutudaki adı alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const ad = document.getElementById(&quot;ad&quot;).value;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  // yaşı metin olarak alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  const yasMetni = document.getElementById(&quot;yas&quot;).value;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "  const yas = Number(yasMetni);     // sayıya çevirir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // seçilen dersi alır"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const ders = document.getElementById(&quot;ders&quot;).value;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // sonuç paragrafını bulur"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    const sonuc = document.getElementById(&quot;sonuc&quot;);"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // boş veya hatalı alan var mı?"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    if (ad === &quot;&quot; || yasMetni === &quot;&quot; || isNaN(yas)) {"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        // uyarı yazar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        sonuc.textContent = &quot;Lütfen tüm alanları doğru doldurun.&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        sonuc.style.color = &quot;red&quot;;  // kırmızı yapar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "        return;                     // fonksiyondan çıkar"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    }"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    // cevabı birleştirir"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    sonuc.textContent = ad + &quot;, &quot; + yas + &quot; yaşındasın ve favori dersin &quot; +"
-    },
-    {
-     "t": "kodsatir",
-     "h": "                        // cümlenin devamı"
-    },
-    {
-     "t": "kodsatir",
-     "h": "                        ders + &quot;. Gelecek yıl &quot; + (yas + 1) + &quot; olacaksın.&quot;;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    sonuc.style.color = &quot;green&quot;;    // yeşil yapar"
+     "h": "  ust.classList.toggle(&quot;kaydi&quot;, window.scrollY &gt; 40);  // 40 pikselden sonra &quot;kaydi&quot; sınıfı"
     },
     {
      "t": "kodsatir",
@@ -223,13 +68,55 @@
     },
     {
      "t": "li",
-     "h": "İki nokta vurgulanır: .value kutudaki veriyi alır ve bu veri her zaman metindir. Sayı işlemi yapılacaksa Number() ile dönüştürülmelidir. Bunun 9. sınıftaki input() – int() ilişkisiyle aynı mantık olduğu hatırlatılır. Boş kutu için Number(&quot;&quot;) sonucunun NaN değil 0 olduğu, bu yüzden kutunun boş olup olmadığının yasMetni === &quot;&quot; koşuluyla ayrıca kontrol edildiği gösterilir.",
+     "h": "İkincisi, ekrana giren öğeleri yumuşakça görünür yapar:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "const gozcu = new IntersectionObserver((girdiler) =&gt; {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  girdiler.forEach((g) =&gt; {"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    if (g.isIntersecting) g.target.classList.add(&quot;gorundu&quot;);  // ekrana girdi"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  });"
+    },
+    {
+     "t": "kodsatir",
+     "h": "});"
+    },
+    {
+     "t": "kodsatir",
+     "h": "document.querySelectorAll(&quot;.belir&quot;).forEach((el) =&gt; gozcu.observe(el));"
+    },
+    {
+     "t": "li",
+     "h": "Ortak mantık tahtaya yazılır: JavaScript bir öğeyi bulur (querySelector), bir olayı dinler (addEventListener) ve öğeye bir sınıf ekler ya da çıkarır (classList). Görünümün kendisi CSS&#x27;tedir: .gorundu sınıfı opaklığı 0&#x27;dan 1&#x27;e çıkarır. Bu yüzden animasyonlar çoğunlukla JavaScript ile CSS&#x27;in birlikte çalışmasıdır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "İngilizce adı validation olan doğrulama kavramı tanıtılır: Boş bırakılan veya hatalı girilen alanlarda kullanıcıya nazik bir uyarı gösterilir. Bunun 10. sınıfta Python&#x27;da try-except ile öğrenilen hata yakalamanın web&#x27;deki karşılığı olduğu belirtilir.",
+     "h": "Konsol gösterilir: Geliştirici araçlarının Console sekmesinde kırmızı yazılar JavaScript hatalarıdır. Hata mesajı, hatanın hangi dosyanın hangi satırında olduğunu söyler. Bir hata olduğunda genellikle ondan sonraki kodların hiçbiri çalışmaz.",
      "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Yeni bir özellik isterken ve hata ayıklarken kullanılacak iki istem gösterilir:",
+     "lv": 0
+    },
+    {
+     "t": "istem",
+     "h": "Siteme şu özelliği ekle: [sıkça sorulan sorular bölümünde soruya tıklanınca cevap açılsın, diğerleri kapansın].<br>Mevcut kodumu bozmadan yalnızca eklenecek HTML, CSS ve JavaScript parçalarını ver ve hangi dosyanın neresine ekleneceğini söyle.<br>JavaScript kodunu satır satır açıkla. Hareketi azaltmak isteyen kullanıcılar için (prefers-reduced-motion) animasyonu kapat."
+    },
+    {
+     "t": "istem",
+     "h": "Sitemde [menü düğmesi] çalışmıyor. Konsolda şu hata var:<br>[kırmızı hata mesajını aynen buraya yapıştır]<br>İlgili kodum aşağıda. Hatanın nedenini açıkla ve yalnızca düzeltilmesi gereken satırları ver.<br>[kodu buraya yapıştır]"
     }
    ]
   },
@@ -244,37 +131,27 @@
     },
     {
      "t": "li",
-     "h": "Sayfasına en az üç öğeden oluşan bir form ekler.",
+     "h": "Kendi sitesinin script.js dosyasını açar ve her bloğun yaptığı işi bir cümleyle yorum satırı olarak yazar. Anlamadığı bloğu YZ&#x27;ye sorar.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu görevi tamamlar:",
+     "h": "Sitesine eklemek istediği etkileşimleri listeler ve her biri için &quot;Ziyaretçiye ne kazandırıyor?&quot; sorusunu cevaplar. Cevabı zayıf olanları listeden çıkarır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Ürünü için ad, e-posta ve adet alanlarından oluşan bir ön sipariş formu yapar. Form gönderilince kullanıcının adıyla bir teşekkür mesajı gösterir.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "<b>Yaz → Sor → Açıkla:</b> YZ aracından boş alanları ve geçersiz e-postayı yakalayan bir doğrulama kodu ister. Kodun her satırını okuyup ne yaptığını yorum satırıyla yazar. Anlamadığı bir satırı kullanmaz, önce sorar.",
+     "h": "<b>Sor → Dene → Açıkla:</b> Listeden en az iki etkileşimi özellik istemiyle YZ&#x27;ye ekletir. Her eklemeden sonra siteyi dener ve Console sekmesinde hata olmadığını kontrol eder. Hata varsa hata ayıklama istemini kullanır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Bu form bir gösterim formudur, veriyi bir sunucuya göndermez. Sitede gerçek kişisel veri toplanmayacağı, formun altına bunu belirten bir not yazılacağı vurgulanır.",
+     "h": "Eklenen kodun bir satırını bilerek değiştirip ne olacağını önce tahmin eder, sonra dener.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta27_index.html ve kod.js adlarıyla kaydeder.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> Formu depoya yükler.",
+     "h": "<b>Haftanın commit&#x27;i:</b> Etkileşimleri yükler. Commit mesajında hangi özelliği eklediğini yazar.",
      "lv": 1
     },
     {
@@ -284,17 +161,7 @@
     },
     {
      "t": "li",
-     "h": "Boş bırakılan veya hatalı girilen alanlar için uyarı veren doğrulama ekler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Vücut kitle indeksi, not ortalaması veya harçlık hesabı gibi kendi seçtiği küçük bir hesaplayıcı yapar.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Formunda gerçekten gerekli olmayan bir alan, örneğin telefon numarası, olup olmadığını gözden geçirir ve gereksizse kaldırır.",
+     "h": "Giriş bölümündeki sayıların (örneğin 0,8 sn, %94) ekrana girince sıfırdan sayarak yükselmesini sağlayan bir sayaç animasyonu ekletir ve kodunu açıklar.",
      "lv": 1
     }
    ]
@@ -305,29 +172,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci ön sipariş formunu sınıfla paylaşır.",
+     "h": "Birkaç öğrenci eklediği etkileşimi ve bunun ziyaretçiye ne kazandırdığını anlatır. Sınıf, etkileşimin yardımcı mı yoksa dikkat dağıtıcı mı olduğunu oylar.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: .value ile alınan veri neden sayıya dönüştürüldü? Kullanıcı boş gönderdiğinde ne oldu? Formunuzda gerçekten gerekli olmayan bir bilgi istiyor muydunuz?",
+     "h": "Ders şu sorularla değerlendirilir: classList.toggle ne işe yarıyor? Konsoldaki hata mesajı hatayı bulmanıza nasıl yardım etti? Hangi özelliği eklememeye karar verdiniz, neden?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "HTML, CSS ve JavaScript dillerinin artık bir arada kullanılabildiği belirtilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta ürün özelliklerini veriden üreteceğimiz DOM, Dizi ve Nesnelerle Dinamik İçerik konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta sitemizi satışa hazırlayacağımız Satışa Hazır: Paketler, Ön Sipariş Formu ve Güven Unsurları konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere formu hazır yazılmış bir şablon verilir. Yalnızca tek bir kutudan veri okuyup ekranda gösteren kodu tamamlamaları yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden girilen verileri bir listede toplayıp sayfada tablo hâlinde göstermeleri istenir. Ayrıca birden fazla alanı tek bir fonksiyonla doğrulayan bir yapı kurabilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca açılır soru-cevap bölümünü eklemeleri ve script.js dosyasındaki iki bloğu açıklamaları istenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden aynı etkileşimi YZ&#x27;ye iki farklı yöntemle yazdırıp (örneğin scroll olayı ve IntersectionObserver) hangisinin daha verimli olduğunu araştırmaları istenir."
  ]
 }

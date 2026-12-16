@@ -26,7 +26,7 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "İki ekran yan yana açılarak derse başlanır: Seri Port Ekranı&#x27;nda akan sayılar ve web modülünde yapılmış bir sayfa. Sınıfa sorulur: &quot;Seranın sahibi hangisine bakmak ister?&quot;",
+     "h": "İki ekran yan yana açılarak derse başlanır: Seri Port Ekranı&#x27;nda akan sayılar ve öğrencilerin yayındaki ürün sitesi. Sınıfa sorulur: &quot;Seranın sahibi hangisine bakmak ister?&quot;",
      "lv": 0
     },
     {
@@ -36,7 +36,7 @@
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bu haftanın yeni bir parça değil, Arduino ve web modüllerinin birleştiği yer olduğu belirtilir. Araştırmacı bireylerin öğrendikleri arasında bağlantı kurduğu açıklanır. 28. haftadaki dizi ve DOM bilgisinin, 25. haftadaki Flexbox&#x27;ın ve 12. haftadaki sensörlerin tek bir üründe buluştuğu vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bu haftanın yeni bir parça değil, Arduino ve web modüllerinin birleştiği yer olduğu belirtilir. Araştırmacı bireylerin öğrendikleri arasında bağlantı kurduğu açıklanır. 27. haftadaki JavaScript ve DOM bilgisinin, 26. haftadaki Flexbox&#x27;ın ve 12. haftadaki sensörlerin tek bir üründe buluştuğu vurgulanır.",
      "lv": 0
     }
    ]
@@ -313,7 +313,7 @@
     },
     {
      "t": "li",
-     "h": "Ardından pano.css adlı CSS dosyası. Kartlar 25. haftadaki gibi Flexbox ile dizilir:",
+     "h": "Ardından pano.css adlı CSS dosyası. Kartlar 26. haftadaki gibi Flexbox ile dizilir:",
      "lv": 0
     },
     {
@@ -723,6 +723,11 @@
     {
      "t": "li",
      "h": "Seri Port Ekranı açıkken bağlanmayı dener ve çıkan uyarıyı okur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "<b>Sor → Dene → Açıkla:</b> Panonun görünümünü sitesinin marka kimliğine uydurmak için YZ&#x27;ye pano.css dosyasını ve style.css dosyasındaki :root değişkenlerini verir: &quot;Bu panoyu sitemin renkleri, yazı tipleri ve kart üslubuyla aynı görünecek şekilde düzenle.&quot;",
      "lv": 1
     },
     {

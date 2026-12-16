@@ -396,7 +396,7 @@
     },
     {
      "t": "li",
-     "h": "Üç ayrıntı vurgulanır: getKey() tuşa basılmadıysa 0 döndürür, bu yüzden kod yalnızca bir tuşa basıldığında çalışır. tus - &#x27;0&#x27; işlemi rakam karakterini sayıya çevirir, çünkü &#x27;0&#x27;–&#x27;9&#x27; karakterleri ardışık sıralanmıştır. Kullanıcının girdisi kaydedilmeden önce doğrulanır: boş ya da 100&#x27;den büyük bir değer kabul edilmez. Bunun 27. haftada web formlarında yapılacak doğrulamayla aynı fikir olduğu belirtilir.",
+     "h": "Üç ayrıntı vurgulanır: getKey() tuşa basılmadıysa 0 döndürür, bu yüzden kod yalnızca bir tuşa basıldığında çalışır. tus - &#x27;0&#x27; işlemi rakam karakterini sayıya çevirir, çünkü &#x27;0&#x27;–&#x27;9&#x27; karakterleri ardışık sıralanmıştır. Kullanıcının girdisi kaydedilmeden önce doğrulanır: boş ya da 100&#x27;den büyük bir değer kabul edilmez. Bunun 28. haftada web formlarında yapılacak doğrulamayla aynı fikir olduğu belirtilir.",
      "lv": 0
     },
     {

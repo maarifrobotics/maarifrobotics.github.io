@@ -1,20 +1,21 @@
 {
  "no": 24,
  "meta": {
-  "Konu": "CSS ile Sayfayı Biçimlendirme",
+  "Konu": "YZ'nin Yazdığı Kodu Okumak: Sitenin Yapısı",
   "Süre": "40 Dakika",
-  "Erdemli İnsan Nitelikleri": "Üretken",
-  "Davranış Göstergesi": "Ürettiklerinde estetik bakış açısını gözetir."
+  "Erdemli İnsan Nitelikleri": "Araştırmacı",
+  "Davranış Göstergesi": "Neden sonuç ilişkisi kurar."
  },
  "kazanim": [
-  "CSS ile renk, yazı tipi ve boşluk ayarlarını yapar.",
-  "İngilizce adı selector olan seçici mantığını kullanarak öğeleri biçimlendirir."
+  "Sitesindeki HTML yapısını, anlamsal etiketleri ve sınıf adlarını tanır.",
+  "Tarayıcının geliştirici araçlarıyla sayfadaki bir öğeyi koddaki karşılığıyla eşleştirir.",
+  "YZ&#x27;den kodu açıklamasını isteyerek sitesindeki metin, görsel ve bağlantıları kendisi değiştirir."
  ],
  "materyal": [
-  "Öğrenci bilgisayarları",
+  "Öğrenci bilgisayarları, Chrome veya Edge tarayıcısı",
   "Projeksiyon veya akıllı tahta",
-  "Metin düzenleyici ve tarayıcı",
-  "Öğrencilerin geçen haftadan HTML dosyaları"
+  "Okulun izin verdiği, öğrencinin yaşına uygun ücretsiz bir YZ sohbet aracı (örneğin Gemini, ChatGPT veya Copilot). Kullanım koşullarındaki yaş sınırı önceden kontrol edilir.",
+  "Öğrencilerin 23. haftada yayına aldığı siteleri"
  ],
  "araclar": [],
  "baglanti": null,
@@ -25,17 +26,17 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Geçen haftaki sade HTML sayfası ile aynı içeriğin biçimlendirilmiş hâli tahtada yan yana gösterilerek derse başlanır. Sınıfa sorulur: &quot;İçerik aynı. Peki fark neyden kaynaklanıyor?&quot;",
+     "h": "Sınıfa bir soru yöneltilerek derse başlanır: &quot;Sitenizdeki slogana bir kelime eklemek isteseniz kodun neresini açardınız?&quot; Çoğu öğrencinin cevabı bilmediği fark ettirilir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "CSS&#x27;in görevi tanıtılır: HTML ne olduğunu söyler, CSS nasıl görüneceğini söyler. İçerik ile görünümün ayrılmasının, aynı içeriğin farklı görünümlerle sunulabilmesini sağladığı belirtilir.",
+     "h": "Bir siteyi yayınlamanın ona sahip olmak anlamına gelmediği belirtilir. Kodunu anlamadığımız bir siteyi düzeltemez, geliştiremez ve savunamayız. Bu hafta YZ&#x27;yi kod yazdırmak için değil, kodu bize öğretmesi için kullanacağız.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Bir sayfanın yalnızca çalışmasının yetmediği, aynı zamanda okunur ve göze hoş olması gerektiği belirtilir. Üretken bireylerin ürettiklerinde estetik bakış açısını gözettiği açıklanır. İyi bir geliştiricinin de içeriği doğru sunmanın yanında düzenli ve zarif bir görünüm kurmaya özen gösterdiği vurgulanır.",
+     "h": "<b>Erdemli İnsan Nitelikleri Bağlantısı:</b> Kodda yapılan her değişikliğin sayfada bir sonuç doğurduğu, bu ilişkiyi gören kişinin siteye hâkim olduğu belirtilir. Araştırmacı bireylerin neden sonuç ilişkisi kurduğu açıklanır. Bu derste her öğrencinin en az beş değişikliği önce tahmin edip sonra deneyerek doğrulaması istenir.",
      "lv": 0
     }
    ]
@@ -46,171 +47,83 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "CSS&#x27;in ne işe yaradığı anlatılır: CSS, sayfanın renklerini, yazı tiplerini, boşluklarını ve yerleşimini belirler. İçerik HTML&#x27;de, görünüm CSS&#x27;te tutulduğu için aynı içerik farklı görünümlerle sunulabilir.",
+     "h": "Bir web sayfasının üç dosyasının görevi hatırlatılır: HTML sayfanın iskeletidir ve neyin nerede olduğunu söyler. CSS görünümü belirler. JavaScript davranışı sağlar. Tarayıcı bu üç dosyayı birleştirerek sayfayı çizer.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Stilin ayrı dosyada tutulmasının faydası açıklanır: Yüzlerce sayfalık bir sitede bütün sayfalar aynı CSS dosyasına bağlanır. Sitenin rengini değiştirmek için tek bir dosyayı düzenlemek yeterli olur.",
+     "h": "Örnek sitenin giriş bölümünün HTML kodu birlikte okunur:",
+     "lv": 0
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;section class=&quot;hero&quot;&gt;             &lt;!-- giriş bölümü --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;div class=&quot;kap&quot;&gt;                 &lt;!-- içeriği ortalayan kutu --&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;span class=&quot;etiket&quot;&gt;Yapay zekâ destekli kalemlik&lt;/span&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;h1&gt;Kalemini göster, &lt;span&gt;kalemlik açılsın.&lt;/span&gt;&lt;/h1&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;p&gt;KALEMO kameraya gösterdiğin kalemi tanır...&lt;/p&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;a class=&quot;dugme ana&quot; href=&quot;#siparis&quot;&gt;Ön sipariş ver →&lt;/a&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "    &lt;a class=&quot;dugme cerceve&quot; href=&quot;#nasil&quot;&gt;Nasıl çalışıyor?&lt;/a&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "  &lt;/div&gt;"
+    },
+    {
+     "t": "kodsatir",
+     "h": "&lt;/section&gt;"
+    },
+    {
+     "t": "li",
+     "h": "Dört kavram bu kod üzerinden açıklanır: <b>Anlamsal etiketler</b> (header, nav, section, footer) sayfanın bölümlerini adlandırır ve ekran okuyuculara yol gösterir. <b>class</b> bir öğeye CSS&#x27;te kullanılacak bir ad verir. <b>id</b> sayfada tek olan bir öğeyi işaretler. <b>href=&quot;#siparis&quot;</b> bağlantısı sayfayı id&#x27;si siparis olan bölüme kaydırır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Gerçek hayattan bir örnek verilir: Birçok sitenin &quot;karanlık mod&quot; seçeneği, aynı HTML içeriğine farklı bir CSS uygulanmasıyla çalışır.",
+     "h": "Geliştirici araçları gösterilir: Sayfada bir öğeye sağ tıklanıp İncele seçilir. Sağda açılan panelde öğenin HTML kodu ve ona uygulanan CSS kuralları görünür. Koddaki bir satırın üzerine gelindiğinde sayfadaki karşılığı renklenir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "CSS&#x27;in üç ekleme yolu kısaca tanıtılır: etiket içi, sayfa içi &lt;style&gt; ve ayrı dosya. Profesyonel yolun ayrı dosya olduğu belirtilir:",
+     "h": "Geliştirici araçlarında bir metne çift tıklanıp değiştirilir ve sayfanın anında değiştiği görülür. Bu değişikliğin yalnızca o tarayıcıda ve sayfa yenilenene kadar geçerli olduğu, kalıcı değişikliğin dosyada yapılması gerektiği vurgulanır.",
      "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;head&gt;                              &lt;!-- sayfa bilgileri başlar --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;meta charset=&quot;UTF-8&quot;&gt;  &lt;!-- Türkçe karakterler doğru görünür --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;title&gt;İlk Sayfam&lt;/title&gt;  &lt;!-- tarayıcı sekmesindeki başlık --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;!-- CSS dosyasını bağlar --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    &lt;link rel=&quot;stylesheet&quot; href=&quot;stil.css&quot;&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;/head&gt;"
     },
     {
      "t": "li",
-     "h": "stil.css dosyası birlikte yazılır:",
+     "h": "YZ&#x27;den kod açıklaması istemenin yolu gösterilir:",
      "lv": 0
     },
     {
-     "t": "kodsatir",
-     "h": "body {                              /* bütün sayfanın stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #f4f4f4;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    font-family: Arial, sans-serif;  /* yazı tipi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    color: #333333;                 /* yazı rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    margin: 0;                      /* dış boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 20px;                  /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "h1 {                                /* h1 öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    color: #1a5276;                 /* yazı rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    text-align: center;             /* yazı hizalaması */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "p {                                 /* p öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    line-height: 1.6;               /* satır aralığı */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    font-size: 16px;                /* yazı boyutu */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
-    },
-    {
-     "t": "kodsatir",
-     "h": "ul {                                /* ul öğelerinin stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #ffffff;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 15px 30px;             /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    border-radius: 8px;             /* köşeleri yuvarlar */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
+     "t": "istem",
+     "h": "Aşağıdaki kodu 11. sınıf öğrencisine anlatır gibi açıkla. Her satırın ne işe yaradığını kısaca yaz. Sonra bana 3 soru sor: bu kodda neyi değiştirirsem sayfada ne değişir?<br>[sitenden bir bölümün kodunu buraya yapıştır]"
     },
     {
      "t": "li",
-     "h": "Seçici mantığı tanıtılır: p gibi etiket seçici, .vurgu gibi sınıf seçici ve #baslik gibi kimlik seçici. Sınıfın birden fazla öğede, kimliğin ise tek bir öğede kullanıldığı vurgulanır:",
+     "h": "Dosyaları GitHub&#x27;da düzenlemek gösterilir: Depoda dosyaya tıklanır, sağ üstteki kalem simgesiyle düzenlenir ve Commit changes ile kaydedilir. Küçük metin değişiklikleri için bilgisayara indirmeye gerek yoktur.",
      "lv": 0
-    },
-    {
-     "t": "kodsatir",
-     "h": "&lt;p class=&quot;vurgu&quot;&gt;Bu paragraf öne çıkarılmıştır.&lt;/p&gt;  &lt;!-- paragraf --&gt;"
-    },
-    {
-     "t": "kodsatir",
-     "h": ".vurgu {                            /* vurgu sınıfının stili */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    background-color: #fff3cd;      /* arka plan rengi */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    border-left: 4px solid #f39c12;  /* sol kenarlık */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "    padding: 10px;                  /* iç boşluk */"
-    },
-    {
-     "t": "kodsatir",
-     "h": "}"
     },
     {
      "t": "li",
-     "h": "Kutu modeli kısaca gösterilir: padding iç boşluk, border kenarlık, margin ise dış boşluktur. Tarayıcıda bir öğe incelenerek bu üç katman fark ettirilir.",
+     "h": "Bir şey bozulursa geri dönüş yolu hatırlatılır: Dosyanın History sayfasında eski commit&#x27;ler görülür ve önceki hâli oradan kopyalanabilir. Bu yüzden her değişiklik küçük commit&#x27;lerle yapılır.",
      "lv": 0
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 24a: </b>Bir öğeye sağ tıklayıp İncele denilince geliştirici araçları açılır. Computed sekmesindeki kutu modeli margin, border, padding ve içerik katmanlarını gösterir. Aynı renkler sayfada da belirir. Türkçe Chrome&#x27;da sekmeler Öğeler, Konsol gibi Türkçe adlarla görünebilir."
     }
    ]
   },
@@ -225,37 +138,27 @@
     },
     {
      "t": "li",
-     "h": "Geçen haftaki HTML dosyasının yanına stil.css dosyası oluşturup &lt;link&gt; ile bağlar.",
+     "h": "Kendi sitesinin index.html dosyasını açar ve bir &quot;kod haritası&quot; çıkarır: her bölümün adı, sınıf adı ve id&#x27;si.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Şu iki görevi tamamlar:",
+     "h": "<b>Sor → Dene → Açıkla:</b> Anlamadığı bir bölümün kodunu açıklama istemiyle YZ&#x27;ye sorar. YZ&#x27;nin sorduğu üç soruyu önce kendisi tahmin ederek cevaplar, sonra geliştirici araçlarında deneyerek doğrular.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Sayfanın arka plan rengini, yazı tipini ve metin rengini belirler.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Başlıkları ve paragrafları farklı biçimlendirir. Satır aralığı ve hizalama ayarlar.",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "<b>Yaz → Sor → Açıkla:</b> YZ aracından ürününe uygun, birbiriyle uyumlu üç ya da dört renkten oluşan bir palet ve iki yazı tipi önerisi ister. Önerilen renk kodlarını kendi stil.css dosyasına uygular ve her rengi nerede, neden kullandığını yorum satırıyla açıklar. Yazı ile arka plan arasındaki kontrastın okunur olduğunu kendi gözüyle kontrol eder.",
+     "h": "Sitesinde en az beş değişikliği YZ&#x27;ye yaptırmadan, dosyada kendisi yapar: slogan, bir özellik metni, bir düğme yazısı, bir bağlantı ve bir görsel.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Dosyalarını hafta24_index.html ve stil.css adlarıyla kaydeder.",
+     "h": "Bağlantıların doğru bölümlere gittiğini menüdeki her bağlantıya tıklayarak test eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Haftanın commit&#x27;i:</b> index.html ve stil.css dosyalarını depoya yükler. Commit mesajında bu haftanın değişikliğini bir cümleyle anlatır.",
+     "h": "<b>Haftanın commit&#x27;i:</b> Değişiklikleri küçük commit&#x27;ler hâlinde yükler. Her commit mesajında neyi değiştirdiğini yazar.",
      "lv": 1
     },
     {
@@ -265,22 +168,7 @@
     },
     {
      "t": "li",
-     "h": ".vurgu gibi bir sınıf seçici tanımlayıp en az iki öğeye uygular.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "padding ve margin değerlerini değiştirerek aradaki farkı gözlemler.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Uyumlu bir renk paleti seçmeye ve sayfayı okunur tutmaya dikkat eder.",
-     "lv": 1
-    },
-    {
-     "t": "li",
-     "h": "Ürününün logosu için kâğıda bir taslak çizer veya YZ aracıyla bir logo görseli üretir. Üretilmiş bir görsel kullanırsa bunu sitede belirtmesi gerektiğini not eder.",
+     "h": "Bir etiketi bilerek kapatmadan sayfanın nasıl bozulduğunu gözlemler. Ardından YZ&#x27;ye hata bulmasını ister ve History sayfasından eski hâle döner.",
      "lv": 1
     }
    ]
@@ -291,29 +179,24 @@
    "bloklar": [
     {
      "t": "li",
-     "h": "Birkaç öğrenci sayfasının önceki ve sonraki hâlini gösterir.",
+     "h": "Birkaç öğrenci kod haritasını gösterir ve sitesinde kendi yaptığı değişiklikleri anlatır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Ders şu sorularla değerlendirilir: padding ile margin arasındaki fark neydi? Sınıf seçiciyi neden kullandınız? Sayfanızı okunur kılmak için hangi kararı verdiniz?",
+     "h": "Ders şu sorularla değerlendirilir: class ile id arasındaki fark ne? Geliştirici araçlarında yaptığınız değişiklik neden kalıcı olmadı? YZ&#x27;nin açıklamasında yanlış ya da eksik bir şey fark ettiniz mi?",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "Sayfanın artık düzenli göründüğü, ancak telefonda açıldığında düzenin bozulabileceği fark ettirilir.",
-     "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "Gelecek hafta bu sorunu çözecek duyarlı, yani responsive tasarım ve sayfa düzeni konusuna geçileceği belirtilerek ders tamamlanır.",
+     "h": "Gelecek hafta sitemize ürünümüze özgü bir görünüm kazandıracağımız Marka Kimliği: Renk, Yazı Tipi ve Tasarım Sistemi konusuna geçileceği belirtilerek ders tamamlanır.",
      "lv": 0
     }
    ]
   }
  ],
  "farklilastirma": [
-  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere içi kısmen doldurulmuş bir stil.css şablonu verilir. Yalnızca renk ve yazı tipi değerlerini değiştirerek sonucu gözlemlemeleri yeterlidir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden :hover ile fare üzerine gelince değişen efektler eklemeleri ve box-shadow ile gölge vererek kart görünümü oluşturmaları istenir. Ayrıca Google Fonts&#x27;tan bir yazı tipi ekleyebilirler."
+  "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden kod haritasını yalnızca giriş bölümü ve menü için çıkarmaları ve üç değişiklik yapmaları istenir.",
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sitelerini W3C HTML doğrulayıcısında (validator.w3.org) kontrol etmeleri ve çıkan uyarıların ne anlama geldiğini YZ&#x27;ye sorarak düzeltmeleri istenir."
  ]
 }

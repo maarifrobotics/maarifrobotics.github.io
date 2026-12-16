@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261216b";
+const SURUM = "?v=20261216c";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -25,7 +25,7 @@ const METIN = {
     ck_baslik: "Çalışma Kâğıtları", bos: "Aramanıza uygun hafta bulunamadı.",
     dk: "dk", dil_uyari: "", alt_bilgi: "Tüm içerikler eğitim amaçlı paylaşılmıştır.",
     bulunamadi: "Bu sınıfın içerikleri henüz yayınlanmadı.",
-    calistir: "Çalıştır", indir_kod: "İndir", kopyala: "Kopyala", kopyalandi: "Kopyalandı!", py_yukleniyor: "Python hazırlanıyor… İlk seferde birkaç saniye sürebilir.", calisiyor: "Çalışıyor…", cikti: "Çıktı", cikti_yok: "(Program ekrana bir şey yazdırmadı.)", hata_isim: "İpucu: Bu kod, yukarıdaki bir kod penceresinde tanımlanan değişkenleri kullanıyor. Önce o pencereyi çalıştırın.", py_hata: "Python yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.", py_paket: "📦 Kütüphaneler yükleniyor (pandas, matplotlib, scikit-learn)… İlk seferde biraz sürebilir.", py_ornek: "Örnek veri dosyası kullanılıyor: {d}", py_kendi: "Kendi dosyanı yükle", py_onkod: "ℹ️ Bu kod, daha önceki kodlarda hazırlanan veriyi ve modeli kullanıyor; o kısım önce otomatik olarak çalıştırıldı.", py_dosya_yok: "İpucu: Kodun okuduğu dosya bulunamadı. Dosyayı kodla aynı klasöre koyun (Colab'da sol paneldeki Dosyalar bölümüne yükleyin).",
+    istem: "YZ'ye verilecek istem", calistir: "Çalıştır", indir_kod: "İndir", kopyala: "Kopyala", kopyalandi: "Kopyalandı!", py_yukleniyor: "Python hazırlanıyor… İlk seferde birkaç saniye sürebilir.", calisiyor: "Çalışıyor…", cikti: "Çıktı", cikti_yok: "(Program ekrana bir şey yazdırmadı.)", hata_isim: "İpucu: Bu kod, yukarıdaki bir kod penceresinde tanımlanan değişkenleri kullanıyor. Önce o pencereyi çalıştırın.", py_hata: "Python yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.", py_paket: "📦 Kütüphaneler yükleniyor (pandas, matplotlib, scikit-learn)… İlk seferde biraz sürebilir.", py_ornek: "Örnek veri dosyası kullanılıyor: {d}", py_kendi: "Kendi dosyanı yükle", py_onkod: "ℹ️ Bu kod, daha önceki kodlarda hazırlanan veriyi ve modeli kullanıyor; o kısım önce otomatik olarak çalıştırıldı.", py_dosya_yok: "İpucu: Kodun okuduğu dosya bulunamadı. Dosyayı kodla aynı klasöre koyun (Colab'da sol paneldeki Dosyalar bölümüne yükleyin).",
     ders: "Robotik Kodlama Dersi", baglanti: "Modül Bağlantıları", kod_not: "Blokların üzerine gelin veya dokunun: ne işe yaradığını görün.", kurum: "Eğitim Teknolojileri Koordinatörlüğü",
     incele: "Haftayı İncele", uygulanis: "Etkinliğin Uygulanışı", farklilastirma: "Farklılaştırma",
     onceki: "Önceki hafta", sonraki: "Sonraki hafta", bolumler: "Bu sayfada", kullanilan: "Kullanılan Platform",
@@ -52,7 +52,7 @@ const METIN = {
     ck_baslik: "Worksheets", bos: "No weeks match your search.",
     dk: "min", dil_uyari: "", alt_bilgi: "All materials are shared for educational purposes.",
     bulunamadi: "Materials for this grade have not been published yet.",
-    calistir: "Run", indir_kod: "Download", kopyala: "Copy", kopyalandi: "Copied!", py_yukleniyor: "Preparing Python… The first time may take a few seconds.", calisiyor: "Running…", cikti: "Output", cikti_yok: "(The program did not print anything.)", hata_isim: "Tip: This code uses variables defined in a code window above. Run that window first.", py_hata: "Python could not be loaded. Check your internet connection and try again.", py_paket: "📦 Loading libraries (pandas, matplotlib, scikit-learn)… The first time may take a while.", py_ornek: "Using a sample data file: {d}", py_kendi: "Upload your own file", py_onkod: "ℹ️ This code uses the data and model prepared in earlier code; that part was run automatically first.", py_dosya_yok: "Tip: The file the code reads was not found. Put the file in the same folder as the code (in Colab, upload it in the Files section of the left panel).",
+    istem: "Prompt for the AI", calistir: "Run", indir_kod: "Download", kopyala: "Copy", kopyalandi: "Copied!", py_yukleniyor: "Preparing Python… The first time may take a few seconds.", calisiyor: "Running…", cikti: "Output", cikti_yok: "(The program did not print anything.)", hata_isim: "Tip: This code uses variables defined in a code window above. Run that window first.", py_hata: "Python could not be loaded. Check your internet connection and try again.", py_paket: "📦 Loading libraries (pandas, matplotlib, scikit-learn)… The first time may take a while.", py_ornek: "Using a sample data file: {d}", py_kendi: "Upload your own file", py_onkod: "ℹ️ This code uses the data and model prepared in earlier code; that part was run automatically first.", py_dosya_yok: "Tip: The file the code reads was not found. Put the file in the same folder as the code (in Colab, upload it in the Files section of the left panel).",
     ders: "Robotics & Coding", baglanti: "Module Connections", kod_not: "Hover over or tap a block to see what it does.", kurum: "Educational Technologies Coordination Office",
     incele: "View Week", uygulanis: "Lesson Flow", farklilastirma: "Differentiation",
     onceki: "Previous week", sonraki: "Next week", bolumler: "On this page", kullanilan: "Platform Used",
@@ -383,6 +383,7 @@ async function haftaSayfasi() {
         else if (b.t === "widget") o += `<figure class="simalan"><div class="widget" data-tip="${b.tip}" data-i="${simSpecler.push(b.spec || {}) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div>${YAZDIR ? "" : `<div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.spec.appsim ? `<div class="appsim" data-i="${sbSpecler.length - 1}"></div>` : ""}`}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "img") o += `<figure><img src="${kok + ((dil === "en" && b.src_en) || b.src)}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "istem") o += `<div class="istem"><div class="istem-bas"><span>💬 ${t("istem")}</span><button type="button" class="istem-kopyala">⧉ ${t("kopyala")}</button></div><div class="istem-metin">${c(b.h)}</div></div>`;
         else if (b.t === "tablo") o += `<div class="tkaydir"><table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
         else o += `<p>${c(b.h)}</p>`;
       }
@@ -499,3 +500,9 @@ async function haftaSayfasi() {
 if (document.body.dataset.sayfa === "hafta") haftaSayfasi().then(diliUygula);
 if (document.body.dataset.sayfa === "ana") anaSayfa().then(diliUygula);
 if (document.body.dataset.sayfa === "sinif") sinifSayfasi().then(diliUygula);
+// İstem kutusundaki metni panoya kopyalar
+document.addEventListener("click", async (e) => {
+  const d = e.target.closest(".istem-kopyala");
+  if (!d) return;
+  try { await navigator.clipboard.writeText(d.closest(".istem").querySelector(".istem-metin").innerText); const eski = d.textContent; d.textContent = "✓ " + t("kopyalandi"); setTimeout(() => (d.textContent = eski), 1500); } catch (er) {}
+});
