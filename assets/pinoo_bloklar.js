@@ -179,7 +179,9 @@ const PinooBloklari = (() => {
     if (typeof scratchblocks === "undefined") return false;
     dilleriYukle();
     const en = dil === "en";
-    const doc = scratchblocks.parse(en ? spec.en : spec.tr, { languages: dilSec(spec, en) });
+    // "(distance)" gibi değişkenler scratchblocks'ta EV3/WeDo eklenti blokları sanılıp onların ikonuyla çizilir: değişken olarak işaretle
+    const metin = (en ? spec.en : spec.tr).replace(/\((distance|brightness|tilt angle)\)/g, "($1 :: variables)");
+    const doc = scratchblocks.parse(metin, { languages: dilSec(spec, en) });
     const svg = scratchblocks.render(doc, { style: "scratch3", scale: 0.9 });
     kap.innerHTML = "";
     kap.appendChild(svg);
