@@ -47,14 +47,104 @@
      [
       "2",
       "DC motorlar",
-      "M1 ve M2 motor kapıları"
+      "USB kablosunun takıldığı girişin yanındaki motor pinleri (sol motor M1, sağ motor M2)"
      ]
     ]
    },
    {
-    "t": "img",
+    "t": "devresim",
+    "spec": {
+     "moduller": [
+      {
+       "tip": "mesafe",
+       "kapi": 5
+      }
+     ],
+     "motorlar": true,
+     "arena": true,
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "oku",
+           "var": "mesafe",
+           "sensor": "mesafe",
+           "kapi": 5,
+           "b": 2,
+           "rb": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "var": "mesafe",
+            "op": ">",
+            "deger": 20,
+            "b": [
+             5,
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "bot",
+             "yon": "ileri",
+             "hiz": 100,
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "bot",
+             "yon": "dur",
+             "b": 8
+            },
+            {
+             "t": "bekle",
+             "s": 0.5,
+             "b": 9
+            },
+            {
+             "t": "bot",
+             "yon": "geri",
+             "hiz": 100,
+             "b": 10
+            },
+            {
+             "t": "bekle",
+             "s": 1,
+             "b": 11
+            },
+            {
+             "t": "bot",
+             "yon": "sag",
+             "hiz": 100,
+             "b": 12
+            },
+            {
+             "t": "bekle",
+             "s": 1,
+             "b": 13
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) > (20)> ise\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\ndeğilse\nPINOO Bot Dur :: #e5483b\n(0.5) saniye bekle\nPINOO Bot [Geri v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nend\nend",
+        "en": "when @greenFlag clicked\nforever\nset [distance v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(distance) > (20)> then\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nelse\nPINOO Bot stop :: #e5483b\nwait (0.5) seconds\nPINOO Bot [Backward v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nwait (1) seconds\nend\nend"
+       }
+      }
+     ]
+    },
+    "cap": "<b>Şekil 17a: Engelden kaçan aracın bağlantıları. </b>Mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. İki DC motorun kabloları, kartta USB kablosunun takıldığı girişin hemen yanındaki motor pinlerine takılır: sol motor M1&#x27;e, sağ motor M2&#x27;ye. Kod çalıştırıldığında araba üstten görünümde engele yaklaşır; mesafe 20 santimetreye inince durur, geri gider ve sağa döner.",
     "src": "gorseller/img040.jpg",
-    "cap": "<b>Şekil 17a: Engelden kaçan aracın sensör bağlantısı. </b>Mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir.",
     "src_en": "gorseller/en/img040.jpg"
    }
   ]
@@ -134,6 +224,11 @@
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Sol DC motorun kablosunu M1&#x27;e, sağ DC motorun kablosunu M2&#x27;ye takar. Bu motor pinleri kartta USB kablosunun takıldığı girişin hemen yanındadır.",
+     "lv": 1
     },
     {
      "t": "li",
