@@ -40,8 +40,8 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_3_Weekly_Lesson_Plans.pdf",
-    "mb": 12.9,
-    "sayfa": 98,
+    "mb": 14.5,
+    "sayfa": 102,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -69,7 +69,7 @@
   },
   "zip": {
    "dosya": "3_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 26.2
+   "mb": 27.3
   }
  },
  "haftalar": [
@@ -425,7 +425,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_06.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -546,7 +546,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_08.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 3
     }
    },
@@ -731,7 +731,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_11.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 3
     }
    },
@@ -792,7 +792,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_12.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -853,8 +853,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_13.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.5,
+     "sayfa": 4
     }
    },
    "detay": true
@@ -982,7 +982,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_15.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -1046,8 +1046,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_16.pdf",
-     "mb": 0.5,
-     "sayfa": 3
+     "mb": 0.6,
+     "sayfa": 4
     }
    },
    "detay": true
@@ -1170,7 +1170,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_18.pdf",
-     "mb": 0.6,
+     "mb": 0.7,
      "sayfa": 4
     }
    },
@@ -1231,8 +1231,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_19.pdf",
-     "mb": 0.5,
-     "sayfa": 3
+     "mb": 0.6,
+     "sayfa": 4
     }
    },
    "detay": true
@@ -1292,7 +1292,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_20.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -1353,7 +1353,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_21.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -1414,7 +1414,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_22.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -1593,8 +1593,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_25.pdf",
-     "mb": 0.7,
-     "sayfa": 4
+     "mb": 0.8,
+     "sayfa": 5
     }
    },
    "detay": true
@@ -1654,7 +1654,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_26.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     }
    },
@@ -1715,7 +1715,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_27.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     }
    },
@@ -1776,7 +1776,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_28.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     }
    },
@@ -1838,7 +1838,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_29.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 3
     }
    },
@@ -1955,7 +1955,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_31.pdf",
-     "mb": 0.2,
+     "mb": 0.3,
      "sayfa": 2
     }
    },

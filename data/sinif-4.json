@@ -44,8 +44,8 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_4_Weekly_Lesson_Plans.pdf",
-    "mb": 12.9,
-    "sayfa": 108,
+    "mb": 14.4,
+    "sayfa": 109,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -73,7 +73,7 @@
   },
   "zip": {
    "dosya": "4_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 21.9
+   "mb": 22.9
   }
  },
  "haftalar": [
@@ -127,7 +127,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_01.pdf",
-     "mb": 0.2,
+     "mb": 0.3,
      "sayfa": 2
     }
    },
@@ -188,7 +188,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_02.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -371,8 +371,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_05.pdf",
-     "mb": 0.4,
-     "sayfa": 3
+     "mb": 0.5,
+     "sayfa": 4
     }
    },
    "detay": true
@@ -493,7 +493,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_07.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -554,7 +554,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_08.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -680,7 +680,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_10.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     }
    },
@@ -742,7 +742,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_11.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -989,7 +989,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_15.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 3
     }
    },
@@ -1173,7 +1173,7 @@
     "en": {
      "dosya": "haftalar/en/Hafta_18.pdf",
      "mb": 0.4,
-     "sayfa": 4
+     "sayfa": 3
     }
    },
    "detay": true
@@ -1300,7 +1300,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_20.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -1364,7 +1364,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_21.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -1490,8 +1490,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_23.pdf",
-     "mb": 0.8,
-     "sayfa": 4
+     "mb": 0.9,
+     "sayfa": 5
     }
    },
    "detay": true
@@ -1614,7 +1614,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_25.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -1868,7 +1868,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_29.pdf",
-     "mb": 0.6,
+     "mb": 0.7,
      "sayfa": 4
     }
    },
