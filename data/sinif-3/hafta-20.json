@@ -91,7 +91,8 @@
     {
      "t": "img",
      "src": "gorseller/img042.jpg",
-     "cap": "<b>Şekil 20a: Elma ve çöp kuralları. </b>2. satır: elmaya çarparsa ye. 3. satır: çöpü temsil eden kayaya çarparsa ye. Kodu&#x27;nun Türkçe arayüzünde &quot;çarp&quot; karosu Bump, &quot;ye&quot; karosu Eat karşılığıdır."
+     "cap": "<b>Şekil 20a: Elma ve çöp kuralları. </b>2. satır: elmaya çarparsa ye. 3. satır: çöpü temsil eden kayaya çarparsa ye. Kodu&#x27;nun Türkçe arayüzünde &quot;çarp&quot; karosu Bump, &quot;ye&quot; karosu Eat karşılığıdır.",
+     "src_en": "gorseller/en/img042.jpg"
     }
    ]
   },

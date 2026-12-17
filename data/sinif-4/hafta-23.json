@@ -46,7 +46,8 @@
     {
      "t": "img",
      "src": "gorseller/img034.jpg",
-     "cap": "<b>Şekil 23a: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır."
+     "cap": "<b>Şekil 23a: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır.",
+     "src_en": "gorseller/en/img034.jpg"
     },
     {
      "t": "li",
@@ -82,7 +83,8 @@
     {
      "t": "img",
      "src": "gorseller/img035.jpg",
-     "cap": "<b>Şekil 23b: Pinoo Studio editörü. </b>1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak."
+     "cap": "<b>Şekil 23b: Pinoo Studio editörü. </b>1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak.",
+     "src_en": "gorseller/en/img035.jpg"
     },
     {
      "t": "li",
@@ -151,7 +153,8 @@
       ]
      },
      "cap": "<b>Şekil 23c: LED modülünün bağlantısı. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlikteki ikinci LED Kapı 2&#x27;ye takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
-     "src": "gorseller/img036.jpg"
+     "src": "gorseller/img036.jpg",
+     "src_en": "gorseller/en/img036.jpg"
     },
     {
      "t": "li",

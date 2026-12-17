@@ -80,7 +80,8 @@
     {
      "t": "img",
      "src": "gorseller/img053.jpg",
-     "cap": "<b>Şekil 28a: Desenli kaplumbağanın adım adım yapılışı. </b>Her adımda önceki parçaların üzerine yeni bir şekil eklenir. Bacaklar eklenirken kabuk ve baş bacakların üstüne gelecek şekilde yukarı kaldırılır. Son adımda tüm parçalar seçilip &quot;Grupla&quot; düğmesiyle birleştirilir."
+     "cap": "<b>Şekil 28a: Desenli kaplumbağanın adım adım yapılışı. </b>Her adımda önceki parçaların üzerine yeni bir şekil eklenir. Bacaklar eklenirken kabuk ve baş bacakların üstüne gelecek şekilde yukarı kaldırılır. Son adımda tüm parçalar seçilip &quot;Grupla&quot; düğmesiyle birleştirilir.",
+     "src_en": "gorseller/en/img053.jpg"
     },
     {
      "t": "li",

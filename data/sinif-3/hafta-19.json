@@ -76,7 +76,8 @@
     {
      "t": "img",
      "src": "gorseller/img040.jpg",
-     "cap": "<b>Şekil 19a: Nesne ekleme menüsü. </b>Nesne Aracı seçilip zemine tıklanınca açılır. Kodu, Gezgin, elma, kaya, ağaç, boru, sualtı nesneleri ve diğer karakter grupları buradan eklenir."
+     "cap": "<b>Şekil 19a: Nesne ekleme menüsü. </b>Nesne Aracı seçilip zemine tıklanınca açılır. Kodu, Gezgin, elma, kaya, ağaç, boru, sualtı nesneleri ve diğer karakter grupları buradan eklenir.",
+     "src_en": "gorseller/en/img040.jpg"
     },
     {
      "t": "li",
@@ -91,7 +92,8 @@
     {
      "t": "img",
      "src": "gorseller/img041.jpg",
-     "cap": "<b>Şekil 19b: Kodu programlama ekranı. </b>Her satır bir kuraldır: solda EĞER (WHEN) koşulu, sağda YAP (DO) eylemi bulunur. 1. satır: &quot;klavye – Oklar&quot; basılırsa &quot;hareket et&quot;. Karolar, &quot;+&quot; simgesine tıklanınca açılan menüden seçilir."
+     "cap": "<b>Şekil 19b: Kodu programlama ekranı. </b>Her satır bir kuraldır: solda EĞER (WHEN) koşulu, sağda YAP (DO) eylemi bulunur. 1. satır: &quot;klavye – Oklar&quot; basılırsa &quot;hareket et&quot;. Karolar, &quot;+&quot; simgesine tıklanınca açılan menüden seçilir.",
+     "src_en": "gorseller/en/img041.jpg"
     }
    ]
   },

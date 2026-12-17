@@ -86,7 +86,8 @@
     {
      "t": "img",
      "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 2a: Code.org Minecraft Maceracısı ekranı. </b>1: Oyun alanı. 2: Çalıştır düğmesi. 3: Seviyenin görevi. 4: Blok araç kutusu. 5: Çalışma alanı; bloklar &quot;Çalıştığı zaman&quot; bloğunun altına kenetlenir. 6: Kodu Görüntüle düğmesi, blokların JavaScript karşılığını gösterir."
+     "cap": "<b>Şekil 2a: Code.org Minecraft Maceracısı ekranı. </b>1: Oyun alanı. 2: Çalıştır düğmesi. 3: Seviyenin görevi. 4: Blok araç kutusu. 5: Çalışma alanı; bloklar &quot;Çalıştığı zaman&quot; bloğunun altına kenetlenir. 6: Kodu Görüntüle düğmesi, blokların JavaScript karşılığını gösterir.",
+     "src_en": "gorseller/en/img002.jpg"
     }
    ]
   },

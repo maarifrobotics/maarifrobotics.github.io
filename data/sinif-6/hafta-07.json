@@ -82,7 +82,8 @@
     {
      "t": "img",
      "src": "gorseller/img015.jpg",
-     "cap": "<b>Şekil 7a: Bilişsel Hizmetler eklentisinin yaş ve duygu blokları. </b>&quot;insanların yaşını ... tanı&quot; ve &quot;duyguyu ... tanı&quot; blokları kamerayı açıp görüntüyü analiz eder. Sonuç &quot;yaş tanıma sonucu&quot; ve &quot;mutlu duygusunda mı?&quot; bloklarıyla okunur. Duygu listesinde mutlu, nötr, şaşırmış, üzgün, öfkeli gibi seçenekler bulunur."
+     "cap": "<b>Şekil 7a: Bilişsel Hizmetler eklentisinin yaş ve duygu blokları. </b>&quot;insanların yaşını ... tanı&quot; ve &quot;duyguyu ... tanı&quot; blokları kamerayı açıp görüntüyü analiz eder. Sonuç &quot;yaş tanıma sonucu&quot; ve &quot;mutlu duygusunda mı?&quot; bloklarıyla okunur. Duygu listesinde mutlu, nötr, şaşırmış, üzgün, öfkeli gibi seçenekler bulunur.",
+     "src_en": "gorseller/en/img015.jpg"
     },
     {
      "t": "li",

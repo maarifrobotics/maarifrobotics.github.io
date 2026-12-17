@@ -206,7 +206,8 @@
      ]
     },
     "cap": "<b>Şekil 13a: </b>Sınıf konfor panosu bağlantıları. LED Kapı 1&#x27;e, DHT sıcaklık sensörü Kapı 3&#x27;e, ışık algılayıcı Kapı 8&#x27;e, LCD ekran Kapı 10&#x27;a takılır.",
-    "src": "gorseller/img033.jpg"
+    "src": "gorseller/img033.jpg",
+    "src_en": "gorseller/en/img033.jpg"
    }
   ]
  },

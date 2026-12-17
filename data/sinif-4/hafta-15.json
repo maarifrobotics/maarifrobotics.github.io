@@ -76,7 +76,8 @@
     {
      "t": "img",
      "src": "gorseller/img021.jpg",
-     "cap": "<b>Şekil 15a: Scratch arayüzü. </b>1: Blok kategorileri. 2: Seçili kategorinin blokları. 3: Kod alanı. 4: Yeşil bayrak ve durdurma düğmesi. 5: Sahne. 6: Kukla bilgileri ve kukla listesi. 7: Kukla Seç. 8: Dekor Seç. 9: Eklenti Ekle (21. haftada Müzik eklentisi buradan eklenir)."
+     "cap": "<b>Şekil 15a: Scratch arayüzü. </b>1: Blok kategorileri. 2: Seçili kategorinin blokları. 3: Kod alanı. 4: Yeşil bayrak ve durdurma düğmesi. 5: Sahne. 6: Kukla bilgileri ve kukla listesi. 7: Kukla Seç. 8: Dekor Seç. 9: Eklenti Ekle (21. haftada Müzik eklentisi buradan eklenir).",
+     "src_en": "gorseller/en/img021.jpg"
     },
     {
      "t": "li",

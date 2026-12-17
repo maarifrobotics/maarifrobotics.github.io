@@ -76,7 +76,8 @@
     {
      "t": "img",
      "src": "gorseller/img054.jpg",
-     "cap": "<b>Şekil 26a: Işık ve ses birlikte. </b>LED yanarken buzzer 300 frekansında öter. 1 saniye sonra LED söner. Bu blokların hepsi sürekli tekrarla bloğunun içinde olduğu için döngü baştan başlar."
+     "cap": "<b>Şekil 26a: Işık ve ses birlikte. </b>LED yanarken buzzer 300 frekansında öter. 1 saniye sonra LED söner. Bu blokların hepsi sürekli tekrarla bloğunun içinde olduğu için döngü baştan başlar.",
+     "src_en": "gorseller/en/img054.jpg"
     },
     {
      "t": "li",
@@ -102,7 +103,8 @@
     {
      "t": "img",
      "src": "gorseller/img055.jpg",
-     "cap": "<b>Şekil 26b: LED ve buzzer modüllerinin bağlantısı. </b>LED modülü 1 numaralı porta, buzzer modülü 2 numaralı porta takılır. Her modül ayrı bir bağlantı kablosuyla karta bağlanır."
+     "cap": "<b>Şekil 26b: LED ve buzzer modüllerinin bağlantısı. </b>LED modülü 1 numaralı porta, buzzer modülü 2 numaralı porta takılır. Her modül ayrı bir bağlantı kablosuyla karta bağlanır.",
+     "src_en": "gorseller/en/img055.jpg"
     },
     {
      "t": "li",

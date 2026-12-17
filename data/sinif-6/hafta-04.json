@@ -92,7 +92,8 @@
     {
      "t": "img",
      "src": "gorseller/img010.jpg",
-     "cap": "<b>Şekil 4a: AI for Oceans etiketleme ekranı. </b>Ekrana gelen her görsel &quot;Balık&quot; veya &quot;Not Balık&quot; düğmesiyle etiketlenir. Sağ üstteki sayaç kaç örnek etiketlendiğini gösterir."
+     "cap": "<b>Şekil 4a: AI for Oceans etiketleme ekranı. </b>Ekrana gelen her görsel &quot;Balık&quot; veya &quot;Not Balık&quot; düğmesiyle etiketlenir. Sağ üstteki sayaç kaç örnek etiketlendiğini gösterir.",
+     "src_en": "gorseller/en/img010.jpg"
     },
     {
      "t": "li",

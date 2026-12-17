@@ -216,7 +216,8 @@
       }
      },
      "cap": "<b>Şekil 20a: Makey Makey ile iletkenlik testi. </b>Makey Makey USB kablosuyla bilgisayara bağlanır ve klavye gibi çalışır. Bir el EARTH kablosunu tutar, diğer el SPACE kablosuna bağlı nesneye dokunur. Nesne iletkense devre vücut üzerinden tamamlanır ve Scratch&#x27;te &quot;boşluk tuşuna basılınca&quot; bloğu çalışır.",
-     "src": "gorseller/img027.jpg"
+     "src": "gorseller/img027.jpg",
+     "src_en": "gorseller/en/img027.jpg"
     }
    ]
   },

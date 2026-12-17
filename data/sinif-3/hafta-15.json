@@ -117,7 +117,8 @@
     {
      "t": "img",
      "src": "gorseller/img031.jpg",
-     "cap": "<b>Şekil 15a: Makey Makey ile meyveden ses çıkarma. </b>Mavi kablo SPACE girişinden meyveye, siyah kablo EARTH şeridinden öğrencinin eline bağlanır. Öğrenci diğer eliyle meyveye dokunduğunda devre vücudu üzerinden tamamlanır ve bilgisayar boşluk tuşuna basılmış gibi davranır."
+     "cap": "<b>Şekil 15a: Makey Makey ile meyveden ses çıkarma. </b>Mavi kablo SPACE girişinden meyveye, siyah kablo EARTH şeridinden öğrencinin eline bağlanır. Öğrenci diğer eliyle meyveye dokunduğunda devre vücudu üzerinden tamamlanır ve bilgisayar boşluk tuşuna basılmış gibi davranır.",
+     "src_en": "gorseller/en/img031.jpg"
     }
    ]
   },
@@ -138,7 +139,8 @@
     {
      "t": "img",
      "src": "gorseller/img032.jpg",
-     "cap": "<b>Şekil 15b: Farklı nesnelerle iletkenlik testi. </b>Oyun hamuru, metal kaşık, su dolu bardak ve elma ayrı ok tuşlarına bağlanır. EARTH kablosunu tutan öğrenci nesnelere tek tek dokunur. Plastik cetvel elektriği iletmediği için dokunulduğunda hiçbir tuş çalışmaz."
+     "cap": "<b>Şekil 15b: Farklı nesnelerle iletkenlik testi. </b>Oyun hamuru, metal kaşık, su dolu bardak ve elma ayrı ok tuşlarına bağlanır. EARTH kablosunu tutan öğrenci nesnelere tek tek dokunur. Plastik cetvel elektriği iletmediği için dokunulduğunda hiçbir tuş çalışmaz.",
+     "src_en": "gorseller/en/img032.jpg"
     },
     {
      "t": "li",

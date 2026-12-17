@@ -75,7 +75,8 @@
     },
     {
      "t": "img",
-     "src": "gorseller/img014.jpg"
+     "src": "gorseller/img014.jpg",
+     "src_en": "gorseller/en/img014.jpg"
     },
     {
      "t": "li",
@@ -84,7 +85,8 @@
     },
     {
      "t": "img",
-     "src": "gorseller/img015.jpg"
+     "src": "gorseller/img015.jpg",
+     "src_en": "gorseller/en/img015.jpg"
     },
     {
      "t": "li",
@@ -94,7 +96,8 @@
     {
      "t": "img",
      "src": "gorseller/img016.jpg",
-     "cap": "<b>Şekil 8a: Kodu&#x27;da ufo rakibinin takip ve saldırı kuralları. </b>Rakip, Kodu&#x27;yu gördüğünde hızla ona doğru gider. &quot;yakın&quot; filtresi sayesinde yalnızca Kodu yakındayken füze atar ve Kodu&#x27;ya çarptığında onun canını 1 azaltır."
+     "cap": "<b>Şekil 8a: Kodu&#x27;da ufo rakibinin takip ve saldırı kuralları. </b>Rakip, Kodu&#x27;yu gördüğünde hızla ona doğru gider. &quot;yakın&quot; filtresi sayesinde yalnızca Kodu yakındayken füze atar ve Kodu&#x27;ya çarptığında onun canını 1 azaltır.",
+     "src_en": "gorseller/en/img016.jpg"
     }
    ]
   },

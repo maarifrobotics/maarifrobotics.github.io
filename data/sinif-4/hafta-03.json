@@ -86,7 +86,8 @@
     {
      "t": "img",
      "src": "gorseller/img004.jpg",
-     "cap": "<b>Şekil 3a: Code.org Flappy Bird ekranı. </b>1: Oyun alanı. 2: Çalıştır. 3: Bloklar. 4: &quot;Engel geçildiği zaman&quot; olayının altına &quot;puan kazan&quot; bloğu eklenmiştir. 5: &quot;tıkladığı zaman&quot; olayı kuşun kanat çırpmasını sağlar. Her olay bloğu yalnızca o olay gerçekleştiğinde çalışır."
+     "cap": "<b>Şekil 3a: Code.org Flappy Bird ekranı. </b>1: Oyun alanı. 2: Çalıştır. 3: Bloklar. 4: &quot;Engel geçildiği zaman&quot; olayının altına &quot;puan kazan&quot; bloğu eklenmiştir. 5: &quot;tıkladığı zaman&quot; olayı kuşun kanat çırpmasını sağlar. Her olay bloğu yalnızca o olay gerçekleştiğinde çalışır.",
+     "src_en": "gorseller/en/img004.jpg"
     }
    ]
   },

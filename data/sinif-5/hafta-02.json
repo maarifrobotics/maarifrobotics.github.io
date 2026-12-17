@@ -86,7 +86,8 @@
     {
      "t": "img",
      "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 2a: Code.org Su Altı Yolculuğu&#x27;nda &quot;hedefe kadar tekrarla&quot; döngüsü. </b>Döngünün içine yerleştirilen tek bir &quot;ilerle&quot; bloğu, karakter hedefe ulaşana kadar tekrar tekrar çalışır. Böylece aynı bloğu art arda eklemeye gerek kalmaz."
+     "cap": "<b>Şekil 2a: Code.org Su Altı Yolculuğu&#x27;nda &quot;hedefe kadar tekrarla&quot; döngüsü. </b>Döngünün içine yerleştirilen tek bir &quot;ilerle&quot; bloğu, karakter hedefe ulaşana kadar tekrar tekrar çalışır. Böylece aynı bloğu art arda eklemeye gerek kalmaz.",
+     "src_en": "gorseller/en/img002.jpg"
     }
    ]
   },

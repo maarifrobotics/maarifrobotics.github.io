@@ -54,7 +54,8 @@
    {
     "t": "img",
     "src": "gorseller/img040.jpg",
-    "cap": "<b>Şekil 17a: Engelden kaçan aracın sensör bağlantısı. </b>Mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir."
+    "cap": "<b>Şekil 17a: Engelden kaçan aracın sensör bağlantısı. </b>Mesafe sensörü bir bağlantı kablosuyla Kapı 5&#x27;e takılır ve arabanın önüne yerleştirilir. Motorlar M1 ve M2 motor kapılarına takılmış olarak gelir.",
+    "src_en": "gorseller/en/img040.jpg"
    }
   ]
  },

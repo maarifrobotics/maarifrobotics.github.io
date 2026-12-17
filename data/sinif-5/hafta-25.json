@@ -70,7 +70,8 @@
     {
      "t": "img",
      "src": "gorseller/img046.jpg",
-     "cap": "<b>Şekil 25a: 3D kalemin parçaları. </b>Filament giriş yuvasından takılan PLA filament kalemin içinde eriyerek sıcak uçtan çıkar. Hız ayarı plastiğin çıkış hızını, ileri/geri düğmeleri filamentin beslenmesini ve geri alınmasını sağlar. Hazır ışığı yanmadan besleme düğmesine basılmaz. Sıcak uca ve yeni çıkan plastiğe dokunulmaz."
+     "cap": "<b>Şekil 25a: 3D kalemin parçaları. </b>Filament giriş yuvasından takılan PLA filament kalemin içinde eriyerek sıcak uçtan çıkar. Hız ayarı plastiğin çıkış hızını, ileri/geri düğmeleri filamentin beslenmesini ve geri alınmasını sağlar. Hazır ışığı yanmadan besleme düğmesine basılmaz. Sıcak uca ve yeni çıkan plastiğe dokunulmaz.",
+     "src_en": "gorseller/en/img046.jpg"
     },
     {
      "t": "li",

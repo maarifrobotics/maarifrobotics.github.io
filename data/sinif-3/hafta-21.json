@@ -86,7 +86,8 @@
     {
      "t": "img",
      "src": "gorseller/img043.jpg",
-     "cap": "<b>Şekil 21a: Puan ve kazanma kuralları. </b>4. satır: elmaya çarparsa kırmızı skora 1 puan ekle. 5. satır: kırmızı skor 5 puana eşit olursa oyunu kazan."
+     "cap": "<b>Şekil 21a: Puan ve kazanma kuralları. </b>4. satır: elmaya çarparsa kırmızı skora 1 puan ekle. 5. satır: kırmızı skor 5 puana eşit olursa oyunu kazan.",
+     "src_en": "gorseller/en/img043.jpg"
     }
    ]
   },

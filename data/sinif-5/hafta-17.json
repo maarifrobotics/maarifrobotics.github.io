@@ -132,7 +132,8 @@
      ]
     },
     "cap": "<b>Şekil 17a: Akıllı termostat bağlantısı. </b>DHT sıcaklık ve nem sensörü Kapı 1&#x27;e, soğutma fanını temsil eden LED modülü Kapı 4&#x27;e takılır.",
-    "src": "gorseller/img034.jpg"
+    "src": "gorseller/img034.jpg",
+    "src_en": "gorseller/en/img034.jpg"
    }
   ]
  },

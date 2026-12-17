@@ -80,7 +80,8 @@
     },
     {
      "t": "img",
-     "src": "gorseller/img010.jpg"
+     "src": "gorseller/img010.jpg",
+     "src_en": "gorseller/en/img010.jpg"
     },
     {
      "t": "li",
@@ -90,7 +91,8 @@
     {
      "t": "img",
      "src": "gorseller/img011.jpg",
-     "cap": "<b>Şekil 6a: Kodu&#x27;da puan ve süre sayacı kuralları. </b>Kırmızı puan toplanan elmaları sayar. Yeşil puan oyun başında bir kez 20 ve 10 toplanarak 30 yapılır, her saniye 1 azalır ve 30 saniye dolunca &quot;bitir&quot; karosu oyunu sonlandırır. Sağdaki açıklama kutusu, fare bir karonun üzerine gelince açılır."
+     "cap": "<b>Şekil 6a: Kodu&#x27;da puan ve süre sayacı kuralları. </b>Kırmızı puan toplanan elmaları sayar. Yeşil puan oyun başında bir kez 20 ve 10 toplanarak 30 yapılır, her saniye 1 azalır ve 30 saniye dolunca &quot;bitir&quot; karosu oyunu sonlandırır. Sağdaki açıklama kutusu, fare bir karonun üzerine gelince açılır.",
+     "src_en": "gorseller/en/img011.jpg"
     }
    ]
   },

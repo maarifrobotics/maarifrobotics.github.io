@@ -83,7 +83,8 @@
     {
      "t": "img",
      "src": "gorseller/img022.jpg",
-     "cap": "<b>Şekil 11a: Code.org – Arı ile Koşullar, Ders 17. </b>&quot;7 kez tekrarla&quot; döngüsünün içinde arı her adımda bir kare ilerler. &quot;eğer çiçekte&quot; koşulu doğruysa nektar alır. Soru işaretli bulutların altında çiçek olup olmadığı program çalışınca ortaya çıkar."
+     "cap": "<b>Şekil 11a: Code.org – Arı ile Koşullar, Ders 17. </b>&quot;7 kez tekrarla&quot; döngüsünün içinde arı her adımda bir kare ilerler. &quot;eğer çiçekte&quot; koşulu doğruysa nektar alır. Soru işaretli bulutların altında çiçek olup olmadığı program çalışınca ortaya çıkar.",
+     "src_en": "gorseller/en/img022.jpg"
     },
     {
      "t": "li",

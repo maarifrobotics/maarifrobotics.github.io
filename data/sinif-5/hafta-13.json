@@ -165,7 +165,8 @@
      ]
     },
     "cap": "<b>Şekil 13a: Modüllerin karta bağlanışı. </b>Birinci buton Kapı 1&#x27;e, ikinci buton Kapı 2&#x27;ye, kırmızı LED Kapı 3&#x27;e, yeşil LED Kapı 4&#x27;e takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta bağlanır. Kart, mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
-    "src": "gorseller/img024.jpg"
+    "src": "gorseller/img024.jpg",
+    "src_en": "gorseller/en/img024.jpg"
    }
   ]
  },
@@ -182,7 +183,8 @@
     {
      "t": "img",
      "src": "gorseller/img025.jpg",
-     "cap": "<b>Şekil 13b: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+     "cap": "<b>Şekil 13b: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir.",
+     "src_en": "gorseller/en/img025.jpg"
     },
     {
      "t": "li",
@@ -223,7 +225,8 @@
     {
      "t": "img",
      "src": "gorseller/img026.jpg",
-     "cap": "<b>Şekil 13c: Pinoo Studio editörü. </b>1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak."
+     "cap": "<b>Şekil 13c: Pinoo Studio editörü. </b>1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Blok kategorileri. 6: Kodu başlatan yeşil bayrak.",
+     "src_en": "gorseller/en/img026.jpg"
     },
     {
      "t": "li",
