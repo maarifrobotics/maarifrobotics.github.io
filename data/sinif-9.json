@@ -32,8 +32,8 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_9_Weekly_Lesson_Plans.pdf",
-    "mb": 19.6,
-    "sayfa": 146,
+    "mb": 19.8,
+    "sayfa": 145,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -61,7 +61,7 @@
   },
   "zip": {
    "dosya": "9_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 28.8
+   "mb": 28.9
   }
  },
  "haftalar": [
@@ -469,7 +469,7 @@
     "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
     "Python ve Thonny yüklü ortam",
-    "Proje planlama kâğıdı (haftanın sonunda yer alır)"
+    "Proje planlama kâğıdı"
    ],
    "akis": [
     {
@@ -499,12 +499,12 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_08.pdf",
-     "mb": 0.5,
-     "sayfa": 4
+     "mb": 0.6,
+     "sayfa": 5
     },
     "en": {
      "dosya": "haftalar/en/Hafta_08.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 5
     }
    },
@@ -638,7 +638,7 @@
     "Projeksiyon veya akıllı tahta",
     "SketchUp erişimi",
     "Gerçek ölçüm için şerit metre veya cetvel",
-    "Ölçü kayıt kâğıdı (haftanın sonunda yer alır)"
+    "Ölçü kayıt kâğıdı"
    ],
    "akis": [
     {
@@ -668,7 +668,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_11.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     },
     "en": {
@@ -1269,7 +1269,7 @@
     "Projeye göre LDR, DHT11 veya ultrasonik sensör",
     "LED, buzzer, servo motor",
     "Dirençler, buton",
-    "Proje planlama kâğıdı, maket için karton (haftanın sonunda yer alır)"
+    "Proje planlama kâğıdı, maket için karton"
    ],
    "akis": [
     {
@@ -1686,7 +1686,7 @@
     "LED, buzzer, servo motor, sensörler",
     "Android telefon veya tablet",
     "Kodular Creator hesabı",
-    "Proje planlama kâğıdı (haftanın sonunda yer alır)"
+    "Proje planlama kâğıdı"
    ],
    "akis": [
     {
@@ -1746,7 +1746,7 @@
    "materyaller": [
     "Öğrenci bilgisayarları ve internet erişimi",
     "Projeksiyon veya akıllı tahta",
-    "Proje planlama formu, kareli kâğıt (haftanın sonunda yer alır)",
+    "Proje planlama formu, kareli kâğıt",
     "Atölyedeki malzemelerin sergilendiği bir masa",
     "SketchUp, Kodular ve Arduino IDE erişimi"
    ],
@@ -1778,13 +1778,13 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_30.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_30.pdf",
-     "mb": 0.3,
-     "sayfa": 4
+     "mb": 0.4,
+     "sayfa": 3
     }
    },
    "detay": true

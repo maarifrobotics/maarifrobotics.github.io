@@ -9,6 +9,7 @@ const KodBloklari = (() => {
     olay: ["#FFD500", "#D9B400"], hareket: ["#4C97FF", "#3373CC"], kontrol: ["#FFAB19", "#CF8B17"],
     gorunum: ["#9966FF", "#774DCB"], ses: ["#CF63CF", "#A93FA9"],
     p_basla: ["#E0A81E", "#B8860B"], p_isik: ["#6FAE5A", "#4E8A3E"], p_bekle: ["#E08A1E", "#B86C10"],
+    p_sensor: ["#5B9BE6", "#3A78C2"],
   };
 
   const YON = {
@@ -36,6 +37,10 @@ const KodBloklari = (() => {
       p_isik_ac: (b) => ["Işığı aç (LED'i yak)", `${b.n} numaralı porta bağlı LED'i yakar. Port numarası alttaki listeden seçilir.`],
       p_bekle: (b) => [`${b.n} saniye bekle`, `Bir sonraki bloğa geçmeden önce ${b.n} saniye bekler.`],
       p_isik_kapat: (b) => ["Işığı kapat (LED'i söndür)", `${b.n} numaralı porta bağlı LED'i söndürür. Port numarası alttaki listeden seçilir.`],
+      p_buzzer: (b) => [`Buzzer'ı çal (${b.n})`, `${b.port || 2} numaralı porta bağlı buzzer'ı kısa bir süre öttürür. Alttaki sayı sesin inceliğini (frekansını) belirler: sayı büyüdükçe ses incelir.`],
+      p_buton: (b) => [`Butona basılırsa (değer ${b.n})`, `Koşul bloğu. ${b.port || 4} numaralı porta bağlı butonun değeri ${b.n} ise içine aldığı blokları çalıştırır. Butona basılınca değer 1, bırakılınca 0 olur.`],
+      p_isik_az: (b) => [`Işık ${b.n}'den azsa`, `Koşul bloğu. ${b.port || 9} numaralı porta bağlı ışık sensörünün değeri ${b.n}'den küçükse (ortam karanlıksa) içine aldığı blokları çalıştırır.`],
+      p_isik_cok: (b) => [`Işık ${b.n} veya daha fazlaysa`, `Koşul bloğu. ${b.port || 9} numaralı porta bağlı ışık sensörünün değeri ${b.n} veya daha büyükse (ortam aydınlıksa) içine aldığı blokları çalıştırır.`],
     },
     en: {
       bayrak: () => ["When green flag clicked", "Event block. When the green flag is clicked, the blocks next to it start running in order."],
@@ -53,6 +58,10 @@ const KodBloklari = (() => {
       p_isik_ac: (b) => ["Light on (turn on LED)", `Turns on the LED connected to port ${b.n}. The port number is chosen from the list below.`],
       p_bekle: (b) => [`Wait ${b.n} second(s)`, `Waits ${b.n} second(s) before moving on to the next block.`],
       p_isik_kapat: (b) => ["Light off (turn off LED)", `Turns off the LED connected to port ${b.n}. The port number is chosen from the list below.`],
+      p_buzzer: (b) => [`Play buzzer (${b.n})`, `Makes the buzzer connected to port ${b.port || 2} beep for a short time. The number below sets the pitch (frequency) of the sound: the bigger the number, the higher the sound.`],
+      p_buton: (b) => [`If button is pressed (value ${b.n})`, `Condition block. Runs the blocks inside it if the value of the button connected to port ${b.port || 4} is ${b.n}. The value is 1 while the button is pressed and 0 when it is released.`],
+      p_isik_az: (b) => [`If light is less than ${b.n}`, `Condition block. Runs the blocks inside it if the value of the light sensor connected to port ${b.port || 9} is less than ${b.n} (the room is dark).`],
+      p_isik_cok: (b) => [`If light is ${b.n} or more`, `Condition block. Runs the blocks inside it if the value of the light sensor connected to port ${b.port || 9} is ${b.n} or greater (the room is bright).`],
     },
   };
   const ETIKET = { tr: { p_basla: "BAŞLA", p_isik_ac: "IŞIĞI AÇ", p_bekle: "BEKLE", p_isik_kapat: "IŞIĞI KAPAT" },
@@ -60,7 +69,11 @@ const KodBloklari = (() => {
 
   const tur = (k) => ({ bayrak: "olay", tus: "olay", tusbas: "olay", mesaj_al: "olay", mesaj_gonder: "olay", git: "hareket",
     bekle: "kontrol", surekli: "kontrol", de: "gorunum", ses: "ses", nota: "ses", p_basla: "p_basla", p_isik_ac: "p_isik",
-    p_isik_kapat: "p_isik", p_bekle: "p_bekle" }[k]);
+    p_isik_kapat: "p_isik", p_bekle: "p_bekle", p_buzzer: "p_isik", p_buton: "p_sensor", p_isik_az: "p_sensor", p_isik_cok: "p_sensor" }[k]);
+  const KOSUL = ["p_buton", "p_isik_az", "p_isik_cok"];
+  const kap = (k) => k === "surekli" || KOSUL.includes(k);
+  // iç içe kap bloklarının derinliği (kap blokları içindekileri üstten sarar)
+  const derinlik = (b) => (kap(b.k) ? 1 + Math.max(0, ...(b.ic || []).map(derinlik)) : 0);
   const sapka = (k) => ["bayrak", "tus", "tusbas", "mesaj_al", "p_basla"].includes(k);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -84,6 +97,11 @@ const KodBloklari = (() => {
     p_basla: () => `<path d="M12 8 L32 20 L12 32 Z" fill="#3B6FB6" stroke="#1E3F73" stroke-width="2" stroke-linejoin="round"/>`,
     p_isik_ac: (b) => `<path d="M12 31 V17 a8 8 0 0 1 16 0 V31 Z" fill="#E53935"/><rect x="9" y="31" width="22" height="4" rx="1" fill="#555"/><text x="20" y="27" font-size="12" font-weight="900" fill="#fff" text-anchor="middle" font-family="Nunito,sans-serif">${esc(b.n)}</text><path d="M6 8 l4 4 M34 8 l-4 4 M20 2 v4" stroke="#FFF59D" stroke-width="2.4" stroke-linecap="round"/>`,
     p_isik_kapat: (b) => `<path d="M12 31 V17 a8 8 0 0 1 16 0 V31 Z" fill="#E57373" opacity=".75"/><rect x="9" y="31" width="22" height="4" rx="1" fill="#555"/><text x="20" y="27" font-size="12" font-weight="900" fill="#fff" text-anchor="middle" font-family="Nunito,sans-serif">${esc(b.n)}</text>`,
+    p_buzzer: (b) => `<text x="3" y="13" font-size="12" font-weight="900" fill="#fff" font-family="Nunito,sans-serif">${esc(b.port || 2)}</text><path d="M6 22 L24 14 V36 L6 28 Z" fill="#F2A01C" stroke="#8a5a08" stroke-width="1.5" stroke-linejoin="round"/><rect x="2" y="21" width="6" height="8" rx="1.5" fill="#E04848"/><path d="M28 4 V15 M28 4 L36 2 V12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="26" cy="15" r="2.8" fill="#fff"/><circle cx="34" cy="12" r="2.8" fill="#fff"/>`,
+    p_buton: (b) => `<text x="2" y="13" font-size="12" font-weight="900" fill="#fff" font-family="Nunito,sans-serif">${esc(b.port || 4)}</text><text x="3" y="28" font-size="14" font-weight="900" fill="#fff" font-family="Nunito,sans-serif">=</text><rect x="14" y="24" width="24" height="8" rx="2" fill="#e5e7eb"/><path d="M17 25 Q17 14 26 14 Q35 14 35 25 Z" fill="#E03B3B" stroke="#9b1c1c" stroke-width="1.5"/>`,
+    p_isik_az: (b) => SIMGE._ldr(b, "<"),
+    p_isik_cok: (b) => SIMGE._ldr(b, ">="),
+    _ldr: (b, op) => `<text x="2" y="13" font-size="12" font-weight="900" fill="#fff" font-family="Nunito,sans-serif">${esc(b.port || 9)}</text><text x="2" y="30" font-size="12" font-weight="900" fill="#fff" font-family="Nunito,sans-serif">${esc(op)}</text><rect x="17" y="14" width="22" height="18" rx="5" fill="#f3c6d8" stroke="#fff" stroke-width="1.6"/><path d="M21 19 h14 M21 23 h14 M21 27 h14" stroke="#c0567f" stroke-width="1.6"/><path d="M24 4 q3 3 0 6 M28 3 q4 4 0 8 M32 4 q3 3 0 6" fill="none" stroke="#FFF59D" stroke-width="1.8" stroke-linecap="round"/>`,
     p_bekle: () => `<circle cx="20" cy="22" r="12.5" fill="#fff"/><rect x="16.5" y="4" width="7" height="4" rx="1.5" fill="#fff"/><path d="M20 22 V14 M20 22 L25 26" stroke="#E08A1E" stroke-width="3" stroke-linecap="round"/>`,
   };
 
@@ -104,8 +122,8 @@ const KodBloklari = (() => {
   }
 
   // bir bloğu (x, y) konumuna çizer; svg parçası ve genişliği döndürür
-  function blokCiz(b, x, y, dil, sayac) {
-    if (b.k === "surekli") return donguCiz(b, x, y, dil, sayac);
+  function blokCiz(b, x, y, dil, sayac, etiketsiz) {
+    if (kap(b.k)) return donguCiz(b, x, y, dil, sayac);
     const [dolgu, cizgi] = RENK[tur(b.k)];
     const w = genislik(b);
     const hat = sapka(b.k);
@@ -132,7 +150,7 @@ const KodBloklari = (() => {
         (liste ? `<path d="M${cx - 6} ${H + 3} l6 6 l6 -6 Z" fill="#fff"/>` : `<text x="${cx}" y="${H + 11}" font-size="15" font-family="Nunito,sans-serif" font-weight="700" fill="#4A4A5A" text-anchor="middle">${esc(yazi)}</text>`);
     }
     const [bas, ac] = ACIKLAMA[dil][b.k](b);
-    const etiket = ETIKET[dil][b.k] ? `<text x="${(hat ? H / 2 + 10 : w / 2)}" y="-10" font-size="13" font-weight="900" font-family="Nunito,sans-serif" fill="#1d2b3a" text-anchor="middle">${ETIKET[dil][b.k]}</text>` : "";
+    const etiket = !etiketsiz && ETIKET[dil][b.k] ? `<text x="${(hat ? H / 2 + 10 : w / 2)}" y="-10" font-size="13" font-weight="900" font-family="Nunito,sans-serif" fill="#1d2b3a" text-anchor="middle">${ETIKET[dil][b.k]}</text>` : "";
     const id = sayac.n++;
     return {
       w, svg: `<g class="kb" tabindex="0" data-b="${esc(bas)}" data-a="${esc(ac)}" data-i="${id}" transform="translate(${x} ${y})" role="img" aria-label="${esc(bas)}: ${esc(ac)}">
@@ -140,30 +158,42 @@ const KodBloklari = (() => {
     };
   }
 
+  // Kap bloğu: "sürekli tekrarla" ya da Pinoo koşul blokları (buton, ışık sensörü).
+  // y, içindeki blokların taban satırının üst kenarıdır; kap blokları içindekileri üstten sarar.
   function donguCiz(b, x, y, dil, sayac) {
-    const [dolgu, cizgi] = RENK.kontrol;
-    const UST = 14, SOL = 12, KAP = 60;
+    const kosul = KOSUL.includes(b.k);
+    const [dolgu, cizgi] = RENK[kosul ? "p_sensor" : "kontrol"];
+    const UST = 14 * derinlik(b), SOL = 12, KAP = kosul ? 66 : 60;
+    const yt = y - UST; // kabın üst kenarı
+    const [bas, ac] = ACIKLAMA[dil][b.k](b);
+    const id = sayac.n++; // kap bloğu, içindekilerden önce numaralanır
     let ix = x + SOL, parca = "";
-    for (const c of b.ic) { const r = blokCiz(c, ix, y + UST, dil, sayac); parca += r.svg; ix += r.w; }
+    for (const c of b.ic) { const r = blokCiz(c, ix, y, dil, sayac, true); parca += r.svg; ix += r.w; }
     const w = ix - x + KAP;
-    const [bas, ac] = ACIKLAMA[dil].surekli(b);
-    const id = sayac.n++;
+    const Y = y + H; // kabın alt kenarı (içindekilerle aynı hizada)
+    const simge = kosul ? SIMGE[b.k](b) : SIMGE.surekli();
+    let alt = "";
+    if (kosul) {
+      const yazi = String(b.n), bw = Math.max(38, yazi.length * 10 + 22), cx = ix + KAP / 2;
+      alt = `<rect x="${cx - bw / 2}" y="${Y - 8}" width="${bw}" height="28" rx="14" fill="#fff" stroke="${cizgi}" stroke-width="1.6"/><text x="${cx}" y="${Y + 11}" font-size="15" font-family="Nunito,sans-serif" font-weight="700" fill="#4A4A5A" text-anchor="middle">${esc(yazi)}</text>`;
+    }
     const govde = `<g class="kb" tabindex="0" data-b="${esc(bas)}" data-a="${esc(ac)}" data-i="${id}" role="img" aria-label="${esc(bas)}: ${esc(ac)}">
-      <path d="M${x + R} ${y} H${x + w - R} Q${x + w} ${y} ${x + w} ${y + R} V${y + UST + H / 2 - 10} L${x + w + TAB} ${y + UST + H / 2} L${x + w} ${y + UST + H / 2 + 10} V${y + UST + H - R} Q${x + w} ${y + UST + H} ${x + w - R} ${y + UST + H} H${x + R} Q${x} ${y + UST + H} ${x} ${y + UST + H - R} V${y + UST + H / 2 + 10} L${x + TAB} ${y + UST + H / 2} L${x} ${y + UST + H / 2 - 10} V${y + R} Q${x} ${y} ${x + R} ${y} Z" fill="${dolgu}" stroke="${cizgi}" stroke-width="2" stroke-linejoin="round"/>
-      <g transform="translate(${ix + 10} ${y + UST + H / 2 - 20})">${SIMGE.surekli()}</g></g>`;
-    return { w, svg: govde + parca, yuk: UST };
+      <path d="M${x + R} ${yt} H${x + w - R} Q${x + w} ${yt} ${x + w} ${yt + R} V${y + H / 2 - 10} L${x + w + TAB} ${y + H / 2} L${x + w} ${y + H / 2 + 10} V${Y - R} Q${x + w} ${Y} ${x + w - R} ${Y} H${x + R} Q${x} ${Y} ${x} ${Y - R} V${y + H / 2 + 10} L${x + TAB} ${y + H / 2} L${x} ${y + H / 2 - 10} V${yt + R} Q${x} ${yt} ${x + R} ${yt} Z" fill="${dolgu}" stroke="${cizgi}" stroke-width="2" stroke-linejoin="round"/>
+      <g transform="translate(${ix + (kosul ? 13 : 10)} ${y + H / 2 - 20})">${simge}</g>${alt}</g>`;
+    return { w, svg: govde + parca };
   }
 
   function ciz(bloklar, dil = "tr", cevir = (x) => x) {
     CEVIR = cevir;
     if (!ACIKLAMA[dil]) dil = "tr";
-    const etiketli = bloklar.some((b) => ETIKET[dil][b.k]);
-    const dongu = bloklar.some((b) => b.k === "surekli");
-    const y0 = (etiketli ? 26 : 4) + 0;
+    const D = Math.max(0, ...bloklar.map(derinlik));
+    // blok adları (BAŞLA, BEKLE…) yalnızca kap bloğu olmayan kısa programlarda üstte yazılır
+    const etiketli = !D && bloklar.some((b) => ETIKET[dil][b.k]);
+    const y0 = (etiketli ? 26 : 4) + 14 * D;
     let x = 4, svg = "";
     const sayac = { n: 0 };
-    for (const b of bloklar) { const r = blokCiz(b, x, y0, dil, sayac); svg += r.svg; x += r.w; }
-    const W = x + TAB + 6, Hs = y0 + H + (dongu ? 14 : 0) + 26;
+    for (const b of bloklar) { const r = blokCiz(b, x, y0, dil, sayac, !etiketli); svg += r.svg; x += r.w; }
+    const W = x + TAB + 6, Hs = y0 + H + 26;
     const O = 1.3; // ekranda biraz büyük göster
     return `<svg class="kodsvg" viewBox="0 0 ${W} ${Hs}" width="${Math.round(W * O)}" height="${Math.round(Hs * O)}" xmlns="http://www.w3.org/2000/svg">${svg}</svg>`;
   }

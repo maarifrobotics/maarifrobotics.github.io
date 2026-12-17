@@ -22,12 +22,14 @@ const MakeySim = (() => {
       tus: { yukari: "up arrow", asagi: "down arrow", sol: "left arrow", sag: "right arrow", bosluk: "space" },
       bagli_degil: (n) => `No cable is clipped to the ${n}. First clip a key cable onto this object.`,
       toprak_yok: "The circuit is not complete: no hand is holding the EARTH cable. Clip the black EARTH cable onto the hand (or the EARTH strip).",
-      yalitkan: (n) => `The ${n.toLowerCase()} is an insulator; electricity cannot pass, so the circuit is not complete and no key is pressed.`,
-      basildi: (n, t) => `The ${n.toLowerCase()} is a conductor: the circuit was completed through your body and the computer detected the "${t}" key as pressed.`,
+      yalitkan: (n) => `The ${kucuk(n)} is an insulator; electricity cannot pass, so the circuit is not complete and no key is pressed.`,
+      basildi: (n, t) => `The ${kucuk(n)} is a conductor: the circuit was completed through your body and the computer detected the "${t}" key as pressed.`,
       sifirla: "↺ Reset", tablo: "Experiment results", iletken: "Conductor", yalitkan_k: "Insulator", denenmedi: "Not tested",
       ses: "🔊 Sound", puan: "Score", kod: "Code",
     },
   };
+  // İngilizce cümle içinde ad küçük harfle başlar (ama "E key", "EARTH strip" gibi adlar bozulmaz)
+  const kucuk = (s) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
   const PED = { yukari: [330, 92], sol: [290, 132], sag: [370, 132], asagi: [330, 172], bosluk: [445, 132], tikla: [515, 132] };
   const OK = { yukari: "↑", asagi: "↓", sol: "←", sag: "→" };
   let ses = null;
@@ -61,6 +63,11 @@ const MakeySim = (() => {
         o.frequency.value = 440 * Math.pow(2, (deger - 69) / 12);
         g.gain.setValueAtTime(0.2, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
         o.start(t); o.stop(t + 0.42);
+      } else if (tur === "grunt") {
+        const o = c.createOscillator(); o.type = "sawtooth"; o.connect(g);
+        o.frequency.setValueAtTime(130, t); o.frequency.linearRampToValueAtTime(90, t + 0.35);
+        g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(0.12, t + 0.04); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
+        o.start(t); o.stop(t + 0.42);
       } else if (tur === "cig") {
         const o = c.createOscillator(); o.type = "square"; o.connect(g);
         o.frequency.setValueAtTime(220, t); o.frequency.setValueAtTime(330, t + 0.08);
@@ -78,7 +85,7 @@ const MakeySim = (() => {
       <div class="mk-duzen">
         <div class="mk-sol"><svg class="ds-svg mk-svg" viewBox="0 0 900 ${H}" xmlns="${NS}"></svg></div>
         <div class="mk-sag">
-          <div class="mk-sahne-ad">${m.sahne}${spec.sahne === "oyun" ? ` · ${m.puan}: <b class="mk-puan">0</b>` : ""}</div>
+          <div class="mk-sahne-ad">${spec.platform ? (en ? `${spec.platform} stage` : `${spec.platform} sahnesi`) : m.sahne}${spec.sahne === "oyun" ? ` · ${m.puan}: <b class="mk-puan">0</b>` : ""}</div>
           <div class="mk-sahne"><div class="mk-elma" hidden>🍎</div><div class="mk-kedi"><span class="mk-govde">🐱</span><div class="mk-balon" hidden></div></div></div>
           ${spec.tablo ? `<div class="mk-tablo"><b>${m.tablo}</b><ul></ul></div>` : ""}
         </div>
@@ -120,15 +127,20 @@ const MakeySim = (() => {
     }
 
     // ---------- nesneler ----------
+    if (spec.kagit) el("rect", { x: spec.kagit[0], y: spec.kagit[1], width: spec.kagit[2], height: spec.kagit[3], rx: 6, fill: "#fff", stroke: "#cbd5e1", "stroke-width": 2 }, gArka);
     if (spec.karton) el("rect", { x: spec.karton[0], y: spec.karton[1], width: spec.karton[2], height: spec.karton[3], rx: 18, fill: "#c9a06b", stroke: "#8a6a3c", "stroke-width": 3 }, gArka);
     const nesneler = spec.nesneler.map((n) => {
       const g = el("g", { class: "mk-nesne", tabindex: 0, role: "button" }, gArka);
       if (n.cizim === "folyo") el("rect", { x: n.x - 32, y: n.y - 26, width: 64, height: 52, rx: 8, fill: "#d9dde3", stroke: "#8a929c", "stroke-width": 2 }, g);
       else if (n.cizim === "serit") el("rect", { x: n.x - 22, y: n.y - 90, width: 44, height: 180, rx: 8, fill: "#d9dde3", stroke: "#8a929c", "stroke-width": 2 }, g);
+      else if (n.cizim === "grafit") {
+        el("rect", { x: n.x - 27, y: n.y - 38, width: 54, height: 76, rx: 6, fill: "#5b6270", stroke: "#3a3f48", "stroke-width": 2 }, g);
+        el("path", { d: `M${n.x - 21} ${n.y - 28} l42 10 M${n.x - 21} ${n.y - 12} l42 10 M${n.x - 21} ${n.y + 4} l42 10 M${n.x - 21} ${n.y + 20} l42 8`, stroke: "#8b93a1", "stroke-width": 2 }, g);
+      }
       else if (n.cizim === "hamur") el("ellipse", { cx: n.x, cy: n.y, rx: 42, ry: 28, fill: n.renk, stroke: "rgba(0,0,0,.35)", "stroke-width": 2 }, g);
       else el("rect", { x: n.x - 40, y: n.y - 34, width: 80, height: 68, rx: 12, fill: "#fff", stroke: "#cfd6df", "stroke-width": 2 }, g);
-      if (n.simge) yazi(g, n.x, n.y + 12, n.simge, { "text-anchor": "middle", "font-size": n.cizim === "folyo" ? 28 : 34, "font-weight": 900, fill: "#4b5563" });
-      yazi(g, n.x, n.y + (n.cizim === "serit" ? 110 : n.cizim === "hamur" ? 46 : 54), ad(n), { "text-anchor": "middle", class: "ds-alt" });
+      if (n.simge) yazi(g, n.x, n.y + 12, n.simge, { "text-anchor": "middle", "font-size": n.cizim === "folyo" ? 28 : 34, "font-weight": 900, fill: n.cizim === "grafit" ? "#fff" : "#4b5563" });
+      yazi(g, n.x, n.y + (n.cizim === "serit" ? 110 : n.cizim === "hamur" ? 46 : n.cizim === "grafit" ? 58 : 54), ad(n), { "text-anchor": "middle", class: "ds-alt" });
       return { ...n, g };
     });
 
@@ -186,8 +198,12 @@ const MakeySim = (() => {
     const elmaYerlestir = () => { ex = 10 + Math.random() * 75; ey = 10 + Math.random() * 65; elma.style.left = ex + "%"; elma.style.top = ey + "%"; };
     if (spec.sahne === "oyun") { elma.hidden = false; elmaYerlestir(); kx = 10; ky = 70; }
     kediCiz();
+    // koddaki bloklar sırayla: Scratch bloklarında sb-blok, yatay bloklarda her satırdaki .kb (numara sırasıyla)
+    const kodBloklari = () => spec.kod && spec.kod.tip === "yatay"
+      ? [...kap.querySelectorAll(".ds-sb svg")].flatMap((sv) => [...sv.querySelectorAll(".kb")].sort((a, b) => a.dataset.i - b.dataset.i))
+      : [...kap.querySelectorAll(".ds-sb g.sb-blok")];
     const vurgula = (liste) => {
-      const bl = [...kap.querySelectorAll(".ds-sb g.sb-blok")];
+      const bl = kodBloklari();
       liste.forEach((i) => bl[i] && bl[i].classList.add("ds-aktif"));
       setTimeout(() => liste.forEach((i) => bl[i] && bl[i].classList.remove("ds-aktif")), 700);
     };
@@ -198,7 +214,7 @@ const MakeySim = (() => {
       kedi.classList.remove("mk-zipla"); void kedi.offsetWidth; kedi.classList.add("mk-zipla");
       for (const [t, a, b] of adimlar) {
         if (t === "de") de(a, b);
-        else if (t === "ses") cal("miyav", 0, sesAcik());
+        else if (t === "ses") cal(a === "grunt" ? "grunt" : "miyav", 0, sesAcik());
         else if (t === "davul") cal(a, 0, sesAcik());
         else if (t === "nota") cal("nota", a, sesAcik());
         else if (t === "x") { kx = Math.max(0, Math.min(88, kx + a)); kediCiz(); }
@@ -225,7 +241,7 @@ const MakeySim = (() => {
         n.g.classList.remove("mk-dokun"); void n.g.getBBox(); n.g.classList.add("mk-dokun");
         if (n.id === spec.earthNesne) return;
         const bagli = kablolar.filter((k) => k.hedef === n.id && k.tus !== "earth");
-        if (!bagli.length) { durumYaz(m.bagli_degil(en ? ad(n).toLowerCase() : ad(n)), "uyari"); return; }
+        if (!bagli.length) { durumYaz(m.bagli_degil(en ? kucuk(ad(n)) : ad(n)), "uyari"); return; }
         if (!toprakVar()) { durumYaz(m.toprak_yok, "uyari"); return; }
         sonuc[n.id] = !!n.iletken; tabloYaz();
         if (!n.iletken) { durumYaz(m.yalitkan(ad(n)), "uyari"); return; }
@@ -243,7 +259,11 @@ const MakeySim = (() => {
       kx = spec.sahne === "oyun" ? 10 : 30; ky = spec.sahne === "oyun" ? 70 : 60; kediCiz(); durumYaz("");
     });
 
-    if (spec.kod && typeof PinooBloklari !== "undefined") {
+    if (spec.kod && spec.kod.tip === "yatay" && typeof KodBloklari !== "undefined") {
+      const sb = kap.querySelector(".ds-sb");
+      sb.innerHTML = `<div class="kod-satirlar">${spec.kod.satirlar.map((x) => KodBloklari.ciz(x, dil)).join("")}</div>`;
+      KodBloklari.bagla(sb);
+    } else if (spec.kod && typeof PinooBloklari !== "undefined") {
       const sb = kap.querySelector(".ds-sb");
       PinooBloklari.ciz(sb, spec.kod, dil, { numarasiz: true });
       if (typeof KodBloklari !== "undefined") KodBloklari.bagla(sb);

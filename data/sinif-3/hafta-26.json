@@ -74,6 +74,40 @@
      "lv": 0
     },
     {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "p_basla"
+      },
+      {
+       "k": "surekli",
+       "ic": [
+        {
+         "k": "p_isik_ac",
+         "n": 1
+        },
+        {
+         "k": "p_buzzer",
+         "n": 300,
+         "port": 2
+        },
+        {
+         "k": "p_bekle",
+         "n": 1
+        },
+        {
+         "k": "p_isik_kapat",
+         "n": 1
+        },
+        {
+         "k": "p_bekle",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
      "t": "img",
      "src": "gorseller/img054.jpg",
      "cap": "<b>Şekil 26a: Işık ve ses birlikte. </b>LED yanarken buzzer 300 frekansında öter. 1 saniye sonra LED söner. Bu blokların hepsi sürekli tekrarla bloğunun içinde olduğu için döngü baştan başlar.",
@@ -101,9 +135,191 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img055.jpg",
+     "t": "devresim",
+     "spec": {
+      "port": true,
+      "moduller": [
+       {
+        "tip": "led",
+        "kapi": 1
+       },
+       {
+        "tip": "buzzer",
+        "kapi": 2
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 1,
+            "b": 2
+           },
+           {
+            "t": "bip",
+            "tip": "buzzer",
+            "kapi": 2,
+            "frek": 300,
+            "s": 0.5,
+            "b": 3
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 4
+           },
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 0,
+            "b": 5
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 6
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "yatay",
+         "bloklar": [
+          {
+           "k": "p_basla"
+          },
+          {
+           "k": "surekli",
+           "ic": [
+            {
+             "k": "p_isik_ac",
+             "n": 1
+            },
+            {
+             "k": "p_buzzer",
+             "n": 300,
+             "port": 2
+            },
+            {
+             "k": "p_bekle",
+             "n": 1
+            },
+            {
+             "k": "p_isik_kapat",
+             "n": 1
+            },
+            {
+             "k": "p_bekle",
+             "n": 1
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 1,
+            "b": 2
+           },
+           {
+            "t": "bip",
+            "tip": "buzzer",
+            "kapi": 2,
+            "frek": 300,
+            "s": 0.5,
+            "b": 3
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 4
+           },
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 0,
+            "b": 5
+           },
+           {
+            "t": "bip",
+            "tip": "buzzer",
+            "kapi": 2,
+            "frek": 600,
+            "s": 0.5,
+            "b": 6
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 7
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "yatay",
+         "bloklar": [
+          {
+           "k": "p_basla"
+          },
+          {
+           "k": "surekli",
+           "ic": [
+            {
+             "k": "p_isik_ac",
+             "n": 1
+            },
+            {
+             "k": "p_buzzer",
+             "n": 300,
+             "port": 2
+            },
+            {
+             "k": "p_bekle",
+             "n": 1
+            },
+            {
+             "k": "p_isik_kapat",
+             "n": 1
+            },
+            {
+             "k": "p_buzzer",
+             "n": 600,
+             "port": 2
+            },
+            {
+             "k": "p_bekle",
+             "n": 1
+            }
+           ]
+          }
+         ]
+        },
+        "etiket": "Ek Etkinlik: 300 ve 600 ile iki tonlu uyarı",
+        "etiket_en": "Extra Activity: two-tone alert with 300 and 600"
+       }
+      ]
+     },
      "cap": "<b>Şekil 26b: LED ve buzzer modüllerinin bağlantısı. </b>LED modülü 1 numaralı porta, buzzer modülü 2 numaralı porta takılır. Her modül ayrı bir bağlantı kablosuyla karta bağlanır.",
+     "src": "gorseller/img055.jpg",
      "src_en": "gorseller/en/img055.jpg"
     },
     {

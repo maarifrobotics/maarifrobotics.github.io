@@ -317,6 +317,10 @@ footer b { color: #fff; }
 .kodalan { margin: 14px 0 16px; background: #fbfcfe; border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px 16px 10px;
   background-image: radial-gradient(#dfe7ee 1px, transparent 1px); background-size: 16px 16px; overflow-x: auto; }
 .kodsvg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.kod-satirlar { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: flex-end; }
+.kod-cap { font-size: 14px; color: var(--soluk); margin-top: 8px; }
+.kod-cap b { color: var(--lacivert); }
+.ds-sb .kod-satirlar { gap: 6px 22px; }
 .kb { cursor: help; outline: none; transition: filter .15s; }
 .kb:hover, .kb.secili, .kb:focus-visible { filter: brightness(1.08) drop-shadow(0 3px 6px rgba(22, 70, 120, .35)); }
 .sbalan { margin: 14px 0 16px; background: #fbfcfe radial-gradient(#dfe6ef 1px, transparent 1px) 0 0/16px 16px; border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px 16px 10px; }
@@ -412,6 +416,7 @@ footer b { color: #fff; }
 .ds-kod { margin-top: 12px; }
 .ds-sb { overflow-x: auto; margin-top: 8px; }
 .ds-sb svg { display: block; max-width: none; }
+.ds-sb svg.kodsvg { max-width: 100%; height: auto; }
 .ds-sb g.kb:hover { filter: none; }
 .ds-sb g.ds-aktif > path:first-child, .ds-sb g.ds-aktif > rect:first-child { stroke: #fff3a0 !important; stroke-width: 3px !important; }
 .ds-sb g.ds-aktif { filter: drop-shadow(0 0 3px #ffb800) drop-shadow(0 0 6px #ffb800); }
