@@ -81,7 +81,8 @@
     {
      "t": "img",
      "src": "gorseller/img011.jpg",
-     "cap": "<b>Şekil 8a: Seviye geçiş kuralı. </b>1. ve 2. kurallar geçen haftanın can sistemidir. 3. kural: Kırmızı puan 20 veya üstüne çıkınca (&gt;= karşılaştırma karosu) sonraki seviye yüklenir. Sonraki seviyenin hangi dünya olacağı, karo yerleştirildiğinde açılan pencereden seçilir."
+     "cap": "<b>Şekil 8a: Seviye geçiş kuralı. </b>1. ve 2. kurallar geçen haftanın can sistemidir. 3. kural: Kırmızı puan 20 veya üstüne çıkınca (&gt;= karşılaştırma karosu) sonraki seviye yüklenir. Sonraki seviyenin hangi dünya olacağı, karo yerleştirildiğinde açılan pencereden seçilir.",
+     "src_en": "gorseller/en/img011.jpg"
     },
     {
      "t": "li",

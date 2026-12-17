@@ -80,7 +80,8 @@
     },
     {
      "t": "img",
-     "src": "gorseller/img012.jpg"
+     "src": "gorseller/img012.jpg",
+     "src_en": "gorseller/en/img012.jpg"
     },
     {
      "t": "li",
@@ -90,7 +91,8 @@
     {
      "t": "img",
      "src": "gorseller/img013.jpg",
-     "cap": "<b>Şekil 7a: Kodu&#x27;da sınırlı atış hakkı için girintili kurallar. </b>2 ve 3 numaralı kurallar sağa kaydırılarak 1 numaralı kuralın altına girintili yazılmıştır. Yalnızca Boşluk tuşuna basıldığında ve beyaz puan en az 1 iken füze atılır ve beyaz puan 1 azalır. Satır numarası sürüklenerek kural sağa kaydırılır."
+     "cap": "<b>Şekil 7a: Kodu&#x27;da sınırlı atış hakkı için girintili kurallar. </b>2 ve 3 numaralı kurallar sağa kaydırılarak 1 numaralı kuralın altına girintili yazılmıştır. Yalnızca Boşluk tuşuna basıldığında ve beyaz puan en az 1 iken füze atılır ve beyaz puan 1 azalır. Satır numarası sürüklenerek kural sağa kaydırılır.",
+     "src_en": "gorseller/en/img013.jpg"
     }
    ]
   },

@@ -84,7 +84,8 @@
     {
      "t": "img",
      "src": "gorseller/img035.jpg",
-     "cap": "<b>Şekil 14a: Örnek proje bağlantısı: Akıllı Kapı Zili. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, mesafe sensörü Kapı 5&#x27;e takılır. Takımlar kendi projelerinin kapı numaralarını bu örnekteki gibi Çalışma Kâğıdı 4&#x27;e yazar."
+     "cap": "<b>Şekil 14a: Örnek proje bağlantısı: Akıllı Kapı Zili. </b>LED modülü Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, mesafe sensörü Kapı 5&#x27;e takılır. Takımlar kendi projelerinin kapı numaralarını bu örnekteki gibi Çalışma Kâğıdı 4&#x27;e yazar.",
+     "src_en": "gorseller/en/img035.jpg"
     },
     {
      "t": "li",

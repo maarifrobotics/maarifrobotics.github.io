@@ -121,7 +121,8 @@
     {
      "t": "img",
      "src": "gorseller/img015.jpg",
-     "cap": "<b>Şekil 8a: Konuşan kukla. </b>Bayrak tıklandığında Tobi &quot;Merhaba, bugün nasılsın?&quot; der ve 2 saniye bekler. Konuşma balonu sahnede görünür. İkinci kukla Hazel cevabını kendi kod alanında verir."
+     "cap": "<b>Şekil 8a: Konuşan kukla. </b>Bayrak tıklandığında Tobi &quot;Merhaba, bugün nasılsın?&quot; der ve 2 saniye bekler. Konuşma balonu sahnede görünür. İkinci kukla Hazel cevabını kendi kod alanında verir.",
+     "src_en": "gorseller/en/img015.jpg"
     },
     {
      "t": "li",

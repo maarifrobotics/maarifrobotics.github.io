@@ -76,7 +76,8 @@
     {
      "t": "img",
      "src": "gorseller/img044.jpg",
-     "cap": "<b>Şekil 22a: Kendi kendine gezinen düşman. </b>Ufonun 1. satırında EĞER kısmı boştur, bu yüzden kural sürekli çalışır: &quot;hareket et – gezin&quot; ile ufo haritada rastgele dolaşır. &quot;gezin&quot; karosu, &quot;hareket et&quot;in yanındaki &quot;+&quot; menüsünden seçilir."
+     "cap": "<b>Şekil 22a: Kendi kendine gezinen düşman. </b>Ufonun 1. satırında EĞER kısmı boştur, bu yüzden kural sürekli çalışır: &quot;hareket et – gezin&quot; ile ufo haritada rastgele dolaşır. &quot;gezin&quot; karosu, &quot;hareket et&quot;in yanındaki &quot;+&quot; menüsünden seçilir.",
+     "src_en": "gorseller/en/img044.jpg"
     },
     {
      "t": "li",

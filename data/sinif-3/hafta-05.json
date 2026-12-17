@@ -75,7 +75,8 @@
     {
      "t": "img",
      "src": "gorseller/img007.jpg",
-     "cap": "<b>Şekil 5a: Code.org – Angry Birds ile Programlama. </b>Kuşu domuza ulaştırmak için önce bir kez yukarıyı gösteren K, sonra iki kez sağı gösteren D bloğu dizilmiştir. Çalışma alanının üstünde kullanılan ve izin verilen blok sayısı (4 / 4) görünür."
+     "cap": "<b>Şekil 5a: Code.org – Angry Birds ile Programlama. </b>Kuşu domuza ulaştırmak için önce bir kez yukarıyı gösteren K, sonra iki kez sağı gösteren D bloğu dizilmiştir. Çalışma alanının üstünde kullanılan ve izin verilen blok sayısı (4 / 4) görünür.",
+     "src_en": "gorseller/en/img007.jpg"
     },
     {
      "t": "li",

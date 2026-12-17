@@ -92,7 +92,8 @@
     {
      "t": "img",
      "src": "gorseller/img043.jpg",
-     "cap": "<b>Şekil 18a: Silindir ve koniden oluşan roket. </b>İki şekil seçildiğinde araç çubuğunda Hizala (L) ve Grupla düğmeleri etkin hâle gelir. Sağdaki panelde şeklin rengi ve Katı/Delik seçimi yapılır."
+     "cap": "<b>Şekil 18a: Silindir ve koniden oluşan roket. </b>İki şekil seçildiğinde araç çubuğunda Hizala (L) ve Grupla düğmeleri etkin hâle gelir. Sağdaki panelde şeklin rengi ve Katı/Delik seçimi yapılır.",
+     "src_en": "gorseller/en/img043.jpg"
     },
     {
      "t": "li",

@@ -71,7 +71,8 @@
     {
      "t": "img",
      "src": "gorseller/img049.jpg",
-     "cap": "<b>Şekil 25a: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı portlar bulunur. Her portun altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu portlara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+     "cap": "<b>Şekil 25a: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı portlar bulunur. Her portun altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu portlara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir.",
+     "src_en": "gorseller/en/img049.jpg"
     },
     {
      "t": "li",
@@ -81,7 +82,8 @@
     {
      "t": "img",
      "src": "gorseller/img050.jpg",
-     "cap": "<b>Şekil 25b: Pinoo Studio – Yatay Bloklar sayfası. </b>&quot;Kart Yazılımı Yükle&quot; düğmesi karta bir kez yapılacak yüklemeyi başlatır. &quot;Editörü Başlat&quot; yatay blok ekranını açar. Bilgisayar kartı görmezse sağdaki CH341 sürücüsü kurulur."
+     "cap": "<b>Şekil 25b: Pinoo Studio – Yatay Bloklar sayfası. </b>&quot;Kart Yazılımı Yükle&quot; düğmesi karta bir kez yapılacak yüklemeyi başlatır. &quot;Editörü Başlat&quot; yatay blok ekranını açar. Bilgisayar kartı görmezse sağdaki CH341 sürücüsü kurulur.",
+     "src_en": "gorseller/en/img050.jpg"
     },
     {
      "t": "kod",
@@ -112,7 +114,8 @@
     {
      "t": "img",
      "src": "gorseller/img052.jpg",
-     "cap": "<b>Şekil 25c: LED&#x27;i yakıp söndüren yatay blok programı. </b>Başla (▶) bloğundan sonra gelen sürekli tekrarla bloğu; LED&#x27;i yak (1. port), 1 sn bekle, LED&#x27;i söndür ve 1 sn bekle bloklarını içine alır ve bunları durmadan tekrarlar. Altta yeşil Çıkış kategorisinin LED, buzzer ve RGB LED blokları görünür."
+     "cap": "<b>Şekil 25c: LED&#x27;i yakıp söndüren yatay blok programı. </b>Başla (▶) bloğundan sonra gelen sürekli tekrarla bloğu; LED&#x27;i yak (1. port), 1 sn bekle, LED&#x27;i söndür ve 1 sn bekle bloklarını içine alır ve bunları durmadan tekrarlar. Altta yeşil Çıkış kategorisinin LED, buzzer ve RGB LED blokları görünür.",
+     "src_en": "gorseller/en/img052.jpg"
     }
    ]
   },
@@ -138,7 +141,8 @@
     {
      "t": "img",
      "src": "gorseller/img053.jpg",
-     "cap": "<b>Şekil 25d: LED modülünün bağlantısı. </b>Kart USB kablosuyla bilgisayara bağlanır. LED modülü bir bağlantı kablosuyla kartın ön yüzündeki 1 numaralı porta takılır. Kablonun bir ucu kartın portuna, diğer ucu modülün kırmızı başlığındaki yuvaya &quot;klik&quot; sesi gelene kadar itilir."
+     "cap": "<b>Şekil 25d: LED modülünün bağlantısı. </b>Kart USB kablosuyla bilgisayara bağlanır. LED modülü bir bağlantı kablosuyla kartın ön yüzündeki 1 numaralı porta takılır. Kablonun bir ucu kartın portuna, diğer ucu modülün kırmızı başlığındaki yuvaya &quot;klik&quot; sesi gelene kadar itilir.",
+     "src_en": "gorseller/en/img053.jpg"
     },
     {
      "t": "li",

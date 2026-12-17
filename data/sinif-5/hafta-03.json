@@ -87,7 +87,8 @@
     {
      "t": "img",
      "src": "gorseller/img004.jpg",
-     "cap": "<b>Şekil 3a: Code.org Dans Partisi&#x27;nde zamana bağlı olay blokları. </b>&quot;kurulum&quot; bloğu dansçıları ve arka planı hazırlar. &quot;4 ölçüler den sonra&quot; bloğundaki komutlar müziğin 4. ölçüsünde bir kez, &quot;her 2 ölçüler &#x27;de bir&quot; bloğundaki komut ise her 2 ölçüde bir çalışır."
+     "cap": "<b>Şekil 3a: Code.org Dans Partisi&#x27;nde zamana bağlı olay blokları. </b>&quot;kurulum&quot; bloğu dansçıları ve arka planı hazırlar. &quot;4 ölçüler den sonra&quot; bloğundaki komutlar müziğin 4. ölçüsünde bir kez, &quot;her 2 ölçüler &#x27;de bir&quot; bloğundaki komut ise her 2 ölçüde bir çalışır.",
+     "src_en": "gorseller/en/img004.jpg"
     }
    ]
   },

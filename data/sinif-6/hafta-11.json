@@ -197,7 +197,8 @@
      ]
     },
     "cap": "<b>Şekil 11a: </b>Ziyaretçi sayacı bağlantıları. Buzzer Kapı 2&#x27;ye, mesafe sensörü Kapı 5&#x27;e, LCD ekran kartın arka yüzündeki Kapı 10&#x27;a takılır.",
-    "src": "gorseller/img029.jpg"
+    "src": "gorseller/img029.jpg",
+    "src_en": "gorseller/en/img029.jpg"
    }
   ]
  },

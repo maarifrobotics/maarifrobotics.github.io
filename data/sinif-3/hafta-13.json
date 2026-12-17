@@ -127,7 +127,8 @@
     {
      "t": "img",
      "src": "gorseller/img028.jpg",
-     "cap": "<b>Şekil 13a: Ses ve sözle duygu. </b>Bayrak tıklandığında &quot;Grunt&quot; sesi çalar ve kukla neşeli cümlesini söyler. Aşağı ok tuşuna basıldığında üzgün cümlesini söyler. Altta pembe Ses kategorisinin ses çal, nota ve metni sesli oku blokları görünür."
+     "cap": "<b>Şekil 13a: Ses ve sözle duygu. </b>Bayrak tıklandığında &quot;Grunt&quot; sesi çalar ve kukla neşeli cümlesini söyler. Aşağı ok tuşuna basıldığında üzgün cümlesini söyler. Altta pembe Ses kategorisinin ses çal, nota ve metni sesli oku blokları görünür.",
+     "src_en": "gorseller/en/img028.jpg"
     }
    ]
   },

@@ -241,7 +241,8 @@
       }
      },
      "cap": "<b>Şekil 22a: Karton oyun kumandası. </b>Dört yön kablosu karton üzerindeki folyo tuşlara, EARTH kablosu kumandanın tutulduğu folyo şeride bağlanır. Folyo tuşların birbirine değmemesi gerekir.",
-     "src": "gorseller/img032.jpg"
+     "src": "gorseller/img032.jpg",
+     "src_en": "gorseller/en/img032.jpg"
     }
    ]
   },

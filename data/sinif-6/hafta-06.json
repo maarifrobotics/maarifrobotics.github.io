@@ -56,7 +56,8 @@
     {
      "t": "img",
      "src": "gorseller/img013.jpg",
-     "cap": "<b>Şekil 6a: mBlock uzantı merkezi. </b>Bu derste &quot;Makine Öğrenimi&quot; eklentisi, 7. ve 8. haftalarda ise Bilişsel Hizmetler anlamına gelen &quot;Cognitive Services&quot; eklentisi kullanılır. Eklentiler kartın altındaki &quot;Ekle&quot; düğmesiyle eklenir."
+     "cap": "<b>Şekil 6a: mBlock uzantı merkezi. </b>Bu derste &quot;Makine Öğrenimi&quot; eklentisi, 7. ve 8. haftalarda ise Bilişsel Hizmetler anlamına gelen &quot;Cognitive Services&quot; eklentisi kullanılır. Eklentiler kartın altındaki &quot;Ekle&quot; düğmesiyle eklenir.",
+     "src_en": "gorseller/en/img013.jpg"
     }
    ]
   },

@@ -75,7 +75,8 @@
     {
      "t": "img",
      "src": "gorseller/img037.jpg",
-     "cap": "<b>Şekil 18a: Kodu Game Lab ana menüsü. </b>Program Türkçe arayüzle açılır. &quot;Yeni Dünya&quot; boş bir dünya başlatır, &quot;Dünya Yükle&quot; kaydedilmiş dünyaları açar."
+     "cap": "<b>Şekil 18a: Kodu Game Lab ana menüsü. </b>Program Türkçe arayüzle açılır. &quot;Yeni Dünya&quot; boş bir dünya başlatır, &quot;Dünya Yükle&quot; kaydedilmiş dünyaları açar.",
+     "src_en": "gorseller/en/img037.jpg"
     },
     {
      "t": "img",
@@ -99,7 +100,8 @@
     {
      "t": "img",
      "src": "gorseller/img039.jpg",
-     "cap": "<b>Şekil 18c: Düzenleme araç çubuğu. </b>Alttaki araç çubuğunda soldan sağa Ana Menü, Çalıştır, el simgeli Kamerayı Hareket Ettir, Nesne Aracı, Patika Aracı, Zemin Fırçası, yükseltme ve alçaltma araçları, Su Aracı, Silme Aracı ve Dünya Ayarları bulunur. Fare bir aracın üzerine gelince adı ve sol üstte kısayolları görünür."
+     "cap": "<b>Şekil 18c: Düzenleme araç çubuğu. </b>Alttaki araç çubuğunda soldan sağa Ana Menü, Çalıştır, el simgeli Kamerayı Hareket Ettir, Nesne Aracı, Patika Aracı, Zemin Fırçası, yükseltme ve alçaltma araçları, Su Aracı, Silme Aracı ve Dünya Ayarları bulunur. Fare bir aracın üzerine gelince adı ve sol üstte kısayolları görünür.",
+     "src_en": "gorseller/en/img039.jpg"
     }
    ]
   },

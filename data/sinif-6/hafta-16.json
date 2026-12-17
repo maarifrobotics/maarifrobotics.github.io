@@ -55,7 +55,8 @@
    {
     "t": "img",
     "src": "gorseller/img038.jpg",
-    "cap": "<b>Şekil 16a: Çizgi izleme sensörünün bağlantısı. </b>Çizgi izleme sensörü bir bağlantı kablosuyla kartın arka yüzündeki Kapı 9&#x27;a takılır. Kart arabanın üzerindedir. Motorlar araba monte edilirken M1 ve M2 motor kapılarına takılmış olarak gelir."
+    "cap": "<b>Şekil 16a: Çizgi izleme sensörünün bağlantısı. </b>Çizgi izleme sensörü bir bağlantı kablosuyla kartın arka yüzündeki Kapı 9&#x27;a takılır. Kart arabanın üzerindedir. Motorlar araba monte edilirken M1 ve M2 motor kapılarına takılmış olarak gelir.",
+    "src_en": "gorseller/en/img038.jpg"
    }
   ]
  },

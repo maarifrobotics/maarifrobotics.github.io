@@ -81,7 +81,8 @@
     {
      "t": "img",
      "src": "gorseller/img009.jpg",
-     "cap": "<b>Şekil 6a: Elma toplama ve puan kuralları. </b>1. kural: Kodu elmaya çarparsa onu yer. 2. kural: Elmaya çarptığında kırmızı puan 1 artar. Puan, oyun sırasında ekranın sağ üst köşesinde görünür."
+     "cap": "<b>Şekil 6a: Elma toplama ve puan kuralları. </b>1. kural: Kodu elmaya çarparsa onu yer. 2. kural: Elmaya çarptığında kırmızı puan 1 artar. Puan, oyun sırasında ekranın sağ üst köşesinde görünür.",
+     "src_en": "gorseller/en/img009.jpg"
     },
     {
      "t": "li",

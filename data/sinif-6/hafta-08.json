@@ -82,7 +82,8 @@
     {
      "t": "img",
      "src": "gorseller/img018.jpg",
-     "cap": "<b>Şekil 8a: Konuşma tanıma bloğunun dil menüsü. </b>Dil menüsünden &quot;Türkçe&quot; seçildiğinde blok &quot;Türkçe dilinde konuşmayı 2 saniyede tanı&quot; hâline gelir. Söylenen söz &quot;konuşma tanıma sonucu&quot; bloğunda metin olarak okunur."
+     "cap": "<b>Şekil 8a: Konuşma tanıma bloğunun dil menüsü. </b>Dil menüsünden &quot;Türkçe&quot; seçildiğinde blok &quot;Türkçe dilinde konuşmayı 2 saniyede tanı&quot; hâline gelir. Söylenen söz &quot;konuşma tanıma sonucu&quot; bloğunda metin olarak okunur.",
+     "src_en": "gorseller/en/img018.jpg"
     },
     {
      "t": "li",

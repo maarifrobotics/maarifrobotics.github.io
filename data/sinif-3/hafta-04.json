@@ -44,7 +44,8 @@
     {
      "t": "img",
      "src": "gorseller/img006.jpg",
-     "cap": "<b>Şekil 4a: Code.org – Scrat ile Sıralama. </b>Soldaki araç kutusundaki ok blokları sürüklenip &quot;Çalıştığı zaman&quot; bloğunun altına kenetlenir. Üstteki numaralı daireler seviyeleri gösterir."
+     "cap": "<b>Şekil 4a: Code.org – Scrat ile Sıralama. </b>Soldaki araç kutusundaki ok blokları sürüklenip &quot;Çalıştığı zaman&quot; bloğunun altına kenetlenir. Üstteki numaralı daireler seviyeleri gösterir.",
+     "src_en": "gorseller/en/img006.jpg"
     },
     {
      "t": "li",

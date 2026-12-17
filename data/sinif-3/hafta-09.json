@@ -70,7 +70,8 @@
     {
      "t": "img",
      "src": "gorseller/img017.jpg",
-     "cap": "<b>Şekil 9a: Code.org – Scrat ile Döngüler. </b>Pembe &quot;bu işlemleri 4&quot; bloğu, içine konan ok bloğunu 4 kez tekrarlar. Bu seviyede öğrenciden eksik bloğu ekleyerek Scrat&#x27;ı palamuda ulaştırması istenir."
+     "cap": "<b>Şekil 9a: Code.org – Scrat ile Döngüler. </b>Pembe &quot;bu işlemleri 4&quot; bloğu, içine konan ok bloğunu 4 kez tekrarlar. Bu seviyede öğrenciden eksik bloğu ekleyerek Scrat&#x27;ı palamuda ulaştırması istenir.",
+     "src_en": "gorseller/en/img017.jpg"
     },
     {
      "t": "li",

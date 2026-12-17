@@ -81,7 +81,8 @@
     {
      "t": "img",
      "src": "gorseller/img056.jpg",
-     "cap": "<b>Şekil 27a: Buton koşul bloğu. </b>4. porta bağlı ve değeri 1 olan mavi buton bloğu, içine aldığı LED ve buzzer komutlarını yalnızca butona basıldığında çalıştırır. Tüm bloklar sürekli tekrarla bloğunun içindedir. Altta Sensörler kategorisinin koşul blokları görünür."
+     "cap": "<b>Şekil 27a: Buton koşul bloğu. </b>4. porta bağlı ve değeri 1 olan mavi buton bloğu, içine aldığı LED ve buzzer komutlarını yalnızca butona basıldığında çalıştırır. Tüm bloklar sürekli tekrarla bloğunun içindedir. Altta Sensörler kategorisinin koşul blokları görünür.",
+     "src_en": "gorseller/en/img056.jpg"
     }
    ]
   },
@@ -97,7 +98,8 @@
     {
      "t": "img",
      "src": "gorseller/img057.jpg",
-     "cap": "<b>Şekil 27b: LED, buzzer ve buton modüllerinin bağlantısı. </b>LED modülü 1, buzzer modülü 2, buton modülü 4 numaralı porta takılır. Buton bir girdi elemanıdır: karta bilgi gönderir. LED ve buzzer ise çıktı elemanıdır: karttan gelen komutla ışık ve ses üretir."
+     "cap": "<b>Şekil 27b: LED, buzzer ve buton modüllerinin bağlantısı. </b>LED modülü 1, buzzer modülü 2, buton modülü 4 numaralı porta takılır. Buton bir girdi elemanıdır: karta bilgi gönderir. LED ve buzzer ise çıktı elemanıdır: karttan gelen komutla ışık ve ses üretir.",
+     "src_en": "gorseller/en/img057.jpg"
     },
     {
      "t": "li",

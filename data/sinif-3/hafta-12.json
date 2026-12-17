@@ -131,7 +131,8 @@
     {
      "t": "img",
      "src": "gorseller/img025.jpg",
-     "cap": "<b>Şekil 12a: Kuklalar arası mesajlaşma. </b>Tobi 2 saniye bekleyip mavi mesajı gönderir. Hazel mavi mesajı alınca sağa-sola giderek dans eder. Gönderen ve alan bloklarda aynı renk seçilmelidir."
+     "cap": "<b>Şekil 12a: Kuklalar arası mesajlaşma. </b>Tobi 2 saniye bekleyip mavi mesajı gönderir. Hazel mavi mesajı alınca sağa-sola giderek dans eder. Gönderen ve alan bloklarda aynı renk seçilmelidir.",
+     "src_en": "gorseller/en/img025.jpg"
     },
     {
      "t": "li",

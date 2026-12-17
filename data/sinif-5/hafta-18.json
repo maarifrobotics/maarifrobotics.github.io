@@ -110,7 +110,8 @@
     {
      "t": "img",
      "src": "gorseller/img036.jpg",
-     "cap": "<b>Şekil 18a: Örnek proje bağlantısı: kapıya yaklaşanı haber veren zil. </b>Buzzer Kapı 1&#x27;e, LED modülü Kapı 4&#x27;e, mesafe sensörü Kapı 5&#x27;e takılır. Takımlar kendi projelerinin bağlantı tablosunu bu örnekteki gibi kapı numaralarıyla hazırlar."
+     "cap": "<b>Şekil 18a: Örnek proje bağlantısı: kapıya yaklaşanı haber veren zil. </b>Buzzer Kapı 1&#x27;e, LED modülü Kapı 4&#x27;e, mesafe sensörü Kapı 5&#x27;e takılır. Takımlar kendi projelerinin bağlantı tablosunu bu örnekteki gibi kapı numaralarıyla hazırlar.",
+     "src_en": "gorseller/en/img036.jpg"
     },
     {
      "t": "li",

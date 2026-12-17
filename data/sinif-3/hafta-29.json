@@ -93,7 +93,8 @@
     {
      "t": "img",
      "src": "gorseller/img060.jpg",
-     "cap": "<b>Şekil 29a: Akıllı ev projesinin bütün bağlantıları. </b>LED modülü 1, buzzer modülü 2, buton modülü 4 numaralı porta, LDR ışık sensörü ise arka yüzdeki 9 numaralı porta takılır. Portlar Pinoo yazılımındaki varsayılan numaralarla aynı olduğu için kodda ayrıca port değiştirmeye gerek kalmaz."
+     "cap": "<b>Şekil 29a: Akıllı ev projesinin bütün bağlantıları. </b>LED modülü 1, buzzer modülü 2, buton modülü 4 numaralı porta, LDR ışık sensörü ise arka yüzdeki 9 numaralı porta takılır. Portlar Pinoo yazılımındaki varsayılan numaralarla aynı olduğu için kodda ayrıca port değiştirmeye gerek kalmaz.",
+     "src_en": "gorseller/en/img060.jpg"
     },
     {
      "t": "li",

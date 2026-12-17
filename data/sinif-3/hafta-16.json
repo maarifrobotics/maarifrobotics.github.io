@@ -132,7 +132,8 @@
     {
      "t": "img",
      "src": "gorseller/img034.jpg",
-     "cap": "<b>Şekil 16a: Kâğıttan piyanonun bağlantısı. </b>Kurşun kalemle karalanmış beş tuşun her biri ayrı bir girişe bağlanır: Do sol ok, Re yukarı ok, Mi aşağı ok, Fa sağ ok, Sol ise SPACE girişine. Siyah kablo EARTH şeridinden öğrencinin eline gider."
+     "cap": "<b>Şekil 16a: Kâğıttan piyanonun bağlantısı. </b>Kurşun kalemle karalanmış beş tuşun her biri ayrı bir girişe bağlanır: Do sol ok, Re yukarı ok, Mi aşağı ok, Fa sağ ok, Sol ise SPACE girişine. Siyah kablo EARTH şeridinden öğrencinin eline gider.",
+     "src_en": "gorseller/en/img034.jpg"
     },
     {
      "t": "li",

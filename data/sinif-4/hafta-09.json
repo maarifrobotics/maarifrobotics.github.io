@@ -81,7 +81,8 @@
     {
      "t": "img",
      "src": "gorseller/img012.jpg",
-     "cap": "<b>Şekil 9a: Ufo rakibinin kuralları. </b>1: Kodu&#x27;yu görünce hızla ona doğru gider. 2: &quot;yakın&quot; filtresiyle yalnızca Kodu yakındayken füze atar (Ek Etkinlik). 3: Kodu&#x27;ya çarptığında onun canını azaltır. Görselde hasar 1 puandır; derste 5 puan seçilerek rakip daha tehlikeli yapılır."
+     "cap": "<b>Şekil 9a: Ufo rakibinin kuralları. </b>1: Kodu&#x27;yu görünce hızla ona doğru gider. 2: &quot;yakın&quot; filtresiyle yalnızca Kodu yakındayken füze atar (Ek Etkinlik). 3: Kodu&#x27;ya çarptığında onun canını azaltır. Görselde hasar 1 puandır; derste 5 puan seçilerek rakip daha tehlikeli yapılır.",
+     "src_en": "gorseller/en/img012.jpg"
     },
     {
      "t": "li",

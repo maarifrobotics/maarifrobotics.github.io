@@ -77,7 +77,8 @@
     {
      "t": "img",
      "src": "gorseller/img048.jpg",
-     "cap": "<b>Şekil 21a: Metin şekliyle isim plakası. </b>Sağdaki panelin &quot;Text&quot; kutusuna yazılan ifade 3 boyutlu yazıya dönüşür. Yazı tipi ve yükseklik aynı panelden değiştirilir."
+     "cap": "<b>Şekil 21a: Metin şekliyle isim plakası. </b>Sağdaki panelin &quot;Text&quot; kutusuna yazılan ifade 3 boyutlu yazıya dönüşür. Yazı tipi ve yükseklik aynı panelden değiştirilir.",
+     "src_en": "gorseller/en/img048.jpg"
     },
     {
      "t": "li",

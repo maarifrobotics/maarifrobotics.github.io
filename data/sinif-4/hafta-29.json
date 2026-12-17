@@ -168,7 +168,8 @@
       ]
      },
      "cap": "<b>Şekil 29a: Örnek Proje A bağlantısı: Akıllı Mama Kabı. </b>Servo motor Kapı 1&#x27;e, buton Kapı 4&#x27;e takılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
-     "src": "gorseller/img049.jpg"
+     "src": "gorseller/img049.jpg",
+     "src_en": "gorseller/en/img049.jpg"
     },
     {
      "t": "sbkod",
@@ -187,7 +188,8 @@
     {
      "t": "img",
      "src": "gorseller/img051.jpg",
-     "cap": "<b>Şekil 29c: Örnek Proje B bağlantısı: Akıllı Çevre Aydınlatması. </b>LED Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, ışık algılayıcı arka yüzdeki Kapı 7&#x27;ye takılır. Kod, 26. haftadaki akıllı lambaya buzzer koşulu eklenerek yazılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır."
+     "cap": "<b>Şekil 29c: Örnek Proje B bağlantısı: Akıllı Çevre Aydınlatması. </b>LED Kapı 1&#x27;e, buzzer Kapı 2&#x27;ye, ışık algılayıcı arka yüzdeki Kapı 7&#x27;ye takılır. Kod, 26. haftadaki akıllı lambaya buzzer koşulu eklenerek yazılır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir. Her modül turuncu veya yeşil bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır.",
+     "src_en": "gorseller/en/img051.jpg"
     },
     {
      "t": "li",

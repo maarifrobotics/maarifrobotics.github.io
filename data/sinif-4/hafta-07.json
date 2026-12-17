@@ -86,7 +86,8 @@
     {
      "t": "img",
      "src": "gorseller/img010.jpg",
-     "cap": "<b>Şekil 7a: Can sistemi kuralları. </b>1. kural: Kodu kayaya çarparsa kendine 10 puan hasar verir. 2. kural: Sağlığı 10 puanın altına düşünce oyun biter. Can göstergesini görmek için Kodu&#x27;ya sağ tıklanıp Ayarları Değiştir menüsünden &quot;Kalan Canını Göster&quot; açılır."
+     "cap": "<b>Şekil 7a: Can sistemi kuralları. </b>1. kural: Kodu kayaya çarparsa kendine 10 puan hasar verir. 2. kural: Sağlığı 10 puanın altına düşünce oyun biter. Can göstergesini görmek için Kodu&#x27;ya sağ tıklanıp Ayarları Değiştir menüsünden &quot;Kalan Canını Göster&quot; açılır.",
+     "src_en": "gorseller/en/img010.jpg"
     }
    ]
   },

@@ -144,7 +144,8 @@
      ]
     },
     "cap": "<b>Şekil 12a: </b>Akıllı perde bağlantıları. Servo motor Kapı 1&#x27;e, potansiyometre arka yüzdeki Kapı 7&#x27;ye, ışık algılayıcı Kapı 8&#x27;e takılır.",
-    "src": "gorseller/img031.jpg"
+    "src": "gorseller/img031.jpg",
+    "src_en": "gorseller/en/img031.jpg"
    }
   ]
  },
