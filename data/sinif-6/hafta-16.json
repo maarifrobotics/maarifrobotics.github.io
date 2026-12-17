@@ -48,14 +48,14 @@
      [
       "2",
       "DC motorlar",
-      "M1 ve M2 motor kapıları"
+      "USB kablosunun takıldığı girişin yanındaki motor pinleri (sol motor M1, sağ motor M2)"
      ]
     ]
    },
    {
     "t": "img",
     "src": "gorseller/img038.jpg",
-    "cap": "<b>Şekil 16a: Çizgi izleme sensörünün bağlantısı. </b>Çizgi izleme sensörü bir bağlantı kablosuyla kartın arka yüzündeki Kapı 9&#x27;a takılır. Kart arabanın üzerindedir. Motorlar araba monte edilirken M1 ve M2 motor kapılarına takılmış olarak gelir.",
+    "cap": "<b>Şekil 16a: Çizgi izleme sensörünün bağlantısı. </b>Çizgi izleme sensörü bir bağlantı kablosuyla kartın arka yüzündeki Kapı 9&#x27;a takılır. Kart arabanın üzerindedir. DC motorların kabloları, kartta USB kablosunun takıldığı girişin yanındaki motor pinlerine takılır: sol motor M1&#x27;e, sağ motor M2&#x27;ye.",
     "src_en": "gorseller/en/img038.jpg"
    }
   ]
