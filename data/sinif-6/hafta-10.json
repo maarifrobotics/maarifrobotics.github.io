@@ -284,7 +284,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\n[durum v] i (0) yap\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\n[durum v] i ((1) - (durum)) yap\n(0.5) saniye bekle\nend\neğer <(durum) = (1)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\nend\nend",
-      "en": "when @greenFlag clicked\nset [durum v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [durum v] to ((1) - (durum))\nwait (0.5) seconds\nend\nif <(durum) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
+      "en": "when @greenFlag clicked\nset [state v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [state v] to ((1) - (state))\nwait (0.5) seconds\nend\nif <(state) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
      },
      "cap": "<b>Şekil 10d: </b>Akıllı kapı tabelası kodu. Kapı 4&#x27;teki butona her basıldığında durum değişkeni 0 ile 1 arasında değişir. Durum 1 ise Kapı 1&#x27;deki kırmızı LED, 0 ise Kapı 2&#x27;deki yeşil LED yanar."
     }
@@ -334,7 +334,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\n[durum v] i (0) yap\nsürekli tekrarla\neğer <(Buton Kapı [4 v] Değeri Oku :: #ff7f1a) = (1)> ise\n[durum v] i ((1) - (durum)) yap\neğer <(durum) = (1)> ise\nBuzzer Kapı [5 v] Değeri [1 v] Ayarla :: #0e9a6c\n(0.2) saniye bekle\nBuzzer Kapı [5 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(0.5) saniye bekle\nend\neğer <(durum) = (1)> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\nend\nend",
-      "en": "when @greenFlag clicked\nset [durum v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [durum v] to ((1) - (durum))\nif <(durum) = (1)> then\nset buzzer port [5 v] value [1 v] :: #0e9a6c\nwait (0.2) seconds\nset buzzer port [5 v] value [0 v] :: #0e9a6c\nend\nwait (0.5) seconds\nend\nif <(durum) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
+      "en": "when @greenFlag clicked\nset [state v] to (0)\nforever\nif <(read button port [4 v] value :: #ff7f1a) = (1)> then\nset [state v] to ((1) - (state))\nif <(state) = (1)> then\nset buzzer port [5 v] value [1 v] :: #0e9a6c\nwait (0.2) seconds\nset buzzer port [5 v] value [0 v] :: #0e9a6c\nend\nwait (0.5) seconds\nend\nif <(state) = (1)> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset LED port [2 v] value [0 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset LED port [2 v] value [1 v] :: #0e9a6c\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Butona basılıp durum 1 olduğunda Kapı 5'teki buzzer 0,2 saniye öter. Böylece tabela \"meşgul\" durumuna geçerken kısa bir bip sesi duyulur.",
      "ek": true

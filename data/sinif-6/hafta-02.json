@@ -86,7 +86,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\n[skor v] i (0) yap\nx: (0) y: (-140) konumuna git\nsürekli tekrarla\neğer <[sağ ok v] tuşu basılı?> ise\nx'i (10) değiştir\nend\neğer <[sol ok v] tuşu basılı?> ise\nx'i (-10) değiştir\nend\nend",
-      "en": "when @greenFlag clicked\nset [skor v] to (0)\ngo to x: (0) y: (-140)\nforever\nif <key [right arrow v] pressed?> then\nchange x by (10)\nend\nif <key [left arrow v] pressed?> then\nchange x by (-10)\nend\nend"
+      "en": "when @greenFlag clicked\nset [score v] to (0)\ngo to x: (0) y: (-140)\nforever\nif <key [right arrow v] pressed?> then\nchange x by (10)\nend\nif <key [left arrow v] pressed?> then\nchange x by (-10)\nend\nend"
      },
      "cap": "<b>Şekil 2a: mBlock&#x27;ta astronotun hareket kodu. </b>Oyun başladığında skor sıfırlanır ve astronot sahnenin altına yerleşir. Sürekli tekrarla döngüsü içinde sağ ve sol ok tuşlarına basılıp basılmadığı kontrol edilir."
     },
@@ -147,7 +147,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-5) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\neğer <[Astronot v] 'a değdi?> ise\n[skor v] i (1) ile değiştir\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
-      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-5)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronot v]?> then\nchange [skor v] by (1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-5)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronaut v]?> then\nchange [score v] by (1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
      },
      "cap": "<b>Şekil 2c: Atık kuklasının tamamlanmış kodu. </b>Atık rastgele bir x konumundan düşer. Sahnenin altına ulaştığında veya astronota değdiğinde yeniden yukarı gönderilir. Astronota değdiğinde skor 1 artar."
     },
@@ -182,7 +182,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nsürekli tekrarla\ny'yi (-8) değiştir\neğer <(y konumu) < (-170)> ise\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\neğer <[Astronot v] 'a değdi?> ise\n[skor v] i (1) ile değiştir\nx: ((-200) ile (200) arasında bir sayı tut) y: (180) konumuna git\nend\nend",
-      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-8)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronot v]?> then\nchange [skor v] by (1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
+      "en": "when @greenFlag clicked\ngo to x: (pick random (-200) to (200)) y: (180)\nforever\nchange y by (-8)\nif <(y position) < (-170)> then\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nif <touching [Astronaut v]?> then\nchange [score v] by (1)\ngo to x: (pick random (-200) to (200)) y: (180)\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Çoğaltılan ikinci atık kuklasının kodu. y değeri her seferinde 8 azaldığı için bu atık ilkinden daha hızlı düşer.",
      "ek": true

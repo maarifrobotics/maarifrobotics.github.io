@@ -83,7 +83,7 @@
       "tip": "scratch",
       "dil": "minecraft",
       "tr": "[lamba] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Işık Taşı v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(4) kere tekrarla :: #569138\neğer <([gündüz v] zaman sorgusu :: #458faa) [> v] (13000) :: #458faa> ise :: #458faa\nistemci şu yönde [yukarı v] yerleştirsin :: #d83b01\ndeğilse\nistemci şu yönde yok etsin; [yukarı v] :: #d83b01\nend\nistemci [ileri v] yönünde (4) kadar ilerlesin :: #d83b01\nend",
-      "en": "on chat command [lamba] :: hat #0078d7\nagent set block or item [Glowstone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (4) :: #569138\nif <(time query [daytime v] :: #458faa) [> v] (13000) :: #458faa> then :: #458faa\nagent place [up v] :: #d83b01\nelse\nagent destroy [up v] :: #d83b01\nend\nagent move [forward v] by (4) :: #d83b01\nend"
+      "en": "on chat command [lamp] :: hat #0078d7\nagent set block or item [Glowstone v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (4) :: #569138\nif <(time query [daytime v] :: #458faa) [> v] (13000) :: #458faa> then :: #458faa\nagent place [up v] :: #d83b01\nelse\nagent destroy [up v] :: #d83b01\nend\nagent move [forward v] by (4) :: #d83b01\nend"
      },
      "cap": "<b>Şekil 25a: Gece-gündüz aydınlatma kodu. </b>Günün saati 13000&#x27;den büyükse, yani geceyse Ajan üstüne ışık taşı yerleştirir, değilse kaldırır. Ardından dört blok ilerleyip bir sonraki direğe geçer."
     }
@@ -129,7 +129,7 @@
       "tip": "scratch",
       "dil": "minecraft",
       "tr": "[direk] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Çit v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(6) kere tekrarla :: #569138\n(3) kere tekrarla :: #569138\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nend\nistemci [düşük v] yönünde (3) kadar ilerlesin :: #d83b01\nistemci [ileri v] yönünde (4) kadar ilerlesin :: #d83b01\nend",
-      "en": "on chat command [direk] :: hat #0078d7\nagent set block or item [Fence v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (6) :: #569138\nrepeat (3) :: #569138\nagent place [down v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nend\nagent move [down v] by (3) :: #d83b01\nagent move [forward v] by (4) :: #d83b01\nend"
+      "en": "on chat command [poles] :: hat #0078d7\nagent set block or item [Fence v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (6) :: #569138\nrepeat (3) :: #569138\nagent place [down v] :: #d83b01\nagent move [up v] by (1) :: #d83b01\nend\nagent move [down v] by (3) :: #d83b01\nagent move [forward v] by (4) :: #d83b01\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> \"direk\" komutu Ajan'ın döngüyle 6 lamba direği kurmasını sağlar. Her direk 3 blok yüksekliğindedir ve direkler arasında 4 blok mesafe bırakılır.",
      "ek": true

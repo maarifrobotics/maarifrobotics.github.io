@@ -40,8 +40,8 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_6_Weekly_Lesson_Plans.pdf",
-    "mb": 15.0,
-    "sayfa": 113,
+    "mb": 14.9,
+    "sayfa": 112,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -69,7 +69,7 @@
   },
   "zip": {
    "dosya": "6_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 23.6
+   "mb": 23.7
   }
  },
  "haftalar": [
@@ -568,7 +568,7 @@
     "en": {
      "dosya": "haftalar/en/Hafta_08.pdf",
      "mb": 0.5,
-     "sayfa": 5
+     "sayfa": 4
     }
    },
    "detay": true
@@ -762,7 +762,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_11.pdf",
-     "mb": 0.6,
+     "mb": 0.7,
      "sayfa": 5
     }
    },

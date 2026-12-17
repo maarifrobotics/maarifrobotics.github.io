@@ -96,7 +96,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nduyguyu [1 v] saniye sonra tanı :: #e8348a\neğer <[mutlu v] duygusunda mı ? :: #e8348a> ise\n[Sarı v] dekoruna geç\nend\neğer <[üzgün v] duygusunda mı ? :: #e8348a> ise\n[Mavi v] dekoruna geç\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nrecognize emotion after [1 v] seconds :: #e8348a\nif <emotion is [happy v]? :: #e8348a> then\nswitch backdrop to [Sarı v]\nend\nif <emotion is [sad v]? :: #e8348a> then\nswitch backdrop to [Mavi v]\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nrecognize emotion after [1 v] seconds :: #e8348a\nif <emotion is [happy v]? :: #e8348a> then\nswitch backdrop to [Yellow v]\nend\nif <emotion is [sad v]? :: #e8348a> then\nswitch backdrop to [Blue v]\nend\nend"
      },
      "cap": "<b>Şekil 7b: Duyguya göre dekor değiştiren kod. </b>Döngünün her turunda &quot;duyguyu 1 saniye sonra tanı&quot; bloğu kamerayı açar ve yüzdeki duyguyu analiz eder. Duygu mutlu ise sahne Sarı, üzgün ise Mavi dekora geçer."
     },
@@ -116,7 +116,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\ninsanların yaşını [1 v] saniye sonra tanı :: #e8348a\n((yaş tanıma sonucu :: #e8348a) ile [yaşında görünüyorsun] birleştir) de",
-      "en": "when @greenFlag clicked\nrecognize people's age after [1 v] seconds :: #e8348a\nsay (join (age recognition result :: #e8348a) [yaşında görünüyorsun])"
+      "en": "when @greenFlag clicked\nrecognize people's age after [1 v] seconds :: #e8348a\nsay (join (age recognition result :: #e8348a) [ years old, I guess])"
      },
      "cap": "<b>Şekil 7c: Tahmini yaşı söyleyen kod. </b>&quot;insanların yaşını 1 saniye sonra tanı&quot; bloğu kameradaki yüzün yaşını tahmin eder. &quot;birleştir&quot; bloğu, tahmin edilen yaşı &quot;yaşında görünüyorsun&quot; ifadesiyle birleştirir ve kukla bu cümleyi söyler."
     }
@@ -172,7 +172,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nduyguyu [1 v] saniye sonra tanı :: #e8348a\neğer <[mutlu v] duygusunda mı ? :: #e8348a> ise\n[Sarı v] dekoruna geç\nend\neğer <[üzgün v] duygusunda mı ? :: #e8348a> ise\n[Mavi v] dekoruna geç\nend\neğer <[şaşırmış v] duygusunda mı ? :: #e8348a> ise\n[Mor v] dekoruna geç\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nrecognize emotion after [1 v] seconds :: #e8348a\nif <emotion is [happy v]? :: #e8348a> then\nswitch backdrop to [Sarı v]\nend\nif <emotion is [sad v]? :: #e8348a> then\nswitch backdrop to [Mavi v]\nend\nif <emotion is [surprised v]? :: #e8348a> then\nswitch backdrop to [Mor v]\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nrecognize emotion after [1 v] seconds :: #e8348a\nif <emotion is [happy v]? :: #e8348a> then\nswitch backdrop to [Yellow v]\nend\nif <emotion is [sad v]? :: #e8348a> then\nswitch backdrop to [Blue v]\nend\nif <emotion is [surprised v]? :: #e8348a> then\nswitch backdrop to [Purple v]\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Üçüncü \"eğer\" bloğu şaşırmış duygusunu kontrol eder ve sahneyi Mor dekora geçirir.",
      "ek": true

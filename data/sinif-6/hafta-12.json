@@ -210,7 +210,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[esik v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) > (esik)> ise\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\ndeğilse\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nend\n(0.2) saniye bekle\nend",
-      "en": "when @greenFlag clicked\nforever\nset [esik v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (esik)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nend\nwait (0.2) seconds\nend"
+      "en": "when @greenFlag clicked\nforever\nset [threshold v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (threshold)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nend\nwait (0.2) seconds\nend"
      },
      "cap": "<b>Şekil 12b: </b>Akıllı perde kodu. Potansiyometre değeri &quot;esik&quot; değişkenine aktarılır. Işık değeri eşikten büyükse Kapı 1&#x27;deki servo 0 dereceye dönerek perdeyi kapatır, değilse 90 dereceye dönerek açar."
     }
@@ -260,7 +260,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[esik v] i (Potansiyometre Sensörü Kapı [7 v] Oku :: #ff7f1a) yap\neğer <(Işık Algılayıcı Kapı [8 v] Oku :: #ff7f1a) > (esik)> ise\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\n(0.2) saniye bekle\nend",
-      "en": "when @greenFlag clicked\nforever\nset [esik v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (esik)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c\nend\nwait (0.2) seconds\nend"
+      "en": "when @greenFlag clicked\nforever\nset [threshold v] to (read potentiometer sensor port [7 v] :: #ff7f1a)\nif <(read light sensor port [8 v] :: #ff7f1a) > (threshold)> then\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\nelse\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c\nend\nwait (0.2) seconds\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Perde kapandığında (servo 0 derecedeyken) Kapı 2'deki LED yanar, perde açıkken söner.",
      "ek": true
@@ -275,7 +275,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\n[aci v] i (90) yap\n(9) kez tekrarla\n[aci v] i (-10) kadar değiştir\nServo Motor Kapı [1 v] Açısını (aci) Yap :: #e5483b\n(0.3) saniye bekle\nend",
-      "en": "when @greenFlag clicked\nset [aci v] to (90)\nrepeat (9)\nchange [aci v] by (-10)\nset servo motor port [1 v] angle (aci) :: #e5483b\nwait (0.3) seconds\nend"
+      "en": "when @greenFlag clicked\nset [angle v] to (90)\nrepeat (9)\nchange [angle v] by (-10)\nset servo motor port [1 v] angle (angle) :: #e5483b\nwait (0.3) seconds\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Perdeyi yavaşça kapatan kod. \"aci\" değişkeni 90'dan başlar ve 9 kez 10'ar derece azalır. Her adımdan sonra servo yeni açıya döner ve kısa bir süre beklenir.",
      "ek": true
