@@ -32,7 +32,7 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_12_Weekly_Lesson_Plans.pdf",
-    "mb": 20.1,
+    "mb": 20.2,
     "sayfa": 155,
     "gorsel": "onizleme/en/kapak.jpg"
    }
@@ -583,7 +583,7 @@
     "Projeksiyon veya akıllı tahta",
     "Google Colab erişimi",
     "Öğretmenin hazırladığı örnek defter",
-    "Kod okuma çalışma kâğıdı (haftanın sonunda yer alır)",
+    "Kod okuma çalışma kâğıdı",
     "Ders Öncesi Hazırlık",
     "Örnek defter önceden hazırlanıp öğrencilerle paylaşılmalıdır. Defterde yorum satırları bulunmalı ancak her satır açıklanmamalıdır; öğrencinin çıkarım yapması beklenir.",
     "Defterin kopyasını almaları gerektiği öğrencilere söylenmelidir. Aksi hâlde paylaşılan defteri değiştiremezler.",
@@ -777,7 +777,7 @@
     "Projeksiyon veya akıllı tahta",
     "Google Colab erişimi",
     "Örnek karar verisi",
-    "Karşılaştırma çalışma kâğıdı (haftanın sonunda yer alır)",
+    "Karşılaştırma çalışma kâğıdı",
     "Ders Öncesi Hazırlık",
     "Karar verisi önceden hazırlanmalıdır. Bu veride birkaç girdi sütunu ve bir karar sütunu bulunmalıdır. Örnek: sıcaklık, nem, saat bilgisi ve fanın çalışıp çalışmadığı.",
     "Veri, tek bir eşikle çözülemeyecek biçimde tasarlanmalıdır. Örneğin nem yüksekken düşük sıcaklıkta da fan çalışıyor olmalıdır. Kural yazmanın yetersiz kaldığı ancak böyle görülür.",
@@ -813,7 +813,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_12.pdf",
-     "mb": 0.7,
+     "mb": 0.8,
      "sayfa": 5
     },
     "en": {
@@ -1423,7 +1423,7 @@
     "Projeksiyon veya akıllı tahta",
     "İnternet erişimi",
     "Bir üretken yapay zekâ aracı",
-    "Komut karşılaştırma çalışma kâğıdı (haftanın sonunda yer alır)",
+    "Komut karşılaştırma çalışma kâğıdı",
     "Ders Öncesi Hazırlık",
     "Okulda hangi üretken yapay zekâ aracının kullanılabileceği önceden netleştirilmelidir. Yaş sınırı, hesap gerekliliği ve okul ağı erişimi kontrol edilmelidir.",
     "Öğrenci hesabı gerekmeyen veya öğretmen hesabı üzerinden tek ekrandan yürütülebilecek bir plan hazırlanmalıdır.",
@@ -1611,7 +1611,7 @@
     "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
     "Önceki haftalarda geliştirilen sistemler ve kontrol paneli",
-    "Kullanıcı testi gözlem kâğıdı (haftanın sonunda yer alır)",
+    "Kullanıcı testi gözlem kâğıdı",
     "Ders Öncesi Hazırlık",
     "Gözlem kâğıdı çoğaltılmalıdır: görev, başarılı mı, takıldığı yer, kullanıcının söylediği.",
     "Gruplar eşleştirilmelidir. Her grup başka bir grubun ürününü kullanıcı olarak test edecektir."
@@ -1645,7 +1645,7 @@
     "tr": {
      "dosya": "haftalar/tr/Hafta_25.pdf",
      "mb": 0.4,
-     "sayfa": 4
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_25.pdf",
@@ -1774,12 +1774,12 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_27.pdf",
-     "mb": 0.4,
-     "sayfa": 5
+     "mb": 0.5,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_27.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 5
     }
    },
@@ -1802,7 +1802,7 @@
     "Öğrenci bilgisayarları",
     "Projeksiyon veya akıllı tahta",
     "İnternet erişimi",
-    "Proje planlama formu (haftanın sonunda yer alır)",
+    "Proje planlama formu",
     "Yıl boyunca kullanılan araçların listesi",
     "Ders Öncesi Hazırlık",
     "Yıl boyunca kullanılan bütün araç ve yöntemlerin listesi tek bir sayfada toplanıp öğrencilerle paylaşılmalıdır. Öğrenciler neyi kullanabileceklerini görmeden fikir üretmekte zorlanır.",
@@ -1839,12 +1839,12 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_28.pdf",
-     "mb": 0.4,
-     "sayfa": 5
+     "mb": 0.5,
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_28.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 5
     }
    },
@@ -2059,8 +2059,8 @@
     "Proje stantları için masa ve priz",
     "Öğrenci bilgisayarları, Arduino setleri ve proje maketleri",
     "Proje posterleri ve kullanım notları",
-    "Ziyaretçi geri bildirim formu (haftanın sonunda yer alır)",
-    "Değerlendirme formu (haftanın sonunda yer alır)",
+    "Ziyaretçi geri bildirim formu",
+    "Değerlendirme formu",
     "Ders Öncesi Hazırlık",
     "Fuar alanı, priz ve internet erişimi önceden planlanmalıdır. Web Serial ve konuşma tanıma kullanan projeler için Chrome kurulu bilgisayarlar hazır olmalıdır.",
     "Her grubun stant yeri ve sunum sırası önceden belirlenmelidir.",

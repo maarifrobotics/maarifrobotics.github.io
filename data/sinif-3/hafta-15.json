@@ -137,9 +137,198 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img032.jpg",
+     "t": "widget",
+     "tip": "makey",
+     "spec": {
+      "platform": "PictoBlox",
+      "kablolar": [
+       {
+        "tus": "bosluk",
+        "renk": "#2d6fd6",
+        "x": 450,
+        "y": 300
+       },
+       {
+        "tus": "yukari",
+        "renk": "#e5483b",
+        "x": 500,
+        "y": 300
+       },
+       {
+        "tus": "sol",
+        "renk": "#22a35a",
+        "x": 550,
+        "y": 300
+       },
+       {
+        "tus": "sag",
+        "renk": "#f2c230",
+        "x": 600,
+        "y": 300
+       },
+       {
+        "tus": "earth",
+        "renk": "#222",
+        "x": 405,
+        "y": 300
+       }
+      ],
+      "el": [
+       330,
+       445
+      ],
+      "nesneler": [
+       {
+        "id": "elma",
+        "ad": "Elma",
+        "ad_en": "Apple",
+        "simge": "🍎",
+        "iletken": true,
+        "x": 650,
+        "y": 90
+       },
+       {
+        "id": "kasik",
+        "ad": "Metal kaşık",
+        "ad_en": "Metal spoon",
+        "simge": "🥄",
+        "iletken": true,
+        "x": 780,
+        "y": 90
+       },
+       {
+        "id": "su",
+        "ad": "Su dolu bardak",
+        "ad_en": "Glass of water",
+        "simge": "🥛",
+        "iletken": true,
+        "x": 650,
+        "y": 230
+       },
+       {
+        "id": "hamur",
+        "ad": "Oyun hamuru",
+        "ad_en": "Play dough",
+        "simge": "",
+        "iletken": true,
+        "x": 780,
+        "y": 230,
+        "cizim": "hamur",
+        "renk": "#22c55e"
+       },
+       {
+        "id": "cetvel",
+        "ad": "Plastik cetvel",
+        "ad_en": "Plastic ruler",
+        "simge": "📏",
+        "iletken": false,
+        "x": 650,
+        "y": 375
+       },
+       {
+        "id": "kalem",
+        "ad": "Kuru tahta kalemi",
+        "ad_en": "Whiteboard marker",
+        "simge": "🖊️",
+        "iletken": false,
+        "x": 780,
+        "y": 375
+       }
+      ],
+      "program": {
+       "bosluk": [
+        [
+         "ses",
+         "grunt"
+        ]
+       ],
+       "yukari": [
+        [
+         "ses",
+         "miyav"
+        ]
+       ],
+       "sol": [
+        [
+         "nota",
+         60
+        ]
+       ],
+       "sag": [
+        [
+         "nota",
+         67
+        ]
+       ]
+      },
+      "vurgu": {
+       "bosluk": [
+        0,
+        1
+       ],
+       "yukari": [
+        2,
+        3
+       ],
+       "sol": [
+        4,
+        5
+       ],
+       "sag": [
+        6,
+        7
+       ]
+      },
+      "tablo": true,
+      "kod": {
+       "tip": "yatay",
+       "satirlar": [
+        [
+         {
+          "k": "tusbas"
+         },
+         {
+          "k": "ses",
+          "ad": "Grunt",
+          "liste": true
+         }
+        ],
+        [
+         {
+          "k": "tus",
+          "yon": "yukari"
+         },
+         {
+          "k": "ses",
+          "ad": "Meow",
+          "liste": true
+         }
+        ],
+        [
+         {
+          "k": "tus",
+          "yon": "sol"
+         },
+         {
+          "k": "nota",
+          "n": "C(4)"
+         }
+        ],
+        [
+         {
+          "k": "tus",
+          "yon": "sag"
+         },
+         {
+          "k": "nota",
+          "n": "G(4)"
+         }
+        ]
+       ]
+      }
+     },
      "cap": "<b>Şekil 15b: Farklı nesnelerle iletkenlik testi. </b>Oyun hamuru, metal kaşık, su dolu bardak ve elma ayrı ok tuşlarına bağlanır. EARTH kablosunu tutan öğrenci nesnelere tek tek dokunur. Plastik cetvel elektriği iletmediği için dokunulduğunda hiçbir tuş çalışmaz.",
+     "src": "gorseller/img032.jpg",
      "src_en": "gorseller/en/img032.jpg"
     },
     {

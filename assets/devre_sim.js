@@ -195,7 +195,13 @@ const DevreSim = (() => {
   function hepsiniDurdur() { while (aktifler.length) aktifler.pop().durdur(); }
   function kur(kap, spec, dil) {
     const en = dil === "en";
-    const m = M[en ? "en" : "tr"];
+    let m = M[en ? "en" : "tr"];
+    // 3. sınıfta Pinoo kartındaki yuvalar "port" diye anılır (4. sınıftan itibaren "Kapı")
+    if (spec.port && !en) m = { ...m, kapi: "Port",
+      yanlis: (ad, k, dk) => `${buyukHarf(ad)} ${k} numaralı porta takılı ama kod ${dk} numaralı porta komut gönderiyor. Kodda seçilen port numarası, modülün takıldığı portla aynı olmalıdır.`,
+      bos: (ad, dk) => `${buyukHarf(ad)} henüz takılı değil. Kod ${dk} numaralı porta komut gönderiyor.`,
+      tamam: "Harika! Bağlantılar doğru: modüller kodda seçilen portlara takılı.",
+      ipucu: "👆 Kabloların uçlarını sürükleyerek takın: modülleri karttaki portlara, USB kablosunu bilgisayara." };
     const moduller = spec.moduller.map((x, i) => ({ ...x, renk: ["#f08a24", "#2e9b4f"][i % 2], ust: x.kapi >= 6 }));
     // kabloların çaprazlanmaması için modüller kapı sırasına göre dizilir (üstte 10 solda, altta 1 solda)
     const ustler = moduller.filter((x) => x.ust).sort((a, b) => b.kapi - a.kapi), altlar = moduller.filter((x) => !x.ust).sort((a, b) => a.kapi - b.kapi);
@@ -431,8 +437,14 @@ const DevreSim = (() => {
     let kod = spec.kodlar[0], bloklar = [];
     function kodYaz() {
       kod = spec.kodlar[secKutu && secKutu.checked ? 1 : 0];
-      if (typeof PinooBloklari !== "undefined") PinooBloklari.ciz(sbKap, kod.spec, dil, { numarasiz: true });
-      bloklar = [...sbKap.querySelectorAll("g.sb-blok")];
+      if (kod.spec.tip === "yatay" && typeof KodBloklari !== "undefined") {
+        // 3. sınıf: Pinoo yatay blokları; vurgulanacak blok numarası = bloğun çizim sırası (data-i)
+        sbKap.innerHTML = KodBloklari.ciz(kod.spec.bloklar, dil);
+        bloklar = [...sbKap.querySelectorAll(".kb")].sort((a, b) => a.dataset.i - b.dataset.i);
+      } else {
+        if (typeof PinooBloklari !== "undefined") PinooBloklari.ciz(sbKap, kod.spec, dil, { numarasiz: true });
+        bloklar = [...sbKap.querySelectorAll("g.sb-blok")];
+      }
       if (typeof KodBloklari !== "undefined") KodBloklari.bagla(sbKap);
     }
     function aktifYap(set) { bloklar.forEach((g, i) => g.classList.toggle("ds-aktif", set.has(i))); }
@@ -441,6 +453,7 @@ const DevreSim = (() => {
     const durumEl = kap.querySelector(".ds-durum");
     const btn = kap.querySelector(".ds-calistir");
     const sesKutu = kap.querySelector(".ds-ses input");
+    let bipZaman = null;
     let calisiyor = false, zaman = null, osc = null, gen = null, gecis = new Set(), arabaZaman = null;
     const kapiDurum = {}; // kapı -> {tip, deger}
     const degisken = {};
@@ -452,10 +465,10 @@ const DevreSim = (() => {
     kodYaz();
 
     function cikislar() {
-      let buzCal = false;
+      let buzCal = false, frek = null;
       modulUclari.forEach((u) => {
         const d = u.kapi && kapiDurum[u.kapi];
-        const acik = !!(d && d.tip === u.md.tip && d.deger == 1);
+        const acik = !!(d && d.tip === u.md.tip && d.deger == 1 && !(d.bitis && Date.now() >= d.bitis));
         if (u.md.tip === "led") {
           const sinyal = d && d.tip === "led" && d.sinyal != null ? d.sinyal : null;
           const r = u.md.renk_led === "yesil" ? ["#22c55e", "#14532d"] : ["#ff3b3b", "#7a1c1c"];
@@ -475,15 +488,15 @@ const DevreSim = (() => {
           u.p.rgb[0].setAttribute("fill", yan ? d.renk : "#555");
           u.p.rgb[0].style.filter = yan ? `drop-shadow(0 0 8px ${d.renk})` : "";
         }
-        else if (u.md.tip === "buzzer") { u.p.dalga.classList.toggle("calan", acik); buzCal = buzCal || acik; }
+        else if (u.md.tip === "buzzer") { u.p.dalga.classList.toggle("calan", acik); buzCal = buzCal || acik; if (acik && d.frek) frek = d.frek; }
         else if (u.md.tip === "lcd") {
           const goster = calisiyor && lcd.hazir === u.kapi;
           u.p.satirlar.forEach((t, i) => (t.textContent = goster ? lcd.satir[i] : ""));
         }
       });
-      sesAyarla(buzCal);
+      sesAyarla(buzCal, frek);
     }
-    function sesAyarla(ac) {
+    function sesAyarla(ac, frek) {
       if (ac && sesKutu.checked) {
         try {
           sesBaglam = sesBaglam || new (window.AudioContext || window.webkitAudioContext)();
@@ -492,6 +505,7 @@ const DevreSim = (() => {
             osc.type = "square"; osc.frequency.value = 2200; gn.gain.value = 0.03;
             osc.connect(gn).connect(sesBaglam.destination); osc.start();
           }
+          osc.frequency.value = frek || 2200;
         } catch (e) { /* ses desteklenmiyor */ }
       } else if (osc) { try { osc.stop(); } catch (e) {} osc = null; }
     }
@@ -507,13 +521,19 @@ const DevreSim = (() => {
       if (k.ve) return k.ve.every(kosulDogru);
       const v = k.yz != null ? yz[k.yz] : k.var != null ? (degisken[k.var] ?? 0) : sensorOku(k.sensor, k.kapi);
       const w = degerAl(k.deger);
-      return k.op === "=" ? v == w : k.op === "<" ? v < w : v > w;
+      return k.op === "=" ? v == w : k.op === "<" ? v < w : k.op === ">=" ? v >= w : v > w;
     };
     function* yurut(dugumler) {
       for (const n of dugumler) {
         if (n.b != null && n.t !== "surekli" && n.t !== "eger") gecis.add(n.b);
         if (n.ek && n.t !== "lcd") n.ek.forEach((i) => gecis.add(i));
         if (n.t === "set") kapiDurum[n.kapi] = { tip: n.tip, deger: n.deger };
+        else if (n.t === "bip") {
+          // buzzer kısa bir süre öter, program beklemeden sonraki bloğa geçer
+          const sure = (n.s || 0.5) * 1000;
+          kapiDurum[n.kapi] = { tip: "buzzer", deger: 1, frek: n.frek, bitis: Date.now() + sure };
+          clearTimeout(bipZaman); bipZaman = setTimeout(() => { if (calisiyor) cikislar(); }, sure + 20);
+        }
         else if (n.t === "oku") { degisken[n.var] = sensorOku(n.sensor, n.kapi); if (n.rb != null) gecis.add(n.rb); }
         else if (n.t === "servo") kapiDurum[n.kapi] = { tip: "servo", aci: n.aci };
         else if (n.t === "sinyal") { const v = Math.round(sensorOku(n.sensor, n.kaynak) / (n.bol || 1)); kapiDurum[n.kapi] = { tip: "led", deger: v > 0 ? 0 : 0, sinyal: Math.max(0, Math.min(255, v)) }; (n.ek || []).forEach((i) => gecis.add(i)); }

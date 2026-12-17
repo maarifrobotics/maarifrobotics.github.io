@@ -380,7 +380,7 @@ async function haftaSayfasi() {
         o += `<li class="l${Math.min(b.lv || 0, 1)}">${c(b.h)}</li>`;
       } else {
         if (ul) { o += "</ul>"; ul = false; }
-        if (b.t === "kod") o += `<div class="kodalan" data-kod='${esc(JSON.stringify(b.bloklar))}'>${KodBloklari.ciz(b.bloklar, dil, c)}<div class="kod-not">👆 ${t("kod_not")}</div></div>`;
+        if (b.t === "kod") o += `<div class="kodalan${b.satirlar ? " cok" : ""}" data-kod='${esc(JSON.stringify(b.satirlar || b.bloklar))}'>${b.satirlar ? `<div class="kod-satirlar">${b.satirlar.map((s) => KodBloklari.ciz(s, dil, c)).join("")}</div>` : KodBloklari.ciz(b.bloklar, dil, c)}<div class="kod-not">👆 ${t("kod_not")}</div>${b.cap ? `<div class="kod-cap">${c(b.cap)}</div>` : ""}</div>`;
         else if (YAZDIR && (b.t === "devresim" || b.t === "widget") && b.src) o += `<figure><img src="${kok + ((dil === "en" && b.src_en) || b.src)}">${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "devresim") o += `<figure class="simalan"><div class="devresim" data-i="${simSpecler.push(b.spec) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "widget") o += `<figure class="simalan"><div class="widget" data-tip="${b.tip}" data-i="${simSpecler.push(b.spec || {}) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;

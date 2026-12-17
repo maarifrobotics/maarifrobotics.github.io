@@ -79,6 +79,41 @@
      "lv": 0
     },
     {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "p_basla"
+      },
+      {
+       "k": "surekli",
+       "ic": [
+        {
+         "k": "p_isik_az",
+         "n": 300,
+         "port": 9,
+         "ic": [
+          {
+           "k": "p_isik_ac",
+           "n": 1
+          }
+         ]
+        },
+        {
+         "k": "p_isik_cok",
+         "n": 300,
+         "port": 9,
+         "ic": [
+          {
+           "k": "p_isik_kapat",
+           "n": 1
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
      "t": "img",
      "src": "gorseller/img058.jpg",
      "cap": "<b>Şekil 28a: Işık sensörüyle otomatik lamba. </b>Işık değeri 300&#x27;den küçükse ortam karanlık sayılır ve LED yanar. Değer 300 veya daha büyükse ortam aydınlıktır ve LED söner. İki koşul bloğunu da içine alan sürekli tekrarla bloğu sensörün sürekli okunmasını sağlar. Sahnenin sol üstünde sensör değeri izlenebilir.",
@@ -96,9 +131,111 @@
      "lv": 0
     },
     {
-     "t": "img",
-     "src": "gorseller/img059.jpg",
+     "t": "devresim",
+     "spec": {
+      "port": true,
+      "moduller": [
+       {
+        "tip": "led",
+        "kapi": 1
+       },
+       {
+        "tip": "isik",
+        "kapi": 9
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "eger",
+            "kosul": {
+             "sensor": "isik",
+             "kapi": 9,
+             "op": "<",
+             "deger": 300,
+             "b": [
+              2
+             ]
+            },
+            "ise": [
+             {
+              "t": "set",
+              "tip": "led",
+              "kapi": 1,
+              "deger": 1,
+              "b": 3
+             }
+            ]
+           },
+           {
+            "t": "eger",
+            "kosul": {
+             "sensor": "isik",
+             "kapi": 9,
+             "op": ">=",
+             "deger": 300,
+             "b": [
+              4
+             ]
+            },
+            "ise": [
+             {
+              "t": "set",
+              "tip": "led",
+              "kapi": 1,
+              "deger": 0,
+              "b": 5
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "yatay",
+         "bloklar": [
+          {
+           "k": "p_basla"
+          },
+          {
+           "k": "surekli",
+           "ic": [
+            {
+             "k": "p_isik_az",
+             "n": 300,
+             "port": 9,
+             "ic": [
+              {
+               "k": "p_isik_ac",
+               "n": 1
+              }
+             ]
+            },
+            {
+             "k": "p_isik_cok",
+             "n": 300,
+             "port": 9,
+             "ic": [
+              {
+               "k": "p_isik_kapat",
+               "n": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
      "cap": "<b>Şekil 28b: LED modülü ve LDR ışık sensörünün bağlantısı. </b>LED modülü kartın ön yüzündeki 1 numaralı porta, LDR ışık sensörü ise kartın arka yüzündeki 9 numaralı porta takılır. Sensörün üzeri açık kalacak şekilde yerleştirilmesi, ışığı doğru ölçmesini sağlar.",
+     "src": "gorseller/img059.jpg",
      "src_en": "gorseller/en/img059.jpg"
     },
     {

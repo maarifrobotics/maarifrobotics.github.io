@@ -112,6 +112,35 @@
      "lv": 0
     },
     {
+     "t": "kod",
+     "bloklar": [
+      {
+       "k": "p_basla"
+      },
+      {
+       "k": "surekli",
+       "ic": [
+        {
+         "k": "p_isik_ac",
+         "n": 1
+        },
+        {
+         "k": "p_bekle",
+         "n": 1
+        },
+        {
+         "k": "p_isik_kapat",
+         "n": 1
+        },
+        {
+         "k": "p_bekle",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
      "t": "img",
      "src": "gorseller/img052.jpg",
      "cap": "<b>Şekil 25c: LED&#x27;i yakıp söndüren yatay blok programı. </b>Başla (▶) bloğundan sonra gelen sürekli tekrarla bloğu; LED&#x27;i yak (1. port), 1 sn bekle, LED&#x27;i söndür ve 1 sn bekle bloklarını içine alır ve bunları durmadan tekrarlar. Altta yeşil Çıkış kategorisinin LED, buzzer ve RGB LED blokları görünür.",
@@ -139,9 +168,148 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img053.jpg",
+     "t": "devresim",
+     "spec": {
+      "port": true,
+      "moduller": [
+       {
+        "tip": "led",
+        "kapi": 1
+       }
+      ],
+      "kodlar": [
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 1,
+            "b": 2
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 3
+           },
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 0,
+            "b": 4
+           },
+           {
+            "t": "bekle",
+            "s": 1,
+            "b": 5
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "yatay",
+         "bloklar": [
+          {
+           "k": "p_basla"
+          },
+          {
+           "k": "surekli",
+           "ic": [
+            {
+             "k": "p_isik_ac",
+             "n": 1
+            },
+            {
+             "k": "p_bekle",
+             "n": 1
+            },
+            {
+             "k": "p_isik_kapat",
+             "n": 1
+            },
+            {
+             "k": "p_bekle",
+             "n": 1
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "program": [
+         {
+          "t": "surekli",
+          "b": 1,
+          "ic": [
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 1,
+            "b": 2
+           },
+           {
+            "t": "bekle",
+            "s": 0.3,
+            "b": 3
+           },
+           {
+            "t": "set",
+            "tip": "led",
+            "kapi": 1,
+            "deger": 0,
+            "b": 4
+           },
+           {
+            "t": "bekle",
+            "s": 0.3,
+            "b": 5
+           }
+          ]
+         }
+        ],
+        "spec": {
+         "tip": "yatay",
+         "bloklar": [
+          {
+           "k": "p_basla"
+          },
+          {
+           "k": "surekli",
+           "ic": [
+            {
+             "k": "p_isik_ac",
+             "n": 1
+            },
+            {
+             "k": "p_bekle",
+             "n": 0.3
+            },
+            {
+             "k": "p_isik_kapat",
+             "n": 1
+            },
+            {
+             "k": "p_bekle",
+             "n": 0.3
+            }
+           ]
+          }
+         ]
+        },
+        "etiket": "Ek Etkinlik: daha hızlı yanıp sönme (0.3 saniye)",
+        "etiket_en": "Extra Activity: faster blinking (0.3 seconds)"
+       }
+      ]
+     },
      "cap": "<b>Şekil 25d: LED modülünün bağlantısı. </b>Kart USB kablosuyla bilgisayara bağlanır. LED modülü bir bağlantı kablosuyla kartın ön yüzündeki 1 numaralı porta takılır. Kablonun bir ucu kartın portuna, diğer ucu modülün kırmızı başlığındaki yuvaya &quot;klik&quot; sesi gelene kadar itilir.",
+     "src": "gorseller/img053.jpg",
      "src_en": "gorseller/en/img053.jpg"
     },
     {
