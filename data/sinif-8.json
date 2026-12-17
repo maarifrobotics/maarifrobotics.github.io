@@ -36,7 +36,7 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_8_Weekly_Lesson_Plans.pdf",
-    "mb": 14.0,
+    "mb": 14.1,
     "sayfa": 106,
     "gorsel": "onizleme/en/kapak.jpg"
    }
@@ -608,12 +608,12 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_09.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_09.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
