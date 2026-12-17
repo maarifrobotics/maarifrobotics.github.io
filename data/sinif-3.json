@@ -88,7 +88,7 @@
     "Robotik laboratuvarı kurallarının ortaklaşa belirlenmesinin önemini fark eder."
    ],
    "materyaller": [
-    "Çalışma Kâğıdı 1: Kendimi Tanıtıyorum kartı (haftanın sonunda yer alır)",
+    "Çalışma Kâğıdı 1: Kendimi Tanıtıyorum kartı",
     "Yazma ve boyama kalemleri",
     "Projeksiyon veya akıllı tahta",
     "Padlet veya benzeri bir dijital pano uygulaması"
@@ -149,8 +149,8 @@
    "materyaller": [
     "Hedef nesne olarak kullanılacak hazine sandığı görseli",
     "Projeksiyon veya akıllı tahta",
-    "Çalışma Kâğıdı 2: Günlük Yaşam Algoritma Kartları (haftanın sonunda yer alır)",
-    "Çalışma Kâğıdı 3: Labirent Zemin Kartları (haftanın sonunda yer alır)"
+    "Çalışma Kâğıdı 2: Günlük Yaşam Algoritma Kartları",
+    "Çalışma Kâğıdı 3: Labirent Zemin Kartları"
    ],
    "akis": [
     {
@@ -207,7 +207,7 @@
     "Arkadaşının yazdığı algoritmayı takip ederek doğru görseli hatasız bir şekilde çizer."
    ],
    "materyaller": [
-    "Çalışma Kâğıdı 4: Kareli Kâğıtta Programlama (haftanın sonunda yer alır)",
+    "Çalışma Kâğıdı 4: Kareli Kâğıtta Programlama",
     "Kurşun kalem ve silgi",
     "Projeksiyon veya akıllı tahta"
    ],
@@ -878,7 +878,7 @@
    "materyaller": [
     "Projeksiyon veya akıllı tahta",
     "Öğrenci bilgisayarları veya tabletleri",
-    "Çalışma Kâğıdı 5: Proje Fikir Kartı (haftanın sonunda yer alır)"
+    "Çalışma Kâğıdı 5: Proje Fikir Kartı"
    ],
    "akis": [
     {
@@ -913,7 +913,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_14.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
@@ -978,7 +978,7 @@
     "tr": {
      "dosya": "haftalar/tr/Hafta_15.pdf",
      "mb": 0.5,
-     "sayfa": 4
+     "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_15.pdf",
@@ -1042,11 +1042,11 @@
     "tr": {
      "dosya": "haftalar/tr/Hafta_16.pdf",
      "mb": 0.5,
-     "sayfa": 3
+     "sayfa": 4
     },
     "en": {
      "dosya": "haftalar/en/Hafta_16.pdf",
-     "mb": 0.6,
+     "mb": 0.5,
      "sayfa": 4
     }
    },
@@ -1438,7 +1438,7 @@
    "materyaller": [
     "Projeksiyon veya akıllı tahta",
     "Öğrenci bilgisayarları",
-    "Çalışma Kâğıdı 6: Oyun Planlama ve Algoritma Taslağı (haftanın sonunda yer alır)"
+    "Çalışma Kâğıdı 6: Oyun Planlama ve Algoritma Taslağı"
    ],
    "akis": [
     {
@@ -1497,7 +1497,7 @@
    "materyaller": [
     "Projeksiyon veya akıllı tahta",
     "Öğrenci bilgisayarları",
-    "Çalışma Kâğıdı 7: Genç Tasarımcı Geri Bildirim Kartları (haftanın sonunda yer alır)"
+    "Çalışma Kâğıdı 7: Genç Tasarımcı Geri Bildirim Kartları"
    ],
    "akis": [
     {
@@ -1588,12 +1588,12 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_25.pdf",
-     "mb": 0.7,
-     "sayfa": 4
+     "mb": 0.8,
+     "sayfa": 5
     },
     "en": {
      "dosya": "haftalar/en/Hafta_25.pdf",
-     "mb": 0.8,
+     "mb": 0.9,
      "sayfa": 5
     }
    },
@@ -1710,7 +1710,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_27.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     },
     "en": {
@@ -1771,7 +1771,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_28.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     },
     "en": {
@@ -1861,7 +1861,7 @@
    "materyaller": [
     "Projeksiyon veya akıllı tahta",
     "Öğrenci bilgisayarları veya tabletleri",
-    "Çalışma Kâğıdı 8: Proje Tasarım ve Beyin Fırtınası (haftanın sonunda yer alır)"
+    "Çalışma Kâğıdı 8: Proje Tasarım ve Beyin Fırtınası"
    ],
    "akis": [
     {
@@ -1981,7 +1981,7 @@
     "Okul genelinde hazırlanan fuar/sergi alanı ve stand masaları",
     "Öğrencilerin tamamladığı projeler",
     "Takım afişleri, posterler ve kullanıcı kılavuzları",
-    "Çalışma Kâğıdı 9: Fuar Ziyaretçi Kartları (haftanın sonunda yer alır)"
+    "Çalışma Kâğıdı 9: Fuar Ziyaretçi Kartları"
    ],
    "akis": [
     {

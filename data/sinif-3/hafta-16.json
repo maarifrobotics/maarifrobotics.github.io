@@ -130,9 +130,221 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img034.jpg",
+     "t": "widget",
+     "tip": "makey",
+     "spec": {
+      "platform": "PictoBlox",
+      "kablolar": [
+       {
+        "tus": "sol",
+        "renk": "#e5483b",
+        "x": 450,
+        "y": 350
+       },
+       {
+        "tus": "yukari",
+        "renk": "#22a35a",
+        "x": 500,
+        "y": 350
+       },
+       {
+        "tus": "asagi",
+        "renk": "#2d6fd6",
+        "x": 550,
+        "y": 350
+       },
+       {
+        "tus": "sag",
+        "renk": "#f2c230",
+        "x": 600,
+        "y": 350
+       },
+       {
+        "tus": "bosluk",
+        "renk": "#a855f7",
+        "x": 650,
+        "y": 350
+       },
+       {
+        "tus": "earth",
+        "renk": "#222",
+        "x": 405,
+        "y": 350
+       }
+      ],
+      "el": [
+       330,
+       445
+      ],
+      "kagit": [
+       575,
+       110,
+       315,
+       200
+      ],
+      "nesneler": [
+       {
+        "id": "sol",
+        "ad": "Do tuşu",
+        "ad_en": "C key",
+        "simge": "Do",
+        "iletken": true,
+        "x": 612,
+        "y": 195,
+        "cizim": "grafit"
+       },
+       {
+        "id": "yukari",
+        "ad": "Re tuşu",
+        "ad_en": "D key",
+        "simge": "Re",
+        "iletken": true,
+        "x": 672,
+        "y": 195,
+        "cizim": "grafit"
+       },
+       {
+        "id": "asagi",
+        "ad": "Mi tuşu",
+        "ad_en": "E key",
+        "simge": "Mi",
+        "iletken": true,
+        "x": 732,
+        "y": 195,
+        "cizim": "grafit"
+       },
+       {
+        "id": "sag",
+        "ad": "Fa tuşu",
+        "ad_en": "F key",
+        "simge": "Fa",
+        "iletken": true,
+        "x": 792,
+        "y": 195,
+        "cizim": "grafit"
+       },
+       {
+        "id": "bosluk",
+        "ad": "Sol tuşu",
+        "ad_en": "G key",
+        "simge": "Sol",
+        "iletken": true,
+        "x": 852,
+        "y": 195,
+        "cizim": "grafit"
+       }
+      ],
+      "program": {
+       "sol": [
+        [
+         "nota",
+         48
+        ]
+       ],
+       "yukari": [
+        [
+         "nota",
+         50
+        ]
+       ],
+       "asagi": [
+        [
+         "nota",
+         52
+        ]
+       ],
+       "sag": [
+        [
+         "nota",
+         53
+        ]
+       ],
+       "bosluk": [
+        [
+         "nota",
+         55
+        ]
+       ]
+      },
+      "vurgu": {
+       "sol": [
+        0,
+        1
+       ],
+       "yukari": [
+        2,
+        3
+       ],
+       "asagi": [
+        4,
+        5
+       ],
+       "sag": [
+        6,
+        7
+       ],
+       "bosluk": [
+        8,
+        9
+       ]
+      },
+      "kod": {
+       "tip": "yatay",
+       "satirlar": [
+        [
+         {
+          "k": "tus",
+          "yon": "sol"
+         },
+         {
+          "k": "nota",
+          "n": "C(3)"
+         }
+        ],
+        [
+         {
+          "k": "tus",
+          "yon": "yukari"
+         },
+         {
+          "k": "nota",
+          "n": "D(3)"
+         }
+        ],
+        [
+         {
+          "k": "tus",
+          "yon": "asagi"
+         },
+         {
+          "k": "nota",
+          "n": "E(3)"
+         }
+        ],
+        [
+         {
+          "k": "tus",
+          "yon": "sag"
+         },
+         {
+          "k": "nota",
+          "n": "F(3)"
+         }
+        ],
+        [
+         {
+          "k": "tusbas"
+         },
+         {
+          "k": "nota",
+          "n": "G(3)"
+         }
+        ]
+       ]
+      }
+     },
      "cap": "<b>Şekil 16a: Kâğıttan piyanonun bağlantısı. </b>Kurşun kalemle karalanmış beş tuşun her biri ayrı bir girişe bağlanır: Do sol ok, Re yukarı ok, Mi aşağı ok, Fa sağ ok, Sol ise SPACE girişine. Siyah kablo EARTH şeridinden öğrencinin eline gider.",
+     "src": "gorseller/img034.jpg",
      "src_en": "gorseller/en/img034.jpg"
     },
     {
@@ -141,9 +353,60 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img035.jpg",
-     "cap": "<b>Şekil 16b: Kâğıt piyanonun PictoBlox kodu. </b>Her &quot;tuşuna basıldığında&quot; bloğuna bir nota bloğu kenetlenir. Sol ok Do (C3), yukarı ok Re (D3), aşağı ok Mi (E3), sağ ok Fa (F3), boşluk tuşu Sol (G3) notasını çalar. Tuş ve nota, blokların altındaki kutucuklardan seçilir."
+     "t": "kod",
+     "satirlar": [
+      [
+       {
+        "k": "tus",
+        "yon": "sol"
+       },
+       {
+        "k": "nota",
+        "n": "C(3)"
+       }
+      ],
+      [
+       {
+        "k": "tus",
+        "yon": "yukari"
+       },
+       {
+        "k": "nota",
+        "n": "D(3)"
+       }
+      ],
+      [
+       {
+        "k": "tus",
+        "yon": "asagi"
+       },
+       {
+        "k": "nota",
+        "n": "E(3)"
+       }
+      ],
+      [
+       {
+        "k": "tus",
+        "yon": "sag"
+       },
+       {
+        "k": "nota",
+        "n": "F(3)"
+       }
+      ],
+      [
+       {
+        "k": "tusbas"
+       },
+       {
+        "k": "nota",
+        "n": "G(3)"
+       }
+      ]
+     ],
+     "cap": "<b>Şekil 16b: Kâğıt piyanonun PictoBlox kodu. </b>Her &quot;tuşuna basıldığında&quot; bloğuna bir nota bloğu kenetlenir. Sol ok Do (C3), yukarı ok Re (D3), aşağı ok Mi (E3), sağ ok Fa (F3), boşluk tuşu Sol (G3) notasını çalar. Tuş ve nota, blokların altındaki kutucuklardan seçilir.",
+     "src": "gorseller/img035.jpg"
     },
     {
      "t": "li",
