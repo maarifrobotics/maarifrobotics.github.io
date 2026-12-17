@@ -12,23 +12,19 @@ const MicrobitSim = (() => {
   };
   const aktifler = [];
 
-  // Metni 5 satırlık bir piksel şeridine çevirir (tarayıcının yazı tipinden örnekleyerek)
+  // micro:bit'in kendi 5x5 yazı tipi (ASCII 32-126, karakter başına 5 satır; her satır 5 bit, base32 ile saklanır).
+  // Kaynak: lancaster-university/codal-core BitmapFont.cpp (pendolino3), MIT lisansı, Copyright (c) 2017 Lancaster University.
+  const YAZI = "0000088808aa000avavaepejepi49jcicid8800048884844480a4a004e400004800e00000801248gciiic4c44es2cguu24ic6aiv2vgu1u24ehev248geheheehe480808004048248420e0e084248eh604ehljcciuiisisisegggesiiisugsguugsggegjheiiuiis888sv22icikokigggguhrlhhhpljhciiicsisggciic6sisihegc2sv4444iiiichhha4hhlrhiiciiha444u48gue888eg8421e222e4a0000000v840000eiifggsis0egge22eiecisge68s88eie2cggsii808882022cgkoki888860rlhh0siii0ciic0sisg0eie20eggg0684o88e870iiif0hha40hhlr0icci0ha4o0u48u64c4688888o8c8o00c30";
+  const TR_ASCII = { "ç": "c", "Ç": "C", "ğ": "g", "Ğ": "G", "ı": "i", "İ": "I", "ö": "o", "Ö": "O", "ş": "s", "Ş": "S", "ü": "u", "Ü": "U", "â": "a", "î": "i", "û": "u" };
+  // Metni gerçek kartta olduğu gibi harf başına 5 sütun + 1 boş sütunluk bir piksel şeridine çevirir
   function metinSeridi(metin) {
-    const c = document.createElement("canvas"), h = 7;
-    const x = c.getContext("2d");
-    x.font = "bold 7px monospace";
-    const w = Math.ceil(x.measureText(metin).width) + 2;
-    c.width = w; c.height = h;
-    x.font = "bold 7px monospace"; x.fillStyle = "#000"; x.textBaseline = "top";
-    x.fillText(metin, 0, 0);
-    const d = x.getImageData(0, 0, w, h).data, sutunlar = [];
-    for (let i = 0; i < w; i++) {
-      const s = [];
-      for (let r = 0; r < 5; r++) {
-        const y = Math.min(h - 1, Math.round(r * 1.25 + 0.4));
-        s.push(d[(y * w + i) * 4 + 3] > 110 ? 1 : 0);
-      }
-      sutunlar.push(s);
+    const sutunlar = [];
+    for (const h of String(metin)) {
+      let k = (TR_ASCII[h] || h).charCodeAt(0) - 32;
+      if (k < 0 || k > 94) k = "?".charCodeAt(0) - 32;
+      const satir = [0, 1, 2, 3, 4].map((r) => parseInt(YAZI[k * 5 + r], 32));
+      for (let c = 0; c < 5; c++) sutunlar.push(satir.map((v) => (v >> (4 - c)) & 1));
+      sutunlar.push([0, 0, 0, 0, 0]);
     }
     return sutunlar;
   }
@@ -84,6 +80,12 @@ const MicrobitSim = (() => {
     }
     async function kaydir(kart, metin, surum) {
       const s = metinSeridi(String(metin)), bos = [0, 0, 0, 0, 0];
+      // Tek karakter kartta kaymadan, sabit gösterilir
+      if (String(metin).length === 1) {
+        let d = "";
+        for (let r = 0; r < 5; r++) for (let c = 0; c < 5; c++) d += s[c][r];
+        kart.goster(d); await uyu(400, kart, surum); return;
+      }
       const tum = [bos, bos, bos, bos, bos, ...s, bos, bos, bos, bos, bos];
       for (let i = 0; i + 5 <= tum.length; i++) {
         let d = "";
@@ -95,10 +97,10 @@ const MicrobitSim = (() => {
     async function adimlar(kart, liste, veri, surum) {
       for (const a of liste) {
         const [t, x, y, z] = a;
-        if (t === "dizgi") await kaydir(kart, x, surum);
+        if (t === "dizgi") await kaydir(kart, x && typeof x === "object" ? x[dil] || x.tr : x, surum);
         else if (t === "led") { kart.goster(x); await uyu(400, kart, surum); }
         else if (t === "simge") { kart.goster(SIMGE[x]); await uyu(400, kart, surum); }
-        else if (t === "sayi") { const v = deger(kart, x, veri); if (String(v).length === 1) { await kaydir(kart, v, surum); } else await kaydir(kart, v, surum); }
+        else if (t === "sayi") await kaydir(kart, deger(kart, x, veri), surum);
         else if (t === "bekle") await uyu(x, kart, surum);
         else if (t === "yap") kart.degisken[x] = deger(kart, y, veri);
         else if (t === "degis") kart.degisken[x] = (kart.degisken[x] ?? 0) + y;

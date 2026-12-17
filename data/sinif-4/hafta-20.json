@@ -241,7 +241,7 @@
       "tip": "scratch",
       "dil": "scratch",
       "tr": "[boşluk v] tuşuna basılınca\n(2) saniye boyunca [Harika! Bu nesne elektriği iletiyor.] de\n\n[sağ ok v] tuşuna basılınca\n[Miyav v] sesini başlat",
-      "en": "when [space v] key pressed\nsay [Harika! Bu nesne elektriği iletiyor.] for (2) seconds\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]"
+      "en": "when [space v] key pressed\nsay [Great! This object conducts electricity.] for (2) seconds\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]"
      },
      "cap": "<b>Şekil 20b: İletkenlik testi kodu. </b>Boşluk tuşu, SPACE kablosundaki nesne iletkense çalışır. Sağ ok tuşu bloğu ikinci bir kabloyla denemek içindir."
     },
@@ -276,7 +276,7 @@
       "tip": "scratch",
       "dil": "scratch",
       "tr": "[boşluk v] tuşuna basılınca\n(2) saniye boyunca [Harika! Bu nesne elektriği iletiyor.] de\n[renk v] etkisini (25) değiştir\nsonraki kostüm\n\n[sağ ok v] tuşuna basılınca\n[Miyav v] sesini başlat\n[renk v] etkisini (25) değiştir\nsonraki kostüm",
-      "en": "when [space v] key pressed\nsay [Harika! Bu nesne elektriği iletiyor.] for (2) seconds\nchange [color v] effect by (25)\nnext costume\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]\nchange [color v] effect by (25)\nnext costume"
+      "en": "when [space v] key pressed\nsay [Great! This object conducts electricity.] for (2) seconds\nchange [color v] effect by (25)\nnext costume\n\nwhen [right arrow v] key pressed\nstart sound [Meow v]\nchange [color v] effect by (25)\nnext costume"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Her dokunuşta kukla konuşur ya da miyavlar; ardından rengi ve kostümü değişir.",
      "ek": true

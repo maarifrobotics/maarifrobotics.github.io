@@ -115,7 +115,7 @@
       "tip": "scratch",
       "dil": "scratch",
       "tr": "@greenFlag e tıklandığında\nsürekli tekrarla\neğer <[Apple v] e değiyor mu?> ise\n[Chomp v] sesini başlat\n(2) saniye boyunca [Nefis bir elma!] de\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nsay [Nefis bir elma!] for (2) seconds\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nsay [What a tasty apple!] for (2) seconds\nend\nend"
      },
      "cap": "<b>Şekil 18a: Kedinin elmayı algılaması. </b>&quot;eğer … ise&quot; bloğu &quot;sürekli tekrarla&quot;nın içinde olduğu için koşul oyun boyunca sürekli kontrol edilir. Kedi elmaya değdiğinde ses çıkarır ve konuşur."
     },
@@ -145,7 +145,7 @@
       "tip": "scratch",
       "dil": "scratch",
       "tr": "@greenFlag e tıklandığında\nsürekli tekrarla\neğer <[Apple v] e değiyor mu?> ise\n[Chomp v] sesini başlat\n(2) saniye boyunca [Nefis bir elma!] de\ndurdur [tümü v]\nend\nend\n\n@greenFlag e tıklandığında\ngöster\nsürekli tekrarla\neğer <[Kedi v] e değiyor mu?> ise\ngizle\n[rastgele konum v] e git\ngöster\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nsay [Nefis bir elma!] for (2) seconds\nstop [all v]\nend\nend\n\nwhen @greenFlag clicked\nshow\nforever\nif <touching [Kedi v]?> then\nhide\ngo to [random position v]\nshow\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nif <touching [Apple v]?> then\nstart sound [Chomp v]\nsay [What a tasty apple!] for (2) seconds\nstop [all v]\nend\nend\n\nwhen @greenFlag clicked\nshow\nforever\nif <touching [Cat v]?> then\nhide\ngo to [random position v]\nshow\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Üstteki kedi kodunda elma yenince \"durdur (tümü)\" bloğu oyunu bitirir. Alttaki elma kodu ise ikinci seçenektir: elma gizlendikten sonra rastgele bir yerde yeniden belirir.",
      "ek": true
