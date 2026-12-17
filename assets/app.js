@@ -1,5 +1,5 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261217g";
+const SURUM = "?v=20261217h";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
@@ -469,7 +469,7 @@ async function haftaSayfasi() {
     });
     if (typeof MicrobitSim !== "undefined") MicrobitSim.hepsiniDurdur();
     if (typeof AppSim !== "undefined") document.querySelectorAll(".appsim").forEach((k) => {
-      try { AppSim.kur(k, sbSpecler[+k.dataset.i].appsim, dil); } catch (e) { console.error(e); }
+      try { AppSim.kur(k, (dil === "en" && sbSpecler[+k.dataset.i].appsim_en) || sbSpecler[+k.dataset.i].appsim, dil); } catch (e) { console.error(e); }
     });
     if (typeof ArduinoSim !== "undefined") ArduinoSim.hepsiniDurdur();
     document.querySelectorAll(".widget").forEach((k) => {

@@ -74,19 +74,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "sayi = 5                            # tam sayı (int)"
+     "h": "sayi = 5                            # tam sayı (int)",
+     "en": "number = 5                          # whole number (int)"
     },
     {
      "t": "kodsatir",
-     "h": "ondalik = 5.5                       # ondalıklı sayı (float)"
+     "h": "ondalik = 5.5                       # ondalıklı sayı (float)",
+     "en": "decimal = 5.5                       # decimal number (float)"
     },
     {
      "t": "kodsatir",
-     "h": "metin = &quot;merhaba&quot;                   # metin (str)"
+     "h": "metin = &quot;merhaba&quot;                   # metin (str)",
+     "en": "text = &quot;hello&quot;                      # text (str)"
     },
     {
      "t": "kodsatir",
-     "h": "mantik = True                       # doğru/yanlış (bool)"
+     "h": "mantik = True                       # doğru/yanlış (bool)",
+     "en": "logical = True                      # true/false (bool)"
     },
     {
      "t": "li",
@@ -95,11 +99,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(type(sayi))                   # sayının türünü yazdırır"
+     "h": "print(type(sayi))                   # sayının türünü yazdırır",
+     "en": "print(type(number))                 # prints the number&#x27;s type"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(metin))                  # metnin türünü yazdırır"
+     "h": "print(type(metin))                  # metnin türünü yazdırır",
+     "en": "print(type(text))                   # prints the text&#x27;s type"
     }
    ]
   },
@@ -124,40 +130,49 @@
     },
     {
      "t": "kodsatir",
-     "h": "sayi = 10                           # tam sayı (int)"
+     "h": "sayi = 10                           # tam sayı (int)",
+     "en": "number = 10                         # whole number (int)"
     },
     {
      "t": "kodsatir",
-     "h": "ondalik = 3.14                      # ondalıklı sayı (float)"
+     "h": "ondalik = 3.14                      # ondalıklı sayı (float)",
+     "en": "decimal = 3.14                      # decimal number (float)"
     },
     {
      "t": "kodsatir",
-     "h": "isim = &quot;Zeynep&quot;                     # isim değişkeni"
+     "h": "isim = &quot;Zeynep&quot;                     # isim değişkeni",
+     "en": "name = &quot;Sophie&quot;                     # name variable"
     },
     {
      "t": "kodsatir",
-     "h": "dogru_mu = False                    # doğru/yanlış (bool)"
+     "h": "dogru_mu = False                    # doğru/yanlış (bool)",
+     "en": "is_true = False                     # true/false (bool)"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(sayi))                   # sayının türünü yazdırır"
+     "h": "print(type(sayi))                   # sayının türünü yazdırır",
+     "en": "print(type(number))                 # prints the number&#x27;s type"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(ondalik))                # türünü yazdırır"
+     "h": "print(type(ondalik))                # türünü yazdırır",
+     "en": "print(type(decimal))                # prints its type"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(isim))                   # türünü yazdırır"
+     "h": "print(type(isim))                   # türünü yazdırır",
+     "en": "print(type(name))                   # prints its type"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(dogru_mu))               # türünü yazdırır"
+     "h": "print(type(dogru_mu))               # türünü yazdırır",
+     "en": "print(type(is_true))                # prints its type"
     },
     {
      "t": "img",
      "src": "gorseller/img033.jpg",
-     "cap": "<b>Şekil 21a: Veri tiplerini yazdırma.</b> 1: Kod. 2: Çıktıda sırasıyla int, float, str ve bool görünür."
+     "cap": "<b>Şekil 21a: Veri tiplerini yazdırma.</b> 1: Kod. 2: Çıktıda sırasıyla int, float, str ve bool görünür.",
+     "src_en": "gorseller/en/img033.jpg"
     },
     {
      "t": "li",

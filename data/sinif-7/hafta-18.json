@@ -87,27 +87,33 @@
     },
     {
      "t": "kodsatir",
-     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca"
+     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca",
+     "en": "when Button1.Click do               # when Button1 is clicked"
     },
     {
      "t": "kodsatir",
-     "h": "set sicaklik to TextBox1.Text       # kutudaki sıcaklığı alır"
+     "h": "set sicaklik to TextBox1.Text       # kutudaki sıcaklığı alır",
+     "en": "set temperature to TextBox1.Text    # gets the temperature from the box"
     },
     {
      "t": "kodsatir",
-     "h": "if (sicaklik &gt;= 25) then            # 25 ve üstü mü?"
+     "h": "if (sicaklik &gt;= 25) then            # 25 ve üstü mü?",
+     "en": "if (temperature &gt;= 25) then         # is it 25 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "set Label1.Text to &quot;Tişört giyebilirsin.&quot;  # öneriyi yazar"
+     "h": "set Label1.Text to &quot;Tişört giyebilirsin.&quot;  # öneriyi yazar",
+     "en": "set Label1.Text to &quot;You can wear a T-shirt.&quot;  # writes the suggestion"
     },
     {
      "t": "kodsatir",
-     "h": "else                                # değilse"
+     "h": "else                                # değilse",
+     "en": "else                                # otherwise"
     },
     {
      "t": "kodsatir",
-     "h": "set Label1.Text to &quot;Yanına hırka al.&quot;  # öneriyi yazar"
+     "h": "set Label1.Text to &quot;Yanına hırka al.&quot;  # öneriyi yazar",
+     "en": "set Label1.Text to &quot;Take a cardigan with you.&quot;  # writes the suggestion"
     },
     {
      "t": "sbkod",
@@ -115,7 +121,7 @@
       "tip": "scratch",
       "dil": "kodular",
       "tr": "initialize global [sicaklik] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global sicaklik v] to ([TextBox1 v] . [Text v] :: #7ac043) :: #e65722\nif <(get [global sicaklik v] :: #e65722) [≥ v] (25) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Tişört giyebilirsin. ” :: #b32d5e) :: #439843\nelse\nset [Label1 v] . [Text v] to (“ Yanına hırka al. ” :: #b32d5e) :: #439843\nend",
-      "en": "initialize global [sicaklik] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global sicaklik v] to ([TextBox1 v] . [Text v] :: #7ac043) :: #e65722\nif <(get [global sicaklik v] :: #e65722) [≥ v] (25) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ Tişört giyebilirsin. ” :: #b32d5e) :: #439843\nelse\nset [Label1 v] . [Text v] to (“ Yanına hırka al. ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [temperature] to (0) :: #e65722\n\nwhen [Button1 v] .Click :: hat #e6a01e\nset [global temperature v] to ([TextBox1 v] . [Text v] :: #7ac043) :: #e65722\nif <(get [global temperature v] :: #e65722) [≥ v] (25) :: #3f51b5> then :: #e6a01e\nset [Label1 v] . [Text v] to (“ You can wear a T-shirt. ” :: #b32d5e) :: #439843\nelse\nset [Label1 v] . [Text v] to (“ Take a cardigan with you. ” :: #b32d5e) :: #439843\nend",
       "appsim": {
        "degiskenler": {
         "sicaklik": 0
@@ -170,6 +176,66 @@
             "set",
             "Label1",
             "Yanına hırka al."
+           ]
+          ]
+         ]
+        ]
+       }
+      },
+      "appsim_en": {
+       "degiskenler": {
+        "temperature": 0
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Hint for TextBox1",
+         "sayi": true
+        },
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Text for Button1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "var",
+          "temperature",
+          [
+           "text",
+           "TextBox1"
+          ]
+         ],
+         [
+          "if",
+          [
+           ">=",
+           [
+            "get",
+            "temperature"
+           ],
+           25
+          ],
+          [
+           [
+            "set",
+            "Label1",
+            "You can wear a T-shirt."
+           ]
+          ],
+          [
+           [
+            "set",
+            "Label1",
+            "Take a cardigan with you."
            ]
           ]
          ]

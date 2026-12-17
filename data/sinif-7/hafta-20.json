@@ -80,7 +80,8 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba, Dünya!&quot;)            # ekrana yazı yazdırır"
+     "h": "print(&quot;Merhaba, Dünya!&quot;)            # ekrana yazı yazdırır",
+     "en": "print(&quot;Hello, World!&quot;)              # prints text on the screen"
     },
     {
      "t": "li",
@@ -89,11 +90,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "isim = &quot;Elif&quot;                       # isim değişkeni"
+     "h": "isim = &quot;Elif&quot;                       # isim değişkeni",
+     "en": "name = &quot;Emma&quot;                       # name variable"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba,&quot;, isim)             # selam ve ismi yazdırır"
+     "h": "print(&quot;Merhaba,&quot;, isim)             # selam ve ismi yazdırır",
+     "en": "print(&quot;Hello,&quot;, name)               # prints a greeting and the name"
     }
    ]
   },
@@ -123,20 +126,24 @@
     },
     {
      "t": "kodsatir",
-     "h": "isim = &quot;Deniz&quot;                      # isim değişkeni"
+     "h": "isim = &quot;Deniz&quot;                      # isim değişkeni",
+     "en": "name = &quot;Alex&quot;                       # name variable"
     },
     {
      "t": "kodsatir",
-     "h": "yas = 12                            # yaş değişkeni"
+     "h": "yas = 12                            # yaş değişkeni",
+     "en": "age = 12                            # age variable"
     },
     {
      "t": "kodsatir",
-     "h": "print(isim, yas, &quot;yaşındadır.&quot;)     # cümleyi yazdırır"
+     "h": "print(isim, yas, &quot;yaşındadır.&quot;)     # cümleyi yazdırır",
+     "en": "print(name, &quot;is&quot;, age, &quot;years old.&quot;)  # prints the sentence"
     },
     {
      "t": "img",
      "src": "gorseller/img032.jpg",
-     "cap": "<b>Şekil 20a: Thonny penceresi.</b> 1: Çalıştır düğmesi (F5). 2: Kaydet düğmesi. 3: Kodun yazıldığı düzenleyici. 4: Sonucun göründüğü Konsol."
+     "cap": "<b>Şekil 20a: Thonny penceresi.</b> 1: Çalıştır düğmesi (F5). 2: Kaydet düğmesi. 3: Kodun yazıldığı düzenleyici. 4: Sonucun göründüğü Konsol.",
+     "src_en": "gorseller/en/img032.jpg"
     },
     {
      "t": "li",
