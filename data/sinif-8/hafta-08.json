@@ -140,7 +140,7 @@
        "spec": {
         "tip": "scratch",
         "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\nend",
-        "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 3] :: #d4b21c\nend\nend"
+        "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 3] :: #d4b21c\nend\nend"
        }
       }
      ],
@@ -176,7 +176,135 @@
      ]
     },
     "cap": "<b>Şekil 8a: LCD ekran bağlantısı. </b>LCD ekran modülü kartın arka yüzündeki Kapı 10&#x27;a takılır. Kodda &quot;LCD Kapı (10) Hazırla&quot; bloğundaki kapı numarası, LCD&#x27;nin takıldığı kapıyla aynı olmalıdır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
-    "src": "gorseller/img015.jpg"
+    "src": "gorseller/img015.jpg",
+    "src_en": "gorseller/en/img015.jpg",
+    "spec_en": {
+     "moduller": [
+      {
+       "tip": "lcd",
+       "kapi": 10
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "lcd_hazir",
+         "kapi": 10,
+         "b": 1
+        },
+        {
+         "t": "surekli",
+         "b": 3,
+         "ic": [
+          {
+           "t": "bilgi",
+           "b": 4
+          },
+          {
+           "t": "eger",
+           "b": 5,
+           "kosul": {
+            "yz": "kart",
+            "op": "=",
+            "deger": 1,
+            "b": [
+             6
+            ]
+           },
+           "ise": [
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": "Card: 1",
+             "b": 7
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": 8,
+           "kosul": {
+            "yz": "kart",
+            "op": "=",
+            "deger": 2,
+            "b": [
+             9
+            ]
+           },
+           "ise": [
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": "Card: 2",
+             "b": 10
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": 11,
+           "kosul": {
+            "yz": "kart",
+            "op": "=",
+            "deger": 3,
+            "b": [
+             12
+            ]
+           },
+           "ise": [
+            {
+             "t": "lcd",
+             "satir": 1,
+             "yazi": "Card: 3",
+             "b": 13
+            }
+           ],
+           "degilse": []
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\nend",
+        "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 3] :: #d4b21c\nend\nend"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "kart",
+       "tr": "Kameradaki sayı kartı",
+       "en": "Number card on camera",
+       "sec": [
+        {
+         "v": 1,
+         "tr": "1",
+         "en": "1"
+        },
+        {
+         "v": 2,
+         "tr": "2",
+         "en": "2"
+        },
+        {
+         "v": 3,
+         "tr": "3",
+         "en": "3"
+        },
+        {
+         "v": "",
+         "tr": "Hiçbiri",
+         "en": "None"
+        }
+       ],
+       "ilk": ""
+      }
+     ]
+    }
    }
   ]
  },
@@ -236,7 +364,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\nend",
-      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 3] :: #d4b21c\nend\nend"
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 3] :: #d4b21c\nend\nend"
      },
      "cap": "<b>Şekil 8b: Sayı kartını LCD&#x27;de gösterme.</b> 1: LCD kullanılmadan önce bir kez hazırlanır. 2: Görüntü analiz edilir. 3: Koşul: 1 sayı kartı görüldü mü? 4: Görüldüyse LCD temizlenir ve &quot;Kart: 1&quot; yazılır. 5: Aynı kalıp 2 ve 3 kartları için yinelenir."
     },
@@ -255,7 +383,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\n[Tahminin kaç?] diye sor ve bekle\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <(cevap) sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Bildin!] :: #d4b21c\nend\nend",
-      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nask [Tahminin kaç?] and wait\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is (answer) number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Bildin!] :: #d4b21c\nend\nend"
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nask [What is your guess?] and wait\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is (answer) number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Correct!] :: #d4b21c\nend\nend"
      },
      "cap": "<b>Şekil 8c: Sayı tahmin oyunu.</b> 1: Oyuncu tahminini klavyeden yazar. 2: Yazılan tahmin &quot;cevap&quot; bloğunda tutulur ve kart menüsünün yerine yerleştirilir. 3: Gösterilen kart tahminle aynıysa LCD&#x27;ye &quot;Bildin!&quot; yazılır."
     }
@@ -300,7 +428,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\nLCD Kapı [10 v] Hazırla :: #d4b21c\nvideoyu sahnede [aç v] :: #4a5fc1\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4a5fc1\neğer <[1 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 1] :: #d4b21c\nend\neğer <[2 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 2] :: #d4b21c\nend\neğer <[3 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 3] :: #d4b21c\nend\neğer <[4 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 4] :: #d4b21c\nend\neğer <[5 v] sayı kartı tespit edildi mi? :: #4a5fc1> ise\nLCD'yi Temizle ve Yaz Satır [1 v] Sütun [1 v] [Kart: 5] :: #d4b21c\nend\nend",
-      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 3] :: #d4b21c\nend\nif <is [4 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 4] :: #d4b21c\nend\nif <is [5 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Kart: 5] :: #d4b21c\nend\nend"
+      "en": "when @greenFlag clicked\nprepare LCD port [10 v] :: #d4b21c\nturn video [on v] on stage :: #4a5fc1\nforever\nanalyze image from [stage v] :: #4a5fc1\nif <is [1 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 1] :: #d4b21c\nend\nif <is [2 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 2] :: #d4b21c\nend\nif <is [3 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 3] :: #d4b21c\nend\nif <is [4 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 4] :: #d4b21c\nend\nif <is [5 v] number card detected? :: #4a5fc1> then\nclear LCD and write row [1 v] column [1 v] [Card: 5] :: #d4b21c\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> 4 ve 5 numaralı kartlar için iki \"eğer\" bloğu daha eklenir.",
      "ek": true

@@ -92,7 +92,8 @@
     {
      "t": "img",
      "src": "gorseller/img025.jpg",
-     "cap": "<b>Şekil 15a: Kodular&#x27;ın Designer adlı Tasarımcı ekranı. </b>Solda bileşen paleti, ortada telefon önizlemesi, sağda bileşen listesi ve seçili Button1 bileşeninin özellikler paneli bulunur. Sağ üstteki Designer ve Blocks düğmeleriyle iki ekran arasında geçilir."
+     "cap": "<b>Şekil 15a: Kodular&#x27;ın Designer adlı Tasarımcı ekranı. </b>Solda bileşen paleti, ortada telefon önizlemesi, sağda bileşen listesi ve seçili Button1 bileşeninin özellikler paneli bulunur. Sağ üstteki Designer ve Blocks düğmeleriyle iki ekran arasında geçilir.",
+     "src_en": "gorseller/en/img025.jpg"
     },
     {
      "t": "li",

@@ -152,7 +152,103 @@
      ]
     },
     "cap": "<b>Şekil 6a: Sesle çalışan otomatik kapı bağlantıları. </b>Bağlantılar 5. haftayla aynıdır: servo motor Kapı 1&#x27;e, Ek Etkinlik için LED modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
-    "src": "gorseller/img011.jpg"
+    "src": "gorseller/img011.jpg",
+    "src_en": "gorseller/en/img011.jpg",
+    "spec_en": {
+     "moduller": [
+      {
+       "tip": "servo",
+       "kapi": 1
+      },
+      {
+       "tip": "led",
+       "kapi": 2,
+       "secimli": "ek"
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": null,
+         "ic": [
+          {
+           "t": "eger",
+           "b": null,
+           "kosul": {
+            "yz": "ses",
+            "op": "=",
+            "deger": "aç"
+           },
+           "ise": [
+            {
+             "t": "bilgi",
+             "b": 3
+            },
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 90,
+             "b": 4
+            }
+           ],
+           "degilse": []
+          },
+          {
+           "t": "eger",
+           "b": null,
+           "kosul": {
+            "yz": "ses",
+            "op": "=",
+            "deger": "kapat"
+           },
+           "ise": [
+            {
+             "t": "bilgi",
+             "b": 5
+            },
+            {
+             "t": "servo",
+             "kapi": 1,
+             "aci": 0,
+             "b": 6
+            }
+           ],
+           "degilse": []
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b",
+        "en": "when @greenFlag clicked\nset language to [English v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [open] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [close] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "ses",
+       "tr": "Mikrofona söyle",
+       "en": "Say into the microphone",
+       "sec": [
+        {
+         "v": "aç",
+         "tr": "🎤 \"aç\"",
+         "en": "🎤 \"open\""
+        },
+        {
+         "v": "kapat",
+         "tr": "🎤 \"kapat\"",
+         "en": "🎤 \"close\""
+        }
+       ],
+       "ilk": "",
+       "anlik": true
+      }
+     ]
+    }
    }
   ]
  },

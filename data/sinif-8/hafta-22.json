@@ -89,7 +89,7 @@
       "tip": "scratch",
       "dil": "kodular",
       "tr": "initialize global [zar] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (get [global zar v] :: #e65722) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2\nif <(get [global zar v] :: #e65722) [= v] (6) :: #3f51b5> then :: #e6a01e\nset [Label_Mesaj v] . [Text v] to (“ Şanslı atış! ” :: #b32d5e) :: #439843\nelse\nset [Label_Mesaj v] . [Text v] to (“ Tekrar salla ” :: #b32d5e) :: #439843\nend",
-      "en": "initialize global [zar] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (get [global zar v] :: #e65722) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2\nif <(get [global zar v] :: #e65722) [= v] (6) :: #3f51b5> then :: #e6a01e\nset [Label_Mesaj v] . [Text v] to (“ Şanslı atış! ” :: #b32d5e) :: #439843\nelse\nset [Label_Mesaj v] . [Text v] to (“ Tekrar salla ” :: #b32d5e) :: #439843\nend",
+      "en": "initialize global [dice] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global dice v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Dice v] . [Text v] to (get [global dice v] :: #e65722) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2\nif <(get [global dice v] :: #e65722) [= v] (6) :: #3f51b5> then :: #e6a01e\nset [Label_Message v] . [Text v] to (“ Lucky roll! ” :: #b32d5e) :: #439843\nelse\nset [Label_Message v] . [Text v] to (“ Shake again ” :: #b32d5e) :: #439843\nend",
       "appsim": {
        "baslik": "Zar Uygulaması",
        "degiskenler": {
@@ -165,6 +165,82 @@
          ]
         ]
        }
+      },
+      "appsim_en": {
+       "baslik": "Dice App",
+       "degiskenler": {
+        "dice": 1
+       },
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label_Dice",
+         "metin": "1"
+        },
+        {
+         "tip": "Label",
+         "ad": "Label_Message",
+         "metin": "Shake the phone!"
+        },
+        {
+         "tip": "AccelerometerSensor",
+         "ad": "AccelerometerSensor1"
+        },
+        {
+         "tip": "Sound",
+         "ad": "Sound1"
+        }
+       ],
+       "olaylar": {
+        "AccelerometerSensor1.Shaking": [
+         [
+          "var",
+          "dice",
+          [
+           "rnd",
+           1,
+           6
+          ]
+         ],
+         [
+          "set",
+          "Label_Dice",
+          [
+           "get",
+           "dice"
+          ]
+         ],
+         [
+          "titret",
+          300
+         ],
+         [
+          "if",
+          [
+           "=",
+           [
+            "get",
+            "dice"
+           ],
+           6
+          ],
+          [
+           [
+            "set",
+            "Label_Message",
+            "Lucky roll!"
+           ]
+          ],
+          [
+           [
+            "set",
+            "Label_Message",
+            "Shake again"
+           ]
+          ]
+         ]
+        ]
+       }
       }
      },
      "cap": "<b>Şekil 22a: </b>Salla-zar blokları. Telefon sallandığında 1 ile 6 arasında rastgele bir sayı üretilir ve etikette gösterilir. Sound1.Vibrate telefonu 300 milisaniye titreştirir. Sayı 6 ise &quot;Şanslı atış!&quot;, değilse &quot;Tekrar salla&quot; yazılır."
@@ -226,7 +302,7 @@
       "tip": "scratch",
       "dil": "kodular",
       "tr": "initialize global [zar1] to (1) :: #e65722\ninitialize global [zar2] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar1 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [global zar2 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (join (get [global zar1 v] :: #e65722) (“  +  ” :: #b32d5e) (get [global zar2 v] :: #e65722) (“  =  ” :: #b32d5e) ((get [global zar1 v] :: #e65722) + (get [global zar2 v] :: #e65722) :: #3f51b5) :: #b32d5e) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2",
-      "en": "initialize global [zar1] to (1) :: #e65722\ninitialize global [zar2] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global zar1 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [global zar2 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Zar v] . [Text v] to (join (get [global zar1 v] :: #e65722) (“  +  ” :: #b32d5e) (get [global zar2 v] :: #e65722) (“  =  ” :: #b32d5e) ((get [global zar1 v] :: #e65722) + (get [global zar2 v] :: #e65722) :: #3f51b5) :: #b32d5e) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2",
+      "en": "initialize global [dice1] to (1) :: #e65722\ninitialize global [dice2] to (1) :: #e65722\n\nwhen [AccelerometerSensor1 v] .Shaking :: hat #e6a01e\nset [global dice1 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [global dice2 v] to (random integer from (1) to (6) :: #3f51b5) :: #e65722\nset [Label_Dice v] . [Text v] to (join (get [global dice1 v] :: #e65722) (“  +  ” :: #b32d5e) (get [global dice2 v] :: #e65722) (“  =  ” :: #b32d5e) ((get [global dice1 v] :: #e65722) + (get [global dice2 v] :: #e65722) :: #3f51b5) :: #b32d5e) :: #439843\ncall [Sound1 v] .Vibrate millisecs (300) :: #7e57c2",
       "appsim": {
        "baslik": "Zar Uygulaması",
        "degiskenler": {
@@ -292,6 +368,82 @@
             [
              "get",
              "zar2"
+            ]
+           ]
+          ]
+         ],
+         [
+          "titret",
+          300
+         ]
+        ]
+       }
+      },
+      "appsim_en": {
+       "baslik": "Dice App",
+       "degiskenler": {
+        "dice1": 1,
+        "dice2": 1
+       },
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label_Dice",
+         "metin": "1 + 1 = 2"
+        },
+        {
+         "tip": "AccelerometerSensor",
+         "ad": "AccelerometerSensor1"
+        },
+        {
+         "tip": "Sound",
+         "ad": "Sound1"
+        }
+       ],
+       "olaylar": {
+        "AccelerometerSensor1.Shaking": [
+         [
+          "var",
+          "dice1",
+          [
+           "rnd",
+           1,
+           6
+          ]
+         ],
+         [
+          "var",
+          "dice2",
+          [
+           "rnd",
+           1,
+           6
+          ]
+         ],
+         [
+          "set",
+          "Label_Dice",
+          [
+           "join",
+           [
+            "get",
+            "dice1"
+           ],
+           " + ",
+           [
+            "get",
+            "dice2"
+           ],
+           " = ",
+           [
+            "+",
+            [
+             "get",
+             "dice1"
+            ],
+            [
+             "get",
+             "dice2"
             ]
            ]
           ]

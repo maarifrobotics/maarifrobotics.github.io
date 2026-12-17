@@ -91,7 +91,8 @@
     {
      "t": "img",
      "src": "gorseller/img040.jpg",
-     "cap": "<b>Şekil 25a: Kardan adamın gövdesi adım adım. </b>Üç Globe eklenir, sarı konik uçlarla büyükten küçüğe boyutlandırılır ve mavi okla birbirine temas edecek şekilde dizilir. Bir şeklin tamamını seçmek için üzerine çift tıklanır. Görseller SolidWorks for Kids programından alınmış ekran görüntüleridir; turuncu halkalar tıklanacak yeri gösterir."
+     "cap": "<b>Şekil 25a: Kardan adamın gövdesi adım adım. </b>Üç Globe eklenir, sarı konik uçlarla büyükten küçüğe boyutlandırılır ve mavi okla birbirine temas edecek şekilde dizilir. Bir şeklin tamamını seçmek için üzerine çift tıklanır. Görseller SolidWorks for Kids programından alınmış ekran görüntüleridir; turuncu halkalar tıklanacak yeri gösterir.",
+     "src_en": "gorseller/en/img040.jpg"
     },
     {
      "t": "li",
@@ -116,7 +117,8 @@
     {
      "t": "img",
      "src": "gorseller/img041.jpg",
-     "cap": "<b>Şekil 25b: Kollar ve renklendirme adım adım. </b>Kollar Split Face ile ayrılan yüzeyin mavi okla dışarı çekilmesiyle oluşur. Style It ekranında Bucket ile beyaz boya, Draw ile göz, ağız ve düğmeler eklenir. Görseller SolidWorks for Kids programından alınmış ekran görüntüleridir; turuncu halkalar tıklanacak yeri gösterir."
+     "cap": "<b>Şekil 25b: Kollar ve renklendirme adım adım. </b>Kollar Split Face ile ayrılan yüzeyin mavi okla dışarı çekilmesiyle oluşur. Style It ekranında Bucket ile beyaz boya, Draw ile göz, ağız ve düğmeler eklenir. Görseller SolidWorks for Kids programından alınmış ekran görüntüleridir; turuncu halkalar tıklanacak yeri gösterir.",
+     "src_en": "gorseller/en/img041.jpg"
     }
    ]
   },

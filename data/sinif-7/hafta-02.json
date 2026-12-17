@@ -93,7 +93,8 @@
     {
      "t": "img",
      "src": "gorseller/img003.jpg",
-     "cap": "<b>Şekil 2a: Geri dönüşüm ayrıştırma modelinin adımları (temsili çizim). </b>1: Plastik ve Kâğıt sınıfları adlandırılır, &quot;Yeni Sınıf Ekle&quot; ile Cam sınıfı eklenir. 2: Her sınıf için nesne kameraya farklı açılardan gösterilerek örnek fotoğraflar toplanır. 3: Model eğitilir ve kameraya gösterilen atığın hangi sınıfa ait olduğu oranlarla test edilir. 4: &quot;Modeli Sunucuya Yükle&quot; düğmesine basılır, &quot;Model Linki&quot; kutusunda çıkan bağlantı kaydedilir."
+     "cap": "<b>Şekil 2a: Geri dönüşüm ayrıştırma modelinin adımları (temsili çizim). </b>1: Plastik ve Kâğıt sınıfları adlandırılır, &quot;Yeni Sınıf Ekle&quot; ile Cam sınıfı eklenir. 2: Her sınıf için nesne kameraya farklı açılardan gösterilerek örnek fotoğraflar toplanır. 3: Model eğitilir ve kameraya gösterilen atığın hangi sınıfa ait olduğu oranlarla test edilir. 4: &quot;Modeli Sunucuya Yükle&quot; düğmesine basılır, &quot;Model Linki&quot; kutusunda çıkan bağlantı kaydedilir.",
+     "src_en": "gorseller/en/img003.jpg"
     }
    ]
   },

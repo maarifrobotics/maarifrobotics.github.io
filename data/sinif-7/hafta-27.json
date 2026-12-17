@@ -127,7 +127,8 @@
     {
      "t": "img",
      "src": "gorseller/img043.jpg",
-     "cap": "<b>Şekil 27a: Taşıma ve boyutlandırma adımları. </b>Mavi ok (Z) yukarı-aşağı, yeşil ok (X) sağa-sola, kırmızı ok (Y) ileri-geri taşır. Sarı konik uçlar boyutu değiştirir. Soluk renkli kutu şeklin önceki yerini ve boyutunu gösterir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+     "cap": "<b>Şekil 27a: Taşıma ve boyutlandırma adımları. </b>Mavi ok (Z) yukarı-aşağı, yeşil ok (X) sağa-sola, kırmızı ok (Y) ileri-geri taşır. Sarı konik uçlar boyutu değiştirir. Soluk renkli kutu şeklin önceki yerini ve boyutunu gösterir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir.",
+     "src_en": "gorseller/en/img043.jpg"
     },
     {
      "t": "li",
@@ -157,7 +158,8 @@
     {
      "t": "img",
      "src": "gorseller/img045.jpg",
-     "cap": "<b>Şekil 27c: Yüzeyde ekleme ve çıkarma adımları. </b>Önce yüzey karelere bölünür, sonra bir kare seçilir. Add Material seçili kareyi dışarı uzatır, Remove Material içeri doğru oyar. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+     "cap": "<b>Şekil 27c: Yüzeyde ekleme ve çıkarma adımları. </b>Önce yüzey karelere bölünür, sonra bir kare seçilir. Add Material seçili kareyi dışarı uzatır, Remove Material içeri doğru oyar. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir.",
+     "src_en": "gorseller/en/img045.jpg"
     }
    ]
   },
@@ -208,7 +210,8 @@
     {
      "t": "img",
      "src": "gorseller/img046.jpg",
-     "cap": "<b>Şekil 27d: Ek etkinlik örneği: basamaklı merdiven. </b>Üst yüzeyin soldaki karelerine iki kez, ortadaki karelerine bir kez Add Material uygulanarak üç basamak elde edilmiştir."
+     "cap": "<b>Şekil 27d: Ek etkinlik örneği: basamaklı merdiven. </b>Üst yüzeyin soldaki karelerine iki kez, ortadaki karelerine bir kez Add Material uygulanarak üç basamak elde edilmiştir.",
+     "src_en": "gorseller/en/img046.jpg"
     }
    ]
   },

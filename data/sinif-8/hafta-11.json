@@ -73,44 +73,54 @@
     },
     {
      "t": "kodsatir",
-     "h": "sicaklik = int(input(&quot;Sıcaklığı giriniz: &quot;))  # sıcaklığı sorar"
+     "h": "sicaklik = int(input(&quot;Sıcaklığı giriniz: &quot;))  # sıcaklığı sorar",
+     "en": "temperature = int(input(\"Enter the temperature: \"))  # asks for the temperature"
     },
     {
      "t": "kodsatir",
-     "h": "if sicaklik &lt;= 0:                   # 0 veya altı mı?"
+     "h": "if sicaklik &lt;= 0:                   # 0 veya altı mı?",
+     "en": "if temperature &lt;= 0:                # 0 or below?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Dondurucu&quot;)              # sonucu yazdırır"
+     "h": "    print(&quot;Dondurucu&quot;)              # sonucu yazdırır",
+     "en": "    print(\"Freezing\")               # prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "elif sicaklik &lt;= 15:                # değilse 15 veya altı mı?"
+     "h": "elif sicaklik &lt;= 15:                # değilse 15 veya altı mı?",
+     "en": "elif temperature &lt;= 15:             # if not, 15 or below?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Soğuk&quot;)                  # sonucu yazdırır"
+     "h": "    print(&quot;Soğuk&quot;)                  # sonucu yazdırır",
+     "en": "    print(\"Cold\")                   # prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "elif sicaklik &lt;= 25:                # değilse 25 veya altı mı?"
+     "h": "elif sicaklik &lt;= 25:                # değilse 25 veya altı mı?",
+     "en": "elif temperature &lt;= 25:             # if not, 25 or below?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Ilık&quot;)                   # sonucu yazdırır"
+     "h": "    print(&quot;Ilık&quot;)                   # sonucu yazdırır",
+     "en": "    print(\"Mild\")                   # prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Sıcak&quot;)                  # sonucu yazdırır"
+     "h": "    print(&quot;Sıcak&quot;)                  # sonucu yazdırır",
+     "en": "    print(\"Hot\")                    # prints the result"
     },
     {
      "t": "img",
      "src": "gorseller/img022.jpg",
-     "cap": "<b>Şekil 11a: if-elif-else ile hava durumu.</b> 1: Kod. 2: 10 değeri girildiğinde &quot;Soğuk&quot; çıktısı."
+     "cap": "<b>Şekil 11a: if-elif-else ile hava durumu.</b> 1: Kod. 2: 10 değeri girildiğinde &quot;Soğuk&quot; çıktısı.",
+     "src_en": "gorseller/en/img022.jpg"
     },
     {
      "t": "li",

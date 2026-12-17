@@ -79,44 +79,54 @@
     },
     {
      "t": "kodsatir",
-     "h": "def selamla(isim):                  # selamla fonksiyonunu tanımlar"
+     "h": "def selamla(isim):                  # selamla fonksiyonunu tanımlar",
+     "en": "def greet(name):                    # defines the greet function"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Merhaba &quot; + isim + &quot;!&quot;)  # gelen ismi selamlar"
+     "h": "    print(&quot;Merhaba &quot; + isim + &quot;!&quot;)  # gelen ismi selamlar",
+     "en": "    print(\"Hello \" + name + \"!\")    # greets the given name"
     },
     {
      "t": "kodsatir",
-     "h": "def alan_hesapla(kisa, uzun):       # alan fonksiyonunu tanımlar"
+     "h": "def alan_hesapla(kisa, uzun):       # alan fonksiyonunu tanımlar",
+     "en": "def calculate_area(short_side, long_side):  # defines the area function"
     },
     {
      "t": "kodsatir",
-     "h": "    sonuc = kisa * uzun             # alanı hesaplar"
+     "h": "    sonuc = kisa * uzun             # alanı hesaplar",
+     "en": "    result = short_side * long_side  # calculates the area"
     },
     {
      "t": "kodsatir",
-     "h": "    return sonuc                    # sonucu geri verir"
+     "h": "    return sonuc                    # sonucu geri verir",
+     "en": "    return result                   # gives back the result"
     },
     {
      "t": "kodsatir",
-     "h": "selamla(&quot;Ayşe&quot;)                     # fonksiyonu Ayşe ile çağırır"
+     "h": "selamla(&quot;Ayşe&quot;)                     # fonksiyonu Ayşe ile çağırır",
+     "en": "greet(\"Ayşe\")                       # calls the function with Ayşe"
     },
     {
      "t": "kodsatir",
-     "h": "selamla(&quot;Mehmet&quot;)                   # fonksiyonu Mehmet ile çağırır"
+     "h": "selamla(&quot;Mehmet&quot;)                   # fonksiyonu Mehmet ile çağırır",
+     "en": "greet(\"Mehmet\")                     # calls the function with Mehmet"
     },
     {
      "t": "kodsatir",
-     "h": "alan = alan_hesapla(4, 6)           # dönen sonucu alan&#x27;a koyar"
+     "h": "alan = alan_hesapla(4, 6)           # dönen sonucu alan&#x27;a koyar",
+     "en": "area = calculate_area(4, 6)         # puts the returned result in area"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Dikdörtgenin alanı:&quot;, alan)  # alanı yazdırır"
+     "h": "print(&quot;Dikdörtgenin alanı:&quot;, alan)  # alanı yazdırır",
+     "en": "print(\"Area of the rectangle:\", area)  # prints the area"
     },
     {
      "t": "img",
      "src": "gorseller/img028.jpg",
-     "cap": "<b>Şekil 17a: </b>Fonksiyon tanımlama ve çağırma. 1: Kod. selamla() ekrana yazı yazar, alan_hesapla() hesapladığı sonucu return ile geri verir. 2: Çıktı. Fonksiyonlar tanımlandıktan sonra çağrıldıkça çalışır."
+     "cap": "<b>Şekil 17a: </b>Fonksiyon tanımlama ve çağırma. 1: Kod. selamla() ekrana yazı yazar, alan_hesapla() hesapladığı sonucu return ile geri verir. 2: Çıktı. Fonksiyonlar tanımlandıktan sonra çağrıldıkça çalışır.",
+     "src_en": "gorseller/en/img028.jpg"
     },
     {
      "t": "li",

@@ -36,8 +36,8 @@
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_7_Weekly_Lesson_Plans.pdf",
-    "mb": 14.8,
-    "sayfa": 108,
+    "mb": 15.5,
+    "sayfa": 110,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -65,7 +65,7 @@
   },
   "zip": {
    "dosya": "7_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 23.5
+   "mb": 24.2
   }
  },
  "haftalar": [
@@ -251,7 +251,7 @@
     "en": {
      "dosya": "haftalar/en/Hafta_03.pdf",
      "mb": 0.6,
-     "sayfa": 4
+     "sayfa": 5
     }
    },
    "detay": true
@@ -557,8 +557,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_08.pdf",
-     "mb": 0.6,
-     "sayfa": 4
+     "mb": 0.7,
+     "sayfa": 5
     }
    },
    "detay": true
@@ -620,7 +620,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_09.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 4
     }
    },
@@ -941,7 +941,7 @@
     "en": {
      "dosya": "haftalar/en/Hafta_14.pdf",
      "mb": 0.6,
-     "sayfa": 5
+     "sayfa": 4
     }
    },
    "detay": true
@@ -1747,7 +1747,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_27.pdf",
-     "mb": 0.8,
+     "mb": 0.9,
      "sayfa": 5
     }
    },
@@ -1810,7 +1810,7 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_28.pdf",
-     "mb": 0.8,
+     "mb": 0.9,
      "sayfa": 5
     }
    },
@@ -1873,8 +1873,8 @@
     },
     "en": {
      "dosya": "haftalar/en/Hafta_29.pdf",
-     "mb": 0.7,
-     "sayfa": 4
+     "mb": 0.8,
+     "sayfa": 5
     }
    },
    "detay": true

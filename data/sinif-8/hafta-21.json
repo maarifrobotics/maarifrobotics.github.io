@@ -89,7 +89,7 @@
       "tip": "scratch",
       "dil": "kodular",
       "tr": "when [Screen1 v] .Initialize :: hat #e6a01e\nset [global gorevler v] to (call [TinyDB1 v] .GetValue tag (“ liste ” :: #b32d5e) valueIfTagNotThere (create empty list :: #3a95d8) :: #7e57c2) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\n\nwhen [Button_Ekle v] .Click :: hat #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
-      "en": "when [Screen1 v] .Initialize :: hat #e6a01e\nset [global gorevler v] to (call [TinyDB1 v] .GetValue tag (“ liste ” :: #b32d5e) valueIfTagNotThere (create empty list :: #3a95d8) :: #7e57c2) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\n\nwhen [Button_Ekle v] .Click :: hat #e6a01e\nadd items to list list (get [global gorevler v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
+      "en": "when [Screen1 v] .Initialize :: hat #e6a01e\nset [global tasks v] to (call [TinyDB1 v] .GetValue tag (“ list ” :: #b32d5e) valueIfTagNotThere (create empty list :: #3a95d8) :: #7e57c2) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global tasks v] :: #e65722) :: #439843\n\nwhen [Button_Add v] .Click :: hat #e6a01e\nadd items to list list (get [global tasks v] :: #e65722) item ([TextBox1 v] . [Text v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global tasks v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ list ” :: #b32d5e) valueToStore (get [global tasks v] :: #e65722) :: #7e57c2",
       "appsim": {
        "baslik": "Görev Listem",
        "degiskenler": {
@@ -166,6 +166,83 @@
          ]
         ]
        }
+      },
+      "appsim_en": {
+       "baslik": "My Task List",
+       "degiskenler": {
+        "tasks": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Write a task"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Add",
+         "metin": "Add"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        },
+        {
+         "tip": "TinyDB",
+         "ad": "TinyDB1"
+        }
+       ],
+       "olaylar": {
+        "Screen1.Initialize": [
+         [
+          "var",
+          "tasks",
+          [
+           "db",
+           "list",
+           [
+            "list"
+           ]
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "tasks"
+          ]
+         ]
+        ],
+        "Button_Add.Click": [
+         [
+          "ekle",
+          "tasks",
+          [
+           "text",
+           "TextBox1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "tasks"
+          ]
+         ],
+         [
+          "kaydet",
+          "list",
+          [
+           "get",
+           "tasks"
+          ]
+         ]
+        ]
+       }
       }
      },
      "cap": "<b>Şekil 21a: </b>TinyDB blokları. Screen1.Initialize uygulama açılınca çalışır ve &quot;liste&quot; etiketiyle kaydedilmiş görevleri okur; kayıt yoksa boş liste kullanılır. Button_Ekle her eklemeden sonra listeyi StoreValue ile kaydeder."
@@ -222,7 +299,7 @@
       "tip": "scratch",
       "dil": "kodular",
       "tr": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global gorevler v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2\n\nwhen [Button_Temizle v] .Click :: hat #e6a01e\nset [global gorevler v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
-      "en": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global gorevler v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2\n\nwhen [Button_Temizle v] .Click :: hat #e6a01e\nset [global gorevler v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global gorevler v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ liste ” :: #b32d5e) valueToStore (get [global gorevler v] :: #e65722) :: #7e57c2",
+      "en": "when [ListView1 v] .AfterPicking :: hat #e6a01e\nremove list item list (get [global tasks v] :: #e65722) index ([ListView1 v] . [SelectionIndex v] :: #7ac043) :: #3a95d8\nset [ListView1 v] . [Elements v] to (get [global tasks v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ list ” :: #b32d5e) valueToStore (get [global tasks v] :: #e65722) :: #7e57c2\n\nwhen [Button_Clear v] .Click :: hat #e6a01e\nset [global tasks v] to (create empty list :: #3a95d8) :: #e65722\nset [ListView1 v] . [Elements v] to (get [global tasks v] :: #e65722) :: #439843\ncall [TinyDB1 v] .StoreValue tag (“ list ” :: #b32d5e) valueToStore (get [global tasks v] :: #e65722) :: #7e57c2",
       "appsim": {
        "baslik": "Görev Listem",
        "degiskenler": {
@@ -351,6 +428,139 @@
           [
            "get",
            "gorevler"
+          ]
+         ]
+        ]
+       }
+      },
+      "appsim_en": {
+       "baslik": "My Task List",
+       "degiskenler": {
+        "tasks": [
+         "list"
+        ]
+       },
+       "bilesenler": [
+        {
+         "tip": "TextBox",
+         "ad": "TextBox1",
+         "ipucu": "Write a task"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Add",
+         "metin": "Add"
+        },
+        {
+         "tip": "ListView",
+         "ad": "ListView1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button_Clear",
+         "metin": "Clear"
+        },
+        {
+         "tip": "TinyDB",
+         "ad": "TinyDB1"
+        }
+       ],
+       "olaylar": {
+        "Screen1.Initialize": [
+         [
+          "var",
+          "tasks",
+          [
+           "db",
+           "list",
+           [
+            "list"
+           ]
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "tasks"
+          ]
+         ]
+        ],
+        "Button_Add.Click": [
+         [
+          "ekle",
+          "tasks",
+          [
+           "text",
+           "TextBox1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "tasks"
+          ]
+         ],
+         [
+          "kaydet",
+          "list",
+          [
+           "get",
+           "tasks"
+          ]
+         ]
+        ],
+        "ListView1.AfterPicking": [
+         [
+          "sil",
+          "tasks",
+          [
+           "sel",
+           "ListView1"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "tasks"
+          ]
+         ],
+         [
+          "kaydet",
+          "list",
+          [
+           "get",
+           "tasks"
+          ]
+         ]
+        ],
+        "Button_Clear.Click": [
+         [
+          "var",
+          "tasks",
+          [
+           "list"
+          ]
+         ],
+         [
+          "ogeler",
+          "ListView1",
+          [
+           "get",
+           "tasks"
+          ]
+         ],
+         [
+          "kaydet",
+          "list",
+          [
+           "get",
+           "tasks"
           ]
          ]
         ]

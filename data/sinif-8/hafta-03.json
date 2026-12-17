@@ -62,7 +62,8 @@
    {
     "t": "img",
     "src": "gorseller/img004.jpg",
-    "cap": "<b>Şekil 3a: Byte Kit kontrol kartı (Pinoo Shield) ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+    "cap": "<b>Şekil 3a: Byte Kit kontrol kartı (Pinoo Shield) ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir.",
+    "src_en": "gorseller/en/img004.jpg"
    },
    {
     "t": "devresim",
@@ -169,7 +170,110 @@
      ]
     },
     "cap": "<b>Şekil 3b: LED ve buzzer bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
-    "src": "gorseller/img005.jpg"
+    "src": "gorseller/img005.jpg",
+    "src_en": "gorseller/en/img005.jpg",
+    "spec_en": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 2,
+         "ic": [
+          {
+           "t": "bilgi",
+           "b": 3
+          },
+          {
+           "t": "eger",
+           "b": 4,
+           "kosul": {
+            "yz": "kamera",
+            "op": "=",
+            "deger": "insan",
+            "b": [
+             5
+            ]
+           },
+           "ise": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 1,
+             "b": 6
+            },
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 1,
+             "b": 7
+            }
+           ],
+           "degilse": [
+            {
+             "t": "set",
+             "tip": "led",
+             "kapi": 1,
+             "deger": 0,
+             "b": 8
+            },
+            {
+             "t": "set",
+             "tip": "buzzer",
+             "kapi": 2,
+             "deger": 0,
+             "b": 9
+            }
+           ]
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nvideoyu sahnede [aç v] :: #4cbf56\nsürekli tekrarla\n[sahne v] 'den gelen görüntüyü analiz et :: #4cbf56\neğer <[insan v] algılandı mı? :: #4cbf56> ise\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\ndeğilse\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\nend\nend",
+        "en": "when @greenFlag clicked\nturn video [on v] on stage :: #4cbf56\nforever\nanalyze image from [stage v] :: #4cbf56\nif <is [person v] detected? :: #4cbf56> then\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nelse\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nend\nend"
+       }
+      }
+     ],
+     "yz": [
+      {
+       "id": "kamera",
+       "tr": "Kamerada",
+       "en": "On camera",
+       "sec": [
+        {
+         "v": "insan",
+         "tr": "👤 İnsan",
+         "en": "👤 Person"
+        },
+        {
+         "v": "tel",
+         "tr": "📱 Cep telefonu",
+         "en": "📱 Cell phone"
+        },
+        {
+         "v": "",
+         "tr": "Hiçbiri",
+         "en": "None"
+        }
+       ],
+       "ilk": ""
+      }
+     ]
+    }
    }
   ]
  },
@@ -227,7 +331,8 @@
     {
      "t": "img",
      "src": "gorseller/img006.jpg",
-     "cap": "<b>Şekil 3c: Pinoo Studio editörü.</b> 1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Eklenen eklentinin blokları. 6: Kodu başlatan yeşil bayrak."
+     "cap": "<b>Şekil 3c: Pinoo Studio editörü.</b> 1: Kart Yazılımı Yükle. 2: Karta Bağlan. 3: Canlı Mod. 4: Eklenti ekleme düğmesi. 5: Eklenen eklentinin blokları. 6: Kodu başlatan yeşil bayrak.",
+     "src_en": "gorseller/en/img006.jpg"
     },
     {
      "t": "li",
@@ -237,7 +342,8 @@
     {
      "t": "img",
      "src": "gorseller/img007.jpg",
-     "cap": "<b>Şekil 3d: Eklenti kütüphanesi.</b> 1: Yapay Zekâ (AI) süzgeci. 2: Yüz Tanıma. 3: Nesne Tanıma. 4: El Tanıma. 5: Gerçek Zamanlı Konuşma Tanıma. Kart Tanıma eklentisi listenin devamındadır."
+     "cap": "<b>Şekil 3d: Eklenti kütüphanesi.</b> 1: Yapay Zekâ (AI) süzgeci. 2: Yüz Tanıma. 3: Nesne Tanıma. 4: El Tanıma. 5: Gerçek Zamanlı Konuşma Tanıma. Kart Tanıma eklentisi listenin devamındadır.",
+     "src_en": "gorseller/en/img007.jpg"
     },
     {
      "t": "li",

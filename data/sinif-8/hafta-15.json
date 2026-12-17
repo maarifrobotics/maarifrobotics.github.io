@@ -79,48 +79,59 @@
     },
     {
      "t": "kodsatir",
-     "h": "notlar = [85, 70, 92, 64]           # 4 notluk liste"
+     "h": "notlar = [85, 70, 92, 64]           # 4 notluk liste",
+     "en": "marks = [85, 70, 92, 64]            # list of 4 marks"
     },
     {
      "t": "kodsatir",
-     "h": "notlar.append(78)                   # listenin sonuna 78 ekler"
+     "h": "notlar.append(78)                   # listenin sonuna 78 ekler",
+     "en": "marks.append(78)                    # adds 78 to the end of the list"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Notlar:&quot;, notlar)            # listeyi yazdırır"
+     "h": "print(&quot;Notlar:&quot;, notlar)            # listeyi yazdırır",
+     "en": "print(\"Marks:\", marks)              # prints the list"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;İlk not:&quot;, notlar[0])        # ilk elemanı (0. sıra) yazdırır"
+     "h": "print(&quot;İlk not:&quot;, notlar[0])        # ilk elemanı (0. sıra) yazdırır",
+     "en": "print(\"First mark:\", marks[0])      # prints the first element (position 0)"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Not sayısı:&quot;, len(notlar))   # eleman sayısını yazdırır"
+     "h": "print(&quot;Not sayısı:&quot;, len(notlar))   # eleman sayısını yazdırır",
+     "en": "print(\"Number of marks:\", len(marks))  # prints the number of elements"
     },
     {
      "t": "kodsatir",
-     "h": "toplam = 0                          # toplam 0&#x27;dan başlar"
+     "h": "toplam = 0                          # toplam 0&#x27;dan başlar",
+     "en": "total = 0                           # the total starts at 0"
     },
     {
      "t": "kodsatir",
-     "h": "for n in notlar:                    # listedeki her not için"
+     "h": "for n in notlar:                    # listedeki her not için",
+     "en": "for n in marks:                     # for each mark in the list"
     },
     {
      "t": "kodsatir",
-     "h": "    toplam = toplam + n             # notu toplama ekler"
+     "h": "    toplam = toplam + n             # notu toplama ekler",
+     "en": "    total = total + n               # adds the mark to the total"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Ortalama:&quot;, toplam / len(notlar))  # ortalamayı yazdırır"
+     "h": "print(&quot;Ortalama:&quot;, toplam / len(notlar))  # ortalamayı yazdırır",
+     "en": "print(\"Average:\", total / len(marks))  # prints the average"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;En yüksek:&quot;, max(notlar))    # en büyük notu yazdırır"
+     "h": "print(&quot;En yüksek:&quot;, max(notlar))    # en büyük notu yazdırır",
+     "en": "print(\"Highest:\", max(marks))       # prints the highest mark"
     },
     {
      "t": "img",
      "src": "gorseller/img026.jpg",
-     "cap": "<b>Şekil 15a: </b>Liste işlemleri. 1: Kod. append() listeye 78 notunu ekler, for döngüsü her notu sırayla toplama ekler. 2: Çıktı. Liste beş elemanlı olur, ortalama 77,8 ve en yüksek not 92 olarak bulunur."
+     "cap": "<b>Şekil 15a: </b>Liste işlemleri. 1: Kod. append() listeye 78 notunu ekler, for döngüsü her notu sırayla toplama ekler. 2: Çıktı. Liste beş elemanlı olur, ortalama 77,8 ve en yüksek not 92 olarak bulunur.",
+     "src_en": "gorseller/en/img026.jpg"
     }
    ]
   },

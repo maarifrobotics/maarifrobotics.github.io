@@ -76,7 +76,8 @@
     {
      "t": "img",
      "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 1a: Pinoo ML görüntü sınıflandırıcı.</b> 1: Tıklanarak değiştirilen sınıf adı. 2: Kamera ile örnek toplama. 3: Dosyadan resim yükleme. 4: Yeni sınıf ekleme. 5: Modeli eğitme. 6: Modeli sunucuya yükleyip bağlantısını alma. 7: Eğitilen modeli kamerayla deneme alanı. Görüntüdeki kırmızı kareler deneme amaçlı örneklerdir."
+     "cap": "<b>Şekil 1a: Pinoo ML görüntü sınıflandırıcı.</b> 1: Tıklanarak değiştirilen sınıf adı. 2: Kamera ile örnek toplama. 3: Dosyadan resim yükleme. 4: Yeni sınıf ekleme. 5: Modeli eğitme. 6: Modeli sunucuya yükleyip bağlantısını alma. 7: Eğitilen modeli kamerayla deneme alanı. Görüntüdeki kırmızı kareler deneme amaçlı örneklerdir.",
+     "src_en": "gorseller/en/img002.jpg"
     },
     {
      "t": "li",

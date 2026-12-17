@@ -207,7 +207,152 @@
      ]
     },
     "cap": "<b>Şekil 8a: LED ve buzzer bağlantıları. </b>LED modülü Kapı 1&#x27;e, buzzer modülü Kapı 2&#x27;ye takılır. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
-    "src": "gorseller/img011.jpg"
+    "src": "gorseller/img011.jpg",
+    "src_en": "gorseller/en/img011.jpg",
+    "spec_en": {
+     "moduller": [
+      {
+       "tip": "led",
+       "kapi": 1
+      },
+      {
+       "tip": "buzzer",
+       "kapi": 2
+      }
+     ],
+     "kodlar": [
+      {
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 1,
+           "b": 2
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 3
+          },
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 0,
+           "b": 4
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 5
+          }
+         ]
+        }
+       ],
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend",
+        "bloklar": [
+         "bayrak",
+         "surekli",
+         {
+          "k": "led",
+          "no": 1
+         },
+         {
+          "k": "bekle",
+          "no": 2
+         },
+         {
+          "k": "led",
+          "no": 3
+         },
+         {
+          "k": "bekle",
+          "no": 4
+         }
+        ]
+       }
+      },
+      {
+       "spec": {
+        "tip": "scratch",
+        "tr": "@greenFlag tıklandığında\nsürekli tekrarla\nLED Kapı [1 v] Değeri [1 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nLED Kapı [1 v] Değeri [0 v] Ayarla :: #0e9a6c\nBuzzer Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c\n(1) saniye bekle\nend",
+        "en": "when @greenFlag clicked\nforever\nset LED port [1 v] value [1 v] :: #0e9a6c\nset buzzer port [2 v] value [1 v] :: #0e9a6c\nwait (1) seconds\nset LED port [1 v] value [0 v] :: #0e9a6c\nset buzzer port [2 v] value [0 v] :: #0e9a6c\nwait (1) seconds\nend",
+        "bloklar": [
+         "bayrak",
+         "surekli",
+         "led",
+         {
+          "k": "buzzer",
+          "no": 1
+         },
+         "bekle",
+         "led",
+         {
+          "k": "buzzer",
+          "no": 2
+         },
+         "bekle"
+        ]
+       },
+       "etiket": "Buzzer bloğunu da ekle (Ek Etkinlik)",
+       "etiket_en": "Also add the buzzer block (Extra Activity)",
+       "program": [
+        {
+         "t": "surekli",
+         "b": 1,
+         "ic": [
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 1,
+           "b": 2
+          },
+          {
+           "t": "set",
+           "tip": "buzzer",
+           "kapi": 2,
+           "deger": 1,
+           "b": 3
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 4
+          },
+          {
+           "t": "set",
+           "tip": "led",
+           "kapi": 1,
+           "deger": 0,
+           "b": 5
+          },
+          {
+           "t": "set",
+           "tip": "buzzer",
+           "kapi": 2,
+           "deger": 0,
+           "b": 6
+          },
+          {
+           "t": "bekle",
+           "s": 1,
+           "b": 7
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
    }
   ]
  },
@@ -224,7 +369,8 @@
     {
      "t": "img",
      "src": "gorseller/img012.jpg",
-     "cap": "<b>Şekil 8b: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir."
+     "cap": "<b>Şekil 8b: Byte Kit kontrol kartı ve kabloları. </b>Kartın ön yüzünde 1–5, arka yüzünde 6–10 numaralı kapılar bulunur. Her kapının altında numarası ve renkli etiketi vardır. Modüller turuncu veya yeşil bağlantı kablolarıyla bu kapılara takılır. Mavi USB kablosu kartın yan tarafındaki mini USB girişinden bilgisayara bağlanır. Lego uyumlu üst kapağın rengi setten sete değişebilir.",
+     "src_en": "gorseller/en/img012.jpg"
     },
     {
      "t": "li",

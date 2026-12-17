@@ -57,7 +57,8 @@
    {
     "t": "img",
     "src": "gorseller/img009.jpg",
-    "cap": "<b>Şekil 9a: El algılama sistemi bağlantıları. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlik adımı için buzzer modülü Kapı 2&#x27;ye takılır. Robot arabanın DC motorlarının kabloları, kartta USB kablosunun takıldığı girişin yanındaki motor pinlerine takılır: sol motor M1&#x27;e, sağ motor M2&#x27;ye. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir."
+    "cap": "<b>Şekil 9a: El algılama sistemi bağlantıları. </b>LED modülü Kapı 1&#x27;e takılır. Ek Etkinlik adımı için buzzer modülü Kapı 2&#x27;ye takılır. Robot arabanın DC motorlarının kabloları, kartta USB kablosunun takıldığı girişin yanındaki motor pinlerine takılır: sol motor M1&#x27;e, sağ motor M2&#x27;ye. Her modül turuncu veya yeşil bir bağlantı kablosuyla karta, kart da mavi USB kablosuyla bilgisayara bağlanır. Kullanılan kapılar sarı çerçeveyle gösterilmiştir.",
+    "src_en": "gorseller/en/img009.jpg"
    }
   ]
  },

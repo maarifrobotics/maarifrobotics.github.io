@@ -79,60 +79,74 @@
     },
     {
      "t": "kodsatir",
-     "h": "import random                       # rastgele sayı kütüphanesi"
+     "h": "import random                       # rastgele sayı kütüphanesi",
+     "en": "import random                       # random number library"
     },
     {
      "t": "kodsatir",
-     "h": "sayi = random.randint(1, 100)       # 1-100 arası rastgele sayı tutar"
+     "h": "sayi = random.randint(1, 100)       # 1-100 arası rastgele sayı tutar",
+     "en": "number = random.randint(1, 100)     # picks a random number from 1-100"
     },
     {
      "t": "kodsatir",
-     "h": "tahmin = 0                          # ilk tahmin"
+     "h": "tahmin = 0                          # ilk tahmin",
+     "en": "guess = 0                           # first guess"
     },
     {
      "t": "kodsatir",
-     "h": "deneme = 0                          # deneme sayacı"
+     "h": "deneme = 0                          # deneme sayacı",
+     "en": "attempts = 0                        # attempt counter"
     },
     {
      "t": "kodsatir",
-     "h": "while tahmin != sayi:               # bulunana kadar tekrar eder"
+     "h": "while tahmin != sayi:               # bulunana kadar tekrar eder",
+     "en": "while guess != number:              # repeats until it is found"
     },
     {
      "t": "kodsatir",
-     "h": "    tahmin = int(input(&quot;Tahmininiz (1-100): &quot;))  # tahmini sorar"
+     "h": "    tahmin = int(input(&quot;Tahmininiz (1-100): &quot;))  # tahmini sorar",
+     "en": "    guess = int(input(\"Your guess (1-100): \"))  # asks for the guess"
     },
     {
      "t": "kodsatir",
-     "h": "    deneme = deneme + 1             # sayacı 1 artırır"
+     "h": "    deneme = deneme + 1             # sayacı 1 artırır",
+     "en": "    attempts = attempts + 1         # increases the counter by 1"
     },
     {
      "t": "kodsatir",
-     "h": "    if tahmin &lt; sayi:               # tahmin küçük mü?"
+     "h": "    if tahmin &lt; sayi:               # tahmin küçük mü?",
+     "en": "    if guess &lt; number:              # is the guess too small?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Daha büyük bir sayı.&quot;)  # ipucu verir"
+     "h": "        print(&quot;Daha büyük bir sayı.&quot;)  # ipucu verir",
+     "en": "        print(\"A bigger number.\")   # gives a clue"
     },
     {
      "t": "kodsatir",
-     "h": "    elif tahmin &gt; sayi:             # tahmin büyük mü?"
+     "h": "    elif tahmin &gt; sayi:             # tahmin büyük mü?",
+     "en": "    elif guess &gt; number:            # is the guess too big?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Daha küçük bir sayı.&quot;)  # ipucu verir"
+     "h": "        print(&quot;Daha küçük bir sayı.&quot;)  # ipucu verir",
+     "en": "        print(\"A smaller number.\")  # gives a clue"
     },
     {
      "t": "kodsatir",
-     "h": "# deneme sayısını yazdırır"
+     "h": "# deneme sayısını yazdırır",
+     "en": "# prints the number of attempts"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Tebrikler!&quot;, deneme, &quot;denemede buldunuz.&quot;)"
+     "h": "print(&quot;Tebrikler!&quot;, deneme, &quot;denemede buldunuz.&quot;)",
+     "en": "print(\"Well done! You found it in\", attempts, \"attempts.\")"
     },
     {
      "t": "img",
      "src": "gorseller/img027.jpg",
-     "cap": "<b>Şekil 16a: </b>Sayı tahmin oyunu. 1: Kod. Döngü tahmin tutulan sayıya eşit olana kadar sürer, deneme değişkeni her turda 1 artar. 2: Çıktı. Bu örnekte tutulan sayı 37&#x27;dir; 50, 25 ve 37 tahminleriyle sayı 3 denemede bulunur."
+     "cap": "<b>Şekil 16a: </b>Sayı tahmin oyunu. 1: Kod. Döngü tahmin tutulan sayıya eşit olana kadar sürer, deneme değişkeni her turda 1 artar. 2: Çıktı. Bu örnekte tutulan sayı 37&#x27;dir; 50, 25 ve 37 tahminleriyle sayı 3 denemede bulunur.",
+     "src_en": "gorseller/en/img027.jpg"
     },
     {
      "t": "li",

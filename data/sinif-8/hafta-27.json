@@ -97,7 +97,8 @@
     {
      "t": "img",
      "src": "gorseller/img044.png",
-     "cap": "<b>Şekil 27a: </b>Kupa tasarımının adımları. Silindir eklenir, üst yüzeyde Split Face ile bir alan ayrılır, bu alan mavi okla aşağı itilerek iç boşluk oluşturulur. Yan yüzeyde ayrılan iki küçük alan Bridge ile birleştirilerek kulp yapılır. Görsel adımları anlatmak için hazırlanmış temsili bir çizimdir."
+     "cap": "<b>Şekil 27a: </b>Kupa tasarımının adımları. Silindir eklenir, üst yüzeyde Split Face ile bir alan ayrılır, bu alan mavi okla aşağı itilerek iç boşluk oluşturulur. Yan yüzeyde ayrılan iki küçük alan Bridge ile birleştirilerek kulp yapılır. Görsel adımları anlatmak için hazırlanmış temsili bir çizimdir.",
+     "src_en": "gorseller/en/img044.png"
     },
     {
      "t": "li",

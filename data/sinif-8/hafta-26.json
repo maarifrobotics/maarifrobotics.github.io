@@ -100,12 +100,14 @@
     {
      "t": "img",
      "src": "gorseller/img042.jpg",
-     "cap": "<b>Şekil 26a: Çıkarma ve Bridge adım adım. </b>Box şeklinin üst alanı seçilip Remove ile silinir. Cone eklenir, CTRL basılıyken üst ve alt alan birlikte seçilir ve Bridge ile külahın içi boşaltılır. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+     "cap": "<b>Şekil 26a: Çıkarma ve Bridge adım adım. </b>Box şeklinin üst alanı seçilip Remove ile silinir. Cone eklenir, CTRL basılıyken üst ve alt alan birlikte seçilir ve Bridge ile külahın içi boşaltılır. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir.",
+     "src_en": "gorseller/en/img042.jpg"
     },
     {
      "t": "img",
      "src": "gorseller/img043.jpg",
-     "cap": "<b>Şekil 26b: Külah, uç ve dondurma topları adım adım. </b>Cone ters çevrilip üstü genişletilerek külah yapılır. Eksenler kilitlenerek küçültülen Cylinder külahın ucuna eklenir. Globe şekilleri dondurma topu olur. Style It ekranında Bucket ve Paint ile renkler ve sos eklenir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+     "cap": "<b>Şekil 26b: Külah, uç ve dondurma topları adım adım. </b>Cone ters çevrilip üstü genişletilerek külah yapılır. Eksenler kilitlenerek küçültülen Cylinder külahın ucuna eklenir. Globe şekilleri dondurma topu olur. Style It ekranında Bucket ve Paint ile renkler ve sos eklenir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir.",
+     "src_en": "gorseller/en/img043.jpg"
     }
    ]
   },

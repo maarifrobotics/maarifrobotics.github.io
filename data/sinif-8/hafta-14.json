@@ -74,11 +74,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(1, 6):               # 1&#x27;den 5&#x27;e kadar sayar"
+     "h": "for i in range(1, 6):               # 1&#x27;den 5&#x27;e kadar sayar",
+     "en": "for i in range(1, 6):               # counts from 1 to 5"
     },
     {
      "t": "kodsatir",
-     "h": "    print(i)                        # sayıyı yazdırır"
+     "h": "    print(i)                        # sayıyı yazdırır",
+     "en": "    print(i)                        # prints the number"
     },
     {
      "t": "li",
@@ -92,24 +94,29 @@
     },
     {
      "t": "kodsatir",
-     "h": "toplam = 0                          # toplam 0&#x27;dan başlar"
+     "h": "toplam = 0                          # toplam 0&#x27;dan başlar",
+     "en": "total = 0                           # the total starts at 0"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(1, 11):              # 1&#x27;den 10&#x27;a kadar sayar"
+     "h": "for i in range(1, 11):              # 1&#x27;den 10&#x27;a kadar sayar",
+     "en": "for i in range(1, 11):              # counts from 1 to 10"
     },
     {
      "t": "kodsatir",
-     "h": "    toplam = toplam + i             # sayıyı toplama ekler"
+     "h": "    toplam = toplam + i             # sayıyı toplama ekler",
+     "en": "    total = total + i               # adds the number to the total"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Toplam:&quot;, toplam)            # toplamı yazdırır"
+     "h": "print(&quot;Toplam:&quot;, toplam)            # toplamı yazdırır",
+     "en": "print(\"Total:\", total)              # prints the total"
     },
     {
      "t": "img",
      "src": "gorseller/img025.jpg",
-     "cap": "<b>Şekil 14a: for döngüsüyle toplam.</b> 1: Kod. 2: Çıktı: Toplam: 55."
+     "cap": "<b>Şekil 14a: for döngüsüyle toplam.</b> 1: Kod. 2: Çıktı: Toplam: 55.",
+     "src_en": "gorseller/en/img025.jpg"
     }
    ]
   },
@@ -154,19 +161,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "carpim = 1                          # çarpım 1&#x27;den başlar"
+     "h": "carpim = 1                          # çarpım 1&#x27;den başlar",
+     "en": "product = 1                         # the product starts at 1"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(1, 6):               # 1&#x27;den 5&#x27;e kadar sayar"
+     "h": "for i in range(1, 6):               # 1&#x27;den 5&#x27;e kadar sayar",
+     "en": "for i in range(1, 6):               # counts from 1 to 5"
     },
     {
      "t": "kodsatir",
-     "h": "    carpim = carpim * i             # sayıyla çarpar"
+     "h": "    carpim = carpim * i             # sayıyla çarpar",
+     "en": "    product = product * i           # multiplies by the number"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Çarpım:&quot;, carpim)            # çarpımı yazdırır"
+     "h": "print(&quot;Çarpım:&quot;, carpim)            # çarpımı yazdırır",
+     "en": "print(\"Product:\", product)          # prints the product"
     },
     {
      "t": "li",

@@ -80,7 +80,8 @@
     {
      "t": "img",
      "src": "gorseller/img029.jpg",
-     "cap": "<b>Şekil 18a: </b>&quot;Bilgi Yarışması&quot; programı. 1: Kod. Sorular ve cevaplar iki listede tutulur, kontrol_et() fonksiyonu doğru cevapta 10, yanlışta 0 döndürür. 2: Çıktı. Üç sorudan ikisi doğru cevaplandığı için toplam puan 20 olur."
+     "cap": "<b>Şekil 18a: </b>&quot;Bilgi Yarışması&quot; programı. 1: Kod. Sorular ve cevaplar iki listede tutulur, kontrol_et() fonksiyonu doğru cevapta 10, yanlışta 0 döndürür. 2: Çıktı. Üç sorudan ikisi doğru cevaplandığı için toplam puan 20 olur.",
+     "src_en": "gorseller/en/img029.jpg"
     }
    ]
   },

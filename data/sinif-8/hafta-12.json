@@ -79,40 +79,49 @@
     },
     {
      "t": "kodsatir",
-     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir"
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir",
+     "en": "age = int(input(\"Your age: \"))      # asks the age, converts it to a number"
     },
     {
      "t": "kodsatir",
-     "h": "boy = int(input(&quot;Boyunuz (cm): &quot;))  # boyu sorar"
+     "h": "boy = int(input(&quot;Boyunuz (cm): &quot;))  # boyu sorar",
+     "en": "height = int(input(\"Your height (cm): \"))  # asks the height"
     },
     {
      "t": "kodsatir",
-     "h": "if yas &gt;= 10 and boy &gt;= 140:        # ikisi de doğru mu?"
+     "h": "if yas &gt;= 10 and boy &gt;= 140:        # ikisi de doğru mu?",
+     "en": "if age &gt;= 10 and height &gt;= 140:     # are both true?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Hız trenine binebilirsiniz.&quot;)  # iki koşul da sağlanınca"
+     "h": "    print(&quot;Hız trenine binebilirsiniz.&quot;)  # iki koşul da sağlanınca",
+     "en": "    print(\"You can ride the roller coaster.\")  # when both conditions are met"
     },
     {
      "t": "kodsatir",
-     "h": "elif yas &gt;= 10 or boy &gt;= 140:       # en az biri doğru mu?"
+     "h": "elif yas &gt;= 10 or boy &gt;= 140:       # en az biri doğru mu?",
+     "en": "elif age &gt;= 10 or height &gt;= 140:    # is at least one true?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Koşullardan yalnızca biri sağlanıyor.&quot;)  # biri sağlanınca"
+     "h": "    print(&quot;Koşullardan yalnızca biri sağlanıyor.&quot;)  # biri sağlanınca",
+     "en": "    print(\"Only one of the conditions is met.\")  # when one is met"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Bu tren için henüz erken.&quot;)  # hiçbiri sağlanmazsa"
+     "h": "    print(&quot;Bu tren için henüz erken.&quot;)  # hiçbiri sağlanmazsa",
+     "en": "    print(\"It is too early for this ride.\")  # if none is met"
     },
     {
      "t": "img",
      "src": "gorseller/img023.jpg",
-     "cap": "<b>Şekil 12a: </b>and ve or ile hız treni kontrolü. 1: Kod. 3. satırda iki koşul and ile, 5. satırda or ile birleştirilir. 2: Çıktı. 12 yaş ve 135 cm girildiğinde yalnızca yaş koşulu sağlandığı için elif satırı çalışır."
+     "cap": "<b>Şekil 12a: </b>and ve or ile hız treni kontrolü. 1: Kod. 3. satırda iki koşul and ile, 5. satırda or ile birleştirilir. 2: Çıktı. 12 yaş ve 135 cm girildiğinde yalnızca yaş koşulu sağlandığı için elif satırı çalışır.",
+     "src_en": "gorseller/en/img023.jpg"
     },
     {
      "t": "li",

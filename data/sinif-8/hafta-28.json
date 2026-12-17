@@ -102,7 +102,8 @@
     {
      "t": "img",
      "src": "gorseller/img045.png",
-     "cap": "<b>Şekil 28a: </b>Telefon standı tasarımının adımları. Box yassılaştırılarak taban yapılır, üst yüzeyde Split Face ile ince bir alan ayrılır ve mavi okla aşağı itilerek yuva açılır. Telefon yuvaya yaklaşık 60–70 derece eğimle oturur. Görsel adımları anlatmak için hazırlanmış temsili bir çizimdir."
+     "cap": "<b>Şekil 28a: </b>Telefon standı tasarımının adımları. Box yassılaştırılarak taban yapılır, üst yüzeyde Split Face ile ince bir alan ayrılır ve mavi okla aşağı itilerek yuva açılır. Telefon yuvaya yaklaşık 60–70 derece eğimle oturur. Görsel adımları anlatmak için hazırlanmış temsili bir çizimdir.",
+     "src_en": "gorseller/en/img045.png"
     }
    ]
   },

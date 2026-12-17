@@ -106,7 +106,8 @@
     {
      "t": "img",
      "src": "gorseller/img041.jpg",
-     "cap": "<b>Şekil 26c: Adım adım ilk şekiller. </b>Yeni proje açılır, Shape It seçilir, Shapes panelinden şekiller eklenir ve istenmeyen şekil Delete tuşuyla silinir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+     "cap": "<b>Şekil 26c: Adım adım ilk şekiller. </b>Yeni proje açılır, Shape It seçilir, Shapes panelinden şekiller eklenir ve istenmeyen şekil Delete tuşuyla silinir. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir.",
+     "src_en": "gorseller/en/img041.jpg"
     }
    ]
   },
@@ -157,7 +158,8 @@
     {
      "t": "img",
      "src": "gorseller/img042.jpg",
-     "cap": "<b>Şekil 26d: Ek etkinlik örneği: ev kompozisyonu. </b>Box gövde, dört yüzlü Cone çatı, Cylinder baca ve küçük bir Globe ile hazırlanmış basit bir ev."
+     "cap": "<b>Şekil 26d: Ek etkinlik örneği: ev kompozisyonu. </b>Box gövde, dört yüzlü Cone çatı, Cylinder baca ve küçük bir Globe ile hazırlanmış basit bir ev.",
+     "src_en": "gorseller/en/img042.jpg"
     }
    ]
   },

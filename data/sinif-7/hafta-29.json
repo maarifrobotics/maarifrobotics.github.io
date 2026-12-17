@@ -123,7 +123,8 @@
     {
      "t": "img",
      "src": "gorseller/img054.jpg",
-     "cap": "<b>Şekil 29d: Gözlük tasarımı adım adım. </b>Torus eklenir, orta çizgisi silinir, Split Face ile ayrılan yüzey okla itilerek köprü oluşturulur, Mirror ile ikinci cam eklenir, son olarak saplar Split Face ve ok ile geriye uzatılır. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir."
+     "cap": "<b>Şekil 29d: Gözlük tasarımı adım adım. </b>Torus eklenir, orta çizgisi silinir, Split Face ile ayrılan yüzey okla itilerek köprü oluşturulur, Mirror ile ikinci cam eklenir, son olarak saplar Split Face ve ok ile geriye uzatılır. Görseller adımları anlatmak için hazırlanmış temsili çizimlerdir; programdaki simgeler küçük farklılıklar gösterebilir.",
+     "src_en": "gorseller/en/img054.jpg"
     }
    ]
   },

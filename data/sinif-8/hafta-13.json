@@ -84,56 +84,69 @@
     },
     {
      "t": "kodsatir",
-     "h": "sifre = &quot;robot&quot;                     # doğru şifre"
+     "h": "sifre = &quot;robot&quot;                     # doğru şifre",
+     "en": "password = \"robot\"                  # the right password"
     },
     {
      "t": "kodsatir",
-     "h": "deneme = &quot;&quot;                         # girilen şifre, başta boş"
+     "h": "deneme = &quot;&quot;                         # girilen şifre, başta boş",
+     "en": "attempt = \"\"                        # the entered password, empty at first"
     },
     {
      "t": "kodsatir",
-     "h": "hak = 3                             # 3 deneme hakkı"
+     "h": "hak = 3                             # 3 deneme hakkı",
+     "en": "tries_left = 3                      # 3 attempts"
     },
     {
      "t": "kodsatir",
-     "h": "while deneme != sifre and hak &gt; 0:  # şifre yanlış ve hak varken döner"
+     "h": "while deneme != sifre and hak &gt; 0:  # şifre yanlış ve hak varken döner",
+     "en": "while attempt != password and tries_left &gt; 0:  # loops while the password is wrong and there are attempts left"
     },
     {
      "t": "kodsatir",
-     "h": "    deneme = input(&quot;Şifre: &quot;)       # şifreyi sorar"
+     "h": "    deneme = input(&quot;Şifre: &quot;)       # şifreyi sorar",
+     "en": "    attempt = input(\"Password: \")   # asks for the password"
     },
     {
      "t": "kodsatir",
-     "h": "    hak = hak - 1                   # hakkı 1 azaltır"
+     "h": "    hak = hak - 1                   # hakkı 1 azaltır",
+     "en": "    tries_left = tries_left - 1     # reduces the attempts by 1"
     },
     {
      "t": "kodsatir",
-     "h": "    if deneme != sifre:             # şifre yanlış mı?"
+     "h": "    if deneme != sifre:             # şifre yanlış mı?",
+     "en": "    if attempt != password:         # is the password wrong?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Yanlış! Kalan hak:&quot;, hak)  # kalan hakkı yazdırır"
+     "h": "        print(&quot;Yanlış! Kalan hak:&quot;, hak)  # kalan hakkı yazdırır",
+     "en": "        print(\"Wrong! Attempts left:\", tries_left)  # prints the attempts left"
     },
     {
      "t": "kodsatir",
-     "h": "if deneme == sifre:                 # şifre doğru mu?"
+     "h": "if deneme == sifre:                 # şifre doğru mu?",
+     "en": "if attempt == password:             # is the password right?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Giriş başarılı!&quot;)        # doğruysa"
+     "h": "    print(&quot;Giriş başarılı!&quot;)        # doğruysa",
+     "en": "    print(\"Login successful!\")      # if it is right"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Hesap kilitlendi.&quot;)      # haklar bitince"
+     "h": "    print(&quot;Hesap kilitlendi.&quot;)      # haklar bitince",
+     "en": "    print(\"Account locked.\")        # when the attempts run out"
     },
     {
      "t": "img",
      "src": "gorseller/img024.jpg",
-     "cap": "<b>Şekil 13a: </b>while ile şifre kontrolü. 1: Kod. Döngü, şifre bulunmadığı ve hak kaldığı sürece çalışır; geçen hafta öğrenilen and operatörü burada kullanılır. 2: Çıktı. İlk denemede &quot;kedi&quot; yazılınca kalan hak 2 olur, ikinci denemede &quot;robot&quot; yazılınca giriş başarılı olur."
+     "cap": "<b>Şekil 13a: </b>while ile şifre kontrolü. 1: Kod. Döngü, şifre bulunmadığı ve hak kaldığı sürece çalışır; geçen hafta öğrenilen and operatörü burada kullanılır. 2: Çıktı. İlk denemede &quot;kedi&quot; yazılınca kalan hak 2 olur, ikinci denemede &quot;robot&quot; yazılınca giriş başarılı olur.",
+     "src_en": "gorseller/en/img024.jpg"
     },
     {
      "t": "li",
