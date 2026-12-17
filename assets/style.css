@@ -311,7 +311,7 @@ footer b { color: #fff; }
 .toast span { color: #bfe9ec; }
 .toast.gor { opacity: 1; transform: translate(-50%, 0); }
 .diller button[data-lang="fr"] { opacity: .55; }
-.govde figure:not(:has(figcaption)) img { max-width: 300px; }
+.govde figure:not(:has(figcaption)) img { max-width: 100%; }
 
 /* ---------- KOD BLOKLARI ---------- */
 .kodalan { margin: 14px 0 16px; background: #fbfcfe; border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px 16px 10px;

@@ -77,7 +77,7 @@
   },
   "zip": {
    "dosya": "5_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 23.2
+   "mb": 23.5
   }
  },
  "haftalar": [
@@ -310,7 +310,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_04.pdf",
-     "mb": 0.3,
+     "mb": 0.4,
      "sayfa": 3
     },
     "en": {
@@ -371,12 +371,12 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_05.pdf",
-     "mb": 0.4,
+     "mb": 0.6,
      "sayfa": 3
     },
     "en": {
      "dosya": "haftalar/en/Hafta_05.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     }
    },
@@ -432,7 +432,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_06.pdf",
-     "mb": 0.5,
+     "mb": 0.6,
      "sayfa": 3
     },
     "en": {
@@ -493,7 +493,7 @@
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_07.pdf",
-     "mb": 0.4,
+     "mb": 0.5,
      "sayfa": 3
     },
     "en": {
