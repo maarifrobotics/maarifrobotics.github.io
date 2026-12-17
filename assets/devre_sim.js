@@ -24,6 +24,11 @@ const DevreSim = (() => {
         buton: "buton modülü", pot: "potansiyometre modülü", servo: "servo motor", rgb: "RGB LED modülü" },
       ek: "Ek Etkinlik", buton_btn: "👆 Basılı tut", isik_et: "Ortamın ışığı", karanlik: "karanlık", aydinlik: "aydınlık",
       pot_et: "Potansiyometre", mesafe_kaydir: "Engele uzaklık", dht_et: "Ortam sıcaklığı", kukla: "Kukla diyor",
+      motor_ipucu: "👆 Kabloların uçlarını sürükleyerek takın: modülleri karttaki kapılara, DC motorları USB girişinin yanındaki motor pinlerine, USB kablosunu bilgisayara.",
+      motor_ad: ["Sol DC motor", "Sağ DC motor"], motor_pin: "USB girişinin yanındaki motor pinleri",
+      motor_yok: "DC motorlar takılı değil: motor kablolarını USB girişinin yanındaki M1 ve M2 motor pinlerine takın. Motorlar takılmadan araba hareket etmez.",
+      motor_ters: "Motorlar yer değiştirmiş: sol motor M1'e, sağ motor M2'ye takılmalıdır. Böyle kalırsa araba sağa yerine sola döner.",
+      arena: "Üstten görünüm: Byte Kit Araba ve engel kutuları (kutuları sürükleyerek yerlerini değiştirebilirsiniz)",
     },
     en: {
       bilgisayar: "Computer", usb: "USB cable", kapi: "Port", takili_degil: "not plugged in",
@@ -45,6 +50,11 @@ const DevreSim = (() => {
         buton: "button module", pot: "potentiometer module", servo: "servo motor", rgb: "RGB LED module" },
       ek: "Extra Activity", buton_btn: "👆 Press and hold", isik_et: "Light in the room", karanlik: "dark", aydinlik: "bright",
       pot_et: "Potentiometer", mesafe_kaydir: "Distance to obstacle", dht_et: "Room temperature", kukla: "The sprite says",
+      motor_ipucu: "👆 Drag the cable ends to plug them in: the modules into the ports on the board, the DC motors into the motor pins next to the USB port, the USB cable into the computer.",
+      motor_ad: ["Left DC motor", "Right DC motor"], motor_pin: "motor pins next to the USB port",
+      motor_yok: "The DC motors are not plugged in: plug the motor cables into the M1 and M2 motor pins next to the USB port. The car does not move without its motors.",
+      motor_ters: "The motors are swapped: the left motor goes into M1 and the right motor into M2. Otherwise the car turns left instead of right.",
+      arena: "Top view: the Byte Kit Car and the obstacle boxes (drag the boxes to move them)",
     },
   };
   // Türkçe yönelme hâli eki (1'e, 2'ye, 6'ya, 9'a, 10'a)
@@ -64,7 +74,7 @@ const DevreSim = (() => {
   function yazi(g, x, y, metin, oz = {}) { const t = el("text", { x, y, ...oz }, g); t.textContent = metin; return t; }
 
   // ---------- çizimler ----------
-  function kartCiz(g, m, DY, KAPILAR) {
+  function kartCiz(g, m, DY, KAPILAR, motorPin) {
     const lg = el("g", { transform: `translate(0 ${DY})` }, g);
     el("rect", { x: 45, y: 266, width: 128, height: 86, rx: 7, fill: "#3b3f46" }, lg);
     el("rect", { x: 52, y: 273, width: 114, height: 72, rx: 3, fill: "#a8d8f4" }, lg);
@@ -78,11 +88,13 @@ const DevreSim = (() => {
     el("rect", { x: 428, y: 227, width: 325, height: 32, rx: 4, fill: "#26282d" }, lg);
     el("rect", { x: 428, y: 457, width: 325, height: 34, rx: 4, fill: "#26282d" }, lg);
     for (let r = 0; r < 6; r++) for (let c = 0; c < 10; c++) {
-      if (c === 0 && r > 0 && r < 4) continue;
+      if (c === 0 && r > 0 && r < (motorPin ? 6 : 4)) continue;
       el("circle", { cx: 447 + c * 31.5, cy: 275 + r * 30, r: 11, fill: "#2f78c4", stroke: "#2363a8", "stroke-width": 2 }, lg);
     }
-    el("rect", { x: 431, y: 292, width: 30, height: 80, rx: 2, fill: "#26282d" }, lg);
-    for (let i = 0; i < 4; i++) el("rect", { x: 435, y: 302 + i * 18, width: 10, height: 5, fill: "#d9a520" }, lg);
+    // pin başlığı; motorlu düzende USB girişinin hemen yanında (motor pinleri M1 ve M2)
+    const py = motorPin ? 340 : 292;
+    el("rect", { x: 431, y: py, width: 30, height: motorPin ? 96 : 80, rx: 2, fill: "#26282d" }, lg);
+    for (let i = 0; i < 4; i++) el("rect", { x: 435, y: py + 10 + i * (motorPin ? 22 : 18), width: 10, height: 5, fill: "#d9a520" }, lg);
     el("rect", { x: 746, y: 322, width: 22, height: 76, rx: 3, fill: "#fff", stroke: "#ccc" }, lg);
     el("rect", { x: 398, y: 395, width: 18, height: 22, rx: 2, fill: "#d8dade", stroke: "#888" }, lg);
     el("rect", { x: 396, y: 450, width: 22, height: 26, rx: 4, fill: "#26282d" }, lg);
@@ -191,6 +203,44 @@ const DevreSim = (() => {
     return { araba, y };
   }
 
+  // DC motor (sarı redüktörlü TT motor ve tekerlek). Kablosu kartın USB girişinin yanındaki motor pinlerine takılır.
+  function motorCiz(g, x, y, sol) {
+    const mg = el("g", { class: "ds-modul ds-m-motor" }, g);
+    const yon = sol ? 1 : -1; // tekerlek dış tarafta
+    el("rect", { x: x - 34, y: y - 22, width: 68, height: 44, rx: 6, fill: "#f2c230", stroke: "#b8901a", "stroke-width": 2 }, mg);
+    el("rect", { x: x - 30, y: y - 4, width: 60, height: 8, fill: "#e0ad1c" }, mg);
+    el("rect", { x: x - 16, y: y - 50, width: 32, height: 30, rx: 4, fill: "#c9ced6", stroke: "#8a9099", "stroke-width": 2 }, mg);
+    el("circle", { cx: x - 6, cy: y - 50, r: 3, fill: "#c0392b" }, mg); el("circle", { cx: x + 6, cy: y - 50, r: 3, fill: "#222" }, mg);
+    const tx = x - yon * 62;
+    el("rect", { x: sol ? tx : x + 30, y: y - 4, width: 32, height: 8, fill: "#fff", stroke: "#999" }, mg); // mil
+    el("circle", { cx: tx, cy: y, r: 36, fill: "#26282d" }, mg);
+    el("circle", { cx: tx, cy: y, r: 26, fill: "#3a3d44" }, mg);
+    const teker = el("g", {}, mg);
+    for (let i = 0; i < 3; i++) el("rect", { x: tx - 3, y: y - 25, width: 6, height: 50, rx: 3, fill: "#f2c230", transform: `rotate(${i * 60} ${tx} ${y})` }, teker);
+    el("circle", { cx: tx, cy: y, r: 7, fill: "#f2c230", stroke: "#b8901a" }, mg);
+    return { g: mg, teker, merkez: { x: tx, y }, baglanti: { x, y: y - 50 } };
+  }
+
+  // Üstten görünüm: araba (gövde, iki tekerlek, önde mesafe sensörü) ve sürüklenebilir engel kutuları
+  function arenaCiz(g, y0, W, Hh) {
+    const ag = el("g", {}, g);
+    el("rect", { x: 20, y: y0, width: W, height: Hh, rx: 10, fill: "#eef1f5", stroke: "#b9c2cc", "stroke-width": 4 }, ag);
+    for (let x = 60; x < W + 20; x += 40) el("path", { d: `M${x} ${y0 + 2} V${y0 + Hh - 2}`, stroke: "#e2e7ee", "stroke-width": 1 }, ag);
+    for (let y = y0 + 40; y < y0 + Hh; y += 40) el("path", { d: `M22 ${y} H${W + 18}`, stroke: "#e2e7ee", "stroke-width": 1 }, ag);
+    const isin = el("path", { stroke: "#f08a24", "stroke-width": 2.5, "stroke-dasharray": "6 5", fill: "none" }, ag);
+    const isinUc = el("circle", { r: 5, fill: "#f08a24" }, ag);
+    const kutular = el("g", {}, ag);
+    const araba = el("g", {}, ag);
+    // araba sağa bakacak biçimde çizilir (0,0 = merkez)
+    [[-14, -26], [-14, 18]].forEach(([dx, dy]) => el("rect", { x: dx - 2, y: dy, width: 22, height: 9, rx: 3, fill: "#222" }, araba));
+    el("rect", { x: -30, y: -19, width: 56, height: 38, rx: 7, fill: "#e5483b", stroke: "#a52a20", "stroke-width": 2 }, araba);
+    el("rect", { x: -18, y: -12, width: 28, height: 24, rx: 3, fill: "#3b8ad8", stroke: "#e03b3b", "stroke-width": 2 }, araba);
+    el("rect", { x: 24, y: -15, width: 10, height: 30, rx: 2, fill: "#1f2026" }, araba);
+    [-8, 8].forEach((dy) => el("circle", { cx: 34, cy: dy, r: 5, fill: "#cfd3d8", stroke: "#888" }, araba));
+    el("circle", { cx: -26, cy: 0, r: 4, fill: "#888" }, araba);
+    return { araba, isin, isinUc, kutular };
+  }
+
   // ---------- kurulum ----------
   function hepsiniDurdur() { while (aktifler.length) aktifler.pop().durdur(); }
   function kur(kap, spec, dil) {
@@ -202,12 +252,15 @@ const DevreSim = (() => {
       bos: (ad, dk) => `${buyukHarf(ad)} henüz takılı değil. Kod ${dk} numaralı porta komut gönderiyor.`,
       tamam: "Harika! Bağlantılar doğru: modüller kodda seçilen portlara takılı.",
       ipucu: "👆 Kabloların uçlarını sürükleyerek takın: modülleri karttaki portlara, USB kablosunu bilgisayara." };
+    if (spec.motorlar) m = { ...m, ipucu: m.motor_ipucu };
     const moduller = spec.moduller.map((x, i) => ({ ...x, renk: ["#f08a24", "#2e9b4f"][i % 2], ust: x.kapi >= 6 }));
     // kabloların çaprazlanmaması için modüller kapı sırasına göre dizilir (üstte 10 solda, altta 1 solda)
     const ustler = moduller.filter((x) => x.ust).sort((a, b) => b.kapi - a.kapi), altlar = moduller.filter((x) => !x.ust).sort((a, b) => a.kapi - b.kapi);
     const DY = ustler.length ? 300 : 0;
     const arabaVar = spec.kodlar.some((k) => JSON.stringify(k.program).includes('"bot"'));
-    const H = 905 + DY + (arabaVar ? 130 : 0);
+    const arenaVar = arabaVar && !!spec.arena;
+    const ARENA_Y = 915 + DY, ARENA_W = 760, ARENA_H = 340;
+    const H = 905 + DY + (arenaVar ? ARENA_H + 50 : arabaVar ? 130 : 0);
 
     const KAPILAR = {};
     XS.forEach((x, i) => { KAPILAR[i + 1] = { x, y: 518 + DY, alt: true }; KAPILAR[10 - i] = { x, y: 192 + DY, alt: false }; });
@@ -231,8 +284,14 @@ const DevreSim = (() => {
       </div>`;
     const svg = kap.querySelector("svg");
     const gArka = el("g", {}, svg), gKablo = el("g", {}, svg), gUst = el("g", {}, svg);
-    kartCiz(gArka, m, DY, KAPILAR);
+    kartCiz(gArka, m, DY, KAPILAR, !!spec.motorlar);
     const lport = svg.querySelector(".ds-lport");
+    // motor pinleri: kartın sol kenarında, USB girişinin hemen üstündeki pin başlığı (üstteki iki pin M1, alttaki iki pin M2)
+    const MPIN = { 1: { x: 446, y: 365 + DY }, 2: { x: 446, y: 410 + DY } };
+    if (spec.motorlar) for (const no in MPIN) {
+      MPIN[no].yuva = el("rect", { x: 431, y: MPIN[no].y - 21, width: 30, height: 42, rx: 3, fill: "transparent", "stroke-width": 3, stroke: "transparent" }, gArka);
+      yazi(gArka, 470, MPIN[no].y + 6, "M" + no, { class: "ds-no", fill: "#fff", "font-size": 13 });
+    }
 
     // modüller
     const uclar = [];
@@ -274,18 +333,104 @@ const DevreSim = (() => {
     uclar.push(usb);
     const modulUclari = uclar.filter((u) => u.tur === "modul");
 
+    // DC motorlar
+    const motorlar = [];
+    if (spec.motorlar) {
+      [[120, true], [300, false]].forEach(([mx, sol], i) => {
+        const my = 735 + DY;
+        const mc = motorCiz(gArka, mx, my, sol);
+        yazi(gArka, mx, 850 + DY, m.motor_ad[i], { "text-anchor": "middle", class: "ds-et" });
+        const alt = yazi(gArka, mx, 869 + DY, "", { "text-anchor": "middle", class: "ds-alt" });
+        const kablo = el("g", {}, gKablo);
+        const k1 = el("path", { fill: "none", stroke: "#c0392b", "stroke-width": 4, "stroke-linecap": "round" }, kablo);
+        const k2 = el("path", { fill: "none", stroke: "#222", "stroke-width": 4, "stroke-linecap": "round" }, kablo);
+        const fis = el("g", { class: "ds-fis", tabindex: 0, "data-ad": "motor" + (i + 1) }, gUst);
+        el("rect", { x: -9, y: -12, width: 18, height: 24, rx: 2, fill: "#f4f4f4", stroke: "#9aa" }, fis);
+        el("rect", { x: -5, y: -8, width: 4, height: 16, fill: "#c0392b" }, fis);
+        el("rect", { x: 1, y: -8, width: 4, height: 16, fill: "#222" }, fis);
+        el("rect", { x: -18, y: -20, width: 36, height: 40, fill: "transparent" }, fis);
+        const dinlenme = { x: mx + (sol ? 40 : 40), y: 600 + DY };
+        const u = { tur: "motor", no: i + 1, mc, alt, k1, k2, fis, dinlenme, x: dinlenme.x, y: dinlenme.y, pin: null, aci: 0 };
+        motorlar.push(u); uclar.push(u);
+      });
+    }
+    const motorDurum = () => {
+      if (!spec.motorlar) return "ok";
+      if (motorlar.some((u) => !u.pin)) return "yok";
+      return motorlar.every((u) => u.pin === u.no) ? "ok" : "ters";
+    };
+
     // araba (PINOO Bot)
-    let araba = null, arabaX = 30, arabaYon = "dur";
-    if (arabaVar) {
+    let araba = null, arabaX = 30, arabaYon = "dur", arabaHiz = 100;
+    // üstten görünüm (arena): araba konumu (px) ve yönü (derece, 0 = sağa); 3 px = 1 cm
+    let arena = null;
+    const PXCM = 3, ARABA_BAS = { x: 90, y: ARENA_Y + ARENA_H / 2, a: 0 };
+    const KUTU_BAS = [{ x: 560, y: 110, w: 60, h: 110 }, { x: 300, y: 18, w: 54, h: 70 }, { x: 260, y: 262, w: 80, h: 56 }];
+    const poz = { ...ARABA_BAS };
+    let kutular = [];
+    if (arenaVar) {
+      arena = arenaCiz(gArka, ARENA_Y, ARENA_W, ARENA_H);
+      yazi(gArka, 400, ARENA_Y + ARENA_H + 30, m.arena, { "text-anchor": "middle", class: "ds-alt" });
+      kutular = KUTU_BAS.map((k) => {
+        const kt = { ...k, y: k.y + ARENA_Y };
+        kt.g = el("g", { class: "ds-fis", tabindex: 0 }, arena.kutular);
+        el("rect", { x: 0, y: 0, width: k.w, height: k.h, rx: 3, fill: "#c98d4f", stroke: "#8a5a2b", "stroke-width": 2 }, kt.g);
+        el("path", { d: `M0 0 L${k.w} ${k.h} M${k.w} 0 L0 ${k.h}`, stroke: "#a87038", "stroke-width": 1.5 }, kt.g);
+        let sur = null;
+        kt.g.addEventListener("pointerdown", (e) => { e.preventDefault(); try { kt.g.setPointerCapture(e.pointerId); } catch (x) {} const p = svgNokta(e); sur = { dx: kt.x - p.x, dy: kt.y - p.y }; });
+        kt.g.addEventListener("pointermove", (e) => {
+          if (!sur) return; const p = svgNokta(e);
+          const nx = Math.max(24, Math.min(16 + ARENA_W - kt.w, p.x + sur.dx)), ny = Math.max(ARENA_Y + 4, Math.min(ARENA_Y + ARENA_H - 4 - kt.h, p.y + sur.dy));
+          const eski = [kt.x, kt.y]; kt.x = nx; kt.y = ny;
+          if (arabaCarpar(poz.x, poz.y, poz.a)) [kt.x, kt.y] = eski;
+          kutuCiz(kt); arabaCizim();
+        });
+        const bit = () => { sur = null; };
+        kt.g.addEventListener("pointerup", bit); kt.g.addEventListener("pointercancel", bit);
+        return kt;
+      });
+    }
+    function kutuCiz(kt) { kt.g.setAttribute("transform", `translate(${kt.x} ${kt.y})`); }
+    kutular.forEach(kutuCiz);
+    const icinde = (x, y) => x < 22 || x > 18 + ARENA_W || y < ARENA_Y + 2 || y > ARENA_Y + ARENA_H - 2 || kutular.some((k) => x >= k.x && x <= k.x + k.w && y >= k.y && y <= k.y + k.h);
+    function arabaCarpar(x, y, a) {
+      const r = (a * Math.PI) / 180, c = Math.cos(r), s = Math.sin(r);
+      for (const [dx, dy] of [[-31, -27], [38, -20], [38, 20], [-31, 27], [38, 0], [4, -27], [4, 27], [-31, 0]]) if (icinde(x + dx * c - dy * s, y + dx * s + dy * c)) return true;
+      return false;
+    }
+    function arenaIsin() {
+      const r = (poz.a * Math.PI) / 180, c = Math.cos(r), s = Math.sin(r);
+      const sx = poz.x + 38 * c, sy = poz.y + 38 * s;
+      let d = 0;
+      while (d < 200 * PXCM && !icinde(sx + d * c, sy + d * s)) d += 1;
+      return { sx, sy, ex: sx + d * c, ey: sy + d * s, cm: Math.round(d / PXCM) };
+    }
+    if (arabaVar && !arenaVar) {
       araba = arabaCiz(gArka, DY);
       yazi(gArka, 400, araba.y + 82, m.yol, { "text-anchor": "middle", class: "ds-alt" });
     }
     const ENGEL = 742;
-    const mesafeCm = () => Math.max(0, Math.round((ENGEL - (arabaX + 68)) / 6));
-    function arabaCizim() { if (araba) araba.araba.setAttribute("transform", `translate(${arabaX} ${araba.y})`); }
+    const mesafeCm = () => arena ? arenaIsin().cm : Math.max(0, Math.round((ENGEL - (arabaX + 68)) / 6));
+    function arabaCizim() {
+      if (araba) araba.araba.setAttribute("transform", `translate(${arabaX} ${araba.y})`);
+      if (arena) {
+        arena.araba.setAttribute("transform", `translate(${poz.x} ${poz.y}) rotate(${poz.a})`);
+        const i = arenaIsin();
+        arena.isin.setAttribute("d", `M${i.sx} ${i.sy} L${i.ex} ${i.ey}`);
+        arena.isinUc.setAttribute("cx", i.ex); arena.isinUc.setAttribute("cy", i.ey);
+      }
+    }
+    function arabaBasa() { arabaX = 30; Object.assign(poz, ARABA_BAS); arabaCizim(); }
     arabaCizim();
 
     function ciz(u) {
+      if (u.tur === "motor") {
+        u.fis.setAttribute("transform", `translate(${u.x} ${u.y})${u.pin ? " rotate(90)" : ""}`);
+        const b = u.mc.baglanti, ax = u.pin ? u.x - 12 : u.x, ay = u.pin ? u.y : u.y + 12;
+        [[u.k1, -4], [u.k2, 4]].forEach(([k, o]) => k.setAttribute("d", `M${b.x + o * 1.5} ${b.y} C${b.x + o * 1.5} ${b.y - 90} ${ax - (u.pin ? 90 : 0)} ${ay + (u.pin ? 0 : 90)} ${ax} ${ay + (u.pin ? o : 0)}`));
+        u.alt.textContent = u.pin ? `M${u.pin}` : m.takili_degil;
+        return;
+      }
       if (u.tur === "usb") {
         u.fis.setAttribute("transform", `translate(${u.x} ${u.y})`);
         u.kablo.setAttribute("d", `M${USB_KART.x} ${USB_KART.y} C${USB_KART.x - 70} ${USB_KART.y} ${u.x + 90} ${u.y} ${u.x + 28} ${u.y}`);
@@ -307,6 +452,15 @@ const DevreSim = (() => {
     }
     function enYakin(u, x, y) {
       if (u.tur === "usb") return Math.hypot(x - LAPTOP_USB.x, y - LAPTOP_USB.y) < 55 ? "laptop" : null;
+      if (u.tur === "motor") {
+        let en = null, d0 = 42;
+        for (const no in MPIN) {
+          if (motorlar.some((v) => v !== u && v.pin == no)) continue;
+          const d = Math.hypot(x - MPIN[no].x, y - MPIN[no].y);
+          if (d < d0) { d0 = d; en = "m" + no; }
+        }
+        return en;
+      }
       let en = null, d0 = 48;
       for (const no in KAPILAR) {
         if (uclar.some((v) => v !== u && v.kapi == no)) continue;
@@ -318,6 +472,7 @@ const DevreSim = (() => {
     function vurgula(hedef) {
       for (const no in KAPILAR) KAPILAR[no].yuva.setAttribute("stroke", uclar.some((v) => v.kapi == no) ? "#f2c230" : no == hedef ? "#fff" : "transparent");
       lport.setAttribute("stroke", hedef === "laptop" ? "#fff" : usb.bagli ? "#f2c230" : "transparent");
+      if (spec.motorlar) for (const no in MPIN) MPIN[no].yuva.setAttribute("stroke", motorlar.some((v) => v.pin == no) ? "#f2c230" : hedef === "m" + no ? "#fff" : "transparent");
     }
     uclar.forEach((u) => {
       ciz(u);
@@ -328,7 +483,7 @@ const DevreSim = (() => {
         if (gUst.lastChild !== u.fis) gUst.appendChild(u.fis);
         try { u.fis.setPointerCapture(e.pointerId); } catch (x) {}
         const p = svgNokta(e); dx = u.x - p.x; dy = u.y - p.y;
-        if (u.tur === "usb") u.bagli = false; else u.kapi = null;
+        if (u.tur === "usb") u.bagli = false; else if (u.tur === "motor") u.pin = null; else u.kapi = null;
         kap.classList.add("ds-surukle"); guncelle();
       });
       u.fis.addEventListener("pointermove", (e) => {
@@ -342,6 +497,7 @@ const DevreSim = (() => {
         surukle = false; kap.classList.remove("ds-surukle");
         const h = enYakin(u, u.x, u.y);
         if (h === "laptop") { u.bagli = true; u.x = LAPTOP_USB.x; u.y = LAPTOP_USB.y; }
+        else if (typeof h === "string" && h[0] === "m") { u.pin = +h.slice(1); u.x = MPIN[u.pin].x; u.y = MPIN[u.pin].y; }
         else if (h) { u.kapi = h; u.x = KAPILAR[h].x; u.y = KAPILAR[h].y; }
         ciz(u); guncelle();
       };
@@ -398,11 +554,11 @@ const DevreSim = (() => {
     if (okunan.includes('"isik"')) kaydirici("isik", m.isik_et, 0, 1023, 700, "", m.karanlik, m.aydinlik);
     if (okunan.includes('"pot"')) kaydirici("pot", m.pot_et, 0, 1023, 0, "", "0", "1023", (u) => u.p.kol.setAttribute("transform", `rotate(${-135 + (u.deger / 1023) * 270} ${u.p.merkez.x} ${u.p.merkez.y})`));
     if (okunan.includes('"dht"')) kaydirici("dht", m.dht_et, 10, 40, 24, " °C", "10 °C", "40 °C");
-    if (!araba && okunan.includes('"mesafe"')) kaydirici("mesafe", m.mesafe_kaydir, 2, 100, 60, " cm", "2 cm", "100 cm");
-    if (araba) {
+    if (!araba && !arena && okunan.includes('"mesafe"')) kaydirici("mesafe", m.mesafe_kaydir, 2, 100, 60, " cm", "2 cm", "100 cm");
+    if (araba || arena) {
       sk.insertAdjacentHTML("beforeend", `<div class="ds-sd">${m.mesafe_et}: <b class="ds-dg"></b><br><button type="button" class="ds-btn">${m.araba_btn}</button></div>`);
       const b = sk.lastChild.querySelector("button"), dg = sk.lastChild.querySelector(".ds-dg");
-      b.addEventListener("click", () => { arabaX = 30; arabaCizim(); });
+      b.addEventListener("click", arabaBasa);
       denetimler.push(() => { dg.textContent = `${mesafeCm()} cm`; });
     }
     // yapay zekâ girdileri (kamera / mikrofon): seçenek düğmeleri
@@ -428,7 +584,7 @@ const DevreSim = (() => {
     function sensorOku(tip, kapi) {
       const u = modulUclari.find((v) => v.kapi === kapi && v.md.tip === tip);
       if (!u) return 0;
-      return tip === "mesafe" && araba ? mesafeCm() : u.deger;
+      return tip === "mesafe" && (araba || arena) ? mesafeCm() : u.deger;
     }
 
     // ---------- kod gösterimi ----------
@@ -548,7 +704,7 @@ const DevreSim = (() => {
           lcd.satir[(n.satir || 1) - 1] = String(y).slice(0, 16); (n.ek || []).forEach((i) => gecis.add(i));
         }
         else if (n.t === "hesap") degisken[n.var] = degerAl(n.ifade);
-        else if (n.t === "bot") arabaYon = n.yon;
+        else if (n.t === "bot") { arabaYon = n.yon; arabaHiz = n.hiz || 100; }
         else if (n.t === "eger") {
           const k = n.kosul; (k.b || []).forEach((i) => gecis.add(i));
           const dogru = kosulDogru(k);
@@ -572,7 +728,29 @@ const DevreSim = (() => {
       if (araba) arabaZaman = setInterval(() => {
         if (arabaYon === "ileri" && arabaX + 68 < ENGEL - 2) { arabaX += 4; arabaCizim(); }
       }, 50);
+      if (arena || motorlar.length) arabaZaman = setInterval(arenaAdim, 50);
       adim();
+    }
+    // motorlar doğru takılıysa araba kodun verdiği yönde hareket eder; 100 hızında 20 cm/sn ilerler, saniyede 90° döner
+    function arenaAdim() {
+      const md = motorDurum();
+      let sol = 0, sag = 0;
+      if (md !== "yok") {
+        [sol, sag] = { ileri: [1, 1], geri: [-1, -1], sag: [1, -1], sol: [-1, 1] }[arabaYon] || [0, 0];
+        if (md === "ters") [sol, sag] = [sag, sol];
+      }
+      const k = arabaHiz / 100;
+      motorlar.forEach((u) => {
+        const v = u.no === 1 ? sol : sag;
+        u.aci += v * 24 * k * (u.no === 1 ? 1 : -1);
+        u.mc.teker.setAttribute("transform", `rotate(${u.aci} ${u.mc.merkez.x} ${u.mc.merkez.y})`);
+      });
+      if (!arena || (!sol && !sag)) return;
+      const ileri = (sol + sag) / 2, don = (sol - sag) / 2;
+      const yeni = { a: poz.a + don * 4.5 * k };
+      const r = (yeni.a * Math.PI) / 180;
+      yeni.x = poz.x + Math.cos(r) * ileri * 3 * k; yeni.y = poz.y + Math.sin(r) * ileri * 3 * k;
+      if (!arabaCarpar(yeni.x, yeni.y, yeni.a)) { Object.assign(poz, yeni); arabaCizim(); }
     }
     function durdur() {
       calisiyor = false; clearTimeout(zaman); clearInterval(arabaZaman);
@@ -586,8 +764,9 @@ const DevreSim = (() => {
     btn.addEventListener("click", () => { if (calisiyor) { durdur(); guncelle(); } else baslat(); });
     kap.querySelector(".ds-sifirla").addEventListener("click", () => {
       durdur();
-      uclar.forEach((u) => { u.x = u.dinlenme.x; u.y = u.dinlenme.y; u.kapi = null; u.bagli = false; ciz(u); });
-      arabaX = 30; arabaCizim();
+      uclar.forEach((u) => { u.x = u.dinlenme.x; u.y = u.dinlenme.y; u.kapi = null; u.bagli = false; u.pin = null; ciz(u); });
+      kutular.forEach((kt, i) => { kt.x = KUTU_BAS[i].x; kt.y = KUTU_BAS[i].y + ARENA_Y; kutuCiz(kt); });
+      arabaBasa();
       guncelle();
     });
 
@@ -604,6 +783,7 @@ const DevreSim = (() => {
         const u = modulUclari.find((v) => v.md === md);
         return { ok: u.kapi === md.kapi, secimli: md.secimli, yazi: `${buyukHarf(m.ad[md.tip])} → ${m.kapi} ${md.kapi}${md.secimli ? ` <i>(${m[md.secimli]})</i>` : ""}` };
       });
+      motorlar.forEach((u) => isler.push({ ok: u.pin === u.no, yazi: `${m.motor_ad[u.no - 1]} → M${u.no} <i>(${m.motor_pin})</i>` }));
       isler.push({ ok: usb.bagli, yazi: m.usb_gorev });
       const html = isler.map((x) => `<li class="${x.ok ? "ok" : ""}${x.secimli ? " sec" : ""}">${x.ok ? "✅" : "⬜"} ${x.yazi}</li>`).join("");
       if (ul.innerHTML !== html) ul.innerHTML = html;
@@ -616,6 +796,8 @@ const DevreSim = (() => {
             if (u.kapi === md.kapi) return null;
             return u.kapi ? m.yanlis(m.ad[md.tip], u.kapi, md.kapi) : m.bos(m.ad[md.tip], md.kapi);
           }).filter(Boolean);
+          const md = motorDurum();
+          if (md !== "ok") sorun.unshift(md === "yok" ? m.motor_yok : m.motor_ters);
           if (sorun.length) { d = sorun[0]; tur = "uyari"; }
           else if (isler.every((x) => x.ok || x.secimli)) { d = m.tamam; tur = "ok"; }
           else d = m.calisiyor;
