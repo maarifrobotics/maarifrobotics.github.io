@@ -74,15 +74,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "puan = 0                            # puan 0&#x27;dan başlar"
+     "h": "puan = 0                            # puan 0&#x27;dan başlar",
+     "en": "score = 0                           # score starts at 0"
     },
     {
      "t": "kodsatir",
-     "h": "puan = puan + 10                    # puana 10 ekler"
+     "h": "puan = puan + 10                    # puana 10 ekler",
+     "en": "score = score + 10                  # adds 10 to the score"
     },
     {
      "t": "kodsatir",
-     "h": "print(puan)                         # puanı yazdırır"
+     "h": "print(puan)                         # puanı yazdırır",
+     "en": "print(score)                        # prints the score"
     },
     {
      "t": "li",
@@ -91,11 +94,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "puan += 10                          # kısa yoldan 10 ekler"
+     "h": "puan += 10                          # kısa yoldan 10 ekler",
+     "en": "score += 10                         # adds 10 the short way"
     },
     {
      "t": "kodsatir",
-     "h": "print(puan)                         # puanı yazdırır"
+     "h": "print(puan)                         # puanı yazdırır",
+     "en": "print(score)                        # prints the score"
     }
    ]
   },
@@ -120,28 +125,34 @@
     },
     {
      "t": "kodsatir",
-     "h": "bakiye = 100                        # başlangıç parası"
+     "h": "bakiye = 100                        # başlangıç parası",
+     "en": "balance = 100                       # starting money"
     },
     {
      "t": "kodsatir",
-     "h": "bakiye = bakiye - 20                # 20 harcar"
+     "h": "bakiye = bakiye - 20                # 20 harcar",
+     "en": "balance = balance - 20              # spends 20"
     },
     {
      "t": "kodsatir",
-     "h": "print(bakiye)                       # kalanı yazdırır"
+     "h": "print(bakiye)                       # kalanı yazdırır",
+     "en": "print(balance)                      # prints what is left"
     },
     {
      "t": "kodsatir",
-     "h": "bakiye += 50                        # 50 ekler"
+     "h": "bakiye += 50                        # 50 ekler",
+     "en": "balance += 50                       # adds 50"
     },
     {
      "t": "kodsatir",
-     "h": "print(bakiye)                       # kalanı yazdırır"
+     "h": "print(bakiye)                       # kalanı yazdırır",
+     "en": "print(balance)                      # prints what is left"
     },
     {
      "t": "img",
      "src": "gorseller/img034.jpg",
-     "cap": "<b>Şekil 22a: Değişkeni güncelleme.</b> 1: Kod. 2: Bakiye önce 80, sonra 130 olur."
+     "cap": "<b>Şekil 22a: Değişkeni güncelleme.</b> 1: Kod. 2: Bakiye önce 80, sonra 130 olur.",
+     "src_en": "gorseller/en/img034.jpg"
     },
     {
      "t": "li",

@@ -74,11 +74,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "isim = input(&quot;Adınız nedir? &quot;)      # kullanıcıya adını sorar"
+     "h": "isim = input(&quot;Adınız nedir? &quot;)      # kullanıcıya adını sorar",
+     "en": "name = input(&quot;What is your name? &quot;) # asks the user their name"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba,&quot;, isim)             # selam ve ismi yazdırır"
+     "h": "print(&quot;Merhaba,&quot;, isim)             # selam ve ismi yazdırır",
+     "en": "print(&quot;Hello,&quot;, name)               # prints a greeting and the name"
     },
     {
      "t": "li",
@@ -87,15 +89,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir"
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir",
+     "en": "age = int(input(&quot;Your age: &quot;))      # asks the age, converts it to a number"
     },
     {
      "t": "kodsatir",
-     "h": "# bir fazlasını yazdırır"
+     "h": "# bir fazlasını yazdırır",
+     "en": "# prints one more"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Gelecek yıl&quot;, yas + 1, &quot;yaşında olacaksın.&quot;)"
+     "h": "print(&quot;Gelecek yıl&quot;, yas + 1, &quot;yaşında olacaksın.&quot;)",
+     "en": "print(&quot;Next year you will be&quot;, age + 1, &quot;years old.&quot;)"
     }
    ]
   },
@@ -120,20 +125,24 @@
     },
     {
      "t": "kodsatir",
-     "h": "isim = input(&quot;Adınız: &quot;)            # adı sorar"
+     "h": "isim = input(&quot;Adınız: &quot;)            # adı sorar",
+     "en": "name = input(&quot;Your name: &quot;)         # asks the name"
     },
     {
      "t": "kodsatir",
-     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir"
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sorar, sayıya çevirir",
+     "en": "age = int(input(&quot;Your age: &quot;))      # asks the age, converts it to a number"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba&quot;, isim + &quot;,&quot;, yas, &quot;yaşındasın.&quot;)  # cümleyi yazdırır"
+     "h": "print(&quot;Merhaba&quot;, isim + &quot;,&quot;, yas, &quot;yaşındasın.&quot;)  # cümleyi yazdırır",
+     "en": "print(&quot;Hello&quot;, name + &quot;,&quot;, &quot;you are&quot;, age, &quot;years old.&quot;)  # prints the sentence"
     },
     {
      "t": "img",
      "src": "gorseller/img035.jpg",
-     "cap": "<b>Şekil 23a: Kullanıcıdan veri alma.</b> 1: Kod. 2: Kullanıcının yazdığı yanıtlar mavi görünür. 3: Programın ürettiği mesaj."
+     "cap": "<b>Şekil 23a: Kullanıcıdan veri alma.</b> 1: Kod. 2: Kullanıcının yazdığı yanıtlar mavi görünür. 3: Programın ürettiği mesaj.",
+     "src_en": "gorseller/en/img035.jpg"
     },
     {
      "t": "li",

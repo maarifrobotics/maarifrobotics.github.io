@@ -469,7 +469,7 @@ async function haftaSayfasi() {
     });
     if (typeof MicrobitSim !== "undefined") MicrobitSim.hepsiniDurdur();
     if (typeof AppSim !== "undefined") document.querySelectorAll(".appsim").forEach((k) => {
-      try { AppSim.kur(k, sbSpecler[+k.dataset.i].appsim, dil); } catch (e) { console.error(e); }
+      try { AppSim.kur(k, (dil === "en" && sbSpecler[+k.dataset.i].appsim_en) || sbSpecler[+k.dataset.i].appsim, dil); } catch (e) { console.error(e); }
     });
     if (typeof ArduinoSim !== "undefined") ArduinoSim.hepsiniDurdur();
     document.querySelectorAll(".widget").forEach((k) => {

@@ -73,28 +73,34 @@
     },
     {
      "t": "kodsatir",
-     "h": "boy = int(input(&quot;Boyunuz (cm): &quot;))  # boyu sorar"
+     "h": "boy = int(input(&quot;Boyunuz (cm): &quot;))  # boyu sorar",
+     "en": "height = int(input(&quot;Your height (cm): &quot;))  # asks the height"
     },
     {
      "t": "kodsatir",
-     "h": "if boy &gt;= 120:                      # 120 ve üstü mü?"
+     "h": "if boy &gt;= 120:                      # 120 ve üstü mü?",
+     "en": "if height &gt;= 120:                   # is it 120 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Trene binebilirsiniz.&quot;)  # koşul doğruysa"
+     "h": "    print(&quot;Trene binebilirsiniz.&quot;)  # koşul doğruysa",
+     "en": "    print(&quot;You can ride the train.&quot;)  # if the condition is true"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Bu tren için boyunuz yeterli değil.&quot;)  # koşul yanlışsa"
+     "h": "    print(&quot;Bu tren için boyunuz yeterli değil.&quot;)  # koşul yanlışsa",
+     "en": "    print(&quot;Your height is not enough for this train.&quot;)  # if the condition is false"
     },
     {
      "t": "img",
      "src": "gorseller/img036.jpg",
-     "cap": "<b>Şekil 24a: if-else yapısı.</b> 1: Kod. 2: 135 değeri girildiğinde koşul doğru olur ve ilk mesaj yazılır."
+     "cap": "<b>Şekil 24a: if-else yapısı.</b> 1: Kod. 2: 135 değeri girildiğinde koşul doğru olur ve ilk mesaj yazılır.",
+     "src_en": "gorseller/en/img036.jpg"
     },
     {
      "t": "li",
@@ -124,23 +130,28 @@
     },
     {
      "t": "kodsatir",
-     "h": "puan = int(input(&quot;Puanınız: &quot;))     # puanı sorar"
+     "h": "puan = int(input(&quot;Puanınız: &quot;))     # puanı sorar",
+     "en": "score = int(input(&quot;Your score: &quot;))  # asks the score"
     },
     {
      "t": "kodsatir",
-     "h": "if puan &gt;= 70:                      # 70 ve üstü mü?"
+     "h": "if puan &gt;= 70:                      # 70 ve üstü mü?",
+     "en": "if score &gt;= 70:                     # is it 70 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Rozet kazandınız!&quot;)      # koşul doğruysa"
+     "h": "    print(&quot;Rozet kazandınız!&quot;)      # koşul doğruysa",
+     "en": "    print(&quot;You earned a badge!&quot;)    # if the condition is true"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Biraz daha çalışmalısınız.&quot;)  # koşul yanlışsa"
+     "h": "    print(&quot;Biraz daha çalışmalısınız.&quot;)  # koşul yanlışsa",
+     "en": "    print(&quot;You need to study a bit more.&quot;)  # if the condition is false"
     },
     {
      "t": "li",

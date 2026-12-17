@@ -88,11 +88,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca"
+     "h": "when Button1.Click do               # Button1&#x27;e tıklanınca",
+     "en": "when Button1.Click do               # when Button1 is clicked"
     },
     {
      "t": "kodsatir",
-     "h": "set Label1.Text to &quot;Merhaba, hoş geldin!&quot;  # etikete yazı yazar"
+     "h": "set Label1.Text to &quot;Merhaba, hoş geldin!&quot;  # etikete yazı yazar",
+     "en": "set Label1.Text to &quot;Hello, welcome!&quot;  # writes text on the label"
     },
     {
      "t": "sbkod",
@@ -100,7 +102,7 @@
       "tip": "scratch",
       "dil": "kodular",
       "tr": "when [Button1 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (“ Merhaba, hoş geldin! ” :: #b32d5e) :: #439843",
-      "en": "when [Button1 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (“ Merhaba, hoş geldin! ” :: #b32d5e) :: #439843",
+      "en": "when [Button1 v] .Click :: hat #e6a01e\nset [Label1 v] . [Text v] to (“ Hello, welcome! ” :: #b32d5e) :: #439843",
       "appsim": {
        "bilesenler": [
         {
@@ -120,6 +122,29 @@
           "set",
           "Label1",
           "Merhaba, hoş geldin!"
+         ]
+        ]
+       }
+      },
+      "appsim_en": {
+       "bilesenler": [
+        {
+         "tip": "Label",
+         "ad": "Label1",
+         "metin": "Text for Label1"
+        },
+        {
+         "tip": "Button",
+         "ad": "Button1",
+         "metin": "Text for Button1"
+        }
+       ],
+       "olaylar": {
+        "Button1.Click": [
+         [
+          "set",
+          "Label1",
+          "Hello, welcome!"
          ]
         ]
        }
