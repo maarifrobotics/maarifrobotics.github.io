@@ -120,7 +120,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[mesafe v] i (Mesafe Sensörü Kapı [5 v] Oku :: #ff7f1a) yap\neğer <(mesafe) > (20)> ise\nPINOO Bot [İleri v] Hız [100 v] :: #e5483b\ndeğilse\nPINOO Bot Dur :: #e5483b\n(0.5) saniye bekle\nPINOO Bot [Geri v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nPINOO Bot [Sağ v] Hız [100 v] :: #e5483b\n(1) saniye bekle\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nset [mesafe v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(mesafe) > (20)> then\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nelse\nPINOO Bot stop :: #e5483b\nwait (0.5) seconds\nPINOO Bot [Backward v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nwait (1) seconds\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nset [distance v] to (read distance sensor port [5 v] :: #ff7f1a)\nif <(distance) > (20)> then\nPINOO Bot [Forward v] speed [100 v] :: #e5483b\nelse\nPINOO Bot stop :: #e5483b\nwait (0.5) seconds\nPINOO Bot [Backward v] speed [100 v] :: #e5483b\nwait (1) seconds\nPINOO Bot [Right v] speed [100 v] :: #e5483b\nwait (1) seconds\nend\nend"
      },
      "cap": "<b>Şekil 17b: Engelden kaçan araç. </b>Mesafe 20 santimetreden büyükse araba ilerler. Değilse durur, bir saniye geri gider ve bir saniye sağa döner."
     }

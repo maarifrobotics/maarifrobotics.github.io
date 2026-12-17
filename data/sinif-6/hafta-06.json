@@ -101,7 +101,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <[Kalem v] tanıma sonucu mu? :: #19a88a> ise\n(10) adım git\nend\neğer <[Silgi v] tanıma sonucu mu? :: #19a88a> ise\n[Merhaba!] de\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nif <recognition result is [Kalem v]? :: #19a88a> then\nmove (10) steps\nend\nif <recognition result is [Silgi v]? :: #19a88a> then\nsay [Hello!]\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nif <recognition result is [Pen v]? :: #19a88a> then\nmove (10) steps\nend\nif <recognition result is [Eraser v]? :: #19a88a> then\nsay [Hello!]\nend\nend"
      },
      "cap": "<b>Şekil 6b: Tanınan sınıfa göre tepki veren kod. </b>Sürekli tekrarla döngüsü içinde iki koşul sürekli kontrol edilir. Model kamerada &quot;Kalem&quot; sınıfını tanırsa kukla 10 adım gider, &quot;Silgi&quot; sınıfını tanırsa &quot;Merhaba!&quot; der. Yeşil &quot;tanıma sonucu mu?&quot; bloğu, Makine Öğrenimi eklentisi eklenip model eğitildikten sonra TM kategorisinde belirir."
     },
@@ -162,7 +162,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\neğer <[Kalem v] tanıma sonucu mu? :: #19a88a> ise\n(10) adım git\n[Pop v] sesini başlat\nend\neğer <[Silgi v] tanıma sonucu mu? :: #19a88a> ise\n[Merhaba!] de\n[Meow v] sesini başlat\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nif <recognition result is [Kalem v]? :: #19a88a> then\nmove (10) steps\nstart sound [Pop v]\nend\nif <recognition result is [Silgi v]? :: #19a88a> then\nsay [Hello!]\nstart sound [Meow v]\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nif <recognition result is [Pen v]? :: #19a88a> then\nmove (10) steps\nstart sound [Pop v]\nend\nif <recognition result is [Eraser v]? :: #19a88a> then\nsay [Hello!]\nstart sound [Meow v]\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Her sınıf tanındığında kukla farklı bir ses çalar.",
      "ek": true

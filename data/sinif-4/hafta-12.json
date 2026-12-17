@@ -157,7 +157,7 @@
       "tip": "scratch",
       "dil": "microbit",
       "tr": "[A v] tuşuna basıldığında :: hat #d400d4\nsimgeyi göster [§mutlu v] :: #1e90ff\ndizgi göster [Mutlu] :: #1e90ff\n\n[B v] tuşuna basıldığında :: hat #d400d4\nsimgeyi göster [§uzgun v] :: #1e90ff\ndizgi göster [Uzgun] :: #1e90ff\n\n[A+B v] tuşuna basıldığında :: hat #d400d4\nsimgeyi göster [§saskin v] :: #1e90ff",
-      "en": "on button [A v] pressed :: hat #d400d4\nshow icon [§mutlu v] :: #1e90ff\nshow string [Mutlu] :: #1e90ff\n\non button [B v] pressed :: hat #d400d4\nshow icon [§uzgun v] :: #1e90ff\nshow string [Uzgun] :: #1e90ff\n\non button [A+B v] pressed :: hat #d400d4\nshow icon [§saskin v] :: #1e90ff",
+      "en": "on button [A v] pressed :: hat #d400d4\nshow icon [§mutlu v] :: #1e90ff\nshow string [Happy] :: #1e90ff\n\non button [B v] pressed :: hat #d400d4\nshow icon [§uzgun v] :: #1e90ff\nshow string [Sad] :: #1e90ff\n\non button [A+B v] pressed :: hat #d400d4\nshow icon [§saskin v] :: #1e90ff",
       "mbsim": {
        "olaylar": {
         "A": [
@@ -171,7 +171,10 @@
          ],
          [
           "dizgi",
-          "Mutlu"
+          {
+           "tr": "Mutlu",
+           "en": "Happy"
+          }
          ]
         ],
         "B": [
@@ -185,7 +188,10 @@
          ],
          [
           "dizgi",
-          "Uzgun"
+          {
+           "tr": "Uzgun",
+           "en": "Sad"
+          }
          ]
         ],
         "AB": [

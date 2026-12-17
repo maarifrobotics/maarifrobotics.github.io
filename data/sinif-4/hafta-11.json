@@ -119,7 +119,7 @@
       "tip": "scratch",
       "dil": "microbit",
       "tr": "program başladığında :: hat #1e90ff\ndizgi göster [Ayse] :: #1e90ff\nled'leri göster [§a   ] :: #1e90ff\nled'leri göster [§b   ] :: #1e90ff\nled'leri göster [§c   ] :: #1e90ff",
-      "en": "on start :: hat #1e90ff\nshow string [Ayse] :: #1e90ff\nshow leds [§a   ] :: #1e90ff\nshow leds [§b   ] :: #1e90ff\nshow leds [§c   ] :: #1e90ff",
+      "en": "on start :: hat #1e90ff\nshow string [Emma] :: #1e90ff\nshow leds [§a   ] :: #1e90ff\nshow leds [§b   ] :: #1e90ff\nshow leds [§c   ] :: #1e90ff",
       "led": {
        "a": "0000000000111110000000000",
        "b": "0010000100111110010000100",
@@ -130,7 +130,10 @@
         "basla": [
          [
           "dizgi",
-          "Ayse"
+          {
+           "tr": "Ayse",
+           "en": "Emma"
+          }
          ],
          [
           "led",
@@ -181,13 +184,16 @@
       "tip": "scratch",
       "dil": "microbit",
       "tr": "program başladığında :: hat #1e90ff\ndizgi göster [Ayse] :: #1e90ff\n\nher zaman :: #1e90ff\nsimgeyi göster [§kalp v] :: #1e90ff\nduraklat \\(ms\\) (500 v) :: #1e90ff\nsimgeyi göster [§mutlu v] :: #1e90ff\nduraklat \\(ms\\) (500 v) :: #1e90ff\nend",
-      "en": "on start :: hat #1e90ff\nshow string [Ayse] :: #1e90ff\n\nforever :: #1e90ff\nshow icon [§kalp v] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nshow icon [§mutlu v] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nend",
+      "en": "on start :: hat #1e90ff\nshow string [Emma] :: #1e90ff\n\nforever :: #1e90ff\nshow icon [§kalp v] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nshow icon [§mutlu v] :: #1e90ff\npause \\(ms\\) (500 v) :: #1e90ff\nend",
       "mbsim": {
        "olaylar": {
         "basla": [
          [
           "dizgi",
-          "Ayse"
+          {
+           "tr": "Ayse",
+           "en": "Emma"
+          }
          ]
         ],
         "herzaman": [

@@ -90,7 +90,7 @@
       "tip": "scratch",
       "dil": "minecraft",
       "tr": "[barinak] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\nagent blok ayarla veya eşya [Tahta v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\nçağır BarınakYap :: #3455db\n\nfonksiyon BarınakYap :: hat #3455db\n(3) kere tekrarla :: #569138\n(4) kere tekrarla :: #569138\n(5) kere tekrarla :: #569138\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nistemci şu yönde [geri v] yerleştirsin :: #d83b01\nend\nistemci [sağ v] yönüne dönsün :: #d83b01\nend\nistemci [yukarı v] yönünde (1) kadar ilerlesin :: #d83b01\nend",
-      "en": "on chat command [barinak] :: hat #0078d7\nagent teleport to player :: #d83b01\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\ncall BarınakYap :: #3455db\n\nfunction BarınakYap :: hat #3455db\nrepeat (3) :: #569138\nrepeat (4) :: #569138\nrepeat (5) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [back v] :: #d83b01\nend\nagent turn [right v] :: #d83b01\nend\nagent move [up v] by (1) :: #d83b01\nend"
+      "en": "on chat command [shelter] :: hat #0078d7\nagent teleport to player :: #d83b01\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\ncall BuildShelter :: #3455db\n\nfunction BuildShelter :: hat #3455db\nrepeat (3) :: #569138\nrepeat (4) :: #569138\nrepeat (5) :: #569138\nagent move [forward v] by (1) :: #d83b01\nagent place [back v] :: #d83b01\nend\nagent turn [right v] :: #d83b01\nend\nagent move [up v] by (1) :: #d83b01\nend"
      },
      "cap": "<b>Şekil 23a: MakeCode&#x27;da barınak inşa eden kod. </b>Sohbete &quot;barinak&quot; yazıldığında Ajan oyuncunun yanına gelir, envanterine tahta alır ve &quot;BarınakYap&quot; fonksiyonunu çalıştırır. Fonksiyon her katta dört kenar boyunca beşer blok bırakır ve üç kat yükselir. Türkçe arayüzde Ajan blokları &quot;istemci&quot; adıyla görünür."
     }
@@ -141,7 +141,7 @@
       "tip": "scratch",
       "dil": "minecraft",
       "tr": "[cati] sohbet komutu kullanıldığında :: hat #0078d7\nagent blok ayarla veya eşya [Tahta v] sayı (64) yuva (1) :: #d83b01\nistemci (1) yuvasını etkin olarak belirlesin :: #d83b01\n(5) kere tekrarla :: #569138\n(5) kere tekrarla :: #569138\nistemci şu yönde [düşük v] yerleştirsin :: #d83b01\nistemci [ileri v] yönünde (1) kadar ilerlesin :: #d83b01\nend\nistemci [geri v] yönünde (5) kadar ilerlesin :: #d83b01\nistemci [sağ v] yönünde (1) kadar ilerlesin :: #d83b01\nend",
-      "en": "on chat command [cati] :: hat #0078d7\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (5) :: #569138\nrepeat (5) :: #569138\nagent place [down v] :: #d83b01\nagent move [forward v] by (1) :: #d83b01\nend\nagent move [back v] by (5) :: #d83b01\nagent move [right v] by (1) :: #d83b01\nend"
+      "en": "on chat command [roof] :: hat #0078d7\nagent set block or item [Planks v] count (64) in slot (1) :: #d83b01\nagent set active slot (1) :: #d83b01\nrepeat (5) :: #569138\nrepeat (5) :: #569138\nagent place [down v] :: #d83b01\nagent move [forward v] by (1) :: #d83b01\nend\nagent move [back v] by (5) :: #d83b01\nagent move [right v] by (1) :: #d83b01\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> \"cati\" komutu Ajan'ın tahta bloklarla barınağın üstüne 5x5'lik bir çatı örmesini sağlar.",
      "ek": true

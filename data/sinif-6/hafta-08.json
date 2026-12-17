@@ -101,7 +101,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Türkçe v] dilinde konuşmayı [2 v] saniyede tanı :: #e8348a\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı aç] içeriyor?> ise\ngörün\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı kapat] içeriyor?> ise\ngizlen\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nrecognize [Turkish v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [ışığı aç]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [ışığı kapat]?> then\nhide\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nrecognize [English v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [light on]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [light off]?> then\nhide\nend\nend"
      },
      "cap": "<b>Şekil 8b: Sesli komutla çalışan lamba kodu. </b>Döngünün her turunda mikrofon 2 saniye dinlenir ve söylenen söz Türkçe olarak metne çevrilir. Metin &quot;ışığı aç&quot; ifadesini içeriyorsa lamba kuklası görünür, &quot;ışığı kapat&quot; ifadesini içeriyorsa gizlenir."
     },
@@ -116,7 +116,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Türkçe v] dilinde konuşmayı [2 v] saniyede tanı :: #e8348a\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı aç] içeriyor?> ise\ngörün\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı kapat] içeriyor?> ise\ngizlen\nend\neğer <<(konuşma tanıma sonucu :: #e8348a) [ışığı] içeriyor?> değil> ise\n[Anlayamadım, tekrar söyler misin?] de\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nrecognize [Turkish v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [ışığı aç]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [ışığı kapat]?> then\nhide\nend\nif <not <(speech recognition result :: #e8348a) contains [ışığı]?>> then\nsay [Anlayamadım, tekrar söyler misin?]\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nrecognize [English v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [light on]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [light off]?> then\nhide\nend\nif <not <(speech recognition result :: #e8348a) contains [light]?>> then\nsay [I didn't understand, can you say it again?]\nend\nend"
      },
      "cap": "<b>Şekil 8c: Anlaşılmayan komutlar için önlem eklenmiş kod. </b>&quot;değil&quot; bloğu, içindeki koşulun tersini kontrol eder. Söylenen sözde &quot;ışığı&quot; kelimesi hiç geçmiyorsa kukla &quot;Anlayamadım, tekrar söyler misin?&quot; der. Böylece mikrofonun yanlış duyması veya ortam gürültüsü gibi sorunlarda kullanıcı bilgilendirilir."
     }
@@ -172,7 +172,7 @@
       "tip": "scratch",
       "dil": "mblock",
       "tr": "@greenFlag tıklandığında\nsürekli tekrarla\n[Türkçe v] dilinde konuşmayı [2 v] saniyede tanı :: #e8348a\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı aç] içeriyor?> ise\ngörün\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [ışığı kapat] içeriyor?> ise\ngizlen\nend\neğer <(konuşma tanıma sonucu :: #e8348a) [müzik çal] içeriyor?> ise\n[Dance Around v] sesini başlat\nend\nend",
-      "en": "when @greenFlag clicked\nforever\nrecognize [Turkish v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [ışığı aç]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [ışığı kapat]?> then\nhide\nend\nif <(speech recognition result :: #e8348a) contains [müzik çal]?> then\nstart sound [Dance Around v]\nend\nend"
+      "en": "when @greenFlag clicked\nforever\nrecognize [English v] speech in [2 v] seconds :: #e8348a\nif <(speech recognition result :: #e8348a) contains [light on]?> then\nshow\nend\nif <(speech recognition result :: #e8348a) contains [light off]?> then\nhide\nend\nif <(speech recognition result :: #e8348a) contains [play music]?> then\nstart sound [Dance Around v]\nend\nend"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Üçüncü komut olarak \"müzik çal\" söylendiğinde kukla bir ses çalar.",
      "ek": true

@@ -115,7 +115,7 @@
       "tip": "scratch",
       "dil": "minecraft",
       "tr": "[toplan] sohbet komutu kullanıldığında :: hat #0078d7\nistemci oyuncuya ışınlansın :: #d83b01\n\n[selam] sohbet komutu kullanıldığında :: hat #0078d7\n[Merhaba! Kodlarını bekliyorum.] deyin :: #0078d7",
-      "en": "on chat command [toplan] :: hat #0078d7\nagent teleport to player :: #d83b01\n\non chat command [selam] :: hat #0078d7\nsay [Merhaba! Kodlarını bekliyorum.] :: #0078d7"
+      "en": "on chat command [come] :: hat #0078d7\nagent teleport to player :: #d83b01\n\non chat command [hello] :: hat #0078d7\nsay [Hello! I'm waiting for your code.] :: #0078d7"
      },
      "cap": "<b>Şekil 19a: MakeCode&#x27;da ilk sohbet komutları. </b>&quot;toplan&quot; komutu Ajan&#x27;ı oyuncunun yanına getirir. &quot;selam&quot; komutu sohbet ekranına mesaj yazar. Türkçe arayüzde Ajan blokları &quot;istemci&quot; sözcüğüyle görünür."
     },
@@ -140,7 +140,7 @@
       "tip": "scratch",
       "dil": "minecraft",
       "tr": "[don] sohbet komutu kullanıldığında :: hat #0078d7\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01\nistemci [sağ v] yönüne dönsün :: #d83b01",
-      "en": "on chat command [don] :: hat #0078d7\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01"
+      "en": "on chat command [spin] :: hat #0078d7\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> \"don\" komutu Ajan'ı dört kez sağa döndürerek kendi etrafında tam bir tur attırır.",
      "ek": true
