@@ -1,11 +1,12 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261217a";
+const SURUM = "?v=20261217b";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
 // ================= DİL DESTEĞİ =================
 const METIN = {
   tr: {
+    tam_ekran: "Tam ekran", te_cik: "Çık", te_buyut: "Büyüt", te_kucult: "Küçült",
     menu_mufredat: "Müfredatlar",
     hero_ust: "Robotik Kodlama Müfredatı",
     hero_baslik: "3. sınıftan 12. sınıfa <span>robotik kodlama</span> müfredatları",
@@ -33,6 +34,7 @@ const METIN = {
     hafta_yok: "Bu haftanın detay sayfası henüz hazırlanmadı.",
   },
   en: {
+    tam_ekran: "Fullscreen", te_cik: "Exit", te_buyut: "Zoom in", te_kucult: "Zoom out",
     menu_mufredat: "Curricula",
     hero_ust: "Robotics & Coding Curriculum",
     hero_baslik: "<span>Robotics & coding</span> curricula from grade 3 to grade 12",
@@ -60,6 +62,7 @@ const METIN = {
     hafta_yok: "The detail page for this week is not ready yet.",
   },
   fr: {
+    tam_ekran: "Plein écran", te_cik: "Quitter", te_buyut: "Agrandir", te_kucult: "Réduire",
     menu_mufredat: "Programmes",
     hero_ust: "Programme de Robotique et Codage",
     hero_baslik: "Programmes de <span>robotique et codage</span> du CE2 à la terminale",
@@ -489,6 +492,8 @@ async function haftaSayfasi() {
     if (typeof PythonCalistir !== "undefined") PythonCalistir.bagla(document.getElementById("hicerik"), t);
     if (typeof ArduinoSim !== "undefined") ArduinoSim.bagla(document.getElementById("hicerik"), dil);
     if (typeof WebCalistir !== "undefined") WebCalistir.bagla(document.getElementById("hicerik"), dil);
+    // kod pencerelerinin düğmeleri eklendikten sonra: tam ekran düğmesi en sona gelsin
+    if (typeof TamEkran !== "undefined") TamEkran.bagla(document.getElementById("hicerik"), t);
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);

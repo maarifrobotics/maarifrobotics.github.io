@@ -171,7 +171,10 @@ const KodBloklari = (() => {
   // ---------- ipucu balonu ----------
   let ipucu;
   function goster(el) {
-    if (!ipucu) { ipucu = document.createElement("div"); ipucu.className = "kb-ipucu"; document.body.appendChild(ipucu); }
+    if (!ipucu) { ipucu = document.createElement("div"); ipucu.className = "kb-ipucu"; }
+    // tam ekrandayken balon tam ekrandaki alanın içinde olmalı, yoksa görünmez
+    const kap = typeof TamEkran !== "undefined" ? TamEkran.balonKabi() : document.body;
+    if (ipucu.parentNode !== kap) kap.appendChild(ipucu);
     ipucu.innerHTML = `<b>${el.dataset.b}</b><span>${el.dataset.a}</span>`;
     const r = el.getBoundingClientRect();
     ipucu.style.display = "block";
@@ -182,7 +185,7 @@ const KodBloklari = (() => {
     const alta = top < 8;
     if (alta) top = r.bottom + 12;
     ipucu.style.left = left + "px";
-    ipucu.style.top = top + window.scrollY + "px";
+    ipucu.style.top = top + "px";
     ipucu.classList.toggle("alta", alta);
     ipucu.style.setProperty("--ok", r.left + r.width / 2 - left + "px");
     document.querySelectorAll(".kb.secili").forEach((x) => x.classList.remove("secili"));
