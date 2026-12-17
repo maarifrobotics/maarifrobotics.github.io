@@ -125,7 +125,7 @@
        "spec": {
         "tip": "scratch",
         "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b",
-        "en": "when @greenFlag clicked\nset language to [Turkish v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [aç] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [kapat] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
+        "en": "when @greenFlag clicked\nset language to [English v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [open] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [close] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
        }
       }
      ],
@@ -138,12 +138,12 @@
         {
          "v": "aç",
          "tr": "🎤 \"aç\"",
-         "en": "🎤 \"aç\""
+         "en": "🎤 \"open\""
         },
         {
          "v": "kapat",
          "tr": "🎤 \"kapat\"",
-         "en": "🎤 \"kapat\""
+         "en": "🎤 \"close\""
         }
        ],
        "ilk": "",
@@ -212,7 +212,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "@greenFlag tıklandığında\ndili [Turkish v] olarak ayarla :: #0fbd8c\ndinlemeyi başlat :: #0fbd8c\n\n[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b",
-      "en": "when @greenFlag clicked\nset language to [Turkish v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [aç] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [kapat] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
+      "en": "when @greenFlag clicked\nset language to [English v] :: #0fbd8c\nstart listening :: #0fbd8c\n\nwhen I hear [open] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\n\nwhen I hear [close] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b"
      },
      "cap": "<b>Şekil 6b: Sesli komutla kapı kontrolü.</b> 1: Dil Türkçe seçilir ve dinleme başlatılır. 2: &quot;aç&quot; sözü duyulduğunda çalışan blok. 3: Servo 90 dereceye döner. 4: &quot;kapat&quot; sözü duyulduğunda çalışan blok. 5: Servo 0 dereceye döner."
     },
@@ -272,7 +272,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "[yarım] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (45) Yap :: #e5483b",
-      "en": "when I hear [yarım] :: hat #0fbd8c\nset servo motor port [1 v] angle (45) :: #e5483b"
+      "en": "when I hear [half] :: hat #0fbd8c\nset servo motor port [1 v] angle (45) :: #e5483b"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> \"yarım\" sözü duyulduğunda servo 45 dereceye döner ve kapı yarı açık kalır.",
      "ek": true
@@ -287,7 +287,7 @@
      "spec": {
       "tip": "scratch",
       "tr": "[aç] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (90) Yap :: #e5483b\nLED Kapı [2 v] Değeri [1 v] Ayarla :: #0e9a6c\n\n[kapat] ifadesini duyduğumda :: hat #0fbd8c\nServo Motor Kapı [1 v] Açısını (0) Yap :: #e5483b\nLED Kapı [2 v] Değeri [0 v] Ayarla :: #0e9a6c",
-      "en": "when I hear [aç] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\n\nwhen I hear [kapat] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c"
+      "en": "when I hear [open] :: hat #0fbd8c\nset servo motor port [1 v] angle (90) :: #e5483b\nset LED port [2 v] value [1 v] :: #0e9a6c\n\nwhen I hear [close] :: hat #0fbd8c\nset servo motor port [1 v] angle (0) :: #e5483b\nset LED port [2 v] value [0 v] :: #0e9a6c"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> \"aç\" komutunda Kapı 2'deki LED yanar, \"kapat\" komutunda söner.",
      "ek": true
