@@ -70,23 +70,28 @@
     },
     {
      "t": "kodsatir",
-     "h": "try:                                # hata çıkabilecek bölüm"
+     "h": "try:                                # hata çıkabilecek bölüm",
+     "en": "try:                                # the part that may cause an error"
     },
     {
      "t": "kodsatir",
-     "h": "    yas = int(input(&quot;Yaşınızı girin: &quot;))  # yaşı sayı olarak alır"
+     "h": "    yas = int(input(&quot;Yaşınızı girin: &quot;))  # yaşı sayı olarak alır",
+     "en": "    age = int(input(&quot;Enter your age: &quot;))  # gets the age as a number"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Gelecek yıl&quot;, yas + 1, &quot;olacaksınız.&quot;)  # sonucu yazdırır"
+     "h": "    print(&quot;Gelecek yıl&quot;, yas + 1, &quot;olacaksınız.&quot;)  # sonucu yazdırır",
+     "en": "    print(&quot;Next year you will be&quot;, age + 1)  # prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "except ValueError:                  # sayı yerine yazı girilirse"
+     "h": "except ValueError:                  # sayı yerine yazı girilirse",
+     "en": "except ValueError:                  # if text is entered instead of a number"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Lütfen sadece sayı girin!&quot;)  # uyarı yazdırır"
+     "h": "    print(&quot;Lütfen sadece sayı girin!&quot;)  # uyarı yazdırır",
+     "en": "    print(&quot;Please enter only a number!&quot;)  # prints a warning"
     },
     {
      "t": "li",
@@ -100,43 +105,53 @@
     },
     {
      "t": "kodsatir",
-     "h": "try:                                # hata çıkabilecek bölüm"
+     "h": "try:                                # hata çıkabilecek bölüm",
+     "en": "try:                                # the part that may cause an error"
     },
     {
      "t": "kodsatir",
-     "h": "    sayi = int(input(&quot;Bir sayı girin: &quot;))  # sayıyı alır"
+     "h": "    sayi = int(input(&quot;Bir sayı girin: &quot;))  # sayıyı alır",
+     "en": "    number = int(input(&quot;Enter a number: &quot;))  # gets the number"
     },
     {
      "t": "kodsatir",
-     "h": "    sonuc = 100 / sayi              # bölme yapar"
+     "h": "    sonuc = 100 / sayi              # bölme yapar",
+     "en": "    result = 100 / number           # does the division"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Sonuç:&quot;, sonuc)          # sonucu yazdırır"
+     "h": "    print(&quot;Sonuç:&quot;, sonuc)          # sonucu yazdırır",
+     "en": "    print(&quot;Result:&quot;, result)        # prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "except ValueError:                  # sayı yerine yazı girilirse"
+     "h": "except ValueError:                  # sayı yerine yazı girilirse",
+     "en": "except ValueError:                  # if text is entered instead of a number"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Bu bir sayı değil!&quot;)     # uyarı yazdırır"
+     "h": "    print(&quot;Bu bir sayı değil!&quot;)     # uyarı yazdırır",
+     "en": "    print(&quot;This is not a number!&quot;)  # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "except ZeroDivisionError:           # sıfıra bölünürse"
+     "h": "except ZeroDivisionError:           # sıfıra bölünürse",
+     "en": "except ZeroDivisionError:           # if divided by zero"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Sıfıra bölme yapılamaz!&quot;)  # uyarı yazdırır"
+     "h": "    print(&quot;Sıfıra bölme yapılamaz!&quot;)  # uyarı yazdırır",
+     "en": "    print(&quot;Cannot divide by zero!&quot;)  # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "finally:                            # her durumda çalışır"
+     "h": "finally:                            # her durumda çalışır",
+     "en": "finally:                            # runs in every case"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;İşlem tamamlandı.&quot;)      # bitiş mesajı"
+     "h": "    print(&quot;İşlem tamamlandı.&quot;)      # bitiş mesajı",
+     "en": "    print(&quot;Operation complete.&quot;)    # end message"
     },
     {
      "t": "li",
@@ -145,31 +160,38 @@
     },
     {
      "t": "kodsatir",
-     "h": "try:                                # hata çıkabilecek bölüm"
+     "h": "try:                                # hata çıkabilecek bölüm",
+     "en": "try:                                # the part that may cause an error"
     },
     {
      "t": "kodsatir",
-     "h": "    # dosyayı okumak için açar"
+     "h": "    # dosyayı okumak için açar",
+     "en": "    # opens the file for reading"
     },
     {
      "t": "kodsatir",
-     "h": "    with open(&quot;notlar.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+     "h": "    with open(&quot;notlar.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:",
+     "en": "    with open(&quot;grades.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as data_file:"
     },
     {
      "t": "kodsatir",
-     "h": "        print(dosya.read())         # dosyanın tamamını yazdırır"
+     "h": "        print(dosya.read())         # dosyanın tamamını yazdırır",
+     "en": "        print(data_file.read())     # prints the whole file"
     },
     {
      "t": "kodsatir",
-     "h": "except FileNotFoundError:           # dosya yoksa"
+     "h": "except FileNotFoundError:           # dosya yoksa",
+     "en": "except FileNotFoundError:           # if the file does not exist"
     },
     {
      "t": "kodsatir",
-     "h": "    # uyarı yazdırır"
+     "h": "    # uyarı yazdırır",
+     "en": "    # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Dosya bulunamadı. Önce kayıt eklemelisiniz.&quot;)"
+     "h": "    print(&quot;Dosya bulunamadı. Önce kayıt eklemelisiniz.&quot;)",
+     "en": "    print(&quot;File not found. You must add a record first.&quot;)"
     },
     {
      "t": "li",
@@ -178,35 +200,43 @@
     },
     {
      "t": "kodsatir",
-     "h": "while True:                         # çıkılana kadar döner"
+     "h": "while True:                         # çıkılana kadar döner",
+     "en": "while True:                         # repeats until it is exited"
     },
     {
      "t": "kodsatir",
-     "h": "    try:                            # hata çıkabilecek bölüm"
+     "h": "    try:                            # hata çıkabilecek bölüm",
+     "en": "    try:                            # the part that may cause an error"
     },
     {
      "t": "kodsatir",
-     "h": "        yas = int(input(&quot;Yaşınızı girin: &quot;))  # yaşı sayı olarak alır"
+     "h": "        yas = int(input(&quot;Yaşınızı girin: &quot;))  # yaşı sayı olarak alır",
+     "en": "        age = int(input(&quot;Enter your age: &quot;))  # gets the age as a number"
     },
     {
      "t": "kodsatir",
-     "h": "        break                      # sayı geldiyse döngüden çık"
+     "h": "        break                      # sayı geldiyse döngüden çık",
+     "en": "        break                       # if a number came, exit the loop"
     },
     {
      "t": "kodsatir",
-     "h": "    except ValueError:              # sayı yerine yazı girilirse"
+     "h": "    except ValueError:              # sayı yerine yazı girilirse",
+     "en": "    except ValueError:              # if text is entered instead of a number"
     },
     {
      "t": "kodsatir",
-     "h": "        # uyarı yazdırır"
+     "h": "        # uyarı yazdırır",
+     "en": "        # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Lütfen sadece sayı girin, tekrar deneyin.&quot;)"
+     "h": "        print(&quot;Lütfen sadece sayı girin, tekrar deneyin.&quot;)",
+     "en": "        print(&quot;Please enter only a number, try again.&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Gelecek yıl&quot;, yas + 1, &quot;olacaksınız.&quot;)  # sonucu yazdırır"
+     "h": "print(&quot;Gelecek yıl&quot;, yas + 1, &quot;olacaksınız.&quot;)  # sonucu yazdırır",
+     "en": "print(&quot;Next year you will be&quot;, age + 1)  # prints the result"
     },
     {
      "t": "li",

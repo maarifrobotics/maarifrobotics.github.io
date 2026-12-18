@@ -131,7 +131,8 @@
     {
      "t": "img",
      "src": "gorseller/img001.jpg",
-     "cap": "<b>Şekil 9a: Metre birimli şablonun seçilmesi</b>"
+     "cap": "<b>Şekil 9a: Metre birimli şablonun seçilmesi</b>",
+     "src_en": "gorseller/en/img001.jpg"
     },
     {
      "t": "li",
@@ -141,7 +142,8 @@
     {
      "t": "img",
      "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 9b: SketchUp Free arayüzü</b>"
+     "cap": "<b>Şekil 9b: SketchUp Free arayüzü</b>",
+     "src_en": "gorseller/en/img002.jpg"
     }
    ]
   },
@@ -182,7 +184,8 @@
     {
      "t": "img",
      "src": "gorseller/img003.jpg",
-     "cap": "<b>Şekil 9c: Dikdörtgen çizimi</b>"
+     "cap": "<b>Şekil 9c: Dikdörtgen çizimi</b>",
+     "src_en": "gorseller/en/img003.jpg"
     },
     {
      "t": "li",
@@ -192,7 +195,8 @@
     {
      "t": "img",
      "src": "gorseller/img004.jpg",
-     "cap": "<b>Şekil 9d: Push/Pull ile oluşan kutu</b>"
+     "cap": "<b>Şekil 9d: Push/Pull ile oluşan kutu</b>",
+     "src_en": "gorseller/en/img004.jpg"
     },
     {
      "t": "li",
@@ -207,7 +211,8 @@
     {
      "t": "img",
      "src": "gorseller/img005.jpg",
-     "cap": "<b>Şekil 9f: Kaydetme penceresi</b>"
+     "cap": "<b>Şekil 9f: Kaydetme penceresi</b>",
+     "src_en": "gorseller/en/img005.jpg"
     },
     {
      "t": "li",
@@ -232,7 +237,8 @@
     {
      "t": "img",
      "src": "gorseller/img006.jpg",
-     "cap": "<b>Şekil 9e: Arama kutusundan görünüm seçme</b>"
+     "cap": "<b>Şekil 9e: Arama kutusundan görünüm seçme</b>",
+     "src_en": "gorseller/en/img006.jpg"
     }
    ]
   },

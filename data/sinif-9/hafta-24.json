@@ -78,95 +78,118 @@
     },
     {
      "t": "kodsatir",
-     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler"
+     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler",
+     "en": "#include &lt;SoftwareSerial.h&gt;         // adds the SoftwareSerial library"
     },
     {
      "t": "kodsatir",
-     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler"
+     "h": "#include &lt;Servo.h&gt;                  // Servo kütüphanesini ekler",
+     "en": "#include &lt;Servo.h&gt;                  // adds the Servo library"
     },
     {
      "t": "kodsatir",
-     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
+     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3",
+     "en": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
     },
     {
      "t": "kodsatir",
-     "h": "Servo servo;                        // servo nesnesi oluşturur"
+     "h": "Servo servo;                        // servo nesnesi oluşturur",
+     "en": "Servo servo;                        // creates the servo object"
     },
     {
      "t": "kodsatir",
-     "h": "int ledPin = 6;                     // 6 numaralı pin"
+     "h": "int ledPin = 6;                     // 6 numaralı pin",
+     "en": "int ledPin = 6;                     // pin number 6"
     },
     {
      "t": "kodsatir",
-     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+     "h": "void setup() {                      // başlangıçta bir kez çalışır",
+     "en": "void setup() {                      // runs once at the start"
     },
     {
      "t": "kodsatir",
-     "h": "  pinMode(ledPin, OUTPUT);          // ledPin pinini çıkış yapar"
+     "h": "  pinMode(ledPin, OUTPUT);          // ledPin pinini çıkış yapar",
+     "en": "  pinMode(ledPin, OUTPUT);          // makes ledPin an output"
     },
     {
      "t": "kodsatir",
-     "h": "  servo.attach(10);                 // servo 10. pine bağlı"
+     "h": "  servo.attach(10);                 // servo 10. pine bağlı",
+     "en": "  servo.attach(10);                 // the servo is on pin 10"
     },
     {
      "t": "kodsatir",
-     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır"
+     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır",
+     "en": "  // starts bluetooth communication at 9600"
     },
     {
      "t": "kodsatir",
-     "h": "  bluetooth.begin(9600);"
+     "h": "  bluetooth.begin(9600);",
+     "en": "  bluetooth.begin(9600);"
     },
     {
      "t": "kodsatir",
-     "h": "  bluetooth.setTimeout(50);         // sayı bekleme süresi 50 ms"
+     "h": "  bluetooth.setTimeout(50);         // sayı bekleme süresi 50 ms",
+     "en": "  bluetooth.setTimeout(50);         // waits 50 ms for the number"
     },
     {
      "t": "kodsatir",
-     "h": "}"
+     "h": "}",
+     "en": "}"
     },
     {
      "t": "kodsatir",
-     "h": "void loop() {                       // sürekli tekrar eder"
+     "h": "void loop() {                       // sürekli tekrar eder",
+     "en": "void loop() {                       // repeats continuously"
     },
     {
      "t": "kodsatir",
-     "h": "  if (bluetooth.available() &gt; 0) {  // telefondan veri geldi mi?"
+     "h": "  if (bluetooth.available() &gt; 0) {  // telefondan veri geldi mi?",
+     "en": "  if (bluetooth.available() &gt; 0) {  // has data come from the phone?"
     },
     {
      "t": "kodsatir",
-     "h": "    char komut = bluetooth.read();  // komut harfini okur"
+     "h": "    char komut = bluetooth.read();  // komut harfini okur",
+     "en": "    char command = bluetooth.read();  // reads the command letter"
     },
     {
      "t": "kodsatir",
-     "h": "    int deger = bluetooth.parseInt();  // arkasındaki sayıyı okur"
+     "h": "    int deger = bluetooth.parseInt();  // arkasındaki sayıyı okur",
+     "en": "    int value = bluetooth.parseInt();  // reads the number after it"
     },
     {
      "t": "kodsatir",
-     "h": "    if (komut == &#x27;L&#x27;) {             // L: LED parlaklığı"
+     "h": "    if (komut == &#x27;L&#x27;) {             // L: LED parlaklığı",
+     "en": "    if (command == &#x27;L&#x27;) {           // L: LED brightness"
     },
     {
      "t": "kodsatir",
-     "h": "      analogWrite(ledPin, deger);   // LED parlaklığını ayarlar"
+     "h": "      analogWrite(ledPin, deger);   // LED parlaklığını ayarlar",
+     "en": "      analogWrite(ledPin, value);   // sets the LED brightness"
     },
     {
      "t": "kodsatir",
-     "h": "    } else if (komut == &#x27;S&#x27;) {      // S: servo açısı"
+     "h": "    } else if (komut == &#x27;S&#x27;) {      // S: servo açısı",
+     "en": "    } else if (command == &#x27;S&#x27;) {    // S: servo angle"
     },
     {
      "t": "kodsatir",
-     "h": "      servo.write(deger);           // servoyu bu açıya çevirir"
+     "h": "      servo.write(deger);           // servoyu bu açıya çevirir",
+     "en": "      servo.write(value);           // turns the servo to this angle"
     },
     {
      "t": "kodsatir",
-     "h": "    }"
+     "h": "    }",
+     "en": "    }"
     },
     {
      "t": "kodsatir",
-     "h": "  }"
+     "h": "  }",
+     "en": "  }"
     },
     {
      "t": "kodsatir",
-     "h": "}"
+     "h": "}",
+     "en": "}"
     },
     {
      "t": "li",
@@ -186,7 +209,8 @@
     {
      "t": "img",
      "src": "gorseller/img050.jpg",
-     "cap": "<b>Şekil 24a: </b>Kaydırıcı blokları. Slider_Led hareket edince değer etikete yazılır ve bağlantı varsa &quot;L&quot; + değer + satır sonu gönderilir. Slider_Servo aynı yapıyla &quot;S&quot; komutunu gönderir."
+     "cap": "<b>Şekil 24a: </b>Kaydırıcı blokları. Slider_Led hareket edince değer etikete yazılır ve bağlantı varsa &quot;L&quot; + değer + satır sonu gönderilir. Slider_Servo aynı yapıyla &quot;S&quot; komutunu gönderir.",
+     "src_en": "gorseller/en/img050.jpg"
     }
    ]
   },

@@ -60,15 +60,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "notlar = [85, 70, 92, 64, 78]       # beş notluk liste"
+     "h": "notlar = [85, 70, 92, 64, 78]       # beş notluk liste",
+     "en": "marks = [85, 70, 92, 64, 78]        # list of five marks"
     },
     {
      "t": "kodsatir",
-     "h": "isimler = [&quot;Ali&quot;, &quot;Ayşe&quot;, &quot;Mehmet&quot;]  # metin listesi"
+     "h": "isimler = [&quot;Ali&quot;, &quot;Ayşe&quot;, &quot;Mehmet&quot;]  # metin listesi",
+     "en": "names = [&quot;Ali&quot;, &quot;Ayşe&quot;, &quot;Mehmet&quot;]   # list of texts"
     },
     {
      "t": "kodsatir",
-     "h": "karisik = [&quot;Zeynep&quot;, 16, 1.65, True]  # farklı tiplerden liste"
+     "h": "karisik = [&quot;Zeynep&quot;, 16, 1.65, True]  # farklı tiplerden liste",
+     "en": "mixed = [&quot;Zeynep&quot;, 16, 1.65, True]  # list of different types"
     },
     {
      "t": "li",
@@ -77,19 +80,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(notlar[0])     # 85  → ilk eleman"
+     "h": "print(notlar[0])     # 85  → ilk eleman",
+     "en": "print(marks[0])      # 85  → first element"
     },
     {
      "t": "kodsatir",
-     "h": "print(notlar[2])     # 92  → üçüncü eleman"
+     "h": "print(notlar[2])     # 92  → üçüncü eleman",
+     "en": "print(marks[2])      # 92  → third element"
     },
     {
      "t": "kodsatir",
-     "h": "print(notlar[-1])    # 78  → son eleman"
+     "h": "print(notlar[-1])    # 78  → son eleman",
+     "en": "print(marks[-1])     # 78  → last element"
     },
     {
      "t": "kodsatir",
-     "h": "print(len(notlar))   # 5   → eleman sayısı"
+     "h": "print(len(notlar))   # 5   → eleman sayısı",
+     "en": "print(len(marks))    # 5   → number of elements"
     },
     {
      "t": "li",
@@ -143,27 +150,33 @@
     },
     {
      "t": "kodsatir",
-     "h": "# Doğrudan elemanları gezme"
+     "h": "# Doğrudan elemanları gezme",
+     "en": "# Going through the elements directly"
     },
     {
      "t": "kodsatir",
-     "h": "for not_degeri in notlar:  # listedeki her notu sırayla alır"
+     "h": "for not_degeri in notlar:  # listedeki her notu sırayla alır",
+     "en": "for mark in marks:                  # takes each mark in the list in turn"
     },
     {
      "t": "kodsatir",
-     "h": "    print(not_degeri)               # notu yazdırır"
+     "h": "    print(not_degeri)               # notu yazdırır",
+     "en": "    print(mark)                     # prints the mark"
     },
     {
      "t": "kodsatir",
-     "h": "# İndeksle gezme (sıra numarası gerekiyorsa)"
+     "h": "# İndeksle gezme (sıra numarası gerekiyorsa)",
+     "en": "# Going through with indexes (if the position number is needed)"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(len(notlar)):        # her indeks için tekrar eder"
+     "h": "for i in range(len(notlar)):        # her indeks için tekrar eder",
+     "en": "for i in range(len(marks)):         # repeats for each index"
     },
     {
      "t": "kodsatir",
-     "h": "    print(i + 1, &quot;. not:&quot;, notlar[i])  # sıra numarasıyla yazdırır"
+     "h": "    print(i + 1, &quot;. not:&quot;, notlar[i])  # sıra numarasıyla yazdırır",
+     "en": "    print(i + 1, &quot;. mark:&quot;, marks[i])  # prints with the position number"
     },
     {
      "t": "li",
@@ -198,59 +211,73 @@
     },
     {
      "t": "kodsatir",
-     "h": "notlar = []  # boş not listesi oluşturur"
+     "h": "notlar = []  # boş not listesi oluşturur",
+     "en": "marks = []                        # creates an empty list of marks"
     },
     {
      "t": "kodsatir",
-     "h": "# öğrenci sayısını sorar"
+     "h": "# öğrenci sayısını sorar",
+     "en": "# asks for the number of students"
     },
     {
      "t": "kodsatir",
-     "h": "kisi_sayisi = int(input(&quot;Kaç öğrenci var? &quot;))"
+     "h": "kisi_sayisi = int(input(&quot;Kaç öğrenci var? &quot;))",
+     "en": "student_count = int(input(&quot;How many students are there? &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(kisi_sayisi):  # her öğrenci için tekrar eder"
+     "h": "for i in range(kisi_sayisi):  # her öğrenci için tekrar eder",
+     "en": "for i in range(student_count):    # repeats for each student"
     },
     {
      "t": "kodsatir",
-     "h": "    # öğrencinin notunu sorar"
+     "h": "    # öğrencinin notunu sorar",
+     "en": "    # asks for the student&#x27;s mark"
     },
     {
      "t": "kodsatir",
-     "h": "    yeni_not = float(input(str(i + 1) + &quot;. öğrencinin notu: &quot;))"
+     "h": "    yeni_not = float(input(str(i + 1) + &quot;. öğrencinin notu: &quot;))",
+     "en": "    new_mark = float(input(&quot;Mark of student &quot; + str(i + 1) + &quot;: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "    notlar.append(yeni_not)         # notu listeye ekler"
+     "h": "    notlar.append(yeni_not)         # notu listeye ekler",
+     "en": "    marks.append(new_mark)        # adds the mark to the list"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Girilen notlar:&quot;, notlar)    # listeyi yazdırır"
+     "h": "print(&quot;Girilen notlar:&quot;, notlar)    # listeyi yazdırır",
+     "en": "print(&quot;Marks entered:&quot;, marks)    # prints the list"
     },
     {
      "t": "kodsatir",
-     "h": "# ortalamayı yazdırır"
+     "h": "# ortalamayı yazdırır",
+     "en": "# prints the average"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Ortalama:&quot;, sum(notlar) / len(notlar))"
+     "h": "print(&quot;Ortalama:&quot;, sum(notlar) / len(notlar))",
+     "en": "print(&quot;Average:&quot;, sum(marks) / len(marks))"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;En yüksek:&quot;, max(notlar))    # en büyük notu yazdırır"
+     "h": "print(&quot;En yüksek:&quot;, max(notlar))    # en büyük notu yazdırır",
+     "en": "print(&quot;Highest:&quot;, max(marks))     # prints the highest mark"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;En düşük:&quot;, min(notlar))     # en küçük notu yazdırır"
+     "h": "print(&quot;En düşük:&quot;, min(notlar))     # en küçük notu yazdırır",
+     "en": "print(&quot;Lowest:&quot;, min(marks))      # prints the smallest mark"
     },
     {
      "t": "kodsatir",
-     "h": "notlar.sort()  # listeyi küçükten büyüğe sıralar"
+     "h": "notlar.sort()  # listeyi küçükten büyüğe sıralar",
+     "en": "marks.sort()                      # sorts the list from smallest to largest"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Sıralanmış hâli:&quot;, notlar)   # sıralı listeyi yazdırır"
+     "h": "print(&quot;Sıralanmış hâli:&quot;, notlar)   # sıralı listeyi yazdırır",
+     "en": "print(&quot;Sorted:&quot;, marks)           # prints the sorted list"
     },
     {
      "t": "li",
@@ -269,31 +296,38 @@
     },
     {
      "t": "kodsatir",
-     "h": "gecen = 0                           # geçen sayacı"
+     "h": "gecen = 0                           # geçen sayacı",
+     "en": "passed = 0                          # pass counter"
     },
     {
      "t": "kodsatir",
-     "h": "for n in notlar:                    # her notu sırayla alır"
+     "h": "for n in notlar:                    # her notu sırayla alır",
+     "en": "for n in marks:                     # takes each mark in turn"
     },
     {
      "t": "kodsatir",
-     "h": "    if n &gt;= 50:                     # not 50 ve üstü mü?"
+     "h": "    if n &gt;= 50:                     # not 50 ve üstü mü?",
+     "en": "    if n &gt;= 50:                     # is the mark 50 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        gecen = gecen + 1           # sayacı bir artırır"
+     "h": "        gecen = gecen + 1           # sayacı bir artırır",
+     "en": "        passed = passed + 1         # increases the counter by one"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Geçen öğrenci sayısı:&quot;, gecen)  # geçenleri yazdırır"
+     "h": "print(&quot;Geçen öğrenci sayısı:&quot;, gecen)  # geçenleri yazdırır",
+     "en": "print(&quot;Number of students who passed:&quot;, passed)  # prints those who passed"
     },
     {
      "t": "kodsatir",
-     "h": "# kalanları yazdırır"
+     "h": "# kalanları yazdırır",
+     "en": "# prints those who failed"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Kalan öğrenci sayısı:&quot;, len(notlar) - gecen)"
+     "h": "print(&quot;Kalan öğrenci sayısı:&quot;, len(notlar) - gecen)",
+     "en": "print(&quot;Number of students who failed:&quot;, len(marks) - passed)"
     },
     {
      "t": "li",

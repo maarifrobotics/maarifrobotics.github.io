@@ -98,7 +98,8 @@
     {
      "t": "img",
      "src": "gorseller/img011.jpg",
-     "cap": "<b>Şekil 11a: Şerit metre ile ölçü ve kılavuz çizgi</b>"
+     "cap": "<b>Şekil 11a: Şerit metre ile ölçü ve kılavuz çizgi</b>",
+     "src_en": "gorseller/en/img011.jpg"
     },
     {
      "t": "li",
@@ -113,7 +114,8 @@
     {
      "t": "img",
      "src": "gorseller/img012.jpg",
-     "cap": "<b>Şekil 11b: Model Info → Length Units → Format</b>"
+     "cap": "<b>Şekil 11b: Model Info → Length Units → Format</b>",
+     "src_en": "gorseller/en/img012.jpg"
     }
    ]
   },

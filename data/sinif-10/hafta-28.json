@@ -103,12 +103,14 @@
     {
      "t": "img",
      "src": "gorseller/img057.jpg",
-     "cap": "<b>Şekil 28b: </b>Elektronik kart kutusu adım adım. Dış ölçü çizilir, yükseltilir, 2 mm ofsetle içi boşaltılır; kapak dili 0,3 mm pay bırakılarak küçültülür ve yan yüze USB deliği açılır."
+     "cap": "<b>Şekil 28b: </b>Elektronik kart kutusu adım adım. Dış ölçü çizilir, yükseltilir, 2 mm ofsetle içi boşaltılır; kapak dili 0,3 mm pay bırakılarak küçültülür ve yan yüze USB deliği açılır.",
+     "src_en": "gorseller/en/img057.jpg"
     },
     {
      "t": "img",
      "src": "gorseller/img058.jpg",
-     "cap": "<b>Şekil 28c: </b>Kapak ve montaj payı adım adım. Kapak plakası çizilir, 2,3 mm ofsetle dil işaretlenir ve 5 mm yükseltilir; kapak ters çevrilip kutuya oturtulur. Kesitte dil ile kutu duvarı arasındaki 0,3 mm boşluk görülür."
+     "cap": "<b>Şekil 28c: </b>Kapak ve montaj payı adım adım. Kapak plakası çizilir, 2,3 mm ofsetle dil işaretlenir ve 5 mm yükseltilir; kapak ters çevrilip kutuya oturtulur. Kesitte dil ile kutu duvarı arasındaki 0,3 mm boşluk görülür.",
+     "src_en": "gorseller/en/img058.jpg"
     },
     {
      "t": "li",

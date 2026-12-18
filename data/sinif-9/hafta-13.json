@@ -98,7 +98,8 @@
     {
      "t": "img",
      "src": "gorseller/img018.jpg",
-     "cap": "<b>Şekil 13a: Üst yüzeyin seçilmesi</b>"
+     "cap": "<b>Şekil 13a: Üst yüzeyin seçilmesi</b>",
+     "src_en": "gorseller/en/img018.jpg"
     },
     {
      "t": "li",
@@ -108,7 +109,8 @@
     {
      "t": "img",
      "src": "gorseller/img019.jpg",
-     "cap": "<b>Şekil 13b: Tavanı silinmiş oda</b>"
+     "cap": "<b>Şekil 13b: Tavanı silinmiş oda</b>",
+     "src_en": "gorseller/en/img019.jpg"
     },
     {
      "t": "li",
@@ -123,7 +125,8 @@
     {
      "t": "img",
      "src": "gorseller/img020.jpg",
-     "cap": "<b>Şekil 13c: 3D Warehouse kullanım şartları</b>"
+     "cap": "<b>Şekil 13c: 3D Warehouse kullanım şartları</b>",
+     "src_en": "gorseller/en/img020.jpg"
     },
     {
      "t": "li",
@@ -133,7 +136,8 @@
     {
      "t": "img",
      "src": "gorseller/img021.jpg",
-     "cap": "<b>Şekil 13d: 3D Warehouse arama sonuçları</b>"
+     "cap": "<b>Şekil 13d: 3D Warehouse arama sonuçları</b>",
+     "src_en": "gorseller/en/img021.jpg"
     },
     {
      "t": "li",
@@ -143,7 +147,8 @@
     {
      "t": "img",
      "src": "gorseller/img022.jpg",
-     "cap": "<b>Şekil 13e: Modelin zemine bırakılması</b>"
+     "cap": "<b>Şekil 13e: Modelin zemine bırakılması</b>",
+     "src_en": "gorseller/en/img022.jpg"
     },
     {
      "t": "li",
@@ -153,7 +158,8 @@
     {
      "t": "img",
      "src": "gorseller/img023.jpg",
-     "cap": "<b>Şekil 13f: Kütüphaneden eklenen sandalye</b>"
+     "cap": "<b>Şekil 13f: Kütüphaneden eklenen sandalye</b>",
+     "src_en": "gorseller/en/img023.jpg"
     }
    ]
   },

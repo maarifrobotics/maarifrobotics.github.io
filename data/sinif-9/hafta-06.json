@@ -65,23 +65,28 @@
     },
     {
      "t": "kodsatir",
-     "h": "def selamla():                      # fonksiyon tanımlar"
+     "h": "def selamla():                      # fonksiyon tanımlar",
+     "en": "def greet():   # defines a function"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Merhaba!&quot;)               # selam yazdırır"
+     "h": "    print(&quot;Merhaba!&quot;)               # selam yazdırır",
+     "en": "    print(&quot;Hello!&quot;)  # prints a greeting"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Programa hoş geldiniz.&quot;)  # karşılama yazdırır"
+     "h": "    print(&quot;Programa hoş geldiniz.&quot;)  # karşılama yazdırır",
+     "en": "    print(&quot;Welcome to the program.&quot;)  # prints a welcome"
     },
     {
      "t": "kodsatir",
-     "h": "selamla()      # fonksiyonu çağır"
+     "h": "selamla()      # fonksiyonu çağır",
+     "en": "greet()        # call the function"
     },
     {
      "t": "kodsatir",
-     "h": "selamla()      # istediğin kadar tekrar çağır"
+     "h": "selamla()      # istediğin kadar tekrar çağır",
+     "en": "greet()        # call it again as many times as you like"
     },
     {
      "t": "li",
@@ -90,19 +95,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "def selamla(isim):                  # isim parametresi alır"
+     "h": "def selamla(isim):                  # isim parametresi alır",
+     "en": "def greet(name):                    # takes a name parameter"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Merhaba&quot;, isim + &quot;!&quot;)    # gelen ismi selamlar"
+     "h": "    print(&quot;Merhaba&quot;, isim + &quot;!&quot;)    # gelen ismi selamlar",
+     "en": "    print(&quot;Hello&quot;, name + &quot;!&quot;)      # greets the given name"
     },
     {
      "t": "kodsatir",
-     "h": "selamla(&quot;Ayşe&quot;)                     # fonksiyonu &quot;Ayşe&quot; ile çağırır"
+     "h": "selamla(&quot;Ayşe&quot;)                     # fonksiyonu &quot;Ayşe&quot; ile çağırır",
+     "en": "greet(&quot;Ayşe&quot;)                       # calls the function with &quot;Ayşe&quot;"
     },
     {
      "t": "kodsatir",
-     "h": "selamla(&quot;Mehmet&quot;)  # fonksiyonu &quot;Mehmet&quot; ile çağırır"
+     "h": "selamla(&quot;Mehmet&quot;)  # fonksiyonu &quot;Mehmet&quot; ile çağırır",
+     "en": "greet(&quot;Mehmet&quot;)                     # calls the function with &quot;Mehmet&quot;"
     },
     {
      "t": "li",
@@ -111,31 +120,38 @@
     },
     {
      "t": "kodsatir",
-     "h": "def alan_hesapla(uzunluk, genislik):  # iki parametre alır"
+     "h": "def alan_hesapla(uzunluk, genislik):  # iki parametre alır",
+     "en": "def calculate_area(length, width):  # takes two parameters"
     },
     {
      "t": "kodsatir",
-     "h": "    sonuc = uzunluk * genislik      # alanı hesaplar"
+     "h": "    sonuc = uzunluk * genislik      # alanı hesaplar",
+     "en": "    result = length * width         # calculates the area"
     },
     {
      "t": "kodsatir",
-     "h": "    return sonuc                    # sonucu geri döndürür"
+     "h": "    return sonuc                    # sonucu geri döndürür",
+     "en": "    return result                   # returns the result"
     },
     {
      "t": "kodsatir",
-     "h": "oda1 = alan_hesapla(4, 5)           # dönen değeri değişkene koyar"
+     "h": "oda1 = alan_hesapla(4, 5)           # dönen değeri değişkene koyar",
+     "en": "room1 = calculate_area(4, 5)        # puts the returned value in a variable"
     },
     {
      "t": "kodsatir",
-     "h": "oda2 = alan_hesapla(3, 6)           # ikinci odanın alanı"
+     "h": "oda2 = alan_hesapla(3, 6)           # ikinci odanın alanı",
+     "en": "room2 = calculate_area(3, 6)        # area of the second room"
     },
     {
      "t": "kodsatir",
-     "h": "toplam = oda1 + oda2                # alanları toplar"
+     "h": "toplam = oda1 + oda2                # alanları toplar",
+     "en": "total = room1 + room2               # adds up the areas"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Toplam alan:&quot;, toplam, &quot;m²&quot;)  # toplam alanı yazdırır"
+     "h": "print(&quot;Toplam alan:&quot;, toplam, &quot;m²&quot;)  # toplam alanı yazdırır",
+     "en": "print(&quot;Total area:&quot;, total, &quot;m²&quot;)   # prints the total area"
     },
     {
      "t": "li",
@@ -165,19 +181,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "def kare_al(sayi):                  # sayının karesini bulur"
+     "h": "def kare_al(sayi):                  # sayının karesini bulur",
+     "en": "def square(number):                 # finds the square of the number"
     },
     {
      "t": "kodsatir",
-     "h": "    return sayi * sayi              # sonucu döndürür"
+     "h": "    return sayi * sayi              # sonucu döndürür",
+     "en": "    return number * number          # returns the result"
     },
     {
      "t": "kodsatir",
-     "h": "print(kare_al(7))     # 49"
+     "h": "print(kare_al(7))     # 49",
+     "en": "print(square(7))                    # 49"
     },
     {
      "t": "kodsatir",
-     "h": "print(kare_al(12))    # 144"
+     "h": "print(kare_al(12))    # 144",
+     "en": "print(square(12))                   # 144"
     },
     {
      "t": "li",
@@ -186,119 +206,148 @@
     },
     {
      "t": "kodsatir",
-     "h": "def notlari_al(kisi_sayisi):  # notları toplayan fonksiyon"
+     "h": "def notlari_al(kisi_sayisi):  # notları toplayan fonksiyon",
+     "en": "def get_marks(student_count):       # function that collects the marks"
     },
     {
      "t": "kodsatir",
-     "h": "    liste = []                      # boş liste"
+     "h": "    liste = []                      # boş liste",
+     "en": "    mark_list = []                  # empty list"
     },
     {
      "t": "kodsatir",
-     "h": "    # her öğrenci için tekrar eder"
+     "h": "    # her öğrenci için tekrar eder",
+     "en": "    # repeats for each student"
     },
     {
      "t": "kodsatir",
-     "h": "    for i in range(kisi_sayisi):"
+     "h": "    for i in range(kisi_sayisi):",
+     "en": "    for i in range(student_count):"
     },
     {
      "t": "kodsatir",
-     "h": "        # notu alır"
+     "h": "        # notu alır",
+     "en": "        # gets the mark"
     },
     {
      "t": "kodsatir",
-     "h": "        yeni = float(input(str(i + 1) + &quot;. not: &quot;))"
+     "h": "        yeni = float(input(str(i + 1) + &quot;. not: &quot;))",
+     "en": "        new_mark = float(input(&quot;Mark &quot; + str(i + 1) + &quot;: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "        liste.append(yeni)          # listeye ekler"
+     "h": "        liste.append(yeni)          # listeye ekler",
+     "en": "        mark_list.append(new_mark)  # adds it to the list"
     },
     {
      "t": "kodsatir",
-     "h": "    return liste                    # listeyi döndürür"
+     "h": "    return liste                    # listeyi döndürür",
+     "en": "    return mark_list                # returns the list"
     },
     {
      "t": "kodsatir",
-     "h": "def ortalama_hesapla(liste):        # ortalama bulan fonksiyon"
+     "h": "def ortalama_hesapla(liste):        # ortalama bulan fonksiyon",
+     "en": "def calculate_average(mark_list):   # function that finds the average"
     },
     {
      "t": "kodsatir",
-     "h": "    return sum(liste) / len(liste)  # ortalamayı döndürür"
+     "h": "    return sum(liste) / len(liste)  # ortalamayı döndürür",
+     "en": "    return sum(mark_list) / len(mark_list)  # returns the average"
     },
     {
      "t": "kodsatir",
-     "h": "def harf_notu(ortalama):  # harf notu bulan fonksiyon"
+     "h": "def harf_notu(ortalama):  # harf notu bulan fonksiyon",
+     "en": "def letter_grade(average):          # function that finds the letter grade"
     },
     {
      "t": "kodsatir",
-     "h": "    if ortalama &gt;= 85:              # 85 ve üstü mü?"
+     "h": "    if ortalama &gt;= 85:              # 85 ve üstü mü?",
+     "en": "    if average &gt;= 85:               # 85 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;A&quot;                  # A döndürür"
+     "h": "        return &quot;A&quot;                  # A döndürür",
+     "en": "        return &quot;A&quot;                  # returns A"
     },
     {
      "t": "kodsatir",
-     "h": "    elif ortalama &gt;= 70:            # değilse 70 ve üstü mü?"
+     "h": "    elif ortalama &gt;= 70:            # değilse 70 ve üstü mü?",
+     "en": "    elif average &gt;= 70:             # if not, 70 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;B&quot;                  # B döndürür"
+     "h": "        return &quot;B&quot;                  # B döndürür",
+     "en": "        return &quot;B&quot;                  # returns B"
     },
     {
      "t": "kodsatir",
-     "h": "    elif ortalama &gt;= 55:            # değilse 55 ve üstü mü?"
+     "h": "    elif ortalama &gt;= 55:            # değilse 55 ve üstü mü?",
+     "en": "    elif average &gt;= 55:             # if not, 55 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;C&quot;                  # C döndürür"
+     "h": "        return &quot;C&quot;                  # C döndürür",
+     "en": "        return &quot;C&quot;                  # returns C"
     },
     {
      "t": "kodsatir",
-     "h": "    else:"
+     "h": "    else:",
+     "en": "    else:"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;F&quot;                  # F döndürür"
+     "h": "        return &quot;F&quot;                  # F döndürür",
+     "en": "        return &quot;F&quot;                  # returns F"
     },
     {
      "t": "kodsatir",
-     "h": "def sonuc_yazdir(liste):  # sonuçları yazdıran fonksiyon"
+     "h": "def sonuc_yazdir(liste):  # sonuçları yazdıran fonksiyon",
+     "en": "def print_results(mark_list):       # function that prints the results"
     },
     {
      "t": "kodsatir",
-     "h": "    ort = ortalama_hesapla(liste)   # ortalamayı hesaplatır"
+     "h": "    ort = ortalama_hesapla(liste)   # ortalamayı hesaplatır",
+     "en": "    avg = calculate_average(mark_list)  # gets the average calculated"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Notlar:&quot;, liste)         # notları yazdırır"
+     "h": "    print(&quot;Notlar:&quot;, liste)         # notları yazdırır",
+     "en": "    print(&quot;Marks:&quot;, mark_list)      # prints the marks"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Ortalama:&quot;, round(ort, 2))  # ortalamayı yazdırır"
+     "h": "    print(&quot;Ortalama:&quot;, round(ort, 2))  # ortalamayı yazdırır",
+     "en": "    print(&quot;Average:&quot;, round(avg, 2))  # prints the average"
     },
     {
      "t": "kodsatir",
-     "h": "    # harf notunu yazdırır"
+     "h": "    # harf notunu yazdırır",
+     "en": "    # prints the letter grade"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Harf notu:&quot;, harf_notu(ort))"
+     "h": "    print(&quot;Harf notu:&quot;, harf_notu(ort))",
+     "en": "    print(&quot;Letter grade:&quot;, letter_grade(avg))"
     },
     {
      "t": "kodsatir",
-     "h": "# Ana program"
+     "h": "# Ana program",
+     "en": "# Main program"
     },
     {
      "t": "kodsatir",
-     "h": "sayi = int(input(&quot;Kaç not girilecek? &quot;))  # not sayısını sorar"
+     "h": "sayi = int(input(&quot;Kaç not girilecek? &quot;))  # not sayısını sorar",
+     "en": "number = int(input(&quot;How many marks will be entered? &quot;))  # asks for the number of marks"
     },
     {
      "t": "kodsatir",
-     "h": "notlar = notlari_al(sayi)           # notları toplatır"
+     "h": "notlar = notlari_al(sayi)           # notları toplatır",
+     "en": "marks = get_marks(number)           # gets the marks collected"
     },
     {
      "t": "kodsatir",
-     "h": "sonuc_yazdir(notlar)                # sonuçları yazdırtır"
+     "h": "sonuc_yazdir(notlar)                # sonuçları yazdırtır",
+     "en": "print_results(marks)                # gets the results printed"
     },
     {
      "t": "li",

@@ -72,7 +72,8 @@
     {
      "t": "img",
      "src": "gorseller/img044.jpg",
-     "cap": "<b>Şekil 24a: </b>SketchUp Free ana sayfası: Create new yanındaki oktan birimi belirlenmiş bir şablon, örneğin Decimal - Centimeters, seçilir."
+     "cap": "<b>Şekil 24a: </b>SketchUp Free ana sayfası: Create new yanındaki oktan birimi belirlenmiş bir şablon, örneğin Decimal - Centimeters, seçilir.",
+     "src_en": "gorseller/en/img044.jpg"
     },
     {
      "t": "li",
@@ -117,7 +118,8 @@
     {
      "t": "img",
      "src": "gorseller/img045.jpg",
-     "cap": "<b>Şekil 24b: </b>Dikdörtgen aracıyla ilk köşeye tıklandıktan sonra 100cm,50cm yazılıp Enter’a basılır. Değer sağ alttaki Dimensions kutusunda görünür."
+     "cap": "<b>Şekil 24b: </b>Dikdörtgen aracıyla ilk köşeye tıklandıktan sonra 100cm,50cm yazılıp Enter’a basılır. Değer sağ alttaki Dimensions kutusunda görünür.",
+     "src_en": "gorseller/en/img045.jpg"
     },
     {
      "t": "li",
@@ -127,7 +129,8 @@
     {
      "t": "img",
      "src": "gorseller/img046.jpg",
-     "cap": "<b>Şekil 24c: </b>Masa modeli adım adım (SketchUp Free ekran görüntüleri). Her adımda klavyeden yazılan değer sağ alttaki ölçü kutusunda görünür (turuncu çerçeve)."
+     "cap": "<b>Şekil 24c: </b>Masa modeli adım adım (SketchUp Free ekran görüntüleri). Her adımda klavyeden yazılan değer sağ alttaki ölçü kutusunda görünür (turuncu çerçeve).",
+     "src_en": "gorseller/en/img046.jpg"
     }
    ]
   },

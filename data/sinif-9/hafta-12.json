@@ -72,7 +72,8 @@
     {
      "t": "img",
      "src": "gorseller/img013.jpg",
-     "cap": "<b>Şekil 12a: Sağ tık menüsünde Make Group</b>"
+     "cap": "<b>Şekil 12a: Sağ tık menüsünde Make Group</b>",
+     "src_en": "gorseller/en/img013.jpg"
     },
     {
      "t": "li",
@@ -82,7 +83,8 @@
     {
      "t": "img",
      "src": "gorseller/img014.jpg",
-     "cap": "<b>Şekil 12b: Entity Info panelinde Solid Group</b>"
+     "cap": "<b>Şekil 12b: Entity Info panelinde Solid Group</b>",
+     "src_en": "gorseller/en/img014.jpg"
     },
     {
      "t": "li",
@@ -127,7 +129,8 @@
     {
      "t": "img",
      "src": "gorseller/img015.jpg",
-     "cap": "<b>Şekil 12c: Create Component penceresi</b>"
+     "cap": "<b>Şekil 12c: Create Component penceresi</b>",
+     "src_en": "gorseller/en/img015.jpg"
     },
     {
      "t": "li",
@@ -152,7 +155,8 @@
     {
      "t": "img",
      "src": "gorseller/img016.jpg",
-     "cap": "<b>Şekil 12d: Materials paneli ve tuğla uygulanmış grup</b>"
+     "cap": "<b>Şekil 12d: Materials paneli ve tuğla uygulanmış grup</b>",
+     "src_en": "gorseller/en/img016.jpg"
     },
     {
      "t": "li",
@@ -167,7 +171,8 @@
     {
      "t": "img",
      "src": "gorseller/img017.jpg",
-     "cap": "<b>Şekil 12e: Shadows paneli</b>"
+     "cap": "<b>Şekil 12e: Shadows paneli</b>",
+     "src_en": "gorseller/en/img017.jpg"
     }
    ]
   },

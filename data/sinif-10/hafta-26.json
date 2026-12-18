@@ -67,7 +67,8 @@
     {
      "t": "img",
      "src": "gorseller/img050.jpg",
-     "cap": "<b>Şekil 26a: </b>Oda modelinin kurulması. Zemin, arka duvar, sol duvar ve masa sırayla çizilir; her biri ayrı grup yapılır. Böylece parçalar birbirine yapışmaz ve sonraki adımlarda etiketlenebilir."
+     "cap": "<b>Şekil 26a: </b>Oda modelinin kurulması. Zemin, arka duvar, sol duvar ve masa sırayla çizilir; her biri ayrı grup yapılır. Böylece parçalar birbirine yapışmaz ve sonraki adımlarda etiketlenebilir.",
+     "src_en": "gorseller/en/img050.jpg"
     },
     {
      "t": "li",
@@ -82,7 +83,8 @@
     {
      "t": "img",
      "src": "gorseller/img051.jpg",
-     "cap": "<b>Şekil 26b: </b>Sağdaki Tags paneli: + ile yeni etiket eklenir. Göz simgesi etiketteki nesneleri gizler veya gösterir."
+     "cap": "<b>Şekil 26b: </b>Sağdaki Tags paneli: + ile yeni etiket eklenir. Göz simgesi etiketteki nesneleri gizler veya gösterir.",
+     "src_en": "gorseller/en/img051.jpg"
     },
     {
      "t": "li",
@@ -102,12 +104,14 @@
     {
      "t": "img",
      "src": "gorseller/img052.jpg",
-     "cap": "<b>Şekil 26c: </b>Scenes paneli: + düğmesi o anki kamera açısını ve etiket görünürlüğünü sahne olarak kaydeder."
+     "cap": "<b>Şekil 26c: </b>Scenes paneli: + düğmesi o anki kamera açısını ve etiket görünürlüğünü sahne olarak kaydeder.",
+     "src_en": "gorseller/en/img052.jpg"
     },
     {
      "t": "img",
      "src": "gorseller/img053.jpg",
-     "cap": "<b>Şekil 26d: </b>Grup, etiket ve sahne adımları. Parçalar gruplanır, Tags panelinde etiketler oluşturulup gruplara atanır, göz simgesiyle gizlenir ve iki farklı görünüm Scenes paneline kaydedilir."
+     "cap": "<b>Şekil 26d: </b>Grup, etiket ve sahne adımları. Parçalar gruplanır, Tags panelinde etiketler oluşturulup gruplara atanır, göz simgesiyle gizlenir ve iki farklı görünüm Scenes paneline kaydedilir.",
+     "src_en": "gorseller/en/img053.jpg"
     }
    ]
   },

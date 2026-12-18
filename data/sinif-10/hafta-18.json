@@ -78,7 +78,8 @@
     {
      "t": "img",
      "src": "gorseller/img030.jpg",
-     "cap": "<b>Şekil 18a: </b>Kronometrenin Designer görünümü. Clock1 görünmez bileşen olarak ekranın altında listelenir. Özelliklerinde Timer Enabled kapalı, Timer Interval 1000 yapılır."
+     "cap": "<b>Şekil 18a: </b>Kronometrenin Designer görünümü. Clock1 görünmez bileşen olarak ekranın altında listelenir. Özelliklerinde Timer Enabled kapalı, Timer Interval 1000 yapılır.",
+     "src_en": "gorseller/en/img030.jpg"
     },
     {
      "t": "li",
@@ -113,7 +114,8 @@
     {
      "t": "img",
      "src": "gorseller/img031.jpg",
-     "cap": "<b>Şekil 18b: </b>Kronometrenin blokları: global saniye değişkeni, her saniye çalışan Clock1.Timer olayı ve Başlat, Durdur, Sıfırla düğmeleri."
+     "cap": "<b>Şekil 18b: </b>Kronometrenin blokları: global saniye değişkeni, her saniye çalışan Clock1.Timer olayı ve Başlat, Durdur, Sıfırla düğmeleri.",
+     "src_en": "gorseller/en/img031.jpg"
     },
     {
      "t": "li",

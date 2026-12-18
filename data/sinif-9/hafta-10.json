@@ -186,7 +186,8 @@
     {
      "t": "img",
      "src": "gorseller/img007.jpg",
-     "cap": "<b>Şekil 10a: Orta noktaları birleştiren çizgi</b>"
+     "cap": "<b>Şekil 10a: Orta noktaları birleştiren çizgi</b>",
+     "src_en": "gorseller/en/img007.jpg"
     },
     {
      "t": "li",
@@ -196,7 +197,8 @@
     {
      "t": "img",
      "src": "gorseller/img008.jpg",
-     "cap": "<b>Şekil 10b: Çizginin mavi eksen boyunca taşınması</b>"
+     "cap": "<b>Şekil 10b: Çizginin mavi eksen boyunca taşınması</b>",
+     "src_en": "gorseller/en/img008.jpg"
     },
     {
      "t": "li",
@@ -206,7 +208,8 @@
     {
      "t": "img",
      "src": "gorseller/img009.jpg",
-     "cap": "<b>Şekil 10c: Kapı ve penceresi olan ev</b>"
+     "cap": "<b>Şekil 10c: Kapı ve penceresi olan ev</b>",
+     "src_en": "gorseller/en/img009.jpg"
     },
     {
      "t": "li",
@@ -216,7 +219,8 @@
     {
      "t": "img",
      "src": "gorseller/img010.jpg",
-     "cap": "<b>Şekil 10d: ··· düğmesiyle açılan araç paneli</b>"
+     "cap": "<b>Şekil 10d: ··· düğmesiyle açılan araç paneli</b>",
+     "src_en": "gorseller/en/img010.jpg"
     },
     {
      "t": "li",

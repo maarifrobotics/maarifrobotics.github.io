@@ -85,27 +85,33 @@
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(5):        # 0, 1, 2, 3, 4"
+     "h": "for i in range(5):        # 0, 1, 2, 3, 4",
+     "en": "for i in range(5):                  # 0, 1, 2, 3, 4"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Tekrar&quot;, i)              # tur numarasını yazdırır"
+     "h": "    print(&quot;Tekrar&quot;, i)              # tur numarasını yazdırır",
+     "en": "    print(&quot;Repeat&quot;, i)              # prints the round number"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(1, 11):    # 1&#x27;den 10&#x27;a"
+     "h": "for i in range(1, 11):    # 1&#x27;den 10&#x27;a",
+     "en": "for i in range(1, 11):              # from 1 to 10"
     },
     {
      "t": "kodsatir",
-     "h": "    print(i)                        # sayacı yazdırır"
+     "h": "    print(i)                        # sayacı yazdırır",
+     "en": "    print(i)                        # prints the counter"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(10, 0, -1): # 10&#x27;dan 1&#x27;e geriye"
+     "h": "for i in range(10, 0, -1): # 10&#x27;dan 1&#x27;e geriye",
+     "en": "for i in range(10, 0, -1):          # backwards from 10 to 1"
     },
     {
      "t": "kodsatir",
-     "h": "    print(i)                        # sayacı yazdırır"
+     "h": "    print(i)                        # sayacı yazdırır",
+     "en": "    print(i)                        # prints the counter"
     },
     {
      "t": "li",
@@ -119,15 +125,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "sayi = int(input(&quot;Hangi sayının çarpım tablosu? &quot;))  # sayıyı alır"
+     "h": "sayi = int(input(&quot;Hangi sayının çarpım tablosu? &quot;))  # sayıyı alır",
+     "en": "number = int(input(&quot;Multiplication table of which number? &quot;))  # gets the number"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(1, 11):              # 1&#x27;den 10&#x27;a kadar tekrar eder"
+     "h": "for i in range(1, 11):              # 1&#x27;den 10&#x27;a kadar tekrar eder",
+     "en": "for i in range(1, 11):                                       # repeats from 1 to 10"
     },
     {
      "t": "kodsatir",
-     "h": "    print(sayi, &quot;x&quot;, i, &quot;=&quot;, sayi * i)  # çarpım satırını yazdırır"
+     "h": "    print(sayi, &quot;x&quot;, i, &quot;=&quot;, sayi * i)  # çarpım satırını yazdırır",
+     "en": "    print(number, &quot;x&quot;, i, &quot;=&quot;, number * i)                   # prints the multiplication line"
     },
     {
      "t": "li",
@@ -136,27 +145,33 @@
     },
     {
      "t": "kodsatir",
-     "h": "sifre = &quot;&quot;                          # başta şifre boş"
+     "h": "sifre = &quot;&quot;                          # başta şifre boş",
+     "en": "password = &quot;&quot;                       # the password is empty at first"
     },
     {
      "t": "kodsatir",
-     "h": "while sifre != &quot;1234&quot;:              # şifre doğru olana kadar döner"
+     "h": "while sifre != &quot;1234&quot;:              # şifre doğru olana kadar döner",
+     "en": "while password != &quot;1234&quot;:           # loops until the password is correct"
     },
     {
      "t": "kodsatir",
-     "h": "    sifre = input(&quot;Şifreyi girin: &quot;)  # şifreyi sorar"
+     "h": "    sifre = input(&quot;Şifreyi girin: &quot;)  # şifreyi sorar",
+     "en": "    password = input(&quot;Enter the password: &quot;)  # asks for the password"
     },
     {
      "t": "kodsatir",
-     "h": "    if sifre != &quot;1234&quot;:             # şifre yanlış mı?"
+     "h": "    if sifre != &quot;1234&quot;:             # şifre yanlış mı?",
+     "en": "    if password != &quot;1234&quot;:          # is the password wrong?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Yanlış şifre, tekrar deneyin.&quot;)  # uyarı yazdırır"
+     "h": "        print(&quot;Yanlış şifre, tekrar deneyin.&quot;)  # uyarı yazdırır",
+     "en": "        print(&quot;Wrong password, try again.&quot;)  # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Giriş başarılı!&quot;)            # başarı mesajını yazdırır"
+     "h": "print(&quot;Giriş başarılı!&quot;)            # başarı mesajını yazdırır",
+     "en": "print(&quot;Login successful!&quot;)          # prints the success message"
     },
     {
      "t": "li",
@@ -165,11 +180,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "while True:                         # hiç bitmeyen döngü"
+     "h": "while True:                         # hiç bitmeyen döngü",
+     "en": "while True:                         # a loop that never ends"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Durdur beni!&quot;)  # durmadan yazdırır (Ctrl+C ile durur)"
+     "h": "    print(&quot;Durdur beni!&quot;)  # durmadan yazdırır (Ctrl+C ile durur)",
+     "en": "    print(&quot;Stop me!&quot;)               # prints without stopping (stops with Ctrl+C)"
     }
    ]
   },
@@ -194,19 +211,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "toplam = 0                          # toplam sıfırdan başlar"
+     "h": "toplam = 0                          # toplam sıfırdan başlar",
+     "en": "total = 0                           # the total starts at zero"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(1, 101):  # 1&#x27;den 100&#x27;e kadar tekrar eder"
+     "h": "for i in range(1, 101):  # 1&#x27;den 100&#x27;e kadar tekrar eder",
+     "en": "for i in range(1, 101):             # repeats from 1 to 100"
     },
     {
      "t": "kodsatir",
-     "h": "    toplam = toplam + i             # sayıyı toplama ekler"
+     "h": "    toplam = toplam + i             # sayıyı toplama ekler",
+     "en": "    total = total + i               # adds the number to the total"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;1&#x27;den 100&#x27;e kadar toplam:&quot;, toplam)   # 5050"
+     "h": "print(&quot;1&#x27;den 100&#x27;e kadar toplam:&quot;, toplam)   # 5050",
+     "en": "print(&quot;Sum from 1 to 100:&quot;, total)  # 5050"
     },
     {
      "t": "li",
@@ -225,55 +246,68 @@
     },
     {
      "t": "kodsatir",
-     "h": "dogru_sifre = &quot;gizli&quot;               # doğru şifre"
+     "h": "dogru_sifre = &quot;gizli&quot;               # doğru şifre",
+     "en": "correct_password = &quot;gizli&quot;          # the right password"
     },
     {
      "t": "kodsatir",
-     "h": "hak = 3                             # deneme hakkı"
+     "h": "hak = 3                             # deneme hakkı",
+     "en": "tries_left = 3                      # number of attempts"
     },
     {
      "t": "kodsatir",
-     "h": "while hak &gt; 0:                      # hak bitene kadar döner"
+     "h": "while hak &gt; 0:                      # hak bitene kadar döner",
+     "en": "while tries_left &gt; 0:               # loops until the attempts run out"
     },
     {
      "t": "kodsatir",
-     "h": "    sifre = input(&quot;Şifreyi girin: &quot;)  # şifreyi sorar"
+     "h": "    sifre = input(&quot;Şifreyi girin: &quot;)  # şifreyi sorar",
+     "en": "    password = input(&quot;Enter the password: &quot;)  # asks for the password"
     },
     {
      "t": "kodsatir",
-     "h": "    if sifre == dogru_sifre:        # şifre doğru mu?"
+     "h": "    if sifre == dogru_sifre:        # şifre doğru mu?",
+     "en": "    if password == correct_password:  # is the password right?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Giriş başarılı!&quot;)    # başarı mesajını yazdırır"
+     "h": "        print(&quot;Giriş başarılı!&quot;)    # başarı mesajını yazdırır",
+     "en": "        print(&quot;Login successful!&quot;)  # prints the success message"
     },
     {
      "t": "kodsatir",
-     "h": "        break                       # döngüden hemen çıkar"
+     "h": "        break                       # döngüden hemen çıkar",
+     "en": "        break                       # leaves the loop at once"
     },
     {
      "t": "kodsatir",
-     "h": "    else:"
+     "h": "    else:",
+     "en": "    else:"
     },
     {
      "t": "kodsatir",
-     "h": "        hak = hak - 1               # bir hak eksiltir"
+     "h": "        hak = hak - 1               # bir hak eksiltir",
+     "en": "        tries_left = tries_left - 1  # takes away one attempt"
     },
     {
      "t": "kodsatir",
-     "h": "        # kalan hakkı yazdırır"
+     "h": "        # kalan hakkı yazdırır",
+     "en": "        # prints the attempts left"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Yanlış! Kalan hakkınız:&quot;, hak)"
+     "h": "        print(&quot;Yanlış! Kalan hakkınız:&quot;, hak)",
+     "en": "        print(&quot;Wrong! Attempts left:&quot;, tries_left)"
     },
     {
      "t": "kodsatir",
-     "h": "if hak == 0:                        # hak bitti mi?"
+     "h": "if hak == 0:                        # hak bitti mi?",
+     "en": "if tries_left == 0:                 # have the attempts run out?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Erişim engellendi.&quot;)     # engel mesajını yazdırır"
+     "h": "    print(&quot;Erişim engellendi.&quot;)     # engel mesajını yazdırır",
+     "en": "    print(&quot;Access denied.&quot;)         # prints the block message"
     },
     {
      "t": "li",
@@ -287,63 +321,78 @@
     },
     {
      "t": "kodsatir",
-     "h": "import random  # random kütüphanesini yükler"
+     "h": "import random  # random kütüphanesini yükler",
+     "en": "import random                       # loads the random library"
     },
     {
      "t": "kodsatir",
-     "h": "# 1-100 arası rastgele sayı tutar"
+     "h": "# 1-100 arası rastgele sayı tutar",
+     "en": "# picks a random number from 1-100"
     },
     {
      "t": "kodsatir",
-     "h": "gizli = random.randint(1, 100)"
+     "h": "gizli = random.randint(1, 100)",
+     "en": "secret = random.randint(1, 100)"
     },
     {
      "t": "kodsatir",
-     "h": "tahmin = 0                          # ilk tahmin"
+     "h": "tahmin = 0                          # ilk tahmin",
+     "en": "guess = 0                           # first guess"
     },
     {
      "t": "kodsatir",
-     "h": "deneme = 0                          # deneme sayacı"
+     "h": "deneme = 0                          # deneme sayacı",
+     "en": "attempts = 0                        # attempt counter"
     },
     {
      "t": "kodsatir",
-     "h": "while tahmin != gizli:              # bulunana kadar döner"
+     "h": "while tahmin != gizli:              # bulunana kadar döner",
+     "en": "while guess != secret:              # loops until it is found"
     },
     {
      "t": "kodsatir",
-     "h": "    # tahmini alır"
+     "h": "    # tahmini alır",
+     "en": "    # gets the guess"
     },
     {
      "t": "kodsatir",
-     "h": "    tahmin = int(input(&quot;1-100 arası bir sayı tahmin edin: &quot;))"
+     "h": "    tahmin = int(input(&quot;1-100 arası bir sayı tahmin edin: &quot;))",
+     "en": "    guess = int(input(&quot;Guess a number from 1-100: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "    deneme = deneme + 1             # deneme sayısını artırır"
+     "h": "    deneme = deneme + 1             # deneme sayısını artırır",
+     "en": "    attempts = attempts + 1         # increases the number of attempts"
     },
     {
      "t": "kodsatir",
-     "h": "    if tahmin &gt; gizli:              # tahmin büyük mü?"
+     "h": "    if tahmin &gt; gizli:              # tahmin büyük mü?",
+     "en": "    if guess &gt; secret:              # is the guess too big?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Daha küçük bir sayı deneyin.&quot;)  # ipucu verir"
+     "h": "        print(&quot;Daha küçük bir sayı deneyin.&quot;)  # ipucu verir",
+     "en": "        print(&quot;Try a smaller number.&quot;)  # gives a clue"
     },
     {
      "t": "kodsatir",
-     "h": "    elif tahmin &lt; gizli:            # tahmin küçük mü?"
+     "h": "    elif tahmin &lt; gizli:            # tahmin küçük mü?",
+     "en": "    elif guess &lt; secret:            # is the guess too small?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Daha büyük bir sayı deneyin.&quot;)  # ipucu verir"
+     "h": "        print(&quot;Daha büyük bir sayı deneyin.&quot;)  # ipucu verir",
+     "en": "        print(&quot;Try a bigger number.&quot;)  # gives a clue"
     },
     {
      "t": "kodsatir",
-     "h": "# sonucu yazdırır"
+     "h": "# sonucu yazdırır",
+     "en": "# prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Tebrikler! Sayıyı&quot;, deneme, &quot;denemede buldunuz.&quot;)"
+     "h": "print(&quot;Tebrikler! Sayıyı&quot;, deneme, &quot;denemede buldunuz.&quot;)",
+     "en": "print(&quot;Well done! You found the number in&quot;, attempts, &quot;attempts.&quot;)"
     },
     {
      "t": "li",

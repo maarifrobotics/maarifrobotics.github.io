@@ -105,47 +105,58 @@
     },
     {
      "t": "kodsatir",
-     "h": "# ortalamayı sayı olarak alır"
+     "h": "# ortalamayı sayı olarak alır",
+     "en": "# gets the average as a number"
     },
     {
      "t": "kodsatir",
-     "h": "not_ort = float(input(&quot;Not ortalamanız: &quot;))"
+     "h": "not_ort = float(input(&quot;Not ortalamanız: &quot;))",
+     "en": "mark_avg = float(input(&quot;Your mark average: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "if not_ort &gt;= 85:                   # 85 ve üstü mü?"
+     "h": "if not_ort &gt;= 85:                   # 85 ve üstü mü?",
+     "en": "if mark_avg &gt;= 85:                  # 85 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Notunuz: A - Mükemmel!&quot;)  # A notunu yazdırır"
+     "h": "    print(&quot;Notunuz: A - Mükemmel!&quot;)  # A notunu yazdırır",
+     "en": "    print(&quot;Your grade: A - Excellent!&quot;)  # prints grade A"
     },
     {
      "t": "kodsatir",
-     "h": "elif not_ort &gt;= 70:                 # değilse 70 ve üstü mü?"
+     "h": "elif not_ort &gt;= 70:                 # değilse 70 ve üstü mü?",
+     "en": "elif mark_avg &gt;= 70:                # if not, 70 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Notunuz: B - Çok iyi.&quot;)  # B notunu yazdırır"
+     "h": "    print(&quot;Notunuz: B - Çok iyi.&quot;)  # B notunu yazdırır",
+     "en": "    print(&quot;Your grade: B - Very good.&quot;)  # prints grade B"
     },
     {
      "t": "kodsatir",
-     "h": "elif not_ort &gt;= 55:                 # değilse 55 ve üstü mü?"
+     "h": "elif not_ort &gt;= 55:                 # değilse 55 ve üstü mü?",
+     "en": "elif mark_avg &gt;= 55:                # if not, 55 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Notunuz: C - Geçer.&quot;)    # C notunu yazdırır"
+     "h": "    print(&quot;Notunuz: C - Geçer.&quot;)    # C notunu yazdırır",
+     "en": "    print(&quot;Your grade: C - Pass.&quot;)  # prints grade C"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Notunuz: F - Maalesef kaldınız.&quot;)  # F notunu yazdırır"
+     "h": "    print(&quot;Notunuz: F - Maalesef kaldınız.&quot;)  # F notunu yazdırır",
+     "en": "    print(&quot;Your grade: F - Sorry, you failed.&quot;)  # prints grade F"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Program bitti.&quot;)  # koşuldan sonra her zaman çalışır"
+     "h": "print(&quot;Program bitti.&quot;)  # koşuldan sonra her zaman çalışır",
+     "en": "print(&quot;The program has finished.&quot;)  # always runs after the condition"
     },
     {
      "t": "li",
@@ -159,43 +170,53 @@
     },
     {
      "t": "kodsatir",
-     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sayı olarak alır"
+     "h": "yas = int(input(&quot;Yaşınız: &quot;))       # yaşı sayı olarak alır",
+     "en": "age = int(input(&quot;Your age: &quot;))       # gets the age as a number"
     },
     {
      "t": "kodsatir",
-     "h": "# cevabı metin olarak alır"
+     "h": "# cevabı metin olarak alır",
+     "en": "# gets the answer as text"
     },
     {
      "t": "kodsatir",
-     "h": "ehliyet = input(&quot;Ehliyetiniz var mı? (evet/hayir): &quot;)"
+     "h": "ehliyet = input(&quot;Ehliyetiniz var mı? (evet/hayir): &quot;)",
+     "en": "licence = input(&quot;Do you have a driving licence? (yes/no): &quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "if yas &gt;= 18 and ehliyet == &quot;evet&quot;:  # iki koşul da doğru mu?"
+     "h": "if yas &gt;= 18 and ehliyet == &quot;evet&quot;:  # iki koşul da doğru mu?",
+     "en": "if age &gt;= 18 and licence == &quot;yes&quot;:   # are both conditions true?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Araç kullanabilirsiniz.&quot;)  # izin mesajını yazdırır"
+     "h": "    print(&quot;Araç kullanabilirsiniz.&quot;)  # izin mesajını yazdırır",
+     "en": "    print(&quot;You can drive.&quot;)          # prints the permission message"
     },
     {
      "t": "kodsatir",
-     "h": "elif yas &gt;= 18 and ehliyet == &quot;hayir&quot;:  # yaş uygun, ehliyet yok mu?"
+     "h": "elif yas &gt;= 18 and ehliyet == &quot;hayir&quot;:  # yaş uygun, ehliyet yok mu?",
+     "en": "elif age &gt;= 18 and licence == &quot;no&quot;:  # right age, no licence?"
     },
     {
      "t": "kodsatir",
-     "h": "    # uyarıyı yazdırır"
+     "h": "    # uyarıyı yazdırır",
+     "en": "    # prints the warning"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Yaşınız uygun ama ehliyet almanız gerekiyor.&quot;)"
+     "h": "    print(&quot;Yaşınız uygun ama ehliyet almanız gerekiyor.&quot;)",
+     "en": "    print(&quot;Your age is fine, but you need to get a licence.&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Yaşınız henüz uygun değil.&quot;)  # ret mesajını yazdırır"
+     "h": "    print(&quot;Yaşınız henüz uygun değil.&quot;)  # ret mesajını yazdırır",
+     "en": "    print(&quot;You are not old enough yet.&quot;)  # prints the refusal message"
     }
    ]
   },
@@ -225,23 +246,28 @@
     },
     {
      "t": "kodsatir",
-     "h": "sayi = int(input(&quot;Bir sayı girin: &quot;))  # sayıyı alır"
+     "h": "sayi = int(input(&quot;Bir sayı girin: &quot;))  # sayıyı alır",
+     "en": "number = int(input(&quot;Enter a number: &quot;))  # gets the number"
     },
     {
      "t": "kodsatir",
-     "h": "if sayi % 2 == 0:  # 2&#x27;ye bölümünden kalan 0 mı?"
+     "h": "if sayi % 2 == 0:  # 2&#x27;ye bölümünden kalan 0 mı?",
+     "en": "if number % 2 == 0:                      # is the remainder when divided by 2 equal to 0?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(sayi, &quot;çift sayıdır.&quot;)    # çift olduğunu yazdırır"
+     "h": "    print(sayi, &quot;çift sayıdır.&quot;)    # çift olduğunu yazdırır",
+     "en": "    print(number, &quot;is an even number.&quot;)  # prints that it is even"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(sayi, &quot;tek sayıdır.&quot;)     # tek olduğunu yazdırır"
+     "h": "    print(sayi, &quot;tek sayıdır.&quot;)     # tek olduğunu yazdırır",
+     "en": "    print(number, &quot;is an odd number.&quot;)   # prints that it is odd"
     },
     {
      "t": "li",
@@ -255,55 +281,68 @@
     },
     {
      "t": "kodsatir",
-     "h": "# sıcaklığı alır"
+     "h": "# sıcaklığı alır",
+     "en": "# gets the temperature"
     },
     {
      "t": "kodsatir",
-     "h": "sicaklik = float(input(&quot;Hava sıcaklığı (°C): &quot;))"
+     "h": "sicaklik = float(input(&quot;Hava sıcaklığı (°C): &quot;))",
+     "en": "temperature = float(input(&quot;Air temperature (°C): &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "# yağmur cevabını alır"
+     "h": "# yağmur cevabını alır",
+     "en": "# gets the rain answer"
     },
     {
      "t": "kodsatir",
-     "h": "yagmur = input(&quot;Yağmur yağıyor mu? (evet/hayir): &quot;)"
+     "h": "yagmur = input(&quot;Yağmur yağıyor mu? (evet/hayir): &quot;)",
+     "en": "rain = input(&quot;Is it raining? (yes/no): &quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "# soğuk ve yağmurlu mu?"
+     "h": "# soğuk ve yağmurlu mu?",
+     "en": "# cold and rainy?"
     },
     {
      "t": "kodsatir",
-     "h": "if sicaklik &lt; 10 and yagmur == &quot;evet&quot;:"
+     "h": "if sicaklik &lt; 10 and yagmur == &quot;evet&quot;:",
+     "en": "if temperature &lt; 10 and rain == &quot;yes&quot;:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Mont ve şemsiye al.&quot;)    # iki öneriyi yazdırır"
+     "h": "    print(&quot;Mont ve şemsiye al.&quot;)    # iki öneriyi yazdırır",
+     "en": "    print(&quot;Take a coat and an umbrella.&quot;)  # prints both suggestions"
     },
     {
      "t": "kodsatir",
-     "h": "elif sicaklik &lt; 10:                 # yalnızca soğuk mu?"
+     "h": "elif sicaklik &lt; 10:                 # yalnızca soğuk mu?",
+     "en": "elif temperature &lt; 10:              # only cold?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Mont al.&quot;)               # mont önerir"
+     "h": "    print(&quot;Mont al.&quot;)               # mont önerir",
+     "en": "    print(&quot;Take a coat.&quot;)           # suggests a coat"
     },
     {
      "t": "kodsatir",
-     "h": "elif yagmur == &quot;evet&quot;:              # yalnızca yağmurlu mu?"
+     "h": "elif yagmur == &quot;evet&quot;:              # yalnızca yağmurlu mu?",
+     "en": "elif rain == &quot;yes&quot;:                 # only rainy?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Şemsiye al.&quot;)            # şemsiye önerir"
+     "h": "    print(&quot;Şemsiye al.&quot;)            # şemsiye önerir",
+     "en": "    print(&quot;Take an umbrella.&quot;)      # suggests an umbrella"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Rahatça çıkabilirsin.&quot;)  # hiçbiri değilse"
+     "h": "    print(&quot;Rahatça çıkabilirsin.&quot;)  # hiçbiri değilse",
+     "en": "    print(&quot;You can go out comfortably.&quot;)  # if neither"
     },
     {
      "t": "li",

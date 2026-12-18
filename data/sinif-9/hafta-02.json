@@ -61,27 +61,33 @@
     },
     {
      "t": "kodsatir",
-     "h": "ad = &quot;Mehmet&quot;                       # metin (str) değişkeni"
+     "h": "ad = &quot;Mehmet&quot;                       # metin (str) değişkeni",
+     "en": "name = &quot;Mehmet&quot;                     # text (str) variable"
     },
     {
      "t": "kodsatir",
-     "h": "yas = 15                            # tam sayı (int) değişkeni"
+     "h": "yas = 15                            # tam sayı (int) değişkeni",
+     "en": "age = 15                            # whole number (int) variable"
     },
     {
      "t": "kodsatir",
-     "h": "boy = 1.72  # ondalıklı sayı (float) değişkeni"
+     "h": "boy = 1.72  # ondalıklı sayı (float) değişkeni",
+     "en": "height = 1.72                       # decimal number (float) variable"
     },
     {
      "t": "kodsatir",
-     "h": "ogrenci_mi = True                   # doğru/yanlış (bool) değişkeni"
+     "h": "ogrenci_mi = True                   # doğru/yanlış (bool) değişkeni",
+     "en": "is_student = True                   # true/false (bool) variable"
     },
     {
      "t": "kodsatir",
-     "h": "# değişkenleri cümle içinde yazdırır"
+     "h": "# değişkenleri cümle içinde yazdırır",
+     "en": "# prints the variables in a sentence"
     },
     {
      "t": "kodsatir",
-     "h": "print(ad, &quot;adlı öğrenci&quot;, yas, &quot;yaşında.&quot;)"
+     "h": "print(ad, &quot;adlı öğrenci&quot;, yas, &quot;yaşında.&quot;)",
+     "en": "print(name, &quot;is a student who is&quot;, age, &quot;years old.&quot;)"
     },
     {
      "t": "li",
@@ -120,19 +126,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(type(&quot;Mehmet&quot;))   # &lt;class &#x27;str&#x27;&gt;   metin"
+     "h": "print(type(&quot;Mehmet&quot;))   # &lt;class &#x27;str&#x27;&gt;   metin",
+     "en": "print(type(&quot;Mehmet&quot;))   # &lt;class &#x27;str&#x27;&gt;   text"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(15))         # &lt;class &#x27;int&#x27;&gt;   tam sayı"
+     "h": "print(type(15))         # &lt;class &#x27;int&#x27;&gt;   tam sayı",
+     "en": "print(type(15))         # &lt;class &#x27;int&#x27;&gt;   whole number"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(1.72))       # &lt;class &#x27;float&#x27;&gt; ondalıklı"
+     "h": "print(type(1.72))       # &lt;class &#x27;float&#x27;&gt; ondalıklı",
+     "en": "print(type(1.72))       # &lt;class &#x27;float&#x27;&gt; decimal"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(True))       # &lt;class &#x27;bool&#x27;&gt;  doğru/yanlış"
+     "h": "print(type(True))       # &lt;class &#x27;bool&#x27;&gt;  doğru/yanlış",
+     "en": "print(type(True))       # &lt;class &#x27;bool&#x27;&gt;  true/false"
     },
     {
      "t": "li",
@@ -141,19 +151,23 @@
     },
     {
      "t": "kodsatir",
-     "h": "ad = input(&quot;Adın nedir? &quot;)          # kullanıcıdan adını alır"
+     "h": "ad = input(&quot;Adın nedir? &quot;)          # kullanıcıdan adını alır",
+     "en": "name = input(&quot;What is your name? &quot;)        # gets the user&#x27;s name"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba &quot; + ad + &quot;!&quot;)  # metinleri birleştirip yazdırır"
+     "h": "print(&quot;Merhaba &quot; + ad + &quot;!&quot;)  # metinleri birleştirip yazdırır",
+     "en": "print(&quot;Hello &quot; + name + &quot;!&quot;)               # joins the texts and prints them"
     },
     {
      "t": "kodsatir",
-     "h": "yas = input(&quot;Yaşın kaç? &quot;)          # yaşı metin olarak alır"
+     "h": "yas = input(&quot;Yaşın kaç? &quot;)          # yaşı metin olarak alır",
+     "en": "age = input(&quot;How old are you? &quot;)           # gets the age as text"
     },
     {
      "t": "kodsatir",
-     "h": "print(type(yas))          # &lt;class &#x27;str&#x27;&gt;  → sayı değil!"
+     "h": "print(type(yas))          # &lt;class &#x27;str&#x27;&gt;  → sayı değil!",
+     "en": "print(type(age))                           # &lt;class &#x27;str&#x27;&gt;  → not a number!"
     },
     {
      "t": "li",
@@ -162,15 +176,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "yas = int(input(&quot;Yaşın kaç? &quot;))     # yaşı alıp sayıya çevirir"
+     "h": "yas = int(input(&quot;Yaşın kaç? &quot;))     # yaşı alıp sayıya çevirir",
+     "en": "age = int(input(&quot;How old are you? &quot;))     # gets the age and converts it to a number"
     },
     {
      "t": "kodsatir",
-     "h": "# 5 yıl sonraki yaşı yazdırır"
+     "h": "# 5 yıl sonraki yaşı yazdırır",
+     "en": "# prints the age in 5 years"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;5 yıl sonra&quot;, yas + 5, &quot;yaşında olacaksın.&quot;)"
+     "h": "print(&quot;5 yıl sonra&quot;, yas + 5, &quot;yaşında olacaksın.&quot;)",
+     "en": "print(&quot;In 5 years you will be&quot;, age + 5, &quot;years old.&quot;)"
     },
     {
      "t": "li",
@@ -205,39 +222,48 @@
     },
     {
      "t": "kodsatir",
-     "h": "ad = input(&quot;Adınız: &quot;)              # adı alır"
+     "h": "ad = input(&quot;Adınız: &quot;)              # adı alır",
+     "en": "name = input(&quot;Your name: &quot;)         # gets the name"
     },
     {
      "t": "kodsatir",
-     "h": "# doğum yılını sayı olarak alır"
+     "h": "# doğum yılını sayı olarak alır",
+     "en": "# gets the year of birth as a number"
     },
     {
      "t": "kodsatir",
-     "h": "dogum_yili = int(input(&quot;Doğum yılınız: &quot;))"
+     "h": "dogum_yili = int(input(&quot;Doğum yılınız: &quot;))",
+     "en": "birth_year = int(input(&quot;Your year of birth: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "su_anki_yil = 2026                  # bu yılı tutar"
+     "h": "su_anki_yil = 2026                  # bu yılı tutar",
+     "en": "current_year = 2026                 # holds this year"
     },
     {
      "t": "kodsatir",
-     "h": "yas = su_anki_yil - dogum_yili      # yaşı hesaplar"
+     "h": "yas = su_anki_yil - dogum_yili      # yaşı hesaplar",
+     "en": "age = current_year - birth_year     # calculates the age"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba&quot;, ad + &quot;!&quot;)          # kullanıcıyı selamlar"
+     "h": "print(&quot;Merhaba&quot;, ad + &quot;!&quot;)          # kullanıcıyı selamlar",
+     "en": "print(&quot;Hello&quot;, name + &quot;!&quot;)          # greets the user"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Bu yıl&quot;, yas, &quot;yaşına giriyorsunuz.&quot;)  # yaşı yazdırır"
+     "h": "print(&quot;Bu yıl&quot;, yas, &quot;yaşına giriyorsunuz.&quot;)  # yaşı yazdırır",
+     "en": "print(&quot;This year you turn&quot;, age)    # prints the age"
     },
     {
      "t": "kodsatir",
-     "h": "# kalan yılı hesaplayıp yazdırır"
+     "h": "# kalan yılı hesaplayıp yazdırır",
+     "en": "# calculates and prints the years left"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Emekliliğinize&quot;, 65 - yas, &quot;yıl kaldı.&quot;)"
+     "h": "print(&quot;Emekliliğinize&quot;, 65 - yas, &quot;yıl kaldı.&quot;)",
+     "en": "print(&quot;Years left until you retire:&quot;, 65 - age)"
     },
     {
      "t": "li",
@@ -251,39 +277,48 @@
     },
     {
      "t": "kodsatir",
-     "h": "ad = input(&quot;Öğrencinin adı: &quot;)      # öğrencinin adını alır"
+     "h": "ad = input(&quot;Öğrencinin adı: &quot;)      # öğrencinin adını alır",
+     "en": "name = input(&quot;Student&#x27;s name: &quot;)    # gets the student&#x27;s name"
     },
     {
      "t": "kodsatir",
-     "h": "# 1. notu ondalıklı sayı olarak alır"
+     "h": "# 1. notu ondalıklı sayı olarak alır",
+     "en": "# gets the 1st mark as a decimal number"
     },
     {
      "t": "kodsatir",
-     "h": "not1 = float(input(&quot;1. sınav notu: &quot;))"
+     "h": "not1 = float(input(&quot;1. sınav notu: &quot;))",
+     "en": "mark1 = float(input(&quot;1st exam mark: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "# 2. notu ondalıklı sayı olarak alır"
+     "h": "# 2. notu ondalıklı sayı olarak alır",
+     "en": "# gets the 2nd mark as a decimal number"
     },
     {
      "t": "kodsatir",
-     "h": "not2 = float(input(&quot;2. sınav notu: &quot;))"
+     "h": "not2 = float(input(&quot;2. sınav notu: &quot;))",
+     "en": "mark2 = float(input(&quot;2nd exam mark: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "# iki notun ortalamasını hesaplar"
+     "h": "# iki notun ortalamasını hesaplar",
+     "en": "# calculates the average of the two marks"
     },
     {
      "t": "kodsatir",
-     "h": "ortalama = (not1 + not2) / 2"
+     "h": "ortalama = (not1 + not2) / 2",
+     "en": "average = (mark1 + mark2) / 2"
     },
     {
      "t": "kodsatir",
-     "h": "# ortalamayı yazdırır"
+     "h": "# ortalamayı yazdırır",
+     "en": "# prints the average"
     },
     {
      "t": "kodsatir",
-     "h": "print(ad, &quot;adlı öğrencinin ortalaması:&quot;, ortalama)"
+     "h": "print(ad, &quot;adlı öğrencinin ortalaması:&quot;, ortalama)",
+     "en": "print(&quot;The average of&quot;, name, &quot;is:&quot;, average)"
     },
     {
      "t": "li",

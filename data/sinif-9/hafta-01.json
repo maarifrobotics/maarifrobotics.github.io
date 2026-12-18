@@ -70,11 +70,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba Dünya!&quot;)             # ekrana yazı yazdırır"
+     "h": "print(&quot;Merhaba Dünya!&quot;)             # ekrana yazı yazdırır",
+     "en": "print(&quot;Hello World!&quot;)             # prints text on the screen"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Ben Python öğreniyorum.&quot;)    # ikinci satırı yazdırır"
+     "h": "print(&quot;Ben Python öğreniyorum.&quot;)    # ikinci satırı yazdırır",
+     "en": "print(&quot;I am learning Python.&quot;)    # prints the second line"
     },
     {
      "t": "li",
@@ -88,7 +90,8 @@
     },
     {
      "t": "kodsatir",
-     "h": "SyntaxError: unterminated string literal"
+     "h": "SyntaxError: unterminated string literal",
+     "en": "SyntaxError: unterminated string literal"
     },
     {
      "t": "li",
@@ -102,15 +105,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "# Bu bir yorum satırıdır, Python bunu okumaz"
+     "h": "# Bu bir yorum satırıdır, Python bunu okumaz",
+     "en": "# This is a comment line, Python does not read it"
     },
     {
      "t": "kodsatir",
-     "h": "print(15 + 27)        # işlem sonucunu yazar: 42"
+     "h": "print(15 + 27)        # işlem sonucunu yazar: 42",
+     "en": "print(15 + 27)        # prints the result of the operation: 42"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;15 + 27&quot;)      # metin olarak yazar: 15 + 27"
+     "h": "print(&quot;15 + 27&quot;)      # metin olarak yazar: 15 + 27",
+     "en": "print(&quot;15 + 27&quot;)      # prints it as text: 15 + 27"
     }
    ]
   },
@@ -135,23 +141,28 @@
     },
     {
      "t": "kodsatir",
-     "h": "# Kendimi tanıtıyorum"
+     "h": "# Kendimi tanıtıyorum",
+     "en": "# Introducing myself"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Merhaba! Benim adım Elif.&quot;)  # adını yazdırır"
+     "h": "print(&quot;Merhaba! Benim adım Elif.&quot;)  # adını yazdırır",
+     "en": "print(&quot;Hello! My name is Elif.&quot;)  # prints the name"
     },
     {
      "t": "kodsatir",
-     "h": "# yaşını ve sınıfını yazdırır"
+     "h": "# yaşını ve sınıfını yazdırır",
+     "en": "# prints the age and class"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;15 yaşındayım ve 9-A sınıfındayım.&quot;)"
+     "h": "print(&quot;15 yaşındayım ve 9-A sınıfındayım.&quot;)",
+     "en": "print(&quot;I am 15 years old and in class 9-A.&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Bu yıl programlama öğreneceğim.&quot;)  # hedefini yazdırır"
+     "h": "print(&quot;Bu yıl programlama öğreneceğim.&quot;)  # hedefini yazdırır",
+     "en": "print(&quot;This year I will learn programming.&quot;)  # prints the goal"
     },
     {
      "t": "li",
@@ -160,11 +171,13 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;8 * 7&quot;)     # 8 * 7"
+     "h": "print(&quot;8 * 7&quot;)     # 8 * 7",
+     "en": "print(&quot;8 * 7&quot;)     # 8 * 7"
     },
     {
      "t": "kodsatir",
-     "h": "print(8 * 7)       # 56"
+     "h": "print(8 * 7)       # 56",
+     "en": "print(8 * 7)       # 56"
     },
     {
      "t": "li",
@@ -188,15 +201,18 @@
     },
     {
      "t": "kodsatir",
-     "h": "print(2 ** 10)     # 1024"
+     "h": "print(2 ** 10)     # 1024",
+     "en": "print(2 ** 10)     # 1024"
     },
     {
      "t": "kodsatir",
-     "h": "print(17 % 5)      # 2"
+     "h": "print(17 % 5)      # 2",
+     "en": "print(17 % 5)      # 2"
     },
     {
      "t": "kodsatir",
-     "h": "print(100 / 3)     # 33.333333333333336"
+     "h": "print(100 / 3)     # 33.333333333333336",
+     "en": "print(100 / 3)     # 33.333333333333336"
     },
     {
      "t": "li",

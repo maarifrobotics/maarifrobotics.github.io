@@ -88,7 +88,8 @@
     {
      "t": "img",
      "src": "gorseller/img034.jpg",
-     "cap": "<b>Şekil 20a: </b>Sorular, şıklar, doğru cevaplar, sıra ve puan global değişken olarak tanımlanır. Düğmelerin her biri tek satırla prosedürü çağırır."
+     "cap": "<b>Şekil 20a: </b>Sorular, şıklar, doğru cevaplar, sıra ve puan global değişken olarak tanımlanır. Düğmelerin her biri tek satırla prosedürü çağırır.",
+     "src_en": "gorseller/en/img034.jpg"
     },
     {
      "t": "li",
@@ -118,7 +119,8 @@
     {
      "t": "img",
      "src": "gorseller/img035.jpg",
-     "cap": "<b>Şekil 20b: </b>soruyuGoster prosedürü sıradaki soruyu ve şıkları ekrana yazar. cevapKontrol prosedürü secim parametresini doğru cevapla karşılaştırır."
+     "cap": "<b>Şekil 20b: </b>soruyuGoster prosedürü sıradaki soruyu ve şıkları ekrana yazar. cevapKontrol prosedürü secim parametresini doğru cevapla karşılaştırır.",
+     "src_en": "gorseller/en/img035.jpg"
     },
     {
      "t": "li",

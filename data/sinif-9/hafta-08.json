@@ -91,131 +91,163 @@
     },
     {
      "t": "kodsatir",
-     "h": "def menu_goster():                  # menüyü yazdıran fonksiyon"
+     "h": "def menu_goster():                  # menüyü yazdıran fonksiyon",
+     "en": "def show_menu():                    # function that prints the menu"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;\\n===== ANA MENÜ =====&quot;)  # boş satır ve başlık"
+     "h": "    print(&quot;\\n===== ANA MENÜ =====&quot;)  # boş satır ve başlık",
+     "en": "    print(&quot;\\n===== MAIN MENU =====&quot;)  # blank line and heading"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;1 - Yeni kayıt ekle&quot;)    # seçenek 1"
+     "h": "    print(&quot;1 - Yeni kayıt ekle&quot;)    # seçenek 1",
+     "en": "    print(&quot;1 - Add a new record&quot;)   # option 1"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;2 - Kayıtları listele&quot;)  # seçenek 2"
+     "h": "    print(&quot;2 - Kayıtları listele&quot;)  # seçenek 2",
+     "en": "    print(&quot;2 - List the records&quot;)   # option 2"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;3 - İstatistikleri göster&quot;)  # seçenek 3"
+     "h": "    print(&quot;3 - İstatistikleri göster&quot;)  # seçenek 3",
+     "en": "    print(&quot;3 - Show statistics&quot;)    # option 3"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;4 - Çıkış&quot;)              # seçenek 4"
+     "h": "    print(&quot;4 - Çıkış&quot;)              # seçenek 4",
+     "en": "    print(&quot;4 - Exit&quot;)               # option 4"
     },
     {
      "t": "kodsatir",
-     "h": "def kayit_ekle(kayitlar):           # kayıt ekleyen fonksiyon"
+     "h": "def kayit_ekle(kayitlar):           # kayıt ekleyen fonksiyon",
+     "en": "def add_record(records):            # function that adds a record"
     },
     {
      "t": "kodsatir",
-     "h": "    pass   # içi sonra doldurulacak"
+     "h": "    pass   # içi sonra doldurulacak",
+     "en": "    pass                            # the inside will be filled in later"
     },
     {
      "t": "kodsatir",
-     "h": "def kayitlari_listele(kayitlar):  # kayıtları listeleyen fonksiyon"
+     "h": "def kayitlari_listele(kayitlar):  # kayıtları listeleyen fonksiyon",
+     "en": "def list_records(records):          # function that lists the records"
     },
     {
      "t": "kodsatir",
-     "h": "    pass                            # şimdilik boş"
+     "h": "    pass                            # şimdilik boş",
+     "en": "    pass                            # empty for now"
     },
     {
      "t": "kodsatir",
-     "h": "def istatistik_goster(kayitlar):    # istatistik fonksiyonu"
+     "h": "def istatistik_goster(kayitlar):    # istatistik fonksiyonu",
+     "en": "def show_statistics(records):       # statistics function"
     },
     {
      "t": "kodsatir",
-     "h": "    pass                            # şimdilik boş"
+     "h": "    pass                            # şimdilik boş",
+     "en": "    pass                            # empty for now"
     },
     {
      "t": "kodsatir",
-     "h": "def main():                         # ana program"
+     "h": "def main():                         # ana program",
+     "en": "def main():                         # main program"
     },
     {
      "t": "kodsatir",
-     "h": "    kayitlar = []                   # boş kayıt listesi"
+     "h": "    kayitlar = []                   # boş kayıt listesi",
+     "en": "    records = []                    # empty list of records"
     },
     {
      "t": "kodsatir",
-     "h": "    devam = True                    # program çalışıyor"
+     "h": "    devam = True                    # program çalışıyor",
+     "en": "    running = True                  # the program is running"
     },
     {
      "t": "kodsatir",
-     "h": "    while devam:                    # çıkış seçilene kadar döner"
+     "h": "    while devam:                    # çıkış seçilene kadar döner",
+     "en": "    while running:                  # loops until exit is chosen"
     },
     {
      "t": "kodsatir",
-     "h": "        menu_goster()               # menüyü gösterir"
+     "h": "        menu_goster()               # menüyü gösterir",
+     "en": "        show_menu()                 # shows the menu"
     },
     {
      "t": "kodsatir",
-     "h": "        secim = input(&quot;Seçiminiz: &quot;)  # seçimi alır"
+     "h": "        secim = input(&quot;Seçiminiz: &quot;)  # seçimi alır",
+     "en": "        choice = input(&quot;Your choice: &quot;)  # gets the choice"
     },
     {
      "t": "kodsatir",
-     "h": "        if secim == &quot;1&quot;:            # seçim 1 mi?"
+     "h": "        if secim == &quot;1&quot;:            # seçim 1 mi?",
+     "en": "        if choice == &quot;1&quot;:           # is the choice 1?"
     },
     {
      "t": "kodsatir",
-     "h": "            kayit_ekle(kayitlar)    # kayıt ekletir"
+     "h": "            kayit_ekle(kayitlar)    # kayıt ekletir",
+     "en": "            add_record(records)     # gets a record added"
     },
     {
      "t": "kodsatir",
-     "h": "        elif secim == &quot;2&quot;:          # seçim 2 mi?"
+     "h": "        elif secim == &quot;2&quot;:          # seçim 2 mi?",
+     "en": "        elif choice == &quot;2&quot;:         # is the choice 2?"
     },
     {
      "t": "kodsatir",
-     "h": "            kayitlari_listele(kayitlar)  # kayıtları listeletir"
+     "h": "            kayitlari_listele(kayitlar)  # kayıtları listeletir",
+     "en": "            list_records(records)   # gets the records listed"
     },
     {
      "t": "kodsatir",
-     "h": "        elif secim == &quot;3&quot;:          # seçim 3 mü?"
+     "h": "        elif secim == &quot;3&quot;:          # seçim 3 mü?",
+     "en": "        elif choice == &quot;3&quot;:         # is the choice 3?"
     },
     {
      "t": "kodsatir",
-     "h": "            istatistik_goster(kayitlar)  # istatistikleri gösterir"
+     "h": "            istatistik_goster(kayitlar)  # istatistikleri gösterir",
+     "en": "            show_statistics(records)  # shows the statistics"
     },
     {
      "t": "kodsatir",
-     "h": "        elif secim == &quot;4&quot;:          # seçim 4 mü?"
+     "h": "        elif secim == &quot;4&quot;:          # seçim 4 mü?",
+     "en": "        elif choice == &quot;4&quot;:         # is the choice 4?"
     },
     {
      "t": "kodsatir",
-     "h": "            # veda mesajı"
+     "h": "            # veda mesajı",
+     "en": "            # goodbye message"
     },
     {
      "t": "kodsatir",
-     "h": "            print(&quot;Programdan çıkılıyor. Görüşürüz!&quot;)"
+     "h": "            print(&quot;Programdan çıkılıyor. Görüşürüz!&quot;)",
+     "en": "            print(&quot;Leaving the program. See you!&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "            devam = False           # döngüyü bitirir"
+     "h": "            devam = False           # döngüyü bitirir",
+     "en": "            running = False         # ends the loop"
     },
     {
      "t": "kodsatir",
-     "h": "        else:"
+     "h": "        else:",
+     "en": "        else:"
     },
     {
      "t": "kodsatir",
-     "h": "            # hatalı seçim uyarısı"
+     "h": "            # hatalı seçim uyarısı",
+     "en": "            # invalid choice warning"
     },
     {
      "t": "kodsatir",
-     "h": "            print(&quot;Geçersiz seçim, tekrar deneyin.&quot;)"
+     "h": "            print(&quot;Geçersiz seçim, tekrar deneyin.&quot;)",
+     "en": "            print(&quot;Invalid choice, try again.&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "main()                              # programı başlatır"
+     "h": "main()                              # programı başlatır",
+     "en": "main()                              # starts the program"
     },
     {
      "t": "li",
@@ -255,103 +287,128 @@
     },
     {
      "t": "kodsatir",
-     "h": "def kayit_ekle(kayitlar):           # kayıt ekleyen fonksiyon"
+     "h": "def kayit_ekle(kayitlar):           # kayıt ekleyen fonksiyon",
+     "en": "def add_record(records):            # function that adds a record"
     },
     {
      "t": "kodsatir",
-     "h": "    ad = input(&quot;Öğrencinin adı: &quot;)  # öğrencinin adını alır"
+     "h": "    ad = input(&quot;Öğrencinin adı: &quot;)  # öğrencinin adını alır",
+     "en": "    name = input(&quot;Student&#x27;s name: &quot;)  # gets the student&#x27;s name"
     },
     {
      "t": "kodsatir",
-     "h": "    puan = float(input(&quot;Notu: &quot;))   # notu alır"
+     "h": "    puan = float(input(&quot;Notu: &quot;))   # notu alır",
+     "en": "    score = float(input(&quot;Mark: &quot;))  # gets the mark"
     },
     {
      "t": "kodsatir",
-     "h": "    kayitlar.append([ad, puan])     # ad ve notu listeye ekler"
+     "h": "    kayitlar.append([ad, puan])     # ad ve notu listeye ekler",
+     "en": "    records.append([name, score])   # adds the name and mark to the list"
     },
     {
      "t": "kodsatir",
-     "h": "    print(ad, &quot;eklendi.&quot;)           # onay yazdırır"
+     "h": "    print(ad, &quot;eklendi.&quot;)           # onay yazdırır",
+     "en": "    print(name, &quot;added.&quot;)           # prints a confirmation"
     },
     {
      "t": "kodsatir",
-     "h": "def kayitlari_listele(kayitlar):    # kayıtları listeleyen fonksiyon"
+     "h": "def kayitlari_listele(kayitlar):    # kayıtları listeleyen fonksiyon",
+     "en": "def list_records(records):          # function that lists the records"
     },
     {
      "t": "kodsatir",
-     "h": "    if len(kayitlar) == 0:          # liste boş mu?"
+     "h": "    if len(kayitlar) == 0:          # liste boş mu?",
+     "en": "    if len(records) == 0:           # is the list empty?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Henüz kayıt yok.&quot;)   # uyarı yazdırır"
+     "h": "        print(&quot;Henüz kayıt yok.&quot;)   # uyarı yazdırır",
+     "en": "        print(&quot;No records yet.&quot;)    # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "    else:"
+     "h": "    else:",
+     "en": "    else:"
     },
     {
      "t": "kodsatir",
-     "h": "        for i in range(len(kayitlar)):  # her kayıt için tekrar eder"
+     "h": "        for i in range(len(kayitlar)):  # her kayıt için tekrar eder",
+     "en": "        for i in range(len(records)):  # repeats for each record"
     },
     {
      "t": "kodsatir",
-     "h": "            # sıra, ad ve notu yazdırır"
+     "h": "            # sıra, ad ve notu yazdırır",
+     "en": "            # prints the position, name and mark"
     },
     {
      "t": "kodsatir",
-     "h": "            print(i + 1, &quot;-&quot;, kayitlar[i][0], &quot;:&quot;, kayitlar[i][1])"
+     "h": "            print(i + 1, &quot;-&quot;, kayitlar[i][0], &quot;:&quot;, kayitlar[i][1])",
+     "en": "            print(i + 1, &quot;-&quot;, records[i][0], &quot;:&quot;, records[i][1])"
     },
     {
      "t": "kodsatir",
-     "h": "def istatistik_goster(kayitlar):    # istatistik fonksiyonu"
+     "h": "def istatistik_goster(kayitlar):    # istatistik fonksiyonu",
+     "en": "def show_statistics(records):       # statistics function"
     },
     {
      "t": "kodsatir",
-     "h": "    if len(kayitlar) == 0:          # liste boş mu?"
+     "h": "    if len(kayitlar) == 0:          # liste boş mu?",
+     "en": "    if len(records) == 0:           # is the list empty?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Önce kayıt ekleyin.&quot;)  # uyarı yazdırır"
+     "h": "        print(&quot;Önce kayıt ekleyin.&quot;)  # uyarı yazdırır",
+     "en": "        print(&quot;Add a record first.&quot;)  # prints a warning"
     },
     {
      "t": "kodsatir",
-     "h": "    else:"
+     "h": "    else:",
+     "en": "    else:"
     },
     {
      "t": "kodsatir",
-     "h": "        notlar = []                 # boş not listesi oluşturur"
+     "h": "        notlar = []                 # boş not listesi oluşturur",
+     "en": "        marks = []                  # creates an empty list of marks"
     },
     {
      "t": "kodsatir",
-     "h": "        for kayit in kayitlar:      # her kaydı sırayla alır"
+     "h": "        for kayit in kayitlar:      # her kaydı sırayla alır",
+     "en": "        for record in records:      # takes each record in turn"
     },
     {
      "t": "kodsatir",
-     "h": "            notlar.append(kayit[1])  # kaydın notunu listeye ekler"
+     "h": "            notlar.append(kayit[1])  # kaydın notunu listeye ekler",
+     "en": "            marks.append(record[1])  # adds the record&#x27;s mark to the list"
     },
     {
      "t": "kodsatir",
-     "h": "        # kayıt sayısını yazdırır"
+     "h": "        # kayıt sayısını yazdırır",
+     "en": "        # prints the number of records"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Kayıt sayısı:&quot;, len(notlar))"
+     "h": "        print(&quot;Kayıt sayısı:&quot;, len(notlar))",
+     "en": "        print(&quot;Number of records:&quot;, len(marks))"
     },
     {
      "t": "kodsatir",
-     "h": "        # ortalamayı yazdırır"
+     "h": "        # ortalamayı yazdırır",
+     "en": "        # prints the average"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Ortalama:&quot;, round(sum(notlar) / len(notlar), 2))"
+     "h": "        print(&quot;Ortalama:&quot;, round(sum(notlar) / len(notlar), 2))",
+     "en": "        print(&quot;Average:&quot;, round(sum(marks) / len(marks), 2))"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;En yüksek:&quot;, max(notlar))  # en büyük notu yazdırır"
+     "h": "        print(&quot;En yüksek:&quot;, max(notlar))  # en büyük notu yazdırır",
+     "en": "        print(&quot;Highest:&quot;, max(marks))  # prints the highest mark"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;En düşük:&quot;, min(notlar))  # en küçük notu yazdırır"
+     "h": "        print(&quot;En düşük:&quot;, min(notlar))  # en küçük notu yazdırır",
+     "en": "        print(&quot;Lowest:&quot;, min(marks))  # prints the lowest mark"
     },
     {
      "t": "li",
@@ -360,135 +417,168 @@
     },
     {
      "t": "kodsatir",
-     "h": "sorular = [                         # soru listesi"
+     "h": "sorular = [                         # soru listesi",
+     "en": "questions = [                       # list of questions"
     },
     {
      "t": "kodsatir",
-     "h": "    &quot;Python&#x27;da liste hangi parantezle yazılır? (a) [] (b) {} (c) ()&quot;,"
+     "h": "    &quot;Python&#x27;da liste hangi parantezle yazılır? (a) [] (b) {} (c) ()&quot;,",
+     "en": "    &quot;Which brackets are used to write a list in Python? (a) [] (b) {} (c) ()&quot;,"
     },
     {
      "t": "kodsatir",
-     "h": "    &quot;Bir listenin ilk elemanının indeksi kaçtır? (a) 1 (b) 0 (c) -1&quot;,"
+     "h": "    &quot;Bir listenin ilk elemanının indeksi kaçtır? (a) 1 (b) 0 (c) -1&quot;,",
+     "en": "    &quot;What is the index of the first element of a list? (a) 1 (b) 0 (c) -1&quot;,"
     },
     {
      "t": "kodsatir",
-     "h": "    &quot;Ekrana yazı yazdıran fonksiyon hangisidir? (a) input (b) write (c) print&quot;"
+     "h": "    &quot;Ekrana yazı yazdıran fonksiyon hangisidir? (a) input (b) write (c) print&quot;",
+     "en": "    &quot;Which function prints text on the screen? (a) input (b) write (c) print&quot;"
     },
     {
      "t": "kodsatir",
-     "h": "]"
+     "h": "]",
+     "en": "]"
     },
     {
      "t": "kodsatir",
-     "h": "cevaplar = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]          # doğru cevaplar"
+     "h": "cevaplar = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]          # doğru cevaplar",
+     "en": "answers = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;]           # right answers"
     },
     {
      "t": "kodsatir",
-     "h": "def yarismayi_baslat():             # soruları soran fonksiyon"
+     "h": "def yarismayi_baslat():             # soruları soran fonksiyon",
+     "en": "def start_quiz():                   # function that asks the questions"
     },
     {
      "t": "kodsatir",
-     "h": "    puan = 0                        # puan sıfırdan başlar"
+     "h": "    puan = 0                        # puan sıfırdan başlar",
+     "en": "    score = 0                       # the score starts at zero"
     },
     {
      "t": "kodsatir",
-     "h": "    for i in range(len(sorular)):  # her soru için tekrar eder"
+     "h": "    for i in range(len(sorular)):  # her soru için tekrar eder",
+     "en": "    for i in range(len(questions)):  # repeats for each question"
     },
     {
      "t": "kodsatir",
-     "h": "        # soruyu yazdırır"
+     "h": "        # soruyu yazdırır",
+     "en": "        # prints the question"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;\\nSoru&quot;, i + 1, &quot;:&quot;, sorular[i])"
+     "h": "        print(&quot;\\nSoru&quot;, i + 1, &quot;:&quot;, sorular[i])",
+     "en": "        print(&quot;\\nQuestion&quot;, i + 1, &quot;:&quot;, questions[i])"
     },
     {
      "t": "kodsatir",
-     "h": "        # cevabı küçük harfle alır"
+     "h": "        # cevabı küçük harfle alır",
+     "en": "        # gets the answer in lower case"
     },
     {
      "t": "kodsatir",
-     "h": "        cevap = input(&quot;Cevabınız: &quot;).lower()"
+     "h": "        cevap = input(&quot;Cevabınız: &quot;).lower()",
+     "en": "        answer = input(&quot;Your answer: &quot;).lower()"
     },
     {
      "t": "kodsatir",
-     "h": "        if cevap == cevaplar[i]:    # cevap doğru mu?"
+     "h": "        if cevap == cevaplar[i]:    # cevap doğru mu?",
+     "en": "        if answer == answers[i]:    # is the answer right?"
     },
     {
      "t": "kodsatir",
-     "h": "            print(&quot;Doğru!&quot;)         # doğru mesajı"
+     "h": "            print(&quot;Doğru!&quot;)         # doğru mesajı",
+     "en": "            print(&quot;Right!&quot;)         # right message"
     },
     {
      "t": "kodsatir",
-     "h": "            puan = puan + 1         # puanı artırır"
+     "h": "            puan = puan + 1         # puanı artırır",
+     "en": "            score = score + 1       # increases the score"
     },
     {
      "t": "kodsatir",
-     "h": "        else:"
+     "h": "        else:",
+     "en": "        else:"
     },
     {
      "t": "kodsatir",
-     "h": "            # doğru cevabı gösterir"
+     "h": "            # doğru cevabı gösterir",
+     "en": "            # shows the right answer"
     },
     {
      "t": "kodsatir",
-     "h": "            print(&quot;Yanlış. Doğru cevap:&quot;, cevaplar[i])"
+     "h": "            print(&quot;Yanlış. Doğru cevap:&quot;, cevaplar[i])",
+     "en": "            print(&quot;Wrong. The right answer:&quot;, answers[i])"
     },
     {
      "t": "kodsatir",
-     "h": "    return puan                     # puanı döndürür"
+     "h": "    return puan                     # puanı döndürür",
+     "en": "    return score                    # returns the score"
     },
     {
      "t": "kodsatir",
-     "h": "def sonuc_ver(puan, toplam):  # sonucu yazdıran fonksiyon"
+     "h": "def sonuc_ver(puan, toplam):  # sonucu yazdıran fonksiyon",
+     "en": "def show_result(score, total):      # function that prints the result"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;\\n===== SONUÇ =====&quot;)    # başlık yazdırır"
+     "h": "    print(&quot;\\n===== SONUÇ =====&quot;)    # başlık yazdırır",
+     "en": "    print(&quot;\\n===== RESULT =====&quot;)   # prints a heading"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Puanınız:&quot;, puan, &quot;/&quot;, toplam)  # puanı yazdırır"
+     "h": "    print(&quot;Puanınız:&quot;, puan, &quot;/&quot;, toplam)  # puanı yazdırır",
+     "en": "    print(&quot;Your score:&quot;, score, &quot;/&quot;, total)  # prints the score"
     },
     {
      "t": "kodsatir",
-     "h": "    yuzde = (puan / toplam) * 100   # yüzdeyi hesaplar"
+     "h": "    yuzde = (puan / toplam) * 100   # yüzdeyi hesaplar",
+     "en": "    percent = (score / total) * 100  # calculates the percentage"
     },
     {
      "t": "kodsatir",
-     "h": "    if yuzde &gt;= 80:                 # %80 ve üstü mü?"
+     "h": "    if yuzde &gt;= 80:                 # %80 ve üstü mü?",
+     "en": "    if percent &gt;= 80:               # 80% or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Harika bir sonuç!&quot;)  # tebrik yazdırır"
+     "h": "        print(&quot;Harika bir sonuç!&quot;)  # tebrik yazdırır",
+     "en": "        print(&quot;A great result!&quot;)    # prints congratulations"
     },
     {
      "t": "kodsatir",
-     "h": "    elif yuzde &gt;= 50:               # %50 ve üstü mü?"
+     "h": "    elif yuzde &gt;= 50:               # %50 ve üstü mü?",
+     "en": "    elif percent &gt;= 50:             # 50% or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        # teşvik yazdırır"
+     "h": "        # teşvik yazdırır",
+     "en": "        # prints encouragement"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Fena değil, biraz daha çalışmalısın.&quot;)"
+     "h": "        print(&quot;Fena değil, biraz daha çalışmalısın.&quot;)",
+     "en": "        print(&quot;Not bad, you should study a bit more.&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "    else:"
+     "h": "    else:",
+     "en": "    else:"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Tekrar denemelisin.&quot;)  # öneri yazdırır"
+     "h": "        print(&quot;Tekrar denemelisin.&quot;)  # öneri yazdırır",
+     "en": "        print(&quot;You should try again.&quot;)  # prints a suggestion"
     },
     {
      "t": "kodsatir",
-     "h": "puan = yarismayi_baslat()           # yarışmayı başlatır"
+     "h": "puan = yarismayi_baslat()           # yarışmayı başlatır",
+     "en": "score = start_quiz()                # starts the quiz"
     },
     {
      "t": "kodsatir",
-     "h": "sonuc_ver(puan, len(sorular))       # sonucu gösterir"
+     "h": "sonuc_ver(puan, len(sorular))       # sonucu gösterir",
+     "en": "show_result(score, len(questions))  # shows the result"
     },
     {
      "t": "li",

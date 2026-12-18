@@ -79,7 +79,8 @@
     {
      "t": "img",
      "src": "gorseller/img055.jpg",
-     "cap": "<b>Şekil 28a: </b>Hata ve ekran blokları. Screen1.ErrorOccurred bir hata olduğunda Notifier ile uyarı gösterir. Clock_Kontrol bağlantı yoksa durumu kırmızı &quot;Bağlı değil&quot; yapar ve butonları devre dışı bırakır. Button_Ayarlar Ayarlar ekranını açar."
+     "cap": "<b>Şekil 28a: </b>Hata ve ekran blokları. Screen1.ErrorOccurred bir hata olduğunda Notifier ile uyarı gösterir. Clock_Kontrol bağlantı yoksa durumu kırmızı &quot;Bağlı değil&quot; yapar ve butonları devre dışı bırakır. Button_Ayarlar Ayarlar ekranını açar.",
+     "src_en": "gorseller/en/img055.jpg"
     }
    ]
   },

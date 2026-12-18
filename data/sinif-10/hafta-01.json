@@ -66,63 +66,78 @@
     },
     {
      "t": "kodsatir",
-     "h": "# Öğrenci not değerlendirme"
+     "h": "# Öğrenci not değerlendirme",
+     "en": "# Student grade evaluation"
     },
     {
      "t": "kodsatir",
-     "h": "kisi_sayisi = int(input(&quot;Kaç öğrenci var? &quot;))  # öğrenci sayısını sorar"
+     "h": "kisi_sayisi = int(input(&quot;Kaç öğrenci var? &quot;))  # öğrenci sayısını sorar",
+     "en": "student_count = int(input(&quot;How many students are there? &quot;))  # asks for the number of students"
     },
     {
      "t": "kodsatir",
-     "h": "notlar = []                         # boş not listesi oluşturur"
+     "h": "notlar = []                         # boş not listesi oluşturur",
+     "en": "marks = []                          # creates an empty list of grades"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(kisi_sayisi):        # her öğrenci için tekrar eder"
+     "h": "for i in range(kisi_sayisi):        # her öğrenci için tekrar eder",
+     "en": "for i in range(student_count):      # repeats for each student"
     },
     {
      "t": "kodsatir",
-     "h": "    # öğrencinin notunu sorar"
+     "h": "    # öğrencinin notunu sorar",
+     "en": "    # asks for the student&#x27;s mark"
     },
     {
      "t": "kodsatir",
-     "h": "    yeni_not = float(input(str(i + 1) + &quot;. öğrencinin notu: &quot;))"
+     "h": "    yeni_not = float(input(str(i + 1) + &quot;. öğrencinin notu: &quot;))",
+     "en": "    new_mark = float(input(&quot;Mark of student &quot; + str(i + 1) + &quot;: &quot;))"
     },
     {
      "t": "kodsatir",
-     "h": "    notlar.append(yeni_not)         # notu listeye ekler"
+     "h": "    notlar.append(yeni_not)         # notu listeye ekler",
+     "en": "    marks.append(new_mark)          # adds the mark to the list"
     },
     {
      "t": "kodsatir",
-     "h": "ortalama = sum(notlar) / len(notlar)  # ortalamayı hesaplar"
+     "h": "ortalama = sum(notlar) / len(notlar)  # ortalamayı hesaplar",
+     "en": "average = sum(marks) / len(marks)   # calculates the average"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Ortalama:&quot;, ortalama)        # ekranda ortalamayı yazdırır"
+     "h": "print(&quot;Ortalama:&quot;, ortalama)        # ekranda ortalamayı yazdırır",
+     "en": "print(&quot;Average:&quot;, average)          # prints the average on the screen"
     },
     {
      "t": "kodsatir",
-     "h": "if ortalama &gt;= 85:                  # 85 ve üstü mü?"
+     "h": "if ortalama &gt;= 85:                  # 85 ve üstü mü?",
+     "en": "if average &gt;= 85:                   # 85 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Durum: Çok iyi&quot;)         # durumu yazdırır"
+     "h": "    print(&quot;Durum: Çok iyi&quot;)         # durumu yazdırır",
+     "en": "    print(&quot;Status: Very good&quot;)      # prints the status"
     },
     {
      "t": "kodsatir",
-     "h": "elif ortalama &gt;= 60:                # değilse 60 ve üstü mü?"
+     "h": "elif ortalama &gt;= 60:                # değilse 60 ve üstü mü?",
+     "en": "elif average &gt;= 60:                 # if not, 60 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Durum: Orta&quot;)            # durumu yazdırır"
+     "h": "    print(&quot;Durum: Orta&quot;)            # durumu yazdırır",
+     "en": "    print(&quot;Status: Average&quot;)        # prints the status"
     },
     {
      "t": "kodsatir",
-     "h": "else:"
+     "h": "else:",
+     "en": "else:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(&quot;Durum: Geliştirilmeli&quot;)  # durumu yazdırır"
+     "h": "    print(&quot;Durum: Geliştirilmeli&quot;)  # durumu yazdırır",
+     "en": "    print(&quot;Status: Needs improvement&quot;)  # prints the status"
     },
     {
      "t": "li",
@@ -136,55 +151,68 @@
     },
     {
      "t": "kodsatir",
-     "h": "def ortalama_hesapla(liste):        # ortalama bulan fonksiyon"
+     "h": "def ortalama_hesapla(liste):        # ortalama bulan fonksiyon",
+     "en": "def calculate_average(mark_list):   # function that finds the average"
     },
     {
      "t": "kodsatir",
-     "h": "    return sum(liste) / len(liste)  # ortalamayı döndürür"
+     "h": "    return sum(liste) / len(liste)  # ortalamayı döndürür",
+     "en": "    return sum(mark_list) / len(mark_list)  # returns the average"
     },
     {
      "t": "kodsatir",
-     "h": "def durum_belirle(ort):             # durumu bulan fonksiyon"
+     "h": "def durum_belirle(ort):             # durumu bulan fonksiyon",
+     "en": "def find_status(avg):               # function that finds the status"
     },
     {
      "t": "kodsatir",
-     "h": "    if ort &gt;= 85:                   # 85 ve üstü mü?"
+     "h": "    if ort &gt;= 85:                   # 85 ve üstü mü?",
+     "en": "    if avg &gt;= 85:                   # 85 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;Çok iyi&quot;            # sonucu döndürür"
+     "h": "        return &quot;Çok iyi&quot;            # sonucu döndürür",
+     "en": "        return &quot;Very good&quot;          # returns the result"
     },
     {
      "t": "kodsatir",
-     "h": "    elif ort &gt;= 60:                 # değilse 60 ve üstü mü?"
+     "h": "    elif ort &gt;= 60:                 # değilse 60 ve üstü mü?",
+     "en": "    elif avg &gt;= 60:                 # if not, 60 or above?"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;Orta&quot;               # sonucu döndürür"
+     "h": "        return &quot;Orta&quot;               # sonucu döndürür",
+     "en": "        return &quot;Average&quot;            # returns the result"
     },
     {
      "t": "kodsatir",
-     "h": "    else:"
+     "h": "    else:",
+     "en": "    else:"
     },
     {
      "t": "kodsatir",
-     "h": "        return &quot;Geliştirilmeli&quot;     # sonucu döndürür"
+     "h": "        return &quot;Geliştirilmeli&quot;     # sonucu döndürür",
+     "en": "        return &quot;Needs improvement&quot;  # returns the result"
     },
     {
      "t": "kodsatir",
-     "h": "notlar = [90, 75, 60]               # örnek notlar"
+     "h": "notlar = [90, 75, 60]               # örnek notlar",
+     "en": "marks = [90, 75, 60]                # sample grades"
     },
     {
      "t": "kodsatir",
-     "h": "ort = ortalama_hesapla(notlar)      # fonksiyonla ortalamayı bulur"
+     "h": "ort = ortalama_hesapla(notlar)      # fonksiyonla ortalamayı bulur",
+     "en": "avg = calculate_average(marks)      # finds the average with the function"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Ortalama:&quot;, ort)             # ortalamayı yazdırır"
+     "h": "print(&quot;Ortalama:&quot;, ort)             # ortalamayı yazdırır",
+     "en": "print(&quot;Average:&quot;, avg)              # prints the average"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Durum:&quot;, durum_belirle(ort))  # durumu yazdırır"
+     "h": "print(&quot;Durum:&quot;, durum_belirle(ort))  # durumu yazdırır",
+     "en": "print(&quot;Status:&quot;, find_status(avg))  # prints the status"
     },
     {
      "t": "li",

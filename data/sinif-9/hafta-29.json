@@ -99,7 +99,8 @@
     {
      "t": "img",
      "src": "gorseller/img056.jpg",
-     "cap": "<b>Şekil 29a: Project settings → General</b>"
+     "cap": "<b>Şekil 29a: Project settings → General</b>",
+     "src_en": "gorseller/en/img056.jpg"
     },
     {
      "t": "li",
@@ -109,7 +110,8 @@
     {
      "t": "img",
      "src": "gorseller/img057.jpg",
-     "cap": "<b>Şekil 29b: Project settings → Publishing</b>"
+     "cap": "<b>Şekil 29b: Project settings → Publishing</b>",
+     "src_en": "gorseller/en/img057.jpg"
     },
     {
      "t": "li",
@@ -119,7 +121,8 @@
     {
      "t": "img",
      "src": "gorseller/img058.jpg",
-     "cap": "<b>Şekil 29c: Export menüsü</b>"
+     "cap": "<b>Şekil 29c: Export menüsü</b>",
+     "src_en": "gorseller/en/img058.jpg"
     },
     {
      "t": "li",
@@ -128,43 +131,53 @@
     },
     {
      "t": "kodsatir",
-     "h": "when List_Picker1.AfterPicking"
+     "h": "when List_Picker1.AfterPicking",
+     "en": "when List_Picker1.AfterPicking"
     },
     {
      "t": "kodsatir",
-     "h": "  if call Bluetooth_Client1.Connect address List_Picker1.Selection"
+     "h": "  if call Bluetooth_Client1.Connect address List_Picker1.Selection",
+     "en": "  if call Bluetooth_Client1.Connect address List_Picker1.Selection"
     },
     {
      "t": "kodsatir",
-     "h": "  then"
+     "h": "  then",
+     "en": "  then"
     },
     {
      "t": "kodsatir",
-     "h": "    set Label_Durum.Text to &quot;Bağlı&quot;"
+     "h": "    set Label_Durum.Text to &quot;Bağlı&quot;",
+     "en": "    set Label_Status.Text to &quot;Connected&quot;"
     },
     {
      "t": "kodsatir",
-     "h": "    set Label_Durum.TextColor to green"
+     "h": "    set Label_Durum.TextColor to green",
+     "en": "    set Label_Status.TextColor to green"
     },
     {
      "t": "kodsatir",
-     "h": "    set Button_Ac.Enabled to true"
+     "h": "    set Button_Ac.Enabled to true",
+     "en": "    set Button_On.Enabled to true"
     },
     {
      "t": "kodsatir",
-     "h": "    set Button_Kapat.Enabled to true"
+     "h": "    set Button_Kapat.Enabled to true",
+     "en": "    set Button_Off.Enabled to true"
     },
     {
      "t": "kodsatir",
-     "h": "  else"
+     "h": "  else",
+     "en": "  else"
     },
     {
      "t": "kodsatir",
-     "h": "    set Label_Durum.Text to &quot;Bağlanamadı&quot;"
+     "h": "    set Label_Durum.Text to &quot;Bağlanamadı&quot;",
+     "en": "    set Label_Status.Text to &quot;Could not connect&quot;"
     },
     {
      "t": "kodsatir",
-     "h": "    set Label_Durum.TextColor to red"
+     "h": "    set Label_Durum.TextColor to red",
+     "en": "    set Label_Status.TextColor to red"
     },
     {
      "t": "li",
@@ -179,7 +192,8 @@
     {
      "t": "img",
      "src": "gorseller/img059.jpg",
-     "cap": "<b>Şekil 29d: Bağlantı durumunu gösteren bloklar</b>"
+     "cap": "<b>Şekil 29d: Bağlantı durumunu gösteren bloklar</b>",
+     "src_en": "gorseller/en/img059.jpg"
     },
     {
      "t": "li",
@@ -189,7 +203,8 @@
     {
      "t": "img",
      "src": "gorseller/img060.jpg",
-     "cap": "<b>Şekil 29e: Enabled kutucuğu</b>"
+     "cap": "<b>Şekil 29e: Enabled kutucuğu</b>",
+     "src_en": "gorseller/en/img060.jpg"
     },
     {
      "t": "li",

@@ -97,7 +97,8 @@
     {
      "t": "img",
      "src": "gorseller/img047.jpg",
-     "cap": "<b>Şekil 25a: </b>Sol araç çubuğunun altındaki ··· düğmesi diğer araçları açar. Follow Me burada Pro Follow Me adıyla yer alır."
+     "cap": "<b>Şekil 25a: </b>Sol araç çubuğunun altındaki ··· düğmesi diğer araçları açar. Follow Me burada Pro Follow Me adıyla yer alır.",
+     "src_en": "gorseller/en/img047.jpg"
     },
     {
      "t": "li",
@@ -122,12 +123,14 @@
     {
      "t": "img",
      "src": "gorseller/img048.jpg",
-     "cap": "<b>Şekil 25b: </b>Takip Et (Follow Me) ile vazo adım adım. Yerde bir daire (yol) çizilir; A, B ve G noktalarından başlayarak yarım vazo profili parantezdeki ölçülerle dik olarak çizilir. Daire seçilip Pro Follow Me ile profile tıklanınca vazo oluşur; Ofset ve İt/Çek ile içi oyulur."
+     "cap": "<b>Şekil 25b: </b>Takip Et (Follow Me) ile vazo adım adım. Yerde bir daire (yol) çizilir; A, B ve G noktalarından başlayarak yarım vazo profili parantezdeki ölçülerle dik olarak çizilir. Daire seçilip Pro Follow Me ile profile tıklanınca vazo oluşur; Ofset ve İt/Çek ile içi oyulur.",
+     "src_en": "gorseller/en/img048.jpg"
     },
     {
      "t": "img",
      "src": "gorseller/img049.jpg",
-     "cap": "<b>Şekil 25c: </b>Doğrusal ve dairesel dizi adım adım. Taşı + Ctrl ile ilk kopya alınır; hemen ardından 5x yazılırsa aynı aralıkla 5 kopya, /5 yazılırsa aradaki mesafeye eşit aralıklı 5 kopya oluşur. Döndür + Ctrl ile 30° kopya alınıp 11x yazılınca 12 parçalı saat kadranı elde edilir."
+     "cap": "<b>Şekil 25c: </b>Doğrusal ve dairesel dizi adım adım. Taşı + Ctrl ile ilk kopya alınır; hemen ardından 5x yazılırsa aynı aralıkla 5 kopya, /5 yazılırsa aradaki mesafeye eşit aralıklı 5 kopya oluşur. Döndür + Ctrl ile 30° kopya alınıp 11x yazılınca 12 parçalı saat kadranı elde edilir.",
+     "src_en": "gorseller/en/img049.jpg"
     }
    ]
   },

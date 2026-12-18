@@ -65,47 +65,58 @@
     },
     {
      "t": "kodsatir",
-     "h": "# YAZMA - dikkat: dosyanın içindekileri siler!"
+     "h": "# YAZMA - dikkat: dosyanın içindekileri siler!",
+     "en": "# WRITE - careful: deletes what is in the file!"
     },
     {
      "t": "kodsatir",
-     "h": "# dosyayı yazmak için açar"
+     "h": "# dosyayı yazmak için açar",
+     "en": "# opens the file for writing"
     },
     {
      "t": "kodsatir",
-     "h": "dosya = open(&quot;notlar.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;)"
+     "h": "dosya = open(&quot;notlar.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;)",
+     "en": "data_file = open(&quot;grades.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "dosya.write(&quot;Ali;90\\n&quot;)             # bir satır yazar"
+     "h": "dosya.write(&quot;Ali;90\\n&quot;)             # bir satır yazar",
+     "en": "data_file.write(&quot;Ali;90\\n&quot;)         # writes a line"
     },
     {
      "t": "kodsatir",
-     "h": "dosya.write(&quot;Ayşe;75\\n&quot;)            # bir satır yazar"
+     "h": "dosya.write(&quot;Ayşe;75\\n&quot;)            # bir satır yazar",
+     "en": "data_file.write(&quot;Ayşe;75\\n&quot;)        # writes a line"
     },
     {
      "t": "kodsatir",
-     "h": "dosya.close()                       # dosyayı kaydedip kapatır"
+     "h": "dosya.close()                       # dosyayı kaydedip kapatır",
+     "en": "data_file.close()                   # saves and closes the file"
     },
     {
      "t": "kodsatir",
-     "h": "# EKLEME - var olanı korur, sonuna ekler"
+     "h": "# EKLEME - var olanı korur, sonuna ekler",
+     "en": "# APPEND - keeps what is there, adds to the end"
     },
     {
      "t": "kodsatir",
-     "h": "# dosyayı eklemek için açar"
+     "h": "# dosyayı eklemek için açar",
+     "en": "# opens the file for appending"
     },
     {
      "t": "kodsatir",
-     "h": "dosya = open(&quot;notlar.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;)"
+     "h": "dosya = open(&quot;notlar.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;)",
+     "en": "data_file = open(&quot;grades.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "dosya.write(&quot;Mert;60\\n&quot;)            # sonuna satır ekler"
+     "h": "dosya.write(&quot;Mert;60\\n&quot;)            # sonuna satır ekler",
+     "en": "data_file.write(&quot;Mert;60\\n&quot;)        # adds a line to the end"
     },
     {
      "t": "kodsatir",
-     "h": "dosya.close()                       # dosyayı kaydedip kapatır"
+     "h": "dosya.close()                       # dosyayı kaydedip kapatır",
+     "en": "data_file.close()                   # saves and closes the file"
     },
     {
      "t": "li",
@@ -119,31 +130,38 @@
     },
     {
      "t": "kodsatir",
-     "h": "# with kullanımı: dosyayı otomatik kapatır"
+     "h": "# with kullanımı: dosyayı otomatik kapatır",
+     "en": "# using with: closes the file automatically"
     },
     {
      "t": "kodsatir",
-     "h": "# dosyayı okumak için açar"
+     "h": "# dosyayı okumak için açar",
+     "en": "# opens the file for reading"
     },
     {
      "t": "kodsatir",
-     "h": "with open(&quot;notlar.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+     "h": "with open(&quot;notlar.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:",
+     "en": "with open(&quot;grades.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as data_file:"
     },
     {
      "t": "kodsatir",
-     "h": "    for satir in dosya:             # dosyayı satır satır okur"
+     "h": "    for satir in dosya:             # dosyayı satır satır okur",
+     "en": "    for line in data_file:             # reads the file line by line"
     },
     {
      "t": "kodsatir",
-     "h": "        satir = satir.strip()          # satır sonundaki \\n temizlenir"
+     "h": "        satir = satir.strip()          # satır sonundaki \\n temizlenir",
+     "en": "        line = line.strip()            # removes the \\n at the end of the line"
     },
     {
      "t": "kodsatir",
-     "h": "        parcalar = satir.split(&quot;;&quot;)    # &quot;Ali;90&quot; → [&quot;Ali&quot;, &quot;90&quot;]"
+     "h": "        parcalar = satir.split(&quot;;&quot;)    # &quot;Ali;90&quot; → [&quot;Ali&quot;, &quot;90&quot;]",
+     "en": "        parts = line.split(&quot;;&quot;)        # &quot;Ali;90&quot; → [&quot;Ali&quot;, &quot;90&quot;]"
     },
     {
      "t": "kodsatir",
-     "h": "        print(parcalar[0], &quot;→&quot;, parcalar[1])  # ad ve notu yazdırır"
+     "h": "        print(parcalar[0], &quot;→&quot;, parcalar[1])  # ad ve notu yazdırır",
+     "en": "        print(parts[0], &quot;→&quot;, parts[1])  # prints the name and grade"
     },
     {
      "t": "li",
@@ -203,43 +221,53 @@
     },
     {
      "t": "kodsatir",
-     "h": "# Basit günlük programı"
+     "h": "# Basit günlük programı",
+     "en": "# Simple diary program"
     },
     {
      "t": "kodsatir",
-     "h": "tarih = input(&quot;Bugünün tarihi (ör. 12.09.2025): &quot;)  # tarihi alır"
+     "h": "tarih = input(&quot;Bugünün tarihi (ör. 12.09.2025): &quot;)  # tarihi alır",
+     "en": "date_text = input(&quot;Today&#x27;s date (e.g. 12.09.2025): &quot;)  # gets the date"
     },
     {
      "t": "kodsatir",
-     "h": "not_metni = input(&quot;Bugün ne yaptın? &quot;)  # günlük notunu alır"
+     "h": "not_metni = input(&quot;Bugün ne yaptın? &quot;)  # günlük notunu alır",
+     "en": "note_text = input(&quot;What did you do today? &quot;)       # gets the diary note"
     },
     {
      "t": "kodsatir",
-     "h": "# günlüğü eklemek için açar"
+     "h": "# günlüğü eklemek için açar",
+     "en": "# opens the diary for appending"
     },
     {
      "t": "kodsatir",
-     "h": "with open(&quot;gunluk.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+     "h": "with open(&quot;gunluk.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as dosya:",
+     "en": "with open(&quot;diary.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as data_file:"
     },
     {
      "t": "kodsatir",
-     "h": "    dosya.write(tarih + &quot; - &quot; + not_metni + &quot;\\n&quot;)  # yeni satırı yazar"
+     "h": "    dosya.write(tarih + &quot; - &quot; + not_metni + &quot;\\n&quot;)  # yeni satırı yazar",
+     "en": "    data_file.write(date_text + &quot; - &quot; + note_text + &quot;\\n&quot;)  # writes the new line"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Kaydedildi. Günlüğün şu an şöyle:&quot;)  # bilgi yazdırır"
+     "h": "print(&quot;Kaydedildi. Günlüğün şu an şöyle:&quot;)  # bilgi yazdırır",
+     "en": "print(&quot;Saved. Your diary now looks like this:&quot;)    # prints a message"
     },
     {
      "t": "kodsatir",
-     "h": "# günlüğü okumak için açar"
+     "h": "# günlüğü okumak için açar",
+     "en": "# opens the diary for reading"
     },
     {
      "t": "kodsatir",
-     "h": "with open(&quot;gunluk.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+     "h": "with open(&quot;gunluk.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as dosya:",
+     "en": "with open(&quot;diary.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as data_file:"
     },
     {
      "t": "kodsatir",
-     "h": "    print(dosya.read())             # dosyanın tamamını yazdırır"
+     "h": "    print(dosya.read())             # dosyanın tamamını yazdırır",
+     "en": "    print(data_file.read())                        # prints the whole file"
     },
     {
      "t": "li",

@@ -60,47 +60,58 @@
     },
     {
      "t": "kodsatir",
-     "h": "import turtle                       # turtle kütüphanesini yükler"
+     "h": "import turtle                       # turtle kütüphanesini yükler",
+     "en": "import turtle              # loads the turtle library"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga = turtle.Turtle()  # çizim yapan kaplumbağayı oluşturur"
+     "h": "kaplumbaga = turtle.Turtle()  # çizim yapan kaplumbağayı oluşturur",
+     "en": "tortoise = turtle.Turtle()  # creates the turtle that draws"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.forward(100)    # 100 birim ileri git"
+     "h": "kaplumbaga.forward(100)    # 100 birim ileri git",
+     "en": "tortoise.forward(100)      # go forward 100 units"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.right(90)       # 90 derece sağa dön"
+     "h": "kaplumbaga.right(90)       # 90 derece sağa dön",
+     "en": "tortoise.right(90)         # turn right 90 degrees"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.left(45)        # 45 derece sola dön"
+     "h": "kaplumbaga.left(45)        # 45 derece sola dön",
+     "en": "tortoise.left(45)          # turn left 45 degrees"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.penup()         # kalemi kaldır (iz bırakmaz)"
+     "h": "kaplumbaga.penup()         # kalemi kaldır (iz bırakmaz)",
+     "en": "tortoise.penup()           # lift the pen (leaves no trail)"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.pendown()       # kalemi indir"
+     "h": "kaplumbaga.pendown()       # kalemi indir",
+     "en": "tortoise.pendown()         # put the pen down"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.color(&quot;blue&quot;)   # renk değiştir"
+     "h": "kaplumbaga.color(&quot;blue&quot;)   # renk değiştir",
+     "en": "tortoise.color(&quot;blue&quot;)     # change the colour"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.pensize(3)      # kalın çizgi"
+     "h": "kaplumbaga.pensize(3)      # kalın çizgi",
+     "en": "tortoise.pensize(3)        # thick line"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.speed(0)        # en hızlı çizim"
+     "h": "kaplumbaga.speed(0)        # en hızlı çizim",
+     "en": "tortoise.speed(0)          # fastest drawing"
     },
     {
      "t": "kodsatir",
-     "h": "turtle.done()                       # pencereyi açık tutar"
+     "h": "turtle.done()                       # pencereyi açık tutar",
+     "en": "turtle.done()              # keeps the window open"
     },
     {
      "t": "li",
@@ -114,55 +125,68 @@
     },
     {
      "t": "kodsatir",
-     "h": "# Uzun yol"
+     "h": "# Uzun yol",
+     "en": "# The long way"
     },
     {
      "t": "kodsatir",
-     "h": "# ileri gider, sağa döner"
+     "h": "# ileri gider, sağa döner",
+     "en": "# goes forward, turns right"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)",
+     "en": "tortoise.forward(100); tortoise.right(90)"
     },
     {
      "t": "kodsatir",
-     "h": "# ileri gider, sağa döner"
+     "h": "# ileri gider, sağa döner",
+     "en": "# goes forward, turns right"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)",
+     "en": "tortoise.forward(100); tortoise.right(90)"
     },
     {
      "t": "kodsatir",
-     "h": "# ileri gider, sağa döner"
+     "h": "# ileri gider, sağa döner",
+     "en": "# goes forward, turns right"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)",
+     "en": "tortoise.forward(100); tortoise.right(90)"
     },
     {
      "t": "kodsatir",
-     "h": "# ileri gider, sağa döner"
+     "h": "# ileri gider, sağa döner",
+     "en": "# goes forward, turns right"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)"
+     "h": "kaplumbaga.forward(100); kaplumbaga.right(90)",
+     "en": "tortoise.forward(100); tortoise.right(90)"
     },
     {
      "t": "kodsatir",
-     "h": "# Döngüyle"
+     "h": "# Döngüyle",
+     "en": "# With a loop"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(4):                  # 4 kez tekrar eder"
+     "h": "for i in range(4):                  # 4 kez tekrar eder",
+     "en": "for i in range(4):                  # repeats 4 times"
     },
     {
      "t": "kodsatir",
-     "h": "    kaplumbaga.forward(100)         # 100 birim ileri gider"
+     "h": "    kaplumbaga.forward(100)         # 100 birim ileri gider",
+     "en": "    tortoise.forward(100)           # goes forward 100 units"
     },
     {
      "t": "kodsatir",
-     "h": "    kaplumbaga.right(90)            # 90 derece sağa döner"
+     "h": "    kaplumbaga.right(90)            # 90 derece sağa döner",
+     "en": "    tortoise.right(90)              # turns right 90 degrees"
     },
     {
      "t": "li",
@@ -171,35 +195,43 @@
     },
     {
      "t": "kodsatir",
-     "h": "def cokgen_ciz(kenar_sayisi, uzunluk):  # çokgen çizen fonksiyon"
+     "h": "def cokgen_ciz(kenar_sayisi, uzunluk):  # çokgen çizen fonksiyon",
+     "en": "def draw_polygon(side_count, length):  # function that draws a polygon"
     },
     {
      "t": "kodsatir",
-     "h": "    aci = 360 / kenar_sayisi        # dönüş açısını hesaplar"
+     "h": "    aci = 360 / kenar_sayisi        # dönüş açısını hesaplar",
+     "en": "    angle = 360 / side_count  # calculates the turning angle"
     },
     {
      "t": "kodsatir",
-     "h": "    for i in range(kenar_sayisi):  # kenar sayısı kadar tekrar eder"
+     "h": "    for i in range(kenar_sayisi):  # kenar sayısı kadar tekrar eder",
+     "en": "    for i in range(side_count):  # repeats as many times as there are sides"
     },
     {
      "t": "kodsatir",
-     "h": "        kaplumbaga.forward(uzunluk)  # kenar kadar ileri gider"
+     "h": "        kaplumbaga.forward(uzunluk)  # kenar kadar ileri gider",
+     "en": "        tortoise.forward(length)  # goes forward one side"
     },
     {
      "t": "kodsatir",
-     "h": "        kaplumbaga.right(aci)       # açı kadar döner"
+     "h": "        kaplumbaga.right(aci)       # açı kadar döner",
+     "en": "        tortoise.right(angle)  # turns by the angle"
     },
     {
      "t": "kodsatir",
-     "h": "cokgen_ciz(3, 100)    # üçgen"
+     "h": "cokgen_ciz(3, 100)    # üçgen",
+     "en": "draw_polygon(3, 100)  # triangle"
     },
     {
      "t": "kodsatir",
-     "h": "cokgen_ciz(6, 80)     # altıgen"
+     "h": "cokgen_ciz(6, 80)     # altıgen",
+     "en": "draw_polygon(6, 80)   # hexagon"
     },
     {
      "t": "kodsatir",
-     "h": "cokgen_ciz(360, 1)    # neredeyse daire"
+     "h": "cokgen_ciz(360, 1)    # neredeyse daire",
+     "en": "draw_polygon(360, 1)  # almost a circle"
     },
     {
      "t": "li",
@@ -239,71 +271,88 @@
     },
     {
      "t": "kodsatir",
-     "h": "import turtle  # turtle kütüphanesini yükler"
+     "h": "import turtle  # turtle kütüphanesini yükler",
+     "en": "import turtle                       # loads the turtle library"
     },
     {
      "t": "kodsatir",
-     "h": "# çizim yapan kaplumbağayı oluşturur"
+     "h": "# çizim yapan kaplumbağayı oluşturur",
+     "en": "# creates the turtle that draws"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga = turtle.Turtle()"
+     "h": "kaplumbaga = turtle.Turtle()",
+     "en": "tortoise = turtle.Turtle()"
     },
     {
      "t": "kodsatir",
-     "h": "kaplumbaga.speed(0)                 # en hızlı çizim"
+     "h": "kaplumbaga.speed(0)                 # en hızlı çizim",
+     "en": "tortoise.speed(0)                   # fastest drawing"
     },
     {
      "t": "kodsatir",
-     "h": "ekran = turtle.Screen()             # çizim penceresini alır"
+     "h": "ekran = turtle.Screen()             # çizim penceresini alır",
+     "en": "screen = turtle.Screen()            # gets the drawing window"
     },
     {
      "t": "kodsatir",
-     "h": "ekran.bgcolor(&quot;black&quot;)              # arka planı siyah yapar"
+     "h": "ekran.bgcolor(&quot;black&quot;)              # arka planı siyah yapar",
+     "en": "screen.bgcolor(&quot;black&quot;)             # makes the background black"
     },
     {
      "t": "kodsatir",
-     "h": "# altı renk"
+     "h": "# altı renk",
+     "en": "# six colours"
     },
     {
      "t": "kodsatir",
-     "h": "renkler = [&quot;red&quot;, &quot;orange&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;blue&quot;, &quot;purple&quot;]"
+     "h": "renkler = [&quot;red&quot;, &quot;orange&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;blue&quot;, &quot;purple&quot;]",
+     "en": "colors = [&quot;red&quot;, &quot;orange&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;blue&quot;, &quot;purple&quot;]"
     },
     {
      "t": "kodsatir",
-     "h": "def kare_ciz(uzunluk):              # kare çizen fonksiyon"
+     "h": "def kare_ciz(uzunluk):              # kare çizen fonksiyon",
+     "en": "def draw_square(length):            # function that draws a square"
     },
     {
      "t": "kodsatir",
-     "h": "    for i in range(4):              # 4 kez tekrar eder"
+     "h": "    for i in range(4):              # 4 kez tekrar eder",
+     "en": "    for i in range(4):              # repeats 4 times"
     },
     {
      "t": "kodsatir",
-     "h": "        kaplumbaga.forward(uzunluk)  # kenar kadar ileri gider"
+     "h": "        kaplumbaga.forward(uzunluk)  # kenar kadar ileri gider",
+     "en": "        tortoise.forward(length)    # goes forward one side"
     },
     {
      "t": "kodsatir",
-     "h": "        kaplumbaga.right(90)        # 90 derece sağa döner"
+     "h": "        kaplumbaga.right(90)        # 90 derece sağa döner",
+     "en": "        tortoise.right(90)          # turns right 90 degrees"
     },
     {
      "t": "kodsatir",
-     "h": "for i in range(36):                 # 36 kez tekrar eder"
+     "h": "for i in range(36):                 # 36 kez tekrar eder",
+     "en": "for i in range(36):                 # repeats 36 times"
     },
     {
      "t": "kodsatir",
-     "h": "    kaplumbaga.color(renkler[i % 6])  # sıradaki rengi seçer"
+     "h": "    kaplumbaga.color(renkler[i % 6])  # sıradaki rengi seçer",
+     "en": "    tortoise.color(colors[i % 6])   # chooses the next colour"
     },
     {
      "t": "kodsatir",
-     "h": "    kare_ciz(120)                   # bir kare çizer"
+     "h": "    kare_ciz(120)                   # bir kare çizer",
+     "en": "    draw_square(120)                # draws a square"
     },
     {
      "t": "kodsatir",
-     "h": "    kaplumbaga.right(10)            # 10 derece döner"
+     "h": "    kaplumbaga.right(10)            # 10 derece döner",
+     "en": "    tortoise.right(10)              # turns 10 degrees"
     },
     {
      "t": "kodsatir",
-     "h": "turtle.done()                       # pencereyi açık tutar"
+     "h": "turtle.done()                       # pencereyi açık tutar",
+     "en": "turtle.done()                       # keeps the window open"
     },
     {
      "t": "li",

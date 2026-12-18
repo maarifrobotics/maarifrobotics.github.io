@@ -73,51 +73,63 @@
     },
     {
      "t": "kodsatir",
-     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler"
+     "h": "#include &lt;SoftwareSerial.h&gt;  // SoftwareSerial kütüphanesini ekler",
+     "en": "#include &lt;SoftwareSerial.h&gt;         // adds the SoftwareSerial library"
     },
     {
      "t": "kodsatir",
-     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
+     "h": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3",
+     "en": "SoftwareSerial bluetooth(2, 3);     // Bluetooth: RX 2, TX 3"
     },
     {
      "t": "kodsatir",
-     "h": "void setup() {                      // başlangıçta bir kez çalışır"
+     "h": "void setup() {                      // başlangıçta bir kez çalışır",
+     "en": "void setup() {                      // runs once at the start"
     },
     {
      "t": "kodsatir",
-     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır"
+     "h": "  // bluetooth haberleşmesini 9600 hızında başlatır",
+     "en": "  // starts bluetooth communication at 9600"
     },
     {
      "t": "kodsatir",
-     "h": "  bluetooth.begin(9600);"
+     "h": "  bluetooth.begin(9600);",
+     "en": "  bluetooth.begin(9600);"
     },
     {
      "t": "kodsatir",
-     "h": "}"
+     "h": "}",
+     "en": "}"
     },
     {
      "t": "kodsatir",
-     "h": "void loop() {                       // sürekli tekrar eder"
+     "h": "void loop() {                       // sürekli tekrar eder",
+     "en": "void loop() {                       // repeats continuously"
     },
     {
      "t": "kodsatir",
-     "h": "  int isik = analogRead(A0);        // ışık değerini okur"
+     "h": "  int isik = analogRead(A0);        // ışık değerini okur",
+     "en": "  int light = analogRead(A0);       // reads the light value"
     },
     {
      "t": "kodsatir",
-     "h": "  bluetooth.print(isik);            // değeri telefona gönderir"
+     "h": "  bluetooth.print(isik);            // değeri telefona gönderir",
+     "en": "  bluetooth.print(light);           // sends the value to the phone"
     },
     {
      "t": "kodsatir",
-     "h": "  bluetooth.print(&#x27;\\n&#x27;);            // satır sonu ekler"
+     "h": "  bluetooth.print(&#x27;\\n&#x27;);            // satır sonu ekler",
+     "en": "  bluetooth.print(&#x27;\\n&#x27;);            // adds a line end"
     },
     {
      "t": "kodsatir",
-     "h": "  delay(500);                       // 500 milisaniye bekler"
+     "h": "  delay(500);                       // 500 milisaniye bekler",
+     "en": "  delay(500);                       // waits 500 milliseconds"
     },
     {
      "t": "kodsatir",
-     "h": "}"
+     "h": "}",
+     "en": "}"
     },
     {
      "t": "li",
@@ -132,7 +144,8 @@
     {
      "t": "img",
      "src": "gorseller/img051.jpg",
-     "cap": "<b>Şekil 25a: </b>Veri alma blokları. Clock1.Timer bağlantı varsa ve bekleyen veri varsa bir ölçüm okur, etikette gösterir. Işık değeri 300&#x27;ün altındaysa &quot;Karanlık&quot; yazar ve ekran rengini koyulaştırır, değilse &quot;Aydınlık&quot; yazar."
+     "cap": "<b>Şekil 25a: </b>Veri alma blokları. Clock1.Timer bağlantı varsa ve bekleyen veri varsa bir ölçüm okur, etikette gösterir. Işık değeri 300&#x27;ün altındaysa &quot;Karanlık&quot; yazar ve ekran rengini koyulaştırır, değilse &quot;Aydınlık&quot; yazar.",
+     "src_en": "gorseller/en/img051.jpg"
     },
     {
      "t": "li",

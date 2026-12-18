@@ -65,79 +65,98 @@
     },
     {
      "t": "kodsatir",
-     "h": "import random                       # random kütüphanesini yükler"
+     "h": "import random                       # random kütüphanesini yükler",
+     "en": "import random                       # loads the random library"
     },
     {
      "t": "kodsatir",
-     "h": "print(random.randint(1, 6))              # 1-6 arası zar"
+     "h": "print(random.randint(1, 6))              # 1-6 arası zar",
+     "en": "print(random.randint(1, 6))         # a die from 1 to 6"
     },
     {
      "t": "kodsatir",
-     "h": "# listeden rastgele seçer"
+     "h": "# listeden rastgele seçer",
+     "en": "# chooses at random from the list"
     },
     {
      "t": "kodsatir",
-     "h": "print(random.choice([&quot;taş&quot;, &quot;kağıt&quot;, &quot;makas&quot;]))"
+     "h": "print(random.choice([&quot;taş&quot;, &quot;kağıt&quot;, &quot;makas&quot;]))",
+     "en": "print(random.choice([&quot;rock&quot;, &quot;paper&quot;, &quot;scissors&quot;]))"
     },
     {
      "t": "kodsatir",
-     "h": "liste = [1, 2, 3, 4, 5]             # örnek liste"
+     "h": "liste = [1, 2, 3, 4, 5]             # örnek liste",
+     "en": "mark_list = [1, 2, 3, 4, 5]         # sample list"
     },
     {
      "t": "kodsatir",
-     "h": "random.shuffle(liste)                    # listeyi karıştırır"
+     "h": "random.shuffle(liste)                    # listeyi karıştırır",
+     "en": "random.shuffle(mark_list)           # shuffles the list"
     },
     {
      "t": "kodsatir",
-     "h": "print(liste)                        # listeyi yazdırır"
+     "h": "print(liste)                        # listeyi yazdırır",
+     "en": "print(mark_list)                    # prints the list"
     },
     {
      "t": "kodsatir",
-     "h": "import math                         # math kütüphanesini yükler"
+     "h": "import math                         # math kütüphanesini yükler",
+     "en": "import math                         # loads the math library"
     },
     {
      "t": "kodsatir",
-     "h": "print(math.sqrt(144))    # 12.0  karekök"
+     "h": "print(math.sqrt(144))    # 12.0  karekök",
+     "en": "print(math.sqrt(144))               # 12.0  square root"
     },
     {
      "t": "kodsatir",
-     "h": "print(math.pi)           # 3.141592653589793"
+     "h": "print(math.pi)           # 3.141592653589793",
+     "en": "print(math.pi)                      # 3.141592653589793"
     },
     {
      "t": "kodsatir",
-     "h": "print(math.ceil(4.2))    # 5   yukarı yuvarlar"
+     "h": "print(math.ceil(4.2))    # 5   yukarı yuvarlar",
+     "en": "print(math.ceil(4.2))               # 5   rounds up"
     },
     {
      "t": "kodsatir",
-     "h": "print(math.floor(4.8))   # 4   aşağı yuvarlar"
+     "h": "print(math.floor(4.8))   # 4   aşağı yuvarlar",
+     "en": "print(math.floor(4.8))              # 4   rounds down"
     },
     {
      "t": "kodsatir",
-     "h": "import time                         # time kütüphanesini yükler"
+     "h": "import time                         # time kütüphanesini yükler",
+     "en": "import time                         # loads the time library"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Başlıyor...&quot;)                # mesaj yazdırır"
+     "h": "print(&quot;Başlıyor...&quot;)                # mesaj yazdırır",
+     "en": "print(&quot;Starting...&quot;)                # prints a message"
     },
     {
      "t": "kodsatir",
-     "h": "time.sleep(2)            # 2 saniye bekler"
+     "h": "time.sleep(2)            # 2 saniye bekler",
+     "en": "time.sleep(2)                       # waits 2 seconds"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Bitti!&quot;)                     # mesaj yazdırır"
+     "h": "print(&quot;Bitti!&quot;)                     # mesaj yazdırır",
+     "en": "print(&quot;Done!&quot;)                      # prints a message"
     },
     {
      "t": "kodsatir",
-     "h": "from datetime import datetime       # datetime öğesini yükler"
+     "h": "from datetime import datetime       # datetime öğesini yükler",
+     "en": "from datetime import datetime       # loads datetime"
     },
     {
      "t": "kodsatir",
-     "h": "simdi = datetime.now()              # şu anki tarih ve saati alır"
+     "h": "simdi = datetime.now()              # şu anki tarih ve saati alır",
+     "en": "current_time = datetime.now()       # gets the current date and time"
     },
     {
      "t": "kodsatir",
-     "h": "print(simdi.strftime(&quot;%d.%m.%Y %H:%M&quot;))  # 12.09.2025 14:30"
+     "h": "print(simdi.strftime(&quot;%d.%m.%Y %H:%M&quot;))  # 12.09.2025 14:30",
+     "en": "print(current_time.strftime(&quot;%d.%m.%Y %H:%M&quot;))  # 12.09.2025 14:30"
     },
     {
      "t": "li",
@@ -151,43 +170,53 @@
     },
     {
      "t": "kodsatir",
-     "h": "import random                       # random kütüphanesini yükler"
+     "h": "import random                       # random kütüphanesini yükler",
+     "en": "import random                       # loads the random library"
     },
     {
      "t": "kodsatir",
-     "h": "sayi = random.randint(1, 50)        # 1-50 arası rastgele sayı tutar"
+     "h": "sayi = random.randint(1, 50)        # 1-50 arası rastgele sayı tutar",
+     "en": "number = random.randint(1, 50)      # picks a random number from 1 to 50"
     },
     {
      "t": "kodsatir",
-     "h": "tahmin = 0                          # ilk tahmin"
+     "h": "tahmin = 0                          # ilk tahmin",
+     "en": "guess = 0                           # first guess"
     },
     {
      "t": "kodsatir",
-     "h": "while tahmin != sayi:               # bulunana kadar döner"
+     "h": "while tahmin != sayi:               # bulunana kadar döner",
+     "en": "while guess != number:              # repeats until it is found"
     },
     {
      "t": "kodsatir",
-     "h": "    tahmin = int(input(&quot;Tahmininiz (1-50): &quot;))  # tahmini alır"
+     "h": "    tahmin = int(input(&quot;Tahmininiz (1-50): &quot;))  # tahmini alır",
+     "en": "    guess = int(input(&quot;Your guess (1-50): &quot;))  # gets the guess"
     },
     {
      "t": "kodsatir",
-     "h": "    if tahmin &gt; sayi:               # tahmin büyük mü?"
+     "h": "    if tahmin &gt; sayi:               # tahmin büyük mü?",
+     "en": "    if guess &gt; number:              # is the guess too big?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Daha küçük bir sayı deneyin.&quot;)  # ipucu verir"
+     "h": "        print(&quot;Daha küçük bir sayı deneyin.&quot;)  # ipucu verir",
+     "en": "        print(&quot;Try a smaller number.&quot;)  # gives a clue"
     },
     {
      "t": "kodsatir",
-     "h": "    elif tahmin &lt; sayi:             # tahmin küçük mü?"
+     "h": "    elif tahmin &lt; sayi:             # tahmin küçük mü?",
+     "en": "    elif guess &lt; number:            # is the guess too small?"
     },
     {
      "t": "kodsatir",
-     "h": "        print(&quot;Daha büyük bir sayı deneyin.&quot;)  # ipucu verir"
+     "h": "        print(&quot;Daha büyük bir sayı deneyin.&quot;)  # ipucu verir",
+     "en": "        print(&quot;Try a bigger number.&quot;)  # gives a clue"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Tebrikler, buldunuz!&quot;)       # tebrik yazdırır"
+     "h": "print(&quot;Tebrikler, buldunuz!&quot;)       # tebrik yazdırır",
+     "en": "print(&quot;Congratulations, you found it!&quot;)  # prints congratulations"
     }
    ]
   },
@@ -242,39 +271,48 @@
     },
     {
      "t": "kodsatir",
-     "h": "from datetime import datetime       # datetime öğesini yükler"
+     "h": "from datetime import datetime       # datetime öğesini yükler",
+     "en": "from datetime import datetime       # loads datetime"
     },
     {
      "t": "kodsatir",
-     "h": "not_metni = input(&quot;Bugün ne yaptın? &quot;)  # günlük notunu alır"
+     "h": "not_metni = input(&quot;Bugün ne yaptın? &quot;)  # günlük notunu alır",
+     "en": "note_text = input(&quot;What did you do today? &quot;)  # gets the diary note"
     },
     {
      "t": "kodsatir",
-     "h": "# tarih artık otomatik"
+     "h": "# tarih artık otomatik",
+     "en": "# the date is now automatic"
     },
     {
      "t": "kodsatir",
-     "h": "zaman = datetime.now().strftime(&quot;%d.%m.%Y %H:%M&quot;)"
+     "h": "zaman = datetime.now().strftime(&quot;%d.%m.%Y %H:%M&quot;)",
+     "en": "timestamp = datetime.now().strftime(&quot;%d.%m.%Y %H:%M&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "# günlüğü eklemek için açar"
+     "h": "# günlüğü eklemek için açar",
+     "en": "# opens the diary for appending"
     },
     {
      "t": "kodsatir",
-     "h": "with open(&quot;gunluk.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as dosya:"
+     "h": "with open(&quot;gunluk.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as dosya:",
+     "en": "with open(&quot;diary.txt&quot;, &quot;a&quot;, encoding=&quot;utf-8&quot;) as data_file:"
     },
     {
      "t": "kodsatir",
-     "h": "    # zamanla birlikte yazar"
+     "h": "    # zamanla birlikte yazar",
+     "en": "    # writes it with the time"
     },
     {
      "t": "kodsatir",
-     "h": "    dosya.write(zaman + &quot; - &quot; + not_metni + &quot;\\n&quot;)"
+     "h": "    dosya.write(zaman + &quot; - &quot; + not_metni + &quot;\\n&quot;)",
+     "en": "    data_file.write(timestamp + &quot; - &quot; + note_text + &quot;\\n&quot;)"
     },
     {
      "t": "kodsatir",
-     "h": "print(&quot;Kaydedildi:&quot;, zaman)         # onay yazdırır"
+     "h": "print(&quot;Kaydedildi:&quot;, zaman)         # onay yazdırır",
+     "en": "print(&quot;Saved:&quot;, timestamp)          # prints a confirmation"
     },
     {
      "t": "li",

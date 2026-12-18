@@ -77,39 +77,48 @@
     },
     {
      "t": "kodsatir",
-     "h": "{"
+     "h": "{",
+     "en": "{"
     },
     {
      "t": "kodsatir",
-     "h": "  &quot;latitude&quot;: 41.0,"
+     "h": "  &quot;latitude&quot;: 41.0,",
+     "en": "  &quot;latitude&quot;: 41.0,"
     },
     {
      "t": "kodsatir",
-     "h": "  &quot;longitude&quot;: 29.0,"
+     "h": "  &quot;longitude&quot;: 29.0,",
+     "en": "  &quot;longitude&quot;: 29.0,"
     },
     {
      "t": "kodsatir",
-     "h": "  &quot;current&quot;: {"
+     "h": "  &quot;current&quot;: {",
+     "en": "  &quot;current&quot;: {"
     },
     {
      "t": "kodsatir",
-     "h": "    &quot;time&quot;: &quot;2026-03-12T10:00&quot;,"
+     "h": "    &quot;time&quot;: &quot;2026-03-12T10:00&quot;,",
+     "en": "    &quot;time&quot;: &quot;2026-03-12T10:00&quot;,"
     },
     {
      "t": "kodsatir",
-     "h": "    &quot;temperature_2m&quot;: 12.4,"
+     "h": "    &quot;temperature_2m&quot;: 12.4,",
+     "en": "    &quot;temperature_2m&quot;: 12.4,"
     },
     {
      "t": "kodsatir",
-     "h": "    &quot;wind_speed_10m&quot;: 9.8"
+     "h": "    &quot;wind_speed_10m&quot;: 9.8",
+     "en": "    &quot;wind_speed_10m&quot;: 9.8"
     },
     {
      "t": "kodsatir",
-     "h": "  }"
+     "h": "  }",
+     "en": "  }"
     },
     {
      "t": "kodsatir",
-     "h": "}"
+     "h": "}",
+     "en": "}"
     },
     {
      "t": "li",
@@ -119,7 +128,8 @@
     {
      "t": "img",
      "src": "gorseller/img036.jpg",
-     "cap": "<b>Şekil 21a: </b>Open-Meteo adresi tarayıcıda açıldığında gelen gerçek yanıt. Görselde Okunaklı hale getir seçeneği işaretlidir. Anlık değerler current anahtarının içindedir."
+     "cap": "<b>Şekil 21a: </b>Open-Meteo adresi tarayıcıda açıldığında gelen gerçek yanıt. Görselde Okunaklı hale getir seçeneği işaretlidir. Anlık değerler current anahtarının içindedir.",
+     "src_en": "gorseller/en/img036.jpg"
     },
     {
      "t": "li",
@@ -129,7 +139,8 @@
     {
      "t": "img",
      "src": "gorseller/img037.jpg",
-     "cap": "<b>Şekil 21b: </b>Hava durumu uygulamasının Designer görünümü: metin kutuları, düğme, etiketler, kaynak etiketi ve görünmez Web1 bileşeni."
+     "cap": "<b>Şekil 21b: </b>Hava durumu uygulamasının Designer görünümü: metin kutuları, düğme, etiketler, kaynak etiketi ve görünmez Web1 bileşeni.",
+     "src_en": "gorseller/en/img037.jpg"
     },
     {
      "t": "li",
@@ -159,7 +170,8 @@
     {
      "t": "img",
      "src": "gorseller/img038.jpg",
-     "cap": "<b>Şekil 21c: </b>Adres join ile birleştirilip Web1.Get ile istenir. Got Text olayında yanıt JSON Text Decode ile çözülür ve lookup in pairs ile current → temperature_2m değerine ulaşılır."
+     "cap": "<b>Şekil 21c: </b>Adres join ile birleştirilip Web1.Get ile istenir. Got Text olayında yanıt JSON Text Decode ile çözülür ve lookup in pairs ile current → temperature_2m değerine ulaşılır.",
+     "src_en": "gorseller/en/img038.jpg"
     }
    ]
   },

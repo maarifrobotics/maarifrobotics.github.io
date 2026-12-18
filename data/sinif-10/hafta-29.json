@@ -108,12 +108,14 @@
     {
      "t": "img",
      "src": "gorseller/img059.jpg",
-     "cap": "<b>Şekil 29a: </b>3B yazıcı için model ☰ ana menü → Download → STL ile indirilir."
+     "cap": "<b>Şekil 29a: </b>3B yazıcı için model ☰ ana menü → Download → STL ile indirilir.",
+     "src_en": "gorseller/en/img059.jpg"
     },
     {
      "t": "img",
      "src": "gorseller/img060.jpg",
-     "cap": "<b>Şekil 29b: </b>Örnek proje: kalemlik adım adım. Ölçüler alınır, daire Push/Pull ile yükseltilir, Offset ve Push/Pull ile içi boşaltılır, yazdırılabilirlik kontrolünden sonra STL olarak indirilir."
+     "cap": "<b>Şekil 29b: </b>Örnek proje: kalemlik adım adım. Ölçüler alınır, daire Push/Pull ile yükseltilir, Offset ve Push/Pull ile içi boşaltılır, yazdırılabilirlik kontrolünden sonra STL olarak indirilir.",
+     "src_en": "gorseller/en/img060.jpg"
     }
    ]
   },

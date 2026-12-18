@@ -74,7 +74,8 @@
     {
      "t": "img",
      "src": "gorseller/img052.jpg",
-     "cap": "<b>Şekil 26a: </b>Eğme ile servo kontrolü. xAccel değeri 9 ile çarpılıp 90 eklenerek açıya çevrilir, yuvarlanır ve &quot;S&quot; komutuyla gönderilir."
+     "cap": "<b>Şekil 26a: </b>Eğme ile servo kontrolü. xAccel değeri 9 ile çarpılıp 90 eklenerek açıya çevrilir, yuvarlanır ve &quot;S&quot; komutuyla gönderilir.",
+     "src_en": "gorseller/en/img052.jpg"
     },
     {
      "t": "li",
@@ -84,7 +85,8 @@
     {
      "t": "img",
      "src": "gorseller/img053.jpg",
-     "cap": "<b>Şekil 26b: </b>Sesli komut blokları. Mikrofon butonu dinlemeyi başlatır. Söylenen cümlede &quot;aç&quot; geçiyorsa LED tam parlaklıkta yanar, &quot;kapat&quot; geçiyorsa söner, ikisi de yoksa &quot;Komut anlaşılamadı&quot; yazılır."
+     "cap": "<b>Şekil 26b: </b>Sesli komut blokları. Mikrofon butonu dinlemeyi başlatır. Söylenen cümlede &quot;aç&quot; geçiyorsa LED tam parlaklıkta yanar, &quot;kapat&quot; geçiyorsa söner, ikisi de yoksa &quot;Komut anlaşılamadı&quot; yazılır.",
+     "src_en": "gorseller/en/img053.jpg"
     },
     {
      "t": "li",

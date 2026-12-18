@@ -87,12 +87,14 @@
     {
      "t": "img",
      "src": "gorseller/img054.jpg",
-     "cap": "<b>Şekil 27a: </b>Modelin görüntüsünü almak için sol üstteki ☰ ana menü → Download → PNG seçilir."
+     "cap": "<b>Şekil 27a: </b>Modelin görüntüsünü almak için sol üstteki ☰ ana menü → Download → PNG seçilir.",
+     "src_en": "gorseller/en/img054.jpg"
     },
     {
      "t": "img",
      "src": "gorseller/img055.jpg",
-     "cap": "<b>Şekil 27b: </b>Malzeme, doku ve gölge adımları. Materials panelinden malzeme seçilir, boya kovasıyla uygulanır, doku ölçeği ve cam saydamlığı ayarlanır, Shadows panelinden gölge ve saat seçilir."
+     "cap": "<b>Şekil 27b: </b>Malzeme, doku ve gölge adımları. Materials panelinden malzeme seçilir, boya kovasıyla uygulanır, doku ölçeği ve cam saydamlığı ayarlanır, Shadows panelinden gölge ve saat seçilir.",
+     "src_en": "gorseller/en/img055.jpg"
     }
    ]
   },

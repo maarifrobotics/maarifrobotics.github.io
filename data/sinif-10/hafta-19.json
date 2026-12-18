@@ -98,7 +98,8 @@
     {
      "t": "img",
      "src": "gorseller/img032.jpg",
-     "cap": "<b>Şekil 19a: </b>Oyunun Designer görünümü: Canvas1 içinde Ball1 ve raketi temsil eden Image_Sprite1. Ball1&#x27;in Heading, Interval, Radius ve Speed özellikleri sağdaki panelden verilir."
+     "cap": "<b>Şekil 19a: </b>Oyunun Designer görünümü: Canvas1 içinde Ball1 ve raketi temsil eden Image_Sprite1. Ball1&#x27;in Heading, Interval, Radius ve Speed özellikleri sağdaki panelden verilir.",
+     "src_en": "gorseller/en/img032.jpg"
     },
     {
      "t": "li",
@@ -128,7 +129,8 @@
     {
      "t": "img",
      "src": "gorseller/img033.jpg",
-     "cap": "<b>Şekil 19b: </b>Oyunun blokları: kenar olayı, raketin parmağı izlemesi, çarpışınca yön değiştirme ve puan, Yeniden Başla düğmesi."
+     "cap": "<b>Şekil 19b: </b>Oyunun blokları: kenar olayı, raketin parmağı izlemesi, çarpışınca yön değiştirme ve puan, Yeniden Başla düğmesi.",
+     "src_en": "gorseller/en/img033.jpg"
     }
    ]
   },

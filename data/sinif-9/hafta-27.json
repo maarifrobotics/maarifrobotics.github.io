@@ -74,7 +74,8 @@
     {
      "t": "img",
      "src": "gorseller/img054.jpg",
-     "cap": "<b>Şekil 27a: </b>Sensör günlüğü blokları. Clock_Kayit her 5 saniyede bir son ışık değerini listeye ekler, ListView&#x27;da gösterir ve TinyDB&#x27;ye kaydeder. Button_Analiz bir yerel toplam değişkeniyle bütün ölçümleri toplar ve ortalamayı etikete yazar."
+     "cap": "<b>Şekil 27a: </b>Sensör günlüğü blokları. Clock_Kayit her 5 saniyede bir son ışık değerini listeye ekler, ListView&#x27;da gösterir ve TinyDB&#x27;ye kaydeder. Button_Analiz bir yerel toplam değişkeniyle bütün ölçümleri toplar ve ortalamayı etikete yazar.",
+     "src_en": "gorseller/en/img054.jpg"
     },
     {
      "t": "li",
