@@ -95,6 +95,96 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Tinkercad temel araçları",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/h26/01.jpg",
+       "src_en": "gorseller/adimlar/h26/en/01.jpg",
+       "b": "Yeni tasarım aç",
+       "h": "Sınıf koduyla Tinkercad’e giriş yaptıktan sonra sağ üstteki <b>+ Oluştur</b> düğmesine, ardından <b>3D Tasarım</b>a tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/h26/02.jpg",
+       "src_en": "gorseller/adimlar/h26/en/02.jpg",
+       "b": "Çalışma alanını tanı",
+       "h": "Ortada <b>Çalışma Düzlemi</b>, sağda <b>Şekil Kütüphanesi</b>, üstte <b>Araç Çubuğu</b> var. Soldaki düğmeler ve <b>Görünüm Küpü</b> ile tasarımına farklı açılardan bakabilirsin. Sol üstteki kutuya tasarımının adını yaz."
+      },
+      {
+       "src": "gorseller/adimlar/h26/03.jpg",
+       "src_en": "gorseller/adimlar/h26/en/03.jpg",
+       "b": "Kutu ekle",
+       "h": "Şekil kütüphanesindeki kırmızı <b>kutuyu</b> tut, çalışma düzlemine sürükle ve bırak."
+      },
+      {
+       "src": "gorseller/adimlar/h26/04.jpg",
+       "src_en": "gorseller/adimlar/h26/en/04.jpg",
+       "b": "Boyutunu değiştir",
+       "h": "Köşelerdeki <b>beyaz kare</b> tutamaçlardan birini sürükle. Sürüklerken ölçüler milimetre olarak görünür."
+      },
+      {
+       "src": "gorseller/adimlar/h26/05.jpg",
+       "src_en": "gorseller/adimlar/h26/en/05.jpg",
+       "b": "Döndür",
+       "h": "Şeklin altındaki <b>kavisli oku</b> sürükle. Açı halkası çıkar ve kaç derece döndürdüğünü gösterir. Denedikten sonra <b>Ctrl + Z</b> ile geri alabilirsin."
+      },
+      {
+       "src": "gorseller/adimlar/h26/06.jpg",
+       "src_en": "gorseller/adimlar/h26/en/06.jpg",
+       "b": "Yukarı kaldır",
+       "h": "Şeklin üstündeki <b>siyah koniyi</b> yukarı sürükle. Şekil düzlemden havaya kalkar. Denedikten sonra <b>Ctrl + Z</b> ile geri al."
+      },
+      {
+       "src": "gorseller/adimlar/h26/07.jpg",
+       "src_en": "gorseller/adimlar/h26/en/07.jpg",
+       "b": "Renk ver",
+       "h": "Sağdaki paneldeki <b>renkli daireye</b> tıkla, açılan paletten bir renk seç."
+      },
+      {
+       "src": "gorseller/adimlar/h26/08.jpg",
+       "src_en": "gorseller/adimlar/h26/en/08.jpg",
+       "b": "Silindir ekle",
+       "h": "Turuncu <b>silindiri</b> de çalışma düzlemine sürükle."
+      },
+      {
+       "src": "gorseller/adimlar/h26/09.jpg",
+       "src_en": "gorseller/adimlar/h26/en/09.jpg",
+       "b": "İki şekli birlikte seç",
+       "h": "Bir şekle tıkla. <b>Shift</b> tuşunu basılı tutup diğer şekle de tıkla. Panelde <b>Shapes(2)</b> yazısı görünür."
+      },
+      {
+       "src": "gorseller/adimlar/h26/10.jpg",
+       "src_en": "gorseller/adimlar/h26/en/10.jpg",
+       "b": "Hizala",
+       "h": "Araç çubuğundaki <b>Hizala</b> düğmesine bas (kısayolu <b>L</b>). Şekillerin çevresinde siyah noktalar çıkar. Her iki yöndeki <b>ortadaki noktaya</b> tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/h26/11.jpg",
+       "src_en": "gorseller/adimlar/h26/en/11.jpg",
+       "b": "Şekiller ortalandı",
+       "h": "Silindir kutunun tam ortasına geldi. Şimdi onu kutunun üstüne çıkaracağız."
+      },
+      {
+       "src": "gorseller/adimlar/h26/12.jpg",
+       "src_en": "gorseller/adimlar/h26/en/12.jpg",
+       "b": "Silindiri kutunun üstüne kaldır",
+       "h": "Yalnızca silindiri seç ve siyah koniyi yukarı sürükle. Ölçü <b>20 mm</b> (kutunun yüksekliği) olunca bırak. Silindir kutunun üstüne oturur."
+      },
+      {
+       "src": "gorseller/adimlar/h26/13.jpg",
+       "src_en": "gorseller/adimlar/h26/en/13.jpg",
+       "b": "Grupla",
+       "h": "İki şekli yine birlikte seç (<b>Ctrl + A</b> hepsini seçer). Araç çubuğundaki <b>Birlik Grubu</b> düğmesine bas (kısayolu <b>Ctrl + G</b>)."
+      },
+      {
+       "src": "gorseller/adimlar/h26/14.jpg",
+       "src_en": "gorseller/adimlar/h26/en/14.jpg",
+       "b": "Artık tek bir nesne!",
+       "h": "İki şekil birleşti ve tek renk oldu. Artık birlikte taşınır, döner ve boyutlanır. Grubu çözmek için <b>Ctrl + Shift + G</b>."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0

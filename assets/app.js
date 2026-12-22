@@ -1,11 +1,12 @@
 // Tarayıcı önbelleğinde eski veri kalmasın diye veri dosyaları sürüm numarasıyla istenir
-const SURUM = "?v=20261218a";
+const SURUM = "?v=20261222a";
 // ?yazdir=1 ile açılan sayfa PDF'e çevrilmek içindir: simülasyonların yerine orijinal görseller konur
 const YAZDIR = new URLSearchParams(location.search).has("yazdir");
 if (YAZDIR) document.documentElement.classList.add("yazdir");
 // ================= DİL DESTEĞİ =================
 const METIN = {
   tr: {
+    adim: "Adım", adim_geri: "Geri", adim_ileri: "İleri", adim_not: "Sağa kaydırarak ya da İleri düğmesiyle bir sonraki adıma geç.",
     tam_ekran: "Tam ekran", te_cik: "Çık", te_buyut: "Büyüt", te_kucult: "Küçült",
     menu_mufredat: "Müfredatlar",
     hero_ust: "Robotik Kodlama Müfredatı",
@@ -34,6 +35,7 @@ const METIN = {
     hafta_yok: "Bu haftanın detay sayfası henüz hazırlanmadı.",
   },
   en: {
+    adim: "Step", adim_geri: "Back", adim_ileri: "Next", adim_not: "Swipe right or press Next to go to the next step.",
     tam_ekran: "Fullscreen", te_cik: "Exit", te_buyut: "Zoom in", te_kucult: "Zoom out",
     menu_mufredat: "Curricula",
     hero_ust: "Robotics & Coding Curriculum",
@@ -386,6 +388,14 @@ async function haftaSayfasi() {
         else if (b.t === "widget") o += `<figure class="simalan"><div class="widget" data-tip="${b.tip}" data-i="${simSpecler.push(b.spec || {}) - 1}"></div>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "sbkod") o += `<figure class="sbalan"><div class="sbkod" data-i="${sbSpecler.push(b.spec) - 1}"></div>${YAZDIR ? "" : `<div class="kod-not">👆 ${t("kod_not")}</div>${b.spec.mbsim ? `<div class="mbsim" data-i="${sbSpecler.length - 1}"></div>` : ""}${b.spec.appsim ? `<div class="appsim" data-i="${sbSpecler.length - 1}"></div>` : ""}`}${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
         else if (b.t === "img") o += `<figure><img src="${kok + ((dil === "en" && b.src_en) || b.src)}" ${YAZDIR ? "" : 'loading="lazy"'} data-buyut>${b.cap ? `<figcaption>${c(b.cap)}</figcaption>` : ""}</figure>`;
+        else if (b.t === "adimlar") {
+          const res = (a) => kok + ((dil === "en" && a.src_en) || a.src), say = b.adimlar.length;
+          if (YAZDIR) o += `<div class="adimlar-baski"><h4>${c(b.baslik)}</h4>${b.adimlar.map((a, i) => `<figure><img src="${res(a)}"><figcaption><b>${t("adim")} ${i + 1}: ${c(a.b)}. </b>${c(a.h)}</figcaption></figure>`).join("")}</div>`;
+          else o += `<div class="adimlar"><div class="ad-bas"><h4>👣 ${c(b.baslik)}</h4><b class="ad-say">${t("adim")} 1 / ${say}</b></div><div class="ad-cubuk"><i style="width:${100 / say}%"></i></div>
+            <div class="ad-iz" tabindex="0">${b.adimlar.map((a, i) => `<figure class="ad-kart"><img src="${res(a)}" alt="${esc(c(a.b))}" ${i > 1 ? 'loading="lazy"' : ""} data-buyut><figcaption><h5><span>${i + 1}</span>${c(a.b)}</h5><p>${c(a.h)}</p></figcaption></figure>`).join("")}</div>
+            <div class="ad-gez"><button type="button" class="ad-geri" disabled>‹ ${t("adim_geri")}</button><div class="ad-nokta">${b.adimlar.map((a, i) => `<button type="button" aria-label="${t("adim")} ${i + 1}"${i ? "" : ' class="on"'}></button>`).join("")}</div><button type="button" class="ad-ileri">${t("adim_ileri")} ›</button></div>
+            <p class="ad-not">${t("adim_not")}</p></div>`;
+        }
         else if (b.t === "istem") o += `<div class="istem"><div class="istem-bas"><span>💬 ${t("istem")}</span><button type="button" class="istem-kopyala">⧉ ${t("kopyala")}</button></div><div class="istem-metin">${c(b.h)}</div></div>`;
         else if (b.t === "tablo") o += `<div class="tkaydir"><table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
         else o += `<p>${c(b.h)}</p>`;
@@ -494,12 +504,31 @@ async function haftaSayfasi() {
     if (typeof WebCalistir !== "undefined") WebCalistir.bagla(document.getElementById("hicerik"), dil);
     // kod pencerelerinin düğmeleri eklendikten sonra: tam ekran düğmesi en sona gelsin
     if (typeof TamEkran !== "undefined") TamEkran.bagla(document.getElementById("hicerik"), t);
+    document.querySelectorAll(".adimlar").forEach(adimlarBagla);
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);
     }));
   };
   ciz();
+}
+
+// Adım adım görsel kaydırıcı: sağa kaydırınca, ok tuşları veya İleri/Geri ile adımlar arasında geçilir
+function adimlarBagla(k) {
+  const iz = k.querySelector(".ad-iz"), kart = [...iz.children], n = kart.length, nok = [...k.querySelectorAll(".ad-nokta button")];
+  const geri = k.querySelector(".ad-geri"), ileri = k.querySelector(".ad-ileri"), say = k.querySelector(".ad-say"), cub = k.querySelector(".ad-cubuk i");
+  let cur = 0, hedef = null;
+  const yer = (i) => kart[i].offsetLeft - iz.offsetLeft;
+  const goster = (i) => { cur = i; say.textContent = `${t("adim")} ${i + 1} / ${n}`; cub.style.width = ((i + 1) / n) * 100 + "%"; geri.disabled = i === 0; ileri.disabled = i === n - 1; nok.forEach((b, j) => b.classList.toggle("on", j === i)); };
+  const git = (i) => { i = Math.max(0, Math.min(n - 1, i)); hedef = i; goster(i); iz.scrollTo({ left: yer(i), behavior: "smooth" }); };
+  iz.addEventListener("scroll", () => {
+    if (hedef !== null) { if (Math.abs(iz.scrollLeft - yer(hedef)) < 4) hedef = null; return; }
+    const i = Math.round(iz.scrollLeft / iz.clientWidth); if (i !== cur && i >= 0 && i < n) goster(i);
+  }, { passive: true });
+  ["pointerdown", "touchstart", "wheel"].forEach((e) => iz.addEventListener(e, () => (hedef = null), { passive: true }));
+  geri.addEventListener("click", () => git(cur - 1)); ileri.addEventListener("click", () => git(cur + 1));
+  nok.forEach((b, j) => b.addEventListener("click", () => git(j)));
+  iz.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { e.preventDefault(); git(cur + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); git(cur - 1); } });
 }
 
 if (document.body.dataset.sayfa === "hafta") haftaSayfasi().then(diliUygula);

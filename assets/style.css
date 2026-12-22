@@ -732,3 +732,31 @@ html.te-var:has(.te-yedek), html.te-var:has(.te-yedek) body { overflow: hidden; 
 /* yazdırma ve PDF'te görünmesin */
 html.yazdir .te-dugme, html.yazdir .te-arac { display: none !important; }
 @media print { .te-dugme, .te-arac { display: none !important; } }
+
+/* ---------- ADIM ADIM KAYDIRICI ---------- */
+.adimlar { margin: 14px 0 18px; background: var(--acik-turkuaz); border-radius: 16px; padding: 14px 16px 12px; }
+.ad-bas { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.ad-bas h4 { margin: 0; font-size: 18px; font-weight: 900; color: var(--lacivert); }
+.ad-say { color: var(--turuncu); font-weight: 900; white-space: nowrap; }
+.ad-cubuk { height: 6px; border-radius: 3px; background: #fff; margin: 10px 0 12px; overflow: hidden; }
+.ad-cubuk i { display: block; height: 100%; background: var(--turuncu); border-radius: 3px; transition: width .25s; }
+.ad-iz { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: 12px; }
+.ad-iz::-webkit-scrollbar { display: none; }
+.ad-iz:focus-visible { outline: 3px solid var(--turuncu); outline-offset: 3px; }
+.govde .ad-kart { flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.govde .ad-kart img { width: 100%; height: auto; background: #fff; }
+.govde .ad-kart figcaption { background: #fff; border-radius: 12px; padding: 12px 14px; margin-top: 8px; color: var(--metin); font-size: 15.5px; min-height: 96px; }
+.ad-kart h5 { margin: 0 0 4px; font-size: 18px; font-weight: 900; color: var(--lacivert); display: flex; align-items: center; gap: 8px; }
+.ad-kart h5 span { flex: 0 0 30px; height: 30px; border-radius: 50%; background: #e52e3d; color: #fff; font-size: 15px; display: flex; align-items: center; justify-content: center; }
+.govde .ad-kart p { margin: 0; }
+.ad-gez { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; }
+.ad-gez > button { font: 800 15px 'Nunito', sans-serif; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--lacivert); background: #fff; color: var(--lacivert); cursor: pointer; }
+.ad-gez > .ad-ileri { background: var(--lacivert); color: #fff; }
+.ad-gez > button:disabled { opacity: .35; cursor: default; }
+.ad-nokta { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.ad-nokta button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: #b9d4dc; cursor: pointer; }
+.ad-nokta button.on { width: 24px; border-radius: 5px; background: var(--turuncu); }
+.ad-not { font-size: 13px; color: var(--soluk); text-align: center; margin: 8px 0 0 !important; }
+@media (max-width: 700px) { .ad-nokta { display: none; } .adimlar { padding: 12px 10px 10px; } }
+.adimlar-baski h4 { color: var(--lacivert); margin: 12px 0 6px; }
+.adimlar-baski figure { break-inside: avoid; }
