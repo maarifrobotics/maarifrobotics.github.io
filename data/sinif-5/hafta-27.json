@@ -100,6 +100,102 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: delik, çoğaltma ve aynalama",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/h27/01.jpg",
+       "src_en": "gorseller/adimlar/h27/en/01.jpg",
+       "b": "Kutuyu ekle",
+       "h": "Bir <b>kutu</b> sürükle. Panelde <b>Uzunluk 30</b>, <b>Genişlik 30</b>, <b>Yükseklik 40</b> yaz. Bu, kalemliğin gövdesi olacak."
+      },
+      {
+       "src": "gorseller/adimlar/h27/02.jpg",
+       "src_en": "gorseller/adimlar/h27/en/02.jpg",
+       "b": "Silindiri boyutlandır",
+       "h": "Bir <b>silindir</b> ekle. Köşedeki beyaz kareyi çekerek <b>24 × 24 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/h27/03.jpg",
+       "src_en": "gorseller/adimlar/h27/en/03.jpg",
+       "b": "Silindiri uzat",
+       "h": "Üstteki beyaz kareyi yukarı çekerek silindirin yüksekliğini <b>40 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/h27/04.jpg",
+       "src_en": "gorseller/adimlar/h27/en/04.jpg",
+       "b": "Delik yap",
+       "h": "Sağdaki panelde <b>Delik</b>’e tıkla. Silindir çizgili ve şeffaf olur; artık bir boşluktur."
+      },
+      {
+       "src": "gorseller/adimlar/h27/05.jpg",
+       "src_en": "gorseller/adimlar/h27/en/05.jpg",
+       "b": "Kutuyu sabitle",
+       "h": "Shift ile kutuyu da seç ve <b>Hizala</b>’ya bas. Kutuya tıkla; kutu yerinde kalır."
+      },
+      {
+       "src": "gorseller/adimlar/h27/06.jpg",
+       "src_en": "gorseller/adimlar/h27/en/06.jpg",
+       "b": "Ortaya hizala",
+       "h": "Alttaki orta noktalara tıkla. Delik silindir kutunun tam ortasına gelir."
+      },
+      {
+       "src": "gorseller/adimlar/h27/07.jpg",
+       "src_en": "gorseller/adimlar/h27/en/07.jpg",
+       "b": "Deliği kaldır",
+       "h": "Yalnızca deliği seç. Siyah koniyle <b>3 mm</b> kaldır; böylece kalemliğin tabanı kapalı kalır."
+      },
+      {
+       "src": "gorseller/adimlar/h27/08.jpg",
+       "src_en": "gorseller/adimlar/h27/en/08.jpg",
+       "b": "Grupla",
+       "h": "<b>Ctrl + A</b> ile ikisini seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
+      },
+      {
+       "src": "gorseller/adimlar/h27/09.jpg",
+       "src_en": "gorseller/adimlar/h27/en/09.jpg",
+       "b": "Kalemlik hazır",
+       "h": "Delik, kutunun içini oydu. İçi boş bir kalemlik elde ettin."
+      },
+      {
+       "src": "gorseller/adimlar/h27/10.jpg",
+       "src_en": "gorseller/adimlar/h27/en/10.jpg",
+       "b": "Yıldız ekle",
+       "h": "Kütüphaneden bir <b>yıldız</b> sürükle. Panelde <b>Yarıçap</b> değerini 8 yap."
+      },
+      {
+       "src": "gorseller/adimlar/h27/11.jpg",
+       "src_en": "gorseller/adimlar/h27/en/11.jpg",
+       "b": "Çoğalt ve kaydır",
+       "h": "<b>Ctrl + D</b> ile yıldızı çoğalt. Kopyayı sağ ok tuşuyla <b>20 mm</b> kaydır."
+      },
+      {
+       "src": "gorseller/adimlar/h27/12.jpg",
+       "src_en": "gorseller/adimlar/h27/en/12.jpg",
+       "b": "Tekrarla",
+       "h": "<b>Ctrl + D</b>’ye iki kez daha bas. Tinkercad aynı kaydırmayı tekrarlar ve düzenli bir sıra oluşur."
+      },
+      {
+       "src": "gorseller/adimlar/h27/13.jpg",
+       "src_en": "gorseller/adimlar/h27/en/13.jpg",
+       "b": "Kama ekle",
+       "h": "Kütüphaneden bir <b>kama</b> sürükle. Eğik yüzlü bu şekil, aynalamayı görmek için uygundur."
+      },
+      {
+       "src": "gorseller/adimlar/h27/14.jpg",
+       "src_en": "gorseller/adimlar/h27/en/14.jpg",
+       "b": "Aynala",
+       "h": "Kamayı <b>Ctrl + D</b> ile çoğalt ve <b>Aynala</b> düğmesine bas (M). Çıkan oklardan derinlik okuna tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/h27/15.jpg",
+       "src_en": "gorseller/adimlar/h27/en/15.jpg",
+       "b": "Ayna görüntüsü",
+       "h": "Kopyayı yukarı ok tuşuyla <b>20 mm</b> geri kaydır. İki kama birbirinin ayna görüntüsü oldu."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0
