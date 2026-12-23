@@ -138,6 +138,108 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: oksijen tankı ve güneş paneli",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/g20/01.jpg",
+       "src_en": "gorseller/adimlar/g20/en/01.jpg",
+       "b": "Tank",
+       "h": "Bir <b>silindir</b> ekle, açık gri yap ve <b>yüksekliği 40 mm</b> yap. Bu oksijen tankı olacak."
+      },
+      {
+       "src": "gorseller/adimlar/g20/02.jpg",
+       "src_en": "gorseller/adimlar/g20/en/02.jpg",
+       "b": "Vana",
+       "h": "İkinci bir <b>silindir</b> ekle. Köşesinden çekerek <b>8 × 8 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g20/03.jpg",
+       "src_en": "gorseller/adimlar/g20/en/03.jpg",
+       "b": "Vana yüksekliği",
+       "h": "Üstteki beyaz kareyi aşağı çekerek vananın <b>yüksekliğini 6 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g20/04.jpg",
+       "src_en": "gorseller/adimlar/g20/en/04.jpg",
+       "b": "Vanayı kaldır",
+       "h": "Vanayı kırmızı yap ve siyah koniyle <b>40 mm</b> kaldır; tankın boyu kadar."
+      },
+      {
+       "src": "gorseller/adimlar/g20/05.jpg",
+       "src_en": "gorseller/adimlar/g20/en/05.jpg",
+       "b": "Hizala",
+       "h": "<b>Ctrl + A</b>, <b>Hizala</b>. Tankı sabitle ve orta noktalara tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/g20/06.jpg",
+       "src_en": "gorseller/adimlar/g20/en/06.jpg",
+       "b": "Tank hazır",
+       "h": "Vana tankın tam üstüne oturdu."
+      },
+      {
+       "src": "gorseller/adimlar/g20/07.jpg",
+       "src_en": "gorseller/adimlar/g20/en/07.jpg",
+       "b": "Panel",
+       "h": "Bir <b>kutu</b> ekle: <b>Uzunluk 28</b>, <b>Genişlik 52</b>, <b>Yükseklik 2</b>. Rengini lacivert seç."
+      },
+      {
+       "src": "gorseller/adimlar/g20/08.jpg",
+       "src_en": "gorseller/adimlar/g20/en/08.jpg",
+       "b": "İlk hücre",
+       "h": "Panelin üstüne küçük bir kutu bırak: <b>12 × 11 × 1 mm</b>, açık mavi. Arka sol köşeye yasla. <b>Ctrl + D</b> ile kopyala ve ok tuşlarıyla <b>13 mm</b> sağa kaydır (Shift + → bir kez, → üç kez)."
+      },
+      {
+       "src": "gorseller/adimlar/g20/09.jpg",
+       "src_en": "gorseller/adimlar/g20/en/09.jpg",
+       "b": "Ctrl + D tekrarı",
+       "h": "<b>Ctrl + D</b>’ye iki kez daha bas. Tinkercad aynı kaydırmayı tekrar eder; 4 hücre olur."
+      },
+      {
+       "src": "gorseller/adimlar/g20/10.jpg",
+       "src_en": "gorseller/adimlar/g20/en/10.jpg",
+       "b": "Sekiz hücre",
+       "h": "Dört hücreyi seç, <b>Ctrl + D</b> ile kopyala ve <b>13 mm</b> öne kaydır. Panelde 8 hücre olur."
+      },
+      {
+       "src": "gorseller/adimlar/g20/11.jpg",
+       "src_en": "gorseller/adimlar/g20/en/11.jpg",
+       "b": "Paneli grupla",
+       "h": "Paneli ve hücreleri seçip grupla, sonra <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g20/12.jpg",
+       "src_en": "gorseller/adimlar/g20/en/12.jpg",
+       "b": "Güneşe eğ",
+       "h": "Panelin ucundaki eğri oktan çevirerek paneli <b>-22,5°</b> eğ. Güneşe daha iyi bakar."
+      },
+      {
+       "src": "gorseller/adimlar/g20/13.jpg",
+       "src_en": "gorseller/adimlar/g20/en/13.jpg",
+       "b": "Paneli kaldır",
+       "h": "Siyah koniyle paneli <b>10 mm</b> yukarı kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/g20/14.jpg",
+       "src_en": "gorseller/adimlar/g20/en/14.jpg",
+       "b": "Ayak",
+       "h": "Bir <b>silindir</b> ekle: <b>4 × 4 mm</b>, <b>yükseklik 16 mm</b>, koyu gri."
+      },
+      {
+       "src": "gorseller/adimlar/g20/15.jpg",
+       "src_en": "gorseller/adimlar/g20/en/15.jpg",
+       "b": "Ayağı ortala",
+       "h": "Ayağı ve paneli seç, <b>Hizala</b>. Paneli sabitle, orta noktalara tıkla. Ayak panelin altına girer."
+      },
+      {
+       "src": "gorseller/adimlar/g20/16.jpg",
+       "src_en": "gorseller/adimlar/g20/en/16.jpg",
+       "b": "Tank ve panel hazır!",
+       "h": "Oksijen tankı ve ayaklı güneş paneli hazır."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0

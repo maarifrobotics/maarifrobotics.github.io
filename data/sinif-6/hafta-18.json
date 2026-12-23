@@ -107,6 +107,78 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Tinkercad ile roket",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/g18/01.jpg",
+       "src_en": "gorseller/adimlar/g18/en/01.jpg",
+       "b": "Gövde",
+       "h": "Bir <b>silindir</b> ekle ve rengini açık gri yap. Üstteki beyaz kareden çekerek <b>yüksekliği 40 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g18/02.jpg",
+       "src_en": "gorseller/adimlar/g18/en/02.jpg",
+       "b": "Burun konisi",
+       "h": "Bir <b>koni</b> ekle ve kırmızı yap. Siyah koniden çekerek <b>40 mm</b> yukarı kaldır; gövdenin boyu kadar."
+      },
+      {
+       "src": "gorseller/adimlar/g18/03.jpg",
+       "src_en": "gorseller/adimlar/g18/en/03.jpg",
+       "b": "Hizala",
+       "h": "<b>Ctrl + A</b> ile ikisini seç, <b>Hizala</b>’ya bas. Gövdeye tıklayıp sabitle, sonra iki orta noktaya tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/g18/04.jpg",
+       "src_en": "gorseller/adimlar/g18/en/04.jpg",
+       "b": "Koni yerinde",
+       "h": "Koni gövdenin tam üstüne oturdu. Boş bir yere tıklayıp seçimi kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/g18/05.jpg",
+       "src_en": "gorseller/adimlar/g18/en/05.jpg",
+       "b": "Kanat",
+       "h": "Bir <b>kutu</b> ekle. Panelde <b>Uzunluk 2</b>, <b>Genişlik 34</b>, <b>Yükseklik 12</b> yaz. Kanat ince ve uzun olur."
+      },
+      {
+       "src": "gorseller/adimlar/g18/06.jpg",
+       "src_en": "gorseller/adimlar/g18/en/06.jpg",
+       "b": "Kanadı ortala",
+       "h": "Shift ile gövdeyi de seç, <b>Hizala</b> ile kanadı gövdenin ortasına getir. Kanat gövdenin iki yanından çıkar."
+      },
+      {
+       "src": "gorseller/adimlar/g18/07.jpg",
+       "src_en": "gorseller/adimlar/g18/en/07.jpg",
+       "b": "Kopyala ve döndür",
+       "h": "Kanadı seç, <b>Ctrl + D</b> ile kopyala. Alttaki eğri oktan çevirerek kopyayı <b>-90°</b> döndür."
+      },
+      {
+       "src": "gorseller/adimlar/g18/08.jpg",
+       "src_en": "gorseller/adimlar/g18/en/08.jpg",
+       "b": "Dört kanat",
+       "h": "Artık gövdenin dört yanında kanat var."
+      },
+      {
+       "src": "gorseller/adimlar/g18/09.jpg",
+       "src_en": "gorseller/adimlar/g18/en/09.jpg",
+       "b": "Grupla",
+       "h": "<b>Ctrl + A</b> ile hepsini seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
+      },
+      {
+       "src": "gorseller/adimlar/g18/10.jpg",
+       "src_en": "gorseller/adimlar/g18/en/10.jpg",
+       "b": "Renkleri geri getir",
+       "h": "Gruplayınca her şey tek renk olur. Renk dairesine tıkla ve <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g18/11.jpg",
+       "src_en": "gorseller/adimlar/g18/en/11.jpg",
+       "b": "Roket hazır!",
+       "h": "Boş bir yere tıkla ve roketine bak."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0

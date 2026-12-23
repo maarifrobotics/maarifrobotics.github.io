@@ -102,6 +102,66 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: isim plakası",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/g21/01.jpg",
+       "src_en": "gorseller/adimlar/g21/en/01.jpg",
+       "b": "Plaka zemini",
+       "h": "Bir <b>kutu</b> ekle: <b>Uzunluk 24</b>, <b>Genişlik 70</b>, <b>Yükseklik 3</b>, açık gri."
+      },
+      {
+       "src": "gorseller/adimlar/g21/02.jpg",
+       "src_en": "gorseller/adimlar/g21/en/02.jpg",
+       "b": "Yazı ekle",
+       "h": "<b>Metin</b> şeklini zeminin üstüne bırak. Paneldeki kutuya <b>MARS ÜSSÜ</b> yaz ve <b>Yükseklik</b>’i 3 yap."
+      },
+      {
+       "src": "gorseller/adimlar/g21/03.jpg",
+       "src_en": "gorseller/adimlar/g21/en/03.jpg",
+       "b": "Yazıyı küçült",
+       "h": "Yazı büyük gelir. Sağ kenardaki tutamaçtan çekerek <b>60 mm</b> genişliğe, köşeden çekerek 9–10 mm boya getir."
+      },
+      {
+       "src": "gorseller/adimlar/g21/04.jpg",
+       "src_en": "gorseller/adimlar/g21/en/04.jpg",
+       "b": "Yazıyı yerleştir",
+       "h": "Shift ile zemini de seç, <b>Hizala</b>. Zemini sabitle; yazıyı ortala ve arkaya yasla."
+      },
+      {
+       "src": "gorseller/adimlar/g21/05.jpg",
+       "src_en": "gorseller/adimlar/g21/en/05.jpg",
+       "b": "Logo: yıldız",
+       "h": "Kütüphanenin altından bir <b>yıldız</b> al. Köşesinden çekerek yaklaşık <b>13 × 13 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g21/06.jpg",
+       "src_en": "gorseller/adimlar/g21/en/06.jpg",
+       "b": "Yıldızı incelt",
+       "h": "Üstteki beyaz kareyi aşağı çekerek yıldızın <b>yüksekliğini 3 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g21/07.jpg",
+       "src_en": "gorseller/adimlar/g21/en/07.jpg",
+       "b": "Yıldızı yerleştir",
+       "h": "Yıldızı zeminin üstüne, yazının önüne ortala (Hizala). Zeminin üstünde durduğundan emin ol."
+      },
+      {
+       "src": "gorseller/adimlar/g21/08.jpg",
+       "src_en": "gorseller/adimlar/g21/en/08.jpg",
+       "b": "Grupla",
+       "h": "Hepsini seç, grupla ve <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g21/09.jpg",
+       "src_en": "gorseller/adimlar/g21/en/09.jpg",
+       "b": "Plaka hazır!",
+       "h": "Üssünün isim plakası hazır. Kendi logonu da çizebilirsin."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0

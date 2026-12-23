@@ -102,6 +102,60 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Mars üssünü birleştirme",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/g22/01.jpg",
+       "src_en": "gorseller/adimlar/g22/en/01.jpg",
+       "b": "Yeni tasarım",
+       "h": "Yeni bir tasarım aç. Zemin için bir <b>kutu</b> ekle: <b>150 × 180 × 1 mm</b>, turuncu (Mars toprağı)."
+      },
+      {
+       "src": "gorseller/adimlar/g22/02.jpg",
+       "src_en": "gorseller/adimlar/g22/en/02.jpg",
+       "b": "Roketi kopyala",
+       "h": "Roket tasarımını aç. <b>Ctrl + A</b> ile hepsini seç, <b>Ctrl + C</b> ile kopyala."
+      },
+      {
+       "src": "gorseller/adimlar/g22/03.jpg",
+       "src_en": "gorseller/adimlar/g22/en/03.jpg",
+       "b": "Roketi yapıştır",
+       "h": "Yeni tasarıma dön, <b>Ctrl + V</b> ile yapıştır. Ok tuşlarıyla (Shift ile 10 mm) roketi arka köşeye taşı."
+      },
+      {
+       "src": "gorseller/adimlar/g22/04.jpg",
+       "src_en": "gorseller/adimlar/g22/en/04.jpg",
+       "b": "Kapsül",
+       "h": "Aynı yolla kapsülü kopyala ve yapıştır. Ortada kalabilir."
+      },
+      {
+       "src": "gorseller/adimlar/g22/05.jpg",
+       "src_en": "gorseller/adimlar/g22/en/05.jpg",
+       "b": "Tank ve panel",
+       "h": "Tank ile güneş panelini yapıştır. Kapsüle değmesin diye ok tuşlarıyla geriye ve sola taşı."
+      },
+      {
+       "src": "gorseller/adimlar/g22/06.jpg",
+       "src_en": "gorseller/adimlar/g22/en/06.jpg",
+       "b": "İsim plakası",
+       "h": "Plakayı yapıştır ve ok tuşlarıyla öne, üssün girişine taşı."
+      },
+      {
+       "src": "gorseller/adimlar/g22/07.jpg",
+       "src_en": "gorseller/adimlar/g22/en/07.jpg",
+       "b": "Parçalar yerinde",
+       "h": "Tüm parçalar zeminin üstünde. Kamerayı döndürüp her yandan kontrol et."
+      },
+      {
+       "src": "gorseller/adimlar/g22/08.jpg",
+       "src_en": "gorseller/adimlar/g22/en/08.jpg",
+       "b": "Mars üssü hazır!",
+       "h": "Üssün tamam. Kendi detayını ekle: kapsüle uzanan yol, kapı, anten ya da kayalar."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0

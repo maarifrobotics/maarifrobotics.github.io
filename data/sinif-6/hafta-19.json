@@ -102,6 +102,60 @@
    "dk": 15,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Tinkercad ile kapsül",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/g19/01.jpg",
+       "src_en": "gorseller/adimlar/g19/en/01.jpg",
+       "b": "Kapsül gövdesi",
+       "h": "Bir <b>silindir</b> ekle. Köşesinden çekerek <b>30 × 30 mm</b> yap ve rengini açık gri seç."
+      },
+      {
+       "src": "gorseller/adimlar/g19/02.jpg",
+       "src_en": "gorseller/adimlar/g19/en/02.jpg",
+       "b": "Kubbe",
+       "h": "Kütüphanenin altından bir <b>yarım küre</b> ekle ve onu da <b>30 × 30 mm</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g19/03.jpg",
+       "src_en": "gorseller/adimlar/g19/en/03.jpg",
+       "b": "Kubbeyi kaldır",
+       "h": "Kubbeyi açık mavi yap. Siyah koniden çekerek <b>20 mm</b> kaldır; silindirin yüksekliği kadar."
+      },
+      {
+       "src": "gorseller/adimlar/g19/04.jpg",
+       "src_en": "gorseller/adimlar/g19/en/04.jpg",
+       "b": "Hizala",
+       "h": "<b>Ctrl + A</b>, sonra <b>Hizala</b>. Silindiri sabitle ve iki orta noktaya tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/g19/05.jpg",
+       "src_en": "gorseller/adimlar/g19/en/05.jpg",
+       "b": "Kubbe yerinde",
+       "h": "Kubbe silindirin üstüne oturdu; kapsülün şekli ortaya çıktı."
+      },
+      {
+       "src": "gorseller/adimlar/g19/06.jpg",
+       "src_en": "gorseller/adimlar/g19/en/06.jpg",
+       "b": "Grupla",
+       "h": "Hepsini seç ve <b>Birlik Grubu</b>’na bas (Ctrl + G)."
+      },
+      {
+       "src": "gorseller/adimlar/g19/07.jpg",
+       "src_en": "gorseller/adimlar/g19/en/07.jpg",
+       "b": "Renkleri geri getir",
+       "h": "Renk dairesinde <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g19/08.jpg",
+       "src_en": "gorseller/adimlar/g19/en/08.jpg",
+       "b": "Kapsül hazır!",
+       "h": "Astronotların yaşayacağı kapsül hazır."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0
