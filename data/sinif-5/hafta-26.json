@@ -216,13 +216,104 @@
     },
     {
      "t": "li",
-     "h": "Dört veya daha fazla şekli birleştirerek ev, roket veya robot gibi basit bir yapı tasarlar (Şekil 26b).",
+     "h": "Dört veya daha fazla şekli birleştirerek basit bir yapı tasarlar. Aşağıdaki adımlarla bir ev yapabilir ya da roket, robot gibi kendi yapısını tasarlayabilir.",
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img050.jpg",
-     "cap": "<b>Şekil 26b: Temel şekillerden tasarlanmış basit bir ev. </b>Gövde sarı bir kutudan, çatı kırmızı &quot;Çatı&quot; şeklinden, kapı ve pencere ince kutulardan, baca ise gri bir silindirden oluşur. Beş şekil yerleştirildikten sonra gruplanarak tek bir nesne yapılmıştır."
+     "t": "adimlar",
+     "baslik": "Adım adım: Tinkercad ile ev",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/h26ev/01.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/01.jpg",
+       "b": "Gövdeyi yap",
+       "h": "Bir <b>kutu</b> sürükle. Sağdaki panelde <b>Uzunluk 30</b>, <b>Genişlik 30</b>, <b>Yükseklik 25</b> yaz."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/02.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/02.jpg",
+       "b": "Gövdeyi boya",
+       "h": "Paneldeki renk dairesine tıkla ve gövde için bir renk seç."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/03.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/03.jpg",
+       "b": "Çatıyı ekle",
+       "h": "Kütüphaneden <b>çatı</b> şeklini sürükle. Köşedeki beyaz kareyi çekerek <b>34 × 34 mm</b> yap; çatı gövdeden biraz taşsın."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/04.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/04.jpg",
+       "b": "Çatıyı boya",
+       "h": "Çatıyı seçili tutup rengini <b>kırmızı</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/05.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/05.jpg",
+       "b": "Çatıyı gövdeye hizala",
+       "h": "Shift tuşuyla gövdeyi de seç, <b>Hizala</b> düğmesine bas. Alttaki iki orta noktaya tıkla; çatı gövdenin tam üstüne gelir."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/06.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/06.jpg",
+       "b": "Çatıyı kaldır",
+       "h": "Yalnızca çatıyı seç. Üstteki siyah koniyi yukarı çekerek çatıyı <b>25 mm</b> kaldır; bu, gövdenin yüksekliğidir."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/07.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/07.jpg",
+       "b": "Kapıyı ekle",
+       "h": "Yeni bir kutu ekle: <b>Uzunluk 2</b>, <b>Genişlik 8</b>, <b>Yükseklik 14</b>. Rengini <b>mavi</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/08.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/08.jpg",
+       "b": "Kapıyı yerleştir",
+       "h": "Kapıyla birlikte gövdeyi seç ve <b>Hizala</b>’ya bas. Önce gövdeye tıkla, sabitlensin. Sonra kapıyı ortaya ve öne hizala."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/09.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/09.jpg",
+       "b": "Pencereyi yap",
+       "h": "Kapıyı seçip <b>Ctrl + D</b> ile çoğalt. Kopyayı <b>6 × 6</b> yap, ok tuşuyla sola kaydır ve <b>12 mm</b> kaldır. Rengini açık mavi yap."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/10.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/10.jpg",
+       "b": "Bacayı ekle",
+       "h": "Bir <b>silindir</b> sürükle. Köşesinden çekerek <b>5 × 5 mm</b> yap ve gri boya."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/11.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/11.jpg",
+       "b": "Bacayı yerleştir",
+       "h": "Bacayı gövdeye hizala, ok tuşlarıyla <b>8 mm sağa</b> ve <b>6 mm geriye</b> taşı. Sonra <b>25 mm</b> kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/12.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/12.jpg",
+       "b": "Hepsini grupla",
+       "h": "<b>Ctrl + A</b> ile tüm parçaları seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/13.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/13.jpg",
+       "b": "Tek renk oldu",
+       "h": "Gruplanan şekiller tek bir nesne olur ve hepsi aynı renge boyanır."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/14.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/14.jpg",
+       "b": "Renkleri geri getir",
+       "h": "Renk dairesine tıkla ve <b>Çok Renkli</b> seçeneğini <b>Açık</b> yap. Her parça kendi rengine döner."
+      },
+      {
+       "src": "gorseller/adimlar/h26ev/15.jpg",
+       "src_en": "gorseller/adimlar/h26ev/en/15.jpg",
+       "b": "Evin hazır!",
+       "h": "Boş bir yere tıkla ve evine bak. İstersen pencere, ağaç veya çit ekleyerek geliştir."
+      }
+     ]
     },
     {
      "t": "li",
