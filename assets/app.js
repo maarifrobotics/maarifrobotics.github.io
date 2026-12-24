@@ -398,7 +398,7 @@ async function haftaSayfasi() {
         else if (b.t === "adimlar") {
           const res = (a) => kok + ((dil === "en" && a.src_en) || a.src), say = b.adimlar.length;
           if (YAZDIR) o += `<div class="adimlar-baski"><h4>${c(b.baslik)}</h4>${b.adimlar.map((a, i) => `<figure><img src="${res(a)}"><figcaption><b>${t("adim")} ${i + 1}: ${c(a.b)}. </b>${c(a.h)}</figcaption></figure>`).join("")}</div>`;
-          else o += `<div class="adimlar"><div class="ad-bas"><h4>👣 ${c(b.baslik)}</h4><b class="ad-say">${t("adim")} 1 / ${say}</b></div><div class="ad-cubuk"><i style="width:${100 / say}%"></i></div>
+          else o += `<div class="adimlar"><div class="ad-bas"><h4>👣 ${c(b.baslik)}</h4><div class="ad-sag"><b class="ad-say">${t("adim")} 1 / ${say}</b><button type="button" class="ad-tam-btn" title="${t("tam_ekran")}">⛶ <span>${t("tam_ekran")}</span></button></div></div><div class="ad-cubuk"><i style="width:${100 / say}%"></i></div>
             <div class="ad-iz" tabindex="0">${b.adimlar.map((a, i) => `<figure class="ad-kart"><img src="${res(a)}" alt="${esc(c(a.b))}" ${i > 1 ? 'loading="lazy"' : ""} data-buyut><figcaption><h5><span>${i + 1}</span>${c(a.b)}</h5><p>${c(a.h)}</p></figcaption></figure>`).join("")}</div>
             <div class="ad-gez"><button type="button" class="ad-geri" disabled>‹ ${t("adim_geri")}</button><div class="ad-nokta">${b.adimlar.map((a, i) => `<button type="button" aria-label="${t("adim")} ${i + 1}"${i ? "" : ' class="on"'}></button>`).join("")}</div><button type="button" class="ad-ileri">${t("adim_ileri")} ›</button></div>
             <p class="ad-not">${t("adim_not")}</p></div>`;
@@ -515,6 +515,7 @@ async function haftaSayfasi() {
     if (typeof TamEkran !== "undefined") TamEkran.bagla(document.getElementById("hicerik"), t);
     document.querySelectorAll(".adimlar").forEach(adimlarBagla);
     document.querySelectorAll("[data-buyut]").forEach((im) => im.addEventListener("click", () => {
+      if (im.closest(".ad-tam")) return;  // tam ekrandaki adım görseli zaten büyük
       const k = document.createElement("div"); k.className = "lightbox";
       k.innerHTML = `<img src="${im.dataset.tam || im.src}">`; k.onclick = () => k.remove(); document.body.appendChild(k);
     }));
@@ -538,6 +539,22 @@ function adimlarBagla(k) {
   geri.addEventListener("click", () => git(cur - 1)); ileri.addEventListener("click", () => git(cur + 1));
   nok.forEach((b, j) => b.addEventListener("click", () => git(j)));
   iz.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { e.preventDefault(); git(cur + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); git(cur - 1); } });
+  // Tam ekran: akıllı tahtada adımları büyük göstermek için
+  const tb = k.querySelector(".ad-tam-btn"), fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const durum = (acik) => { k.classList.toggle("ad-tam", acik); document.body.classList.toggle("ad-tam-acik", acik); tb.querySelector("span").textContent = t(acik ? "te_cik" : "tam_ekran"); tb.firstChild.textContent = acik ? "✕ " : "⛶ "; requestAnimationFrame(() => { iz.scrollLeft = yer(cur); iz.focus({ preventScroll: true }); }); };
+  tb.addEventListener("click", () => {
+    if (k.classList.contains("ad-tam")) { if (fsEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); else durum(false); return; }
+    const iste = k.requestFullscreen || k.webkitRequestFullscreen;
+    if (iste) { const r = iste.call(k); if (r && r.catch) r.catch(() => durum(true)); } else durum(true);  // destek yoksa sayfa üstünde tam pencere
+    durum(true);
+  });
+  ["fullscreenchange", "webkitfullscreenchange"].forEach((ev) => document.addEventListener(ev, () => { if (!fsEl() && k.classList.contains("ad-tam")) durum(false); }));
+  document.addEventListener("keydown", (e) => {
+    if (!k.classList.contains("ad-tam")) return;
+    if (e.key === "Escape" && !fsEl()) durum(false);
+    if (e.target !== iz && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { e.preventDefault(); git(cur + (e.key === "ArrowRight" ? 1 : -1)); }  // tam ekranda ok tuşları her yerden çalışır
+  });
+  new ResizeObserver(() => { if (hedef === null) iz.scrollLeft = yer(cur); }).observe(iz);  // boyut değişince aynı adımda kal
 }
 
 if (document.body.dataset.sayfa === "hafta") haftaSayfasi().then(diliUygula);

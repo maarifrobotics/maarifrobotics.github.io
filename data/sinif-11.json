@@ -31,13 +31,13 @@
  "dosyalar": {
   "plan": {
    "dosya": "11_Sinif_Robotik_Kodlama_Ders_Plani.pdf",
-   "mb": 12.4,
-   "sayfa": 135,
+   "mb": 12.0,
+   "sayfa": 137,
    "gorsel": "onizleme/kapak.jpg",
    "en": {
     "dosya": "Grade_11_Weekly_Lesson_Plans.pdf",
-    "mb": 12.3,
-    "sayfa": 136,
+    "mb": 11.9,
+    "sayfa": 138,
     "gorsel": "onizleme/en/kapak.jpg"
    }
   },
@@ -65,7 +65,7 @@
   },
   "zip": {
    "dosya": "11_Sinif_Robotik_Kodlama_Tum_Dosyalar.zip",
-   "mb": 29.2
+   "mb": 28.1
   }
  },
  "haftalar": [
@@ -167,19 +167,19 @@
    ],
    "araclar": [],
    "dosya": "haftalar/tr/Hafta_02.pdf",
-   "mb": 0.3,
-   "sayfa": 3,
+   "mb": 0.4,
+   "sayfa": 5,
    "ck": [],
    "web": {
     "tr": {
      "dosya": "haftalar/tr/Hafta_02.pdf",
-     "mb": 0.3,
-     "sayfa": 3
+     "mb": 0.4,
+     "sayfa": 5
     },
     "en": {
      "dosya": "haftalar/en/Hafta_02.pdf",
-     "mb": 0.3,
-     "sayfa": 3
+     "mb": 0.4,
+     "sayfa": 5
     }
    },
    "detay": true
