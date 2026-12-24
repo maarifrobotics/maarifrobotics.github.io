@@ -396,6 +396,7 @@ async function haftaSayfasi() {
             <div class="ad-gez"><button type="button" class="ad-geri" disabled>‹ ${t("adim_geri")}</button><div class="ad-nokta">${b.adimlar.map((a, i) => `<button type="button" aria-label="${t("adim")} ${i + 1}"${i ? "" : ' class="on"'}></button>`).join("")}</div><button type="button" class="ad-ileri">${t("adim_ileri")} ›</button></div>
             <p class="ad-not">${t("adim_not")}</p></div>`;
         }
+        else if (b.t === "senaryo") o += `<div class="senaryo"><div class="sen-bas">🧩 ${c(b.baslik)}</div><div class="sen-izgara">${b.ogeler.map((x, i) => `<div class="sen-kart"><span>${i + 1}</span><p>${c(x)}</p></div>`).join("")}</div></div>`;  // numaralı senaryo kartları
         else if (b.t === "istem") o += `<div class="istem"><div class="istem-bas"><span>💬 ${t("istem")}</span><button type="button" class="istem-kopyala">⧉ ${t("kopyala")}</button></div><div class="istem-metin">${c(b.h)}</div></div>`;
         else if (b.t === "tablo") o += `<div class="tkaydir"><table class="btablo"><thead><tr>${b.satirlar[0].map((x) => `<th>${esc(c(x))}</th>`).join("")}</tr></thead><tbody>${b.satirlar.slice(1).map((r) => `<tr>${r.map((x) => `<td>${esc(c(x))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
         else o += `<p>${c(b.h)}</p>`;

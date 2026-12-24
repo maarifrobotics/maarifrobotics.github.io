@@ -152,44 +152,18 @@
      "lv": 1
     },
     {
-     "t": "li",
-     "h": "Sıcaklık 30 dereceyi geçince fan çalıştırmak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bir sesin hangi şarkıya ait olduğunu bulmak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Asansörü çağrılan kata göndermek",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bir e-postanın spam olup olmadığına karar vermek",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "El yazısıyla yazılmış bir rakamı okumak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Şifre doğruysa kapıyı açmak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Bir metnin hangi dilde yazıldığını anlamak",
-     "lv": 2
-    },
-    {
-     "t": "li",
-     "h": "Öğrencinin notunu ortalamaya göre hesaplamak",
-     "lv": 2
+     "t": "senaryo",
+     "baslik": "Sekiz senaryo: kuralla mı, öğrenmeyle mi?",
+     "ogeler": [
+      "Sıcaklık 30 dereceyi geçince fan çalıştırmak",
+      "Bir sesin hangi şarkıya ait olduğunu bulmak",
+      "Asansörü çağrılan kata göndermek",
+      "Bir e-postanın spam olup olmadığına karar vermek",
+      "El yazısıyla yazılmış bir rakamı okumak",
+      "Şifre doğruysa kapıyı açmak",
+      "Bir metnin hangi dilde yazıldığını anlamak",
+      "Öğrencinin notunu ortalamaya göre hesaplamak"
+     ]
     },
     {
      "t": "li",

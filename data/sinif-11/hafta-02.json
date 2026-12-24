@@ -170,6 +170,120 @@
      "lv": 1
     },
     {
+     "t": "tablo",
+     "satirlar": [
+      [
+       "Ağırlık (g)",
+       "Çap (cm)",
+       "Renk",
+       "Kabuk dokusu",
+       "Çekirdek var mı?",
+       "Meyve türü"
+      ],
+      [
+       "182",
+       "7,4",
+       "Kırmızı",
+       "Pürüzsüz",
+       "Evet",
+       "Elma"
+      ],
+      [
+       "150",
+       "7,1",
+       "Turuncu",
+       "Pürüzlü",
+       "Evet",
+       "Portakal"
+      ],
+      [
+       "118",
+       "3,6",
+       "Sarı",
+       "Pürüzsüz",
+       "Hayır",
+       "Muz"
+      ],
+      [
+       "165",
+       "7,0",
+       "Yeşil",
+       "Pürüzsüz",
+       "Evet",
+       "Elma"
+      ],
+      [
+       "210",
+       "8,3",
+       "Turuncu",
+       "Pürüzlü",
+       "Evet",
+       "Portakal"
+      ],
+      [
+       "126",
+       "3,8",
+       "Sarı",
+       "Pürüzsüz",
+       "Hayır",
+       "Muz"
+      ],
+      [
+       "140",
+       "6,6",
+       "Kırmızı",
+       "Pürüzsüz",
+       "Evet",
+       "Elma"
+      ],
+      [
+       "95",
+       "5,9",
+       "Sarı",
+       "Pürüzlü",
+       "Evet",
+       "Limon"
+      ],
+      [
+       "176",
+       "7,8",
+       "Turuncu",
+       "Pürüzlü",
+       "Evet",
+       "Portakal"
+      ],
+      [
+       "102",
+       "6,1",
+       "Sarı",
+       "Pürüzlü",
+       "Evet",
+       "Limon"
+      ],
+      [
+       "132",
+       "3,9",
+       "Sarı",
+       "Pürüzsüz",
+       "Hayır",
+       "Muz"
+      ],
+      [
+       "158",
+       "7,2",
+       "Kırmızı",
+       "Pürüzsüz",
+       "Evet",
+       "Elma"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "⬇ Tabloyu indir: <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.csv\" download>CSV</a>",
+     "lv": 2
+    },
+    {
      "t": "li",
      "h": "Eksik hücreler, tekrar eden satırlar, saçma değerler ve yanlış etiketler içeren, bilerek bozulmuş bir veri kümesini inceleyip en az üç sorunu bulup yazar.",
      "lv": 1

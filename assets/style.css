@@ -760,3 +760,12 @@ html.yazdir .te-dugme, html.yazdir .te-arac { display: none !important; }
 @media (max-width: 700px) { .ad-nokta { display: none; } .adimlar { padding: 12px 10px 10px; } }
 .adimlar-baski h4 { color: var(--lacivert); margin: 12px 0 6px; }
 .adimlar-baski figure { break-inside: avoid; }
+
+/* senaryo kartları */
+.senaryo { margin: 10px 0 16px 28px; border: 1.5px solid #bcd6f7; border-radius: 14px; background: #f4f9ff; overflow: hidden; break-inside: avoid; }
+.sen-bas { padding: 8px 14px; background: #e3efff; color: #1d4f91; font-weight: 700; font-size: .95em; }
+.sen-izgara { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; padding: 12px; }
+.sen-kart { display: flex; gap: 10px; align-items: center; background: #fff; border: 1px solid #d6e6fb; border-radius: 10px; padding: 10px 12px; box-shadow: 0 1px 2px rgba(29,79,145,.08); }
+.sen-kart span { flex: 0 0 28px; height: 28px; border-radius: 50%; background: #2f6fd1; color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .9em; }
+.sen-kart p { margin: 0; line-height: 1.35; }
+@media print { .sen-izgara { grid-template-columns: 1fr 1fr; } }

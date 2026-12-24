@@ -15592,5 +15592,22 @@
 "Koyu gri bir <b>kutu</b> ekle: <b>9 × 3 mm</b>, yüksekliği <b>12 mm</b>. Kapsülün ortasına ve önüne hizala, sonra <b>8 mm</b> kaldır.": "Add a dark gray <b>box</b>: <b>9 × 3 mm</b>, <b>12 mm</b> tall. Align it to the middle and front of the capsule, then lift it <b>8 mm</b>.",
 "Anten": "Antenna",
 "İnce bir <b>silindiri</b> (2 × 2 mm, 10 mm) kubbenin tepesine ortala. Ucuna <b>5 mm</b>’lik kırmızı bir <b>küre</b> koy.": "Center a thin <b>cylinder</b> (2 × 2 mm, 10 mm) on top of the dome. Put a <b>5 mm</b> red <b>sphere</b> on its tip.",
-"Pencereleri, kapısı, bacakları ve anteniyle hayatta kalma kapsülü hazır (Şekil 19b).": "The survival capsule with its windows, door, legs and antenna is ready (Figure 19b)."
+"Pencereleri, kapısı, bacakları ve anteniyle hayatta kalma kapsülü hazır (Şekil 19b).": "The survival capsule with its windows, door, legs and antenna is ready (Figure 19b).",
+"Sekiz senaryo: kuralla mı, öğrenmeyle mi?": "Eight scenarios: rules or learning?",
+"Ağırlık (g)": "Weight (g)",
+"Çap (cm)": "Diameter (cm)",
+"Kabuk dokusu": "Skin texture",
+"Çekirdek var mı?": "Has seeds?",
+"Meyve türü": "Fruit type",
+"Pürüzsüz": "Smooth",
+"Evet": "Yes",
+"Elma": "Apple",
+"Turuncu": "Orange",
+"Pürüzlü": "Rough",
+"Portakal": "Orange",
+"Sarı": "Yellow",
+"Hayır": "No",
+"Muz": "Banana",
+"Limon": "Lemon",
+"⬇ Tabloyu indir: <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.csv\" download>CSV</a>": "⬇ Download the table: <a href=\"dosyalar/11-sinif/veri/fruit-data-table.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/fruit-data-table.csv\" download>CSV</a>"
 }
