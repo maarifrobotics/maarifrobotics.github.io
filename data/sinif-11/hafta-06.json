@@ -73,7 +73,7 @@
     },
     {
      "t": "li",
-     "h": "<b>Adım 1 — Kütüphaneyi projeye eklemek.</b> p5.js editöründe sol taraftaki dosya listesinden index.html açılır. &lt;/head&gt; etiketinden hemen önce şu satır eklenir:",
+     "h": "<b>Adım 1 — Kütüphaneyi projeye eklemek.</b> index.html dosyası p5.js editörünün sol tarafındaki <b>Eskiz Dosyaları</b> listesindedir. Bu liste ilk açılışta kapalıdır: kod alanının sol üstündeki <b>›</b> okuna tıklanınca açılır ve içinde <b>index.html</b>, <b>sketch.js</b> ve <b>style.css</b> görünür. index.html'e tıklanır, içinde p5.js'i yükleyen &lt;script&gt; satırı bulunur ve hemen altına, &lt;/head&gt; etiketinden önce şu satır eklenir. Sonra Ctrl + S ile kaydedilir:",
      "lv": 0
     },
     {
@@ -96,7 +96,7 @@
     },
     {
      "t": "li",
-     "h": "<b>Adım 2 — Kamerayı ekrana almak.</b> sketch.js dosyasına geçilir ve önce yalnızca kamera görüntüsü alınır:",
+     "h": "<b>Adım 2 — Kamerayı ekrana almak.</b> Listeden <b>sketch.js</b> açılır. İçindeki hazır kod (setup ve draw içinde background(220) yazan satırlar) <b>tamamen silinir</b> ve yerine şu kod yazılır:",
      "lv": 0
     },
     {
@@ -141,12 +141,12 @@
     },
     {
      "t": "li",
-     "h": "Kod çalıştırıldığında tarayıcının kamera izni istediği gösterilir. Bu iznin kullanıcı güvenliği için konduğu, hiçbir sayfanın izinsiz kamera açamayacağı vurgulanır.",
+     "h": "Sol üstteki <b>▶ (Oynat)</b> düğmesine basılır. Tarayıcı kamera izni sorar, <b>İzin ver</b> seçilir ve sağdaki önizlemede kamera görüntüsü belirir. Bu iznin kullanıcı güvenliği için konduğu, hiçbir sayfanın izinsiz kamera açamayacağı vurgulanır.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Adım 3 — </b>Modeli yüklemek ve sınıflandırmak. Kod tamamlanır:",
+     "h": "<b>Adım 3 — Modeli yüklemek ve sınıflandırmak.</b> sketch.js'teki kodun <b>tamamı yine silinir</b> ve yerine aşağıdaki kod yazılır. Adım 2'deki kamera kodu bunun içinde zaten vardır. Yeni gelenler: model değişkeni, preload() fonksiyonu, sonucGeldi() fonksiyonu ve draw() içindeki alt yazı şerididir.",
      "lv": 0
     },
     {
@@ -311,6 +311,11 @@
     },
     {
      "t": "li",
+     "h": "▶ ile çalıştırılır. Alt şeritte önce &quot;Model yükleniyor...&quot; yazar; birkaç saniye sonra modelin tahmini ve güven yüzdesi görünür. Kodun tamamı hazır dosya olarak da indirilebilir: <a href=\"dosyalar/11-sinif/p5/hafta6_index.html\" download=\"index.html\">⬇ index.html</a> · <a href=\"dosyalar/11-sinif/p5/hafta6_sketch.js\" download=\"sketch.js\">⬇ sketch.js</a>",
+     "lv": 0
+    },
+    {
+     "t": "li",
      "h": "Dört kavram vurgulanır:",
      "lv": 0
     },
@@ -357,27 +362,27 @@
     },
     {
      "t": "li",
-     "h": "p5.js editöründe yeni bir proje açıp hafta6_taniyici adıyla kaydeder.",
+     "h": "p5.js editöründe <b>Dosya → Yeni</b> ile yeni bir proje açar, kalem simgesine tıklayıp adını <b>hafta6_taniyici</b> yapar ve Ctrl + S ile kaydeder (kaydetmek için oturum açık olmalıdır).",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "index.html dosyasına ml5.js script satırını ekler.",
+     "h": "Sol üstteki <b>›</b> okuyla dosya listesini açar, index.html'de p5.js satırının altına ml5.js satırını ekler (Adım 1).",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Önce yalnızca kamerayı ekrana alan kodu yazıp çalıştırır ve kamera iznini verir.",
+     "h": "sketch.js'teki hazır kodu silip yalnızca kamerayı ekrana alan kodu yazar, ▶ ile çalıştırır ve kamera iznini verir (Adım 2).",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Modeli yükleyip ilk tahmini ekrana yazdırır.",
+     "h": "sketch.js'i Adım 3'teki kodla değiştirir ve alt şeritte ilk tahminin göründüğünü kontrol eder.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Modeli kendi modeliyle değiştirir: 5. haftada Teachable Machine&#x27;den aldığı paylaşım bağlantısını preload() içine yazar. Bağlantının sonuna model.json eklenir:",
+     "h": "Modeli kendi modeliyle değiştirir: 5. haftada Teachable Machine'de <b>Export Model → Upload my model</b> ile aldığı paylaşım bağlantısını kopyalar. preload() içindeki satırda &quot;MobileNet&quot; yazan yeri siler, bağlantıyı tırnakların içine yapıştırır ve sonuna <b>model.json</b> ekler:",
      "lv": 1
     },
     {
@@ -396,7 +401,7 @@
     {
      "t": "li",
      "h": "Kameraya en az beş farklı nesne gösterip hangilerinin doğru, hangilerinin yanlış tanındığını bir tabloya not eder.",
-     "lv": 0
+     "lv": 1
     },
     {
      "t": "li",
@@ -405,33 +410,33 @@
     },
     {
      "t": "li",
-     "h": "Güven skoru 0,5&#x27;in altındayken &quot;Emin değilim&quot; gösteren koşulu ekler.",
+     "h": "Koddaki &quot;Emin değilim&quot; koşulunu bulur, 0.5 eşiğini 0.7'ye çıkarıp sonucu karşılaştırır.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Kodu geliştirerek yalnızca en iyi tahmini değil, ilk üç tahmini güven skorlarıyla alt alta listeler. sonuclar dizisi yalnızca sonucGeldi() içinde tanımlı olduğu için draw() içinde kullanılabilmesi için global bir değişkende saklanır. Üç satır sığsın diye tuval büyütülür:",
+     "h": "Kodu geliştirerek yalnızca en iyi tahmini değil, ilk üç tahmini güven skorlarıyla alt alta listeler. Bunun için sketch.js'te dört değişiklik yapılır:",
      "lv": 1
     },
     {
-     "t": "kodsatir",
-     "h": "// 1) en üste:              let tumSonuclar = [];"
+     "t": "li",
+     "h": "<b>1.</b> En üstteki let satırlarının yanına yeni bir değişken eklenir: <code>let tumSonuclar = [];</code>",
+     "lv": 1
     },
     {
-     "t": "kodsatir",
-     "h": "// 2) sonucGeldi() içine:   tumSonuclar = sonuclar;"
+     "t": "li",
+     "h": "<b>2.</b> sonucGeldi() içinde, guven satırının hemen altına <code>tumSonuclar = sonuclar;</code> yazılır. Böylece tahminler draw() içinden de kullanılabilir.",
+     "lv": 1
     },
     {
-     "t": "kodsatir",
-     "h": "// 3) setup() içinde:       createCanvas(640, 560);"
+     "t": "li",
+     "h": "<b>3.</b> Üç satır sığsın diye setup() içinde tuval büyütülür: <code>createCanvas(640, 560);</code> draw() içindeki şerit de büyütülür: <code>rect(0, 480, width, 80);</code>",
+     "lv": 1
     },
     {
-     "t": "kodsatir",
-     "h": "// 4) draw() içinde siyah şerit: rect(0, 480, width, 80); ardından:"
-    },
-    {
-     "t": "kodsatir",
-     "h": "// ilk üç tahmin"
+     "t": "li",
+     "h": "<b>4.</b> draw() içindeki if/else bloğu silinir ve yerine şu döngü yazılır:",
+     "lv": 1
     },
     {
      "t": "kodsatir",
