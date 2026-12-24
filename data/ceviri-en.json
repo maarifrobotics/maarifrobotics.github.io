@@ -15610,5 +15610,18 @@
 "Muz": "Banana",
 "Limon": "Lemon",
 "⬇ Tabloyu indir: <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.csv\" download>CSV</a>": "⬇ Download the table: <a href=\"dosyalar/11-sinif/veri/fruit-data-table.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/fruit-data-table.csv\" download>CSV</a>",
-"Hazır verilen “Akıllı Sera” Arduino projesini indirip inceler ve içinde insan tarafından yazılmış kaç kural (<code>if</code> koşulu) olduğunu sayar. Her kuralın neye karar verdiğini kısaca not eder. <a href=\"dosyalar/11-sinif/arduino/akilli_sera.ino\" download>⬇ akilli_sera.ino</a>": "Downloads the ready-made “Smart Greenhouse” Arduino project, examines it and counts how many human-written rules (<code>if</code> conditions) it contains. Briefly notes what each rule decides. <a href=\"dosyalar/11-sinif/arduino/smart_greenhouse.ino\" download>⬇ smart_greenhouse.ino</a>"
+"Hazır verilen “Akıllı Sera” Arduino projesini indirip inceler ve içinde insan tarafından yazılmış kaç kural (<code>if</code> koşulu) olduğunu sayar. Her kuralın neye karar verdiğini kısaca not eder. <a href=\"dosyalar/11-sinif/arduino/akilli_sera.ino\" download>⬇ akilli_sera.ino</a>": "Downloads the ready-made “Smart Greenhouse” Arduino project, examines it and counts how many human-written rules (<code>if</code> conditions) it contains. Briefly notes what each rule decides. <a href=\"dosyalar/11-sinif/arduino/smart_greenhouse.ino\" download>⬇ smart_greenhouse.ino</a>",
+"<b>8 mm</b>’lik mavi bir <b>küre</b> ekle. Kapsülün önüne hizala, kapının üstüne gelecek kadar kaldır ve ok tuşlarıyla sola kaydır. <b>Ctrl + D</b> ile çoğalt ve kopyayı sağa <b>14 mm</b> kaydır; iki pencere aynı hizada durur.": "Add an <b>8 mm</b> blue <b>sphere</b>. Align it to the front of the capsule, lift it above the door and move it left with the arrow keys. Duplicate it with <b>Ctrl + D</b> and move the copy <b>14 mm</b> to the right; the two windows stay level.",
+"Panel hazır": "The panel is ready",
+"Güneş paneli hazır. Şimdi tankı Şekil 20b’deki gibi iki mavi bantla tamamlayalım.": "The solar panel is ready. Now let’s finish the tank with two blue bands, as in Figure 20b.",
+"Bant ekle": "Add a band",
+"Bir <b>silindir</b> ekle ve mavi boya. Köşesinden <b>22 × 22 mm</b> yap, yüksekliğini <b>3 mm</b>’ye indir.": "Add a <b>cylinder</b> and paint it blue. Make it <b>22 × 22 mm</b> from a corner and lower its height to <b>3 mm</b>.",
+"Tanka hizala": "Align to the tank",
+"Bantla tankı birlikte seç ve <b>Hizala</b>’ya bas. Tanka tıklayıp sabitle, sonra iki orta noktaya tıkla.": "Select the band and the tank and press <b>Align</b>. Click the tank to pin it, then click the two middle dots.",
+"Bandı kaldır": "Lift the band",
+"Yalnızca bandı seç ve <b>Ctrl + ↑</b> ile <b>10 mm</b> kaldır.": "Select only the band and lift it <b>10 mm</b> with <b>Ctrl + ↑</b>.",
+"İkinci bant": "Second band",
+"<b>Ctrl + D</b> ile bandı çoğalt ve kopyayı <b>16 mm</b> daha kaldır.": "Duplicate the band with <b>Ctrl + D</b> and lift the copy another <b>16 mm</b>.",
+"Tank hazır!": "The tank is ready!",
+"Vanası ve iki mavi bandıyla oksijen tankı Şekil 20b’deki gibi oldu.": "With its valve and two blue bands, the oxygen tank now looks like Figure 20b."
 }

@@ -234,8 +234,38 @@
       {
        "src": "gorseller/adimlar/g20/16.jpg",
        "src_en": "gorseller/adimlar/g20/en/16.jpg",
-       "b": "Tank ve panel hazır!",
-       "h": "Oksijen tankı ve ayaklı güneş paneli hazır."
+       "b": "Panel hazır",
+       "h": "Güneş paneli hazır. Şimdi tankı Şekil 20b’deki gibi iki mavi bantla tamamlayalım."
+      },
+      {
+       "src": "gorseller/adimlar/g20/17.jpg",
+       "src_en": "gorseller/adimlar/g20/en/17.jpg",
+       "b": "Bant ekle",
+       "h": "Bir <b>silindir</b> ekle ve mavi boya. Köşesinden <b>22 × 22 mm</b> yap, yüksekliğini <b>3 mm</b>’ye indir."
+      },
+      {
+       "src": "gorseller/adimlar/g20/18.jpg",
+       "src_en": "gorseller/adimlar/g20/en/18.jpg",
+       "b": "Tanka hizala",
+       "h": "Bantla tankı birlikte seç ve <b>Hizala</b>’ya bas. Tanka tıklayıp sabitle, sonra iki orta noktaya tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/g20/19.jpg",
+       "src_en": "gorseller/adimlar/g20/en/19.jpg",
+       "b": "Bandı kaldır",
+       "h": "Yalnızca bandı seç ve <b>Ctrl + ↑</b> ile <b>10 mm</b> kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/g20/20.jpg",
+       "src_en": "gorseller/adimlar/g20/en/20.jpg",
+       "b": "İkinci bant",
+       "h": "<b>Ctrl + D</b> ile bandı çoğalt ve kopyayı <b>16 mm</b> daha kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/g20/21.jpg",
+       "src_en": "gorseller/adimlar/g20/en/21.jpg",
+       "b": "Tank hazır!",
+       "h": "Vanası ve iki mavi bandıyla oksijen tankı Şekil 20b’deki gibi oldu."
       }
      ]
     },
