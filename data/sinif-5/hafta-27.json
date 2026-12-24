@@ -158,40 +158,64 @@
        "h": "Delik, kutunun içini oydu. İçi boş bir kalemlik elde ettin."
       },
       {
-       "src": "gorseller/adimlar/h27/10.jpg",
-       "src_en": "gorseller/adimlar/h27/en/10.jpg",
+       "src": "gorseller/adimlar/h27/10b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/10b.jpg",
        "b": "Yıldız ekle",
-       "h": "Kütüphaneden bir <b>yıldız</b> sürükle. Panelde <b>Yarıçap</b> değerini 8 yap."
+       "h": "Kütüphaneden <b>yıldız</b> şeklini sürükle. Köşesinden küçültüp yaklaşık <b>18 × 19 mm</b>, yüksekliğini <b>6 mm</b> yap ve sarı boya."
       },
       {
-       "src": "gorseller/adimlar/h27/11.jpg",
-       "src_en": "gorseller/adimlar/h27/en/11.jpg",
+       "src": "gorseller/adimlar/h27/11b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/11b.jpg",
        "b": "Çoğalt ve kaydır",
-       "h": "<b>Ctrl + D</b> ile yıldızı çoğalt. Kopyayı sağ ok tuşuyla <b>20 mm</b> kaydır."
+       "h": "<b>Ctrl + D</b> ile yıldızı çoğalt. Kopyayı sağ ok tuşuyla <b>25 mm</b> kaydır."
       },
       {
-       "src": "gorseller/adimlar/h27/12.jpg",
-       "src_en": "gorseller/adimlar/h27/en/12.jpg",
+       "src": "gorseller/adimlar/h27/12b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/12b.jpg",
        "b": "Tekrarla",
-       "h": "<b>Ctrl + D</b>’ye iki kez daha bas. Tinkercad aynı kaydırmayı tekrarlar ve düzenli bir sıra oluşur."
+       "h": "<b>Ctrl + D</b>’ye iki kez daha bas. Tinkercad aynı kaydırmayı tekrarlar; dört yıldızlık düzenli bir sıra oluşur."
       },
       {
-       "src": "gorseller/adimlar/h27/13.jpg",
-       "src_en": "gorseller/adimlar/h27/en/13.jpg",
-       "b": "Kama ekle",
-       "h": "Kütüphaneden bir <b>kama</b> sürükle. Eğik yüzlü bu şekil, aynalamayı görmek için uygundur."
+       "src": "gorseller/adimlar/h27/13b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/13b.jpg",
+       "b": "Kanadı başlat",
+       "h": "Bir <b>küre</b> ekle ve pembe boya. Köşesinden <b>26 × 18 mm</b> yap, yüksekliğini <b>4 mm</b>’ye indir."
       },
       {
-       "src": "gorseller/adimlar/h27/14.jpg",
-       "src_en": "gorseller/adimlar/h27/en/14.jpg",
+       "src": "gorseller/adimlar/h27/14b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/14b.jpg",
+       "b": "Alt kanat",
+       "h": "Küreyi <b>Ctrl + D</b> ile çoğalt, kopyayı <b>18 × 13 mm</b> yap ve öne kaydır. Kanadın iki parçası oldu."
+      },
+      {
+       "src": "gorseller/adimlar/h27/15b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/15b.jpg",
+       "b": "Benekler",
+       "h": "İki küçük sarı <b>silindir</b> ekle ve kanat parçalarının üstüne yerleştir."
+      },
+      {
+       "src": "gorseller/adimlar/h27/16b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/16b.jpg",
+       "b": "Kanadı grupla",
+       "h": "Kanadın tüm parçalarını seç, <b>Grupla</b> (Ctrl + G) ve renk dairesinden <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/h27/17b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/17b.jpg",
        "b": "Aynala",
-       "h": "Kamayı <b>Ctrl + D</b> ile çoğalt ve <b>Aynala</b> düğmesine bas (M). Çıkan oklardan derinlik okuna tıkla."
+       "h": "Kanadı <b>Ctrl + D</b> ile çoğalt ve <b>Aynala</b> düğmesine bas (M). Çıkan oklardan sağ-sol okuna tıkla."
       },
       {
-       "src": "gorseller/adimlar/h27/15.jpg",
-       "src_en": "gorseller/adimlar/h27/en/15.jpg",
+       "src": "gorseller/adimlar/h27/18b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/18b.jpg",
        "b": "Ayna görüntüsü",
-       "h": "Kopyayı yukarı ok tuşuyla <b>20 mm</b> geri kaydır. İki kama birbirinin ayna görüntüsü oldu."
+       "h": "Kopya ters döndü. Onu sağ ok tuşuyla sağa kaydır; iki kanat birbirinin ayna görüntüsü oldu."
+      },
+      {
+       "src": "gorseller/adimlar/h27/19b.jpg",
+       "src_en": "gorseller/adimlar/h27/en/19b.jpg",
+       "b": "Kelebek hazır!",
+       "h": "Ortaya koyu gri, ince uzun bir <b>küre</b> gövde ekle. Şekil 27b’deki kelebek hazır."
       }
      ]
     },

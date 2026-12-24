@@ -77,16 +77,6 @@
      "t": "li",
      "h": "Sağdaki panelden şeklin renginin değiştirildiği gösterilir.",
      "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "İkinci şekil olarak bir silindir eklenir. İki şekil birlikte seçilip &quot;Hizala&quot; aracıyla ortalanır, ardından &quot;Grupla&quot; düğmesiyle tek bir nesne yapılır (Şekil 26a).",
-     "lv": 0
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img049.jpg",
-     "cap": "<b>Şekil 26a: Kutu ve silindiri hizalayıp gruplama. </b>Solda çalışma düzlemine rastgele bırakılmış bir kutu ve bir silindir görülür. İki şekil birlikte seçilip &quot;Hizala&quot; aracıyla ortalandıktan ve silindir kutunun üstüne kaldırıldıktan sonra &quot;Grupla&quot; düğmesiyle sağdaki tek nesneye dönüşür."
     }
    ]
   },
@@ -117,68 +107,68 @@
        "h": "Şekil kütüphanesindeki kırmızı <b>kutuyu</b> tut, çalışma düzlemine sürükle ve bırak."
       },
       {
-       "src": "gorseller/adimlar/h26/04.jpg",
-       "src_en": "gorseller/adimlar/h26/en/04.jpg",
+       "src": "gorseller/adimlar/h26/04b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/04b.jpg",
        "b": "Boyutunu değiştir",
-       "h": "Köşelerdeki <b>beyaz kare</b> tutamaçlardan birini sürükle. Sürüklerken ölçüler milimetre olarak görünür."
+       "h": "Köşelerdeki <b>beyaz kare</b> tutamaçlardan birini sürükle ve kutuyu <b>30 × 30 mm</b> kare yap. Sürüklerken ölçüler milimetre olarak görünür."
       },
       {
-       "src": "gorseller/adimlar/h26/05.jpg",
-       "src_en": "gorseller/adimlar/h26/en/05.jpg",
+       "src": "gorseller/adimlar/h26/05b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/05b.jpg",
        "b": "Döndür",
        "h": "Şeklin altındaki <b>kavisli oku</b> sürükle. Açı halkası çıkar ve kaç derece döndürdüğünü gösterir. Denedikten sonra <b>Ctrl + Z</b> ile geri alabilirsin."
       },
       {
-       "src": "gorseller/adimlar/h26/06.jpg",
-       "src_en": "gorseller/adimlar/h26/en/06.jpg",
+       "src": "gorseller/adimlar/h26/06b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/06b.jpg",
        "b": "Yukarı kaldır",
        "h": "Şeklin üstündeki <b>siyah koniyi</b> yukarı sürükle. Şekil düzlemden havaya kalkar. Denedikten sonra <b>Ctrl + Z</b> ile geri al."
       },
       {
-       "src": "gorseller/adimlar/h26/07.jpg",
-       "src_en": "gorseller/adimlar/h26/en/07.jpg",
+       "src": "gorseller/adimlar/h26/07b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/07b.jpg",
        "b": "Renk ver",
        "h": "Sağdaki paneldeki <b>renkli daireye</b> tıkla, açılan paletten bir renk seç."
       },
       {
-       "src": "gorseller/adimlar/h26/08.jpg",
-       "src_en": "gorseller/adimlar/h26/en/08.jpg",
+       "src": "gorseller/adimlar/h26/08b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/08b.jpg",
        "b": "Silindir ekle",
        "h": "Turuncu <b>silindiri</b> de çalışma düzlemine sürükle."
       },
       {
-       "src": "gorseller/adimlar/h26/09.jpg",
-       "src_en": "gorseller/adimlar/h26/en/09.jpg",
+       "src": "gorseller/adimlar/h26/09b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/09b.jpg",
        "b": "İki şekli birlikte seç",
        "h": "Bir şekle tıkla. <b>Shift</b> tuşunu basılı tutup diğer şekle de tıkla. Panelde <b>Shapes(2)</b> yazısı görünür."
       },
       {
-       "src": "gorseller/adimlar/h26/10.jpg",
-       "src_en": "gorseller/adimlar/h26/en/10.jpg",
+       "src": "gorseller/adimlar/h26/10b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/10b.jpg",
        "b": "Hizala",
-       "h": "Araç çubuğundaki <b>Hizala</b> düğmesine bas (kısayolu <b>L</b>). Şekillerin çevresinde siyah noktalar çıkar. Her iki yöndeki <b>ortadaki noktaya</b> tıkla."
+       "h": "Araç çubuğundaki <b>Hizala</b> düğmesine bas (kısayolu <b>L</b>). Şekillerin çevresinde siyah noktalar çıkar. Önce kutuya tıkla; kutu yerinde sabitlenir. Sonra her iki yöndeki <b>ortadaki noktaya</b> tıkla."
       },
       {
-       "src": "gorseller/adimlar/h26/11.jpg",
-       "src_en": "gorseller/adimlar/h26/en/11.jpg",
+       "src": "gorseller/adimlar/h26/11b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/11b.jpg",
        "b": "Şekiller ortalandı",
        "h": "Silindir kutunun tam ortasına geldi. Şimdi onu kutunun üstüne çıkaracağız."
       },
       {
-       "src": "gorseller/adimlar/h26/12.jpg",
-       "src_en": "gorseller/adimlar/h26/en/12.jpg",
+       "src": "gorseller/adimlar/h26/12b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/12b.jpg",
        "b": "Silindiri kutunun üstüne kaldır",
        "h": "Yalnızca silindiri seç ve siyah koniyi yukarı sürükle. Ölçü <b>20 mm</b> (kutunun yüksekliği) olunca bırak. Silindir kutunun üstüne oturur."
       },
       {
-       "src": "gorseller/adimlar/h26/13.jpg",
-       "src_en": "gorseller/adimlar/h26/en/13.jpg",
+       "src": "gorseller/adimlar/h26/13b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/13b.jpg",
        "b": "Grupla",
        "h": "İki şekli yine birlikte seç (<b>Ctrl + A</b> hepsini seçer). Araç çubuğundaki <b>Birlik Grubu</b> düğmesine bas (kısayolu <b>Ctrl + G</b>)."
       },
       {
-       "src": "gorseller/adimlar/h26/14.jpg",
-       "src_en": "gorseller/adimlar/h26/en/14.jpg",
+       "src": "gorseller/adimlar/h26/14b.jpg",
+       "src_en": "gorseller/adimlar/h26/en/14b.jpg",
        "b": "Artık tek bir nesne!",
        "h": "İki şekil birleşti ve tek renk oldu. Artık birlikte taşınır, döner ve boyutlanır. Grubu çözmek için <b>Ctrl + Shift + G</b>."
       }

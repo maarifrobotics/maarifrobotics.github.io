@@ -99,79 +99,79 @@
      "adimlar": [
       {
        "src": "gorseller/adimlar/h29/01.jpg",
-       "src_en": "gorseller/adimlar/h29/en/01.jpg",
+       "src_en": "gorseller/adimlar/h29/en/01b.jpg",
        "b": "Metin ekle",
        "h": "Kütüphaneden <b>Metin</b> şeklini çalışma düzlemine sürükle. Üzerinde TEXT yazar."
       },
       {
        "src": "gorseller/adimlar/h29/02.jpg",
-       "src_en": "gorseller/adimlar/h29/en/02.jpg",
+       "src_en": "gorseller/adimlar/h29/en/02b.jpg",
        "b": "Adını yaz",
        "h": "Sağdaki panelde yazı kutusuna kendi adını yaz (örnekte ADA). <b>Yükseklik</b> değerini 4 yap; harfler 4 mm kalınlığında olur."
       },
       {
        "src": "gorseller/adimlar/h29/03.jpg",
-       "src_en": "gorseller/adimlar/h29/en/03.jpg",
+       "src_en": "gorseller/adimlar/h29/en/03b.jpg",
        "b": "Zemini ekle",
        "h": "Bir <b>kutu</b> ekle. <b>Yükseklik 3</b> yap ve köşeleri yuvarlatmak için <b>Yarıçap</b>’ı 3 yap. Rengini mavi seç."
       },
       {
        "src": "gorseller/adimlar/h29/04.jpg",
-       "src_en": "gorseller/adimlar/h29/en/04.jpg",
+       "src_en": "gorseller/adimlar/h29/en/04b.jpg",
        "b": "Yazıyı kaldır",
        "h": "Yazıyı seç ve siyah koniyle <b>3 mm</b> kaldır. Böylece yazı zeminin üstüne oturur."
       },
       {
        "src": "gorseller/adimlar/h29/05.jpg",
-       "src_en": "gorseller/adimlar/h29/en/05.jpg",
+       "src_en": "gorseller/adimlar/h29/en/05b.jpg",
        "b": "Ortala",
        "h": "Shift ile zemini de seç, <b>Hizala</b>’ya bas. Zemine tıklayıp sabitle ve orta noktalara tıkla."
       },
       {
        "src": "gorseller/adimlar/h29/06.jpg",
-       "src_en": "gorseller/adimlar/h29/en/06.jpg",
+       "src_en": "gorseller/adimlar/h29/en/06b.jpg",
        "b": "Zemini büyüt",
        "h": "Yazı zeminden taşıyorsa zemini seç ve ölçüsünü büyüt (örnekte <b>34 × 80 mm</b>). Kenarda delik için yer kalsın."
       },
       {
        "src": "gorseller/adimlar/h29/07.jpg",
-       "src_en": "gorseller/adimlar/h29/en/07.jpg",
+       "src_en": "gorseller/adimlar/h29/en/07b.jpg",
        "b": "Silindir ekle",
        "h": "Bir <b>silindir</b> ekle ve köşesinden çekerek <b>5 × 5 mm</b> yap."
       },
       {
        "src": "gorseller/adimlar/h29/08.jpg",
-       "src_en": "gorseller/adimlar/h29/en/08.jpg",
+       "src_en": "gorseller/adimlar/h29/en/08b.jpg",
        "b": "Delik yap ve ortala",
        "h": "Panelde <b>Delik</b>’e tıkla. Zeminle birlikte seçip <b>Hizala</b> ile zeminin ortasına getir."
       },
       {
        "src": "gorseller/adimlar/h29/09.jpg",
-       "src_en": "gorseller/adimlar/h29/en/09.jpg",
+       "src_en": "gorseller/adimlar/h29/en/09b.jpg",
        "b": "Deliği köşeye taşı",
        "h": "Yalnızca deliği seç. Ok tuşlarıyla sola ve geriye taşı; harflere değmesin, kenara da çok yaklaşmasın."
       },
       {
        "src": "gorseller/adimlar/h29/10.jpg",
-       "src_en": "gorseller/adimlar/h29/en/10.jpg",
+       "src_en": "gorseller/adimlar/h29/en/10b.jpg",
        "b": "Grupla",
        "h": "<b>Ctrl + A</b> ile hepsini seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
       },
       {
        "src": "gorseller/adimlar/h29/11.jpg",
-       "src_en": "gorseller/adimlar/h29/en/11.jpg",
+       "src_en": "gorseller/adimlar/h29/en/11b.jpg",
        "b": "Tek renk oldu",
        "h": "Gruplanan parçalar tek renge boyanır. Delik zemini oyarak askı deliğini açtı."
       },
       {
        "src": "gorseller/adimlar/h29/12.jpg",
-       "src_en": "gorseller/adimlar/h29/en/12.jpg",
+       "src_en": "gorseller/adimlar/h29/en/12b.jpg",
        "b": "Renkleri geri getir",
        "h": "Renk dairesine tıkla ve <b>Çok Renkli</b>’yi <b>Açık</b> yap."
       },
       {
        "src": "gorseller/adimlar/h29/13.jpg",
-       "src_en": "gorseller/adimlar/h29/en/13.jpg",
+       "src_en": "gorseller/adimlar/h29/en/13b.jpg",
        "b": "Anahtarlık hazır!",
        "h": "Boş bir yere tıkla ve anahtarlığına bak. Halka köşedeki delikten geçer."
       }

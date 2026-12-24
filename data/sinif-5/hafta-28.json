@@ -99,94 +99,58 @@
      "baslik": "Adım adım: kaplumbağa",
      "adimlar": [
       {
-       "src": "gorseller/adimlar/h28/01.jpg",
-       "src_en": "gorseller/adimlar/h28/en/01.jpg",
+       "src": "gorseller/adimlar/h28/01b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/01b.jpg",
        "b": "Kabuğu yap",
-       "h": "Kütüphaneden <b>yarım küre</b> sürükle. Köşedeki beyaz kareyle <b>40 × 40 mm</b> yap."
+       "h": "Kütüphaneden <b>yarım küre</b> sürükle. <b>40 × 40 mm</b>, yüksekliğini <b>15 mm</b> yap ve koyu yeşil boya."
       },
       {
-       "src": "gorseller/adimlar/h28/02.jpg",
-       "src_en": "gorseller/adimlar/h28/en/02.jpg",
-       "b": "Kabuğu boya",
-       "h": "Renk dairesine tıkla ve kabuğu <b>yeşil</b> yap."
-      },
-      {
-       "src": "gorseller/adimlar/h28/03.jpg",
-       "src_en": "gorseller/adimlar/h28/en/03.jpg",
-       "b": "Kabuğu yükselt",
-       "h": "Üstteki beyaz kareyi çekerek yüksekliği <b>15 mm</b> yap."
-      },
-      {
-       "src": "gorseller/adimlar/h28/04.jpg",
-       "src_en": "gorseller/adimlar/h28/en/04.jpg",
-       "b": "Kabuğu kaldır",
-       "h": "Siyah koniyle kabuğu <b>5 mm</b> kaldır. Altında bacaklar için yer açılır."
-      },
-      {
-       "src": "gorseller/adimlar/h28/05.jpg",
-       "src_en": "gorseller/adimlar/h28/en/05.jpg",
+       "src": "gorseller/adimlar/h28/02b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/02b.jpg",
        "b": "Başı ekle",
-       "h": "Bir <b>küre</b> ekle, açık yeşil boya ve <b>14 × 14 × 14 mm</b> yap."
+       "h": "<b>20 mm</b>’lik bir <b>küre</b> ekle ve yeşil boya. Kabukla birlikte seç, <b>Hizala</b> ile kabuğun ortasına ve önüne hizala."
       },
       {
-       "src": "gorseller/adimlar/h28/06.jpg",
-       "src_en": "gorseller/adimlar/h28/en/06.jpg",
-       "b": "Başı ortala",
-       "h": "Kabukla birlikte seç ve <b>Hizala</b>’ya bas. Kabuğa tıklayıp sabitle, sonra başı ortaya hizala."
+       "src": "gorseller/adimlar/h28/03b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/03b.jpg",
+       "b": "Bacakları ekle",
+       "h": "Kabuğu siyah koniyle <b>6 mm</b> kaldır. Dört kısa <b>silindir</b> bacak ekle ve kabuğun altına, dört köşeye yerleştir."
       },
       {
-       "src": "gorseller/adimlar/h28/07.jpg",
-       "src_en": "gorseller/adimlar/h28/en/07.jpg",
-       "b": "Başı yerleştir",
-       "h": "Başı ok tuşlarıyla biraz geri kaydır ki kabuğa değsin. Sonra <b>5 mm</b> kaldır."
-      },
-      {
-       "src": "gorseller/adimlar/h28/08.jpg",
-       "src_en": "gorseller/adimlar/h28/en/08.jpg",
-       "b": "Bacak yap",
-       "h": "Bir <b>silindir</b> ekle. <b>8 × 8 mm</b> ve <b>8 mm</b> yüksekliğinde yap, açık yeşil boya."
-      },
-      {
-       "src": "gorseller/adimlar/h28/09.jpg",
-       "src_en": "gorseller/adimlar/h28/en/09.jpg",
-       "b": "Bacakları çoğalt",
-       "h": "Bacağı kabuğun ortasına hizala, ok tuşlarıyla öne ve sola taşı. <b>Ctrl + D</b> ile çoğalt ve sağa <b>26 mm</b> kaydır."
-      },
-      {
-       "src": "gorseller/adimlar/h28/10.jpg",
-       "src_en": "gorseller/adimlar/h28/en/10.jpg",
-       "b": "Arka bacaklar",
-       "h": "Öndeki iki bacağı seç, <b>Ctrl + D</b> ile çoğalt ve yukarı ok tuşuyla <b>26 mm</b> geri kaydır."
-      },
-      {
-       "src": "gorseller/adimlar/h28/11.jpg",
-       "src_en": "gorseller/adimlar/h28/en/11.jpg",
+       "src": "gorseller/adimlar/h28/04b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/04b.jpg",
        "b": "Kuyruk ekle",
-       "h": "Bir <b>koni</b> ekle. Panelde <b>Taban Yarıçapı 4</b>, <b>Yükseklik 8</b> yaz ve açık yeşil boya."
+       "h": "Görünümü yana çevir. Kabuğun arkasına küçük bir <b>silindir</b> kuyruk ekle ve <b>6 mm</b> kaldır."
       },
       {
-       "src": "gorseller/adimlar/h28/12.jpg",
-       "src_en": "gorseller/adimlar/h28/en/12.jpg",
-       "b": "Kuyruğu yerleştir",
-       "h": "Kuyruğu kabuğun ortasına ve arkasına hizala, biraz daha geri kaydır ve <b>4 mm</b> kaldır."
+       "src": "gorseller/adimlar/h28/05b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/05b.jpg",
+       "b": "Kabuk deseni",
+       "h": "Kütüphaneden <b>çokgen</b> (altıgen) sürükle ve açık yeşil boya. <b>Ctrl + D</b> ile çoğaltıp kabuğun üstüne dört tane yerleştir."
       },
       {
-       "src": "gorseller/adimlar/h28/13.jpg",
-       "src_en": "gorseller/adimlar/h28/en/13.jpg",
+       "src": "gorseller/adimlar/h28/06b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/06b.jpg",
+       "b": "Gözler",
+       "h": "İki beyaz <b>küre</b> göz ekle, üstlerine küçük siyah kürelerle göz bebeği yap."
+      },
+      {
+       "src": "gorseller/adimlar/h28/07b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/07b.jpg",
        "b": "Grupla",
-       "h": "<b>Ctrl + A</b> ile tüm parçaları seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
+       "h": "<b>Ctrl + A</b> ile hepsini seç ve <b>Birlik Grubu</b>’na bas (Ctrl + G). Hepsi tek renk olur."
       },
       {
-       "src": "gorseller/adimlar/h28/14.jpg",
-       "src_en": "gorseller/adimlar/h28/en/14.jpg",
+       "src": "gorseller/adimlar/h28/08b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/08b.jpg",
        "b": "Renkleri geri getir",
-       "h": "Gruplanınca her şey tek renk olur. Renk dairesine tıkla ve <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+       "h": "Renk dairesinde <b>Çok Renkli</b>’yi <b>Açık</b> yap."
       },
       {
-       "src": "gorseller/adimlar/h28/15.jpg",
-       "src_en": "gorseller/adimlar/h28/en/15.jpg",
-       "b": "Kaplumbağan hazır!",
-       "h": "Boş bir yere tıkla ve kaplumbağana bak. İstersen kabuğa desen, başa göz ekle."
+       "src": "gorseller/adimlar/h28/09b.jpg",
+       "src_en": "gorseller/adimlar/h28/en/09b.jpg",
+       "b": "Kaplumbağa hazır!",
+       "h": "Boş bir yere tıkla ve kaplumbağana bak. Şekil 28a’daki kaplumbağa hazır."
       }
      ]
     },

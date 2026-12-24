@@ -150,8 +150,56 @@
       {
        "src": "gorseller/adimlar/g19/08.jpg",
        "src_en": "gorseller/adimlar/g19/en/08.jpg",
+       "b": "Gövde hazır",
+       "h": "Kapsülün gövdesi hazır. Şimdi Şekil 19b’deki gibi pencere, kapı, bacak ve anten ekleyeceğiz."
+      },
+      {
+       "src": "gorseller/adimlar/g19/09.jpg",
+       "src_en": "gorseller/adimlar/g19/en/09.jpg",
+       "b": "Kapsülü kaldır",
+       "h": "Kapsülü seç ve siyah koniyle <b>8 mm</b> kaldır. Altında bacaklar için yer açılır."
+      },
+      {
+       "src": "gorseller/adimlar/g19/10.jpg",
+       "src_en": "gorseller/adimlar/g19/en/10.jpg",
+       "b": "Bacaklar",
+       "h": "Koyu gri, <b>4 × 4 mm</b> ve <b>9 mm</b> yüksekliğinde bir bacak yap. <b>Ctrl + D</b> ile çoğaltıp kapsülün altına dört bacak yerleştir."
+      },
+      {
+       "src": "gorseller/adimlar/g19/11.jpg",
+       "src_en": "gorseller/adimlar/g19/en/11.jpg",
+       "b": "Pencereler",
+       "h": "<b>8 mm</b>’lik mavi bir <b>küre</b> ekle. Kapsülün önüne hizala, yukarı kaldır ve ok tuşlarıyla sola kaydır. Çoğaltıp kopyayı sağa <b>14 mm</b> kaydır."
+      },
+      {
+       "src": "gorseller/adimlar/g19/12.jpg",
+       "src_en": "gorseller/adimlar/g19/en/12.jpg",
+       "b": "Kapı",
+       "h": "Koyu gri bir <b>kutu</b> ekle: <b>9 × 3 mm</b>, yüksekliği <b>12 mm</b>. Kapsülün ortasına ve önüne hizala, sonra <b>8 mm</b> kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/g19/13.jpg",
+       "src_en": "gorseller/adimlar/g19/en/13.jpg",
+       "b": "Anten",
+       "h": "İnce bir <b>silindiri</b> (2 × 2 mm, 10 mm) kubbenin tepesine ortala. Ucuna <b>5 mm</b>’lik kırmızı bir <b>küre</b> koy."
+      },
+      {
+       "src": "gorseller/adimlar/g19/14.jpg",
+       "src_en": "gorseller/adimlar/g19/en/14.jpg",
+       "b": "Hepsini grupla",
+       "h": "<b>Ctrl + A</b> ile tüm parçaları seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
+      },
+      {
+       "src": "gorseller/adimlar/g19/15.jpg",
+       "src_en": "gorseller/adimlar/g19/en/15.jpg",
+       "b": "Renkleri geri getir",
+       "h": "Renk dairesinde <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+      },
+      {
+       "src": "gorseller/adimlar/g19/16.jpg",
+       "src_en": "gorseller/adimlar/g19/en/16.jpg",
        "b": "Kapsül hazır!",
-       "h": "Astronotların yaşayacağı kapsül hazır."
+       "h": "Pencereleri, kapısı, bacakları ve anteniyle hayatta kalma kapsülü hazır (Şekil 19b)."
       }
      ]
     },
