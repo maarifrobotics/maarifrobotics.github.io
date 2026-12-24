@@ -769,3 +769,13 @@ html.yazdir .te-dugme, html.yazdir .te-arac { display: none !important; }
 .sen-kart span { flex: 0 0 28px; height: 28px; border-radius: 50%; background: #2f6fd1; color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .9em; }
 .sen-kart p { margin: 0; line-height: 1.35; }
 @media print { .sen-izgara { grid-template-columns: 1fr 1fr; } }
+
+/* öğretmen notu ve özellik/etiket tablosu */
+.ogrnot { margin: 10px 0 16px 28px; border: 1.5px solid #f3c58a; border-radius: 14px; background: #fff8ee; overflow: hidden; break-inside: avoid; }
+.ogrnot-bas { padding: 8px 14px; background: #ffe9cc; color: #9a5a00; font-weight: 800; font-size: .95em; }
+.ogrnot-metin { padding: 10px 14px; line-height: 1.5; }
+.ogrnot-metin p { margin: 6px 0; }
+.oztablo td:first-child { font-weight: inherit; color: inherit; width: auto; }
+.oztablo th small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; opacity: .9; margin-top: 2px; }
+.oztablo th.sut-oz { background: #2f6fd1; } .oztablo td.sut-oz { background: #eef5ff; }
+.oztablo th.sut-et { background: #e07a10; } .oztablo td.sut-et { background: #fff1e0; font-weight: 800; color: #9a5a00; }

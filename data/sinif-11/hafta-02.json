@@ -67,37 +67,98 @@
     },
     {
      "t": "li",
-     "h": "Üç temel kavram tanıtılır:",
+     "h": "Üç temel kavram bir tablo üzerinden tanıtılır. Bir veri kümesini bir Excel tablosu gibi düşünmek işi kolaylaştırır: <b>her satır bir örnek</b>, <b>her sütun o örnekle ilgili bir bilgi</b>dir.",
      "lv": 0
     },
     {
      "t": "li",
-     "h": "<b>Veri kümesi:</b> İngilizce adı dataset&#x27;tir. Sistemin öğrenmek için baktığı örneklerin tamamıdır.",
+     "h": "<b>Veri kümesi:</b> İngilizce adı dataset&#x27;tir. Sistemin öğrenmek için baktığı örneklerin tamamıdır, yani tablonun bütünüdür. 500 e-postalık bir liste ya da 1000 ev ilanı birer veri kümesidir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Özellik:</b> İngilizce adı feature&#x27;dır. Her örnekte ölçülen bilgidir. Bir evin metrekaresi veya bir fotoğrafın pikselleri buna örnektir.",
+     "h": "<b>Özellik:</b> İngilizce adı feature&#x27;dır. Modelin karar verirken baktığı ipuçlarıdır; modele <b>girdi</b> olarak verilir. Ölçülebilen ya da gözlemlenebilen bilgilerdir: bir evin metrekaresi, oda sayısı, bir fotoğrafın pikselleri, bir e-postadaki bağlantı sayısı.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "<b>Etiket:</b> İngilizce adı label&#x27;dır. Doğru cevaptır. Bir fotoğrafın &quot;kedi&quot;, bir e-postanın &quot;spam&quot; olması buna örnektir.",
+     "h": "<b>Etiket:</b> İngilizce adı label&#x27;dır. Modelin tahmin etmeyi öğreneceği <b>doğru cevaptır</b>; modelin <b>çıktısıdır</b>. Bir fotoğrafın &quot;kedi&quot; olması, bir e-postanın &quot;spam&quot; olması ya da bir evin fiyatı buna örnektir.",
      "lv": 1
     },
     {
      "t": "li",
-     "h": "Basit bir tablo tahtaya çizilir ve öğrencilerin bunu 9. ve 10. sınıfta Python&#x27;da kullandıkları liste ve sözlüklerle ilişkilendirmesi sağlanır:",
+     "h": "Ayırt etmek için tek bir soru yeterlidir: <b>&quot;Tahmin etmek istediğimiz şey bu mu?&quot;</b> Cevap evetse o sütun etikettir. Tahmine yardım eden diğer sütunlar özelliktir.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Farklı problemlerdeki özellik ve etiketler tahtaya yazılarak karşılaştırılır:",
      "lv": 0
     },
     {
      "t": "tablo",
      "satirlar": [
       [
+       "Problem",
+       "Özellikler (modele verilen ipuçları)",
+       "Etiket (tahmin edilen cevap)"
+      ],
+      [
+       "Spam filtresi",
+       "Gönderen adresi, konudaki kelimeler, bağlantı sayısı",
+       "Spam / Spam değil"
+      ],
+      [
+       "Ev fiyatı",
+       "Metrekare, oda sayısı, semt, bina yaşı",
+       "Fiyat (TL)"
+      ],
+      [
+       "Hava tahmini",
+       "Sıcaklık, nem, rüzgâr hızı, hava basıncı",
+       "Yağmur yağacak mı? (Evet / Hayır)"
+      ],
+      [
+       "Fotoğraf tanıma",
+       "Piksellerin renk değerleri",
+       "Kedi / Köpek"
+      ],
+      [
+       "Müzik önerisi",
+       "Tempo, enerji, şarkının süresi, kullanılan çalgılar",
+       "Şarkı türü (Pop / Rock / Klasik)"
+      ],
+      [
+       "Sınav başarısı",
+       "Çalışma saati, uyku süresi, devamsızlık",
+       "Geçti / Kaldı"
+      ]
+     ]
+    },
+    {
+     "t": "li",
+     "h": "Aynı sütunun, sorulan soruya göre rol değiştirebileceği gösterilir. Ev tablosunda fiyatı tahmin etmek istiyorsak fiyat etikettir. Evin hangi semtte olduğunu tahmin etmek isteseydik semt etiket, fiyat ise özellik olurdu.",
+     "lv": 0
+    },
+    {
+     "t": "li",
+     "h": "Aşağıdaki ev tablosu tahtaya çizilir. Mavi sütunlar özellik, turuncu sütun etikettir. Öğrencilerin bunu 9. ve 10. sınıfta Python&#x27;da kullandıkları liste ve sözlüklerle ilişkilendirmesi sağlanır: her satır bir sözlük, tablo ise bu sözlüklerden oluşan bir listedir.",
+     "lv": 0
+    },
+    {
+     "t": "tablo",
+     "ozellik": [
+      0,
+      1,
+      2
+     ],
+     "etiket": 3,
+     "satirlar": [
+      [
        "Metrekare",
        "Oda sayısı",
        "Semt",
-       "Fiyat etiketi"
+       "Fiyat (TL)"
       ],
       [
        "90",
@@ -110,6 +171,18 @@
        "3",
        "B",
        "2.000.000"
+      ],
+      [
+       "110",
+       "3",
+       "A",
+       "1.550.000"
+      ],
+      [
+       "65",
+       "1",
+       "C",
+       "850.000"
       ]
      ]
     },
@@ -166,11 +239,39 @@
     },
     {
      "t": "li",
-     "h": "Verilen bir veri tablosunu inceleyip hangi sütunların özellik, hangisinin etiket olduğunu işaretler.",
+     "h": "Öğrencilere 24 meyvelik bir veri tablosu verilir. Tablodaki <b>her satır bir meyvedir</b>; sütunlar o meyveyle ilgili ölçülen ya da gözlemlenen bilgilerdir.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Öğrenci her sütun başlığının altına <b>Ö</b> (özellik) ya da <b>E</b> (etiket) yazar. Karar verirken &quot;Tahmin etmek istediğimiz şey bu mu?&quot; sorusunu kullanır.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "İşaretlemeyi neden böyle yaptığını bir cümleyle açıklar.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Tabloya bakarak yeni bir meyvenin türünü tahmin eder: <b>170 g, çapı 7,6 cm, turuncu, kabuğu pürüzlü, çekirdekli.</b> Böylece bir modelin yaptığını kendisi yapmış olur.",
+     "lv": 1
+    },
+    {
+     "t": "li",
+     "h": "Muzu diğer meyvelerden en kolay hangi özelliğin ayırdığını bulur.",
      "lv": 1
     },
     {
      "t": "tablo",
+     "ozellik": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "etiket": 5,
      "satirlar": [
       [
        "Ağırlık (g)",
@@ -275,6 +376,102 @@
        "Pürüzsüz",
        "Evet",
        "Elma"
+      ],
+      [
+       "88",
+       "5,6",
+       "Sarı",
+       "Pürüzlü",
+       "Evet",
+       "Limon"
+      ],
+      [
+       "195",
+       "8,0",
+       "Turuncu",
+       "Pürüzlü",
+       "Evet",
+       "Portakal"
+      ],
+      [
+       "121",
+       "3,7",
+       "Sarı",
+       "Pürüzsüz",
+       "Hayır",
+       "Muz"
+      ],
+      [
+       "171",
+       "7,3",
+       "Yeşil",
+       "Pürüzsüz",
+       "Evet",
+       "Elma"
+      ],
+      [
+       "108",
+       "6,2",
+       "Sarı",
+       "Pürüzlü",
+       "Evet",
+       "Limon"
+      ],
+      [
+       "162",
+       "7,5",
+       "Turuncu",
+       "Pürüzlü",
+       "Evet",
+       "Portakal"
+      ],
+      [
+       "137",
+       "4,0",
+       "Sarı",
+       "Pürüzsüz",
+       "Hayır",
+       "Muz"
+      ],
+      [
+       "148",
+       "6,8",
+       "Kırmızı",
+       "Pürüzsüz",
+       "Evet",
+       "Elma"
+      ],
+      [
+       "99",
+       "5,8",
+       "Yeşil",
+       "Pürüzlü",
+       "Evet",
+       "Limon"
+      ],
+      [
+       "188",
+       "8,1",
+       "Turuncu",
+       "Pürüzlü",
+       "Evet",
+       "Portakal"
+      ],
+      [
+       "114",
+       "3,5",
+       "Sarı",
+       "Pürüzsüz",
+       "Hayır",
+       "Muz"
+      ],
+      [
+       "91",
+       "5,7",
+       "Sarı",
+       "Pürüzlü",
+       "Evet",
+       "Limon"
       ]
      ]
     },
@@ -282,6 +479,10 @@
      "t": "li",
      "h": "⬇ Tabloyu indir: <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.csv\" download>CSV</a>",
      "lv": 2
+    },
+    {
+     "t": "ogretmen",
+     "h": "<p><b>Özellik sütunları (5 tane):</b> Ağırlık, Çap, Renk, Kabuk dokusu ve Çekirdek var mı? Bunlar meyveye bakarak ya da onu ölçerek bulunur ve modele <b>girdi</b> olarak verilir.</p><p><b>Etiket sütunu (1 tane):</b> Meyve türü. Modelin tahmin etmeyi öğreneceği <b>doğru cevaptır</b>. Yeni bir meyvede bu sütun boş gelir; model onu diğer sütunlara bakarak doldurur.</p><p><b>Sık karışıklık:</b> Renk ve kabuk dokusu da sayı değil kelime olduğu için bazı öğrenciler bunları etiket sanabilir. Ölçüt sütunun yazı ya da sayı olması değil, &quot;tahmin etmek istediğimiz şey mi?&quot; sorusudur.</p><p><b>Tahmin sorusunun cevabı:</b> Portakal. Turuncu renk ve pürüzlü kabuk birlikte yalnızca portakallarda görülür.</p><p><b>Ayırt edici özellikler:</b> Muzu en kolay <b>çap</b> (4 cm&#x27;den küçük) ve <b>çekirdek</b> (yok) ayırır. Elmayı portakaldan kabuk dokusu, limonu portakaldan renk ve ağırlık ayırır.</p><p><b>Dağılım:</b> Tabloda her türden 6 örnek vardır. Bu, Keşfetme bölümündeki &quot;dengeli dağılım&quot; ölçütüne iyi bir örnektir; öğrencilere bunu fark ettirmek için &quot;Her türden kaç tane var?&quot; diye sorulabilir.</p>"
     },
     {
      "t": "li",
