@@ -143,7 +143,7 @@
     },
     {
      "t": "li",
-     "h": "10. sınıftaki bir Arduino projesini inceleyip kaç tane insan tarafından yazılmış kural içerdiğini sayar.",
+     "h": "Hazır verilen “Akıllı Sera” Arduino projesini indirip inceler ve içinde insan tarafından yazılmış kaç kural (<code>if</code> koşulu) olduğunu sayar. Her kuralın neye karar verdiğini kısaca not eder. <a href=\"dosyalar/11-sinif/arduino/akilli_sera.ino\" download>⬇ akilli_sera.ino</a>",
      "lv": 1
     },
     {

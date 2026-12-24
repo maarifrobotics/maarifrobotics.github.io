@@ -15609,5 +15609,6 @@
 "Hayır": "No",
 "Muz": "Banana",
 "Limon": "Lemon",
-"⬇ Tabloyu indir: <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.csv\" download>CSV</a>": "⬇ Download the table: <a href=\"dosyalar/11-sinif/veri/fruit-data-table.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/fruit-data-table.csv\" download>CSV</a>"
+"⬇ Tabloyu indir: <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/meyve-veri-tablosu.csv\" download>CSV</a>": "⬇ Download the table: <a href=\"dosyalar/11-sinif/veri/fruit-data-table.xlsx\" download>Excel (.xlsx)</a> · <a href=\"dosyalar/11-sinif/veri/fruit-data-table.csv\" download>CSV</a>",
+"Hazır verilen “Akıllı Sera” Arduino projesini indirip inceler ve içinde insan tarafından yazılmış kaç kural (<code>if</code> koşulu) olduğunu sayar. Her kuralın neye karar verdiğini kısaca not eder. <a href=\"dosyalar/11-sinif/arduino/akilli_sera.ino\" download>⬇ akilli_sera.ino</a>": "Downloads the ready-made “Smart Greenhouse” Arduino project, examines it and counts how many human-written rules (<code>if</code> conditions) it contains. Briefly notes what each rule decides. <a href=\"dosyalar/11-sinif/arduino/smart_greenhouse.ino\" download>⬇ smart_greenhouse.ino</a>"
 }
