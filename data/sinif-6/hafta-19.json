@@ -106,100 +106,82 @@
      "baslik": "Adım adım: Tinkercad ile kapsül",
      "adimlar": [
       {
-       "src": "gorseller/adimlar/g19/01.jpg",
-       "src_en": "gorseller/adimlar/g19/en/01.jpg",
+       "src": "gorseller/adimlar/g19/c01.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c01.jpg",
        "b": "Kapsül gövdesi",
-       "h": "Bir <b>silindir</b> ekle. Köşesinden çekerek <b>30 × 30 mm</b> yap ve rengini açık gri seç."
+       "h": "Bir <b>silindir</b> ekle. Ölçüsünü <b>30 × 30 mm</b>, yüksekliğini <b>28 mm</b> yap ve rengini açık gri seç."
       },
       {
-       "src": "gorseller/adimlar/g19/02.jpg",
-       "src_en": "gorseller/adimlar/g19/en/02.jpg",
+       "src": "gorseller/adimlar/g19/c02.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c02.jpg",
        "b": "Kubbe",
-       "h": "Kütüphanenin altından bir <b>yarım küre</b> ekle ve onu da <b>30 × 30 mm</b> yap."
+       "h": "Bir <b>yarım küre</b> ekle. <b>30 × 30 mm</b>, yüksekliği <b>17 mm</b> olsun; rengini mavi yap."
       },
       {
-       "src": "gorseller/adimlar/g19/03.jpg",
-       "src_en": "gorseller/adimlar/g19/en/03.jpg",
+       "src": "gorseller/adimlar/g19/c03.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c03.jpg",
        "b": "Kubbeyi kaldır",
-       "h": "Kubbeyi açık mavi yap. Siyah koniden çekerek <b>20 mm</b> kaldır; silindirin yüksekliği kadar."
+       "h": "Kubbe seçiliyken <b>Ctrl + ↑</b> tuşuna 28 kez bas; kubbe gövdenin boyu kadar, <b>28 mm</b> yükselir."
       },
       {
-       "src": "gorseller/adimlar/g19/04.jpg",
-       "src_en": "gorseller/adimlar/g19/en/04.jpg",
+       "src": "gorseller/adimlar/g19/c04.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c04.jpg",
        "b": "Hizala",
-       "h": "<b>Ctrl + A</b>, sonra <b>Hizala</b>. Silindiri sabitle ve iki orta noktaya tıkla."
+       "h": "Kubbe ve gövdeyi birlikte seç, <b>Hizala</b> aracını aç ve gövdeye tıklayarak onu sabitle."
       },
       {
-       "src": "gorseller/adimlar/g19/05.jpg",
-       "src_en": "gorseller/adimlar/g19/en/05.jpg",
+       "src": "gorseller/adimlar/g19/c05.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c05.jpg",
        "b": "Kubbe yerinde",
-       "h": "Kubbe silindirin üstüne oturdu; kapsülün şekli ortaya çıktı."
+       "h": "Ortadaki noktalara tıkla. Kubbe gövdenin tam üstüne oturur."
       },
       {
-       "src": "gorseller/adimlar/g19/06.jpg",
-       "src_en": "gorseller/adimlar/g19/en/06.jpg",
-       "b": "Grupla",
-       "h": "Hepsini seç ve <b>Birlik Grubu</b>’na bas (Ctrl + G)."
+       "src": "gorseller/adimlar/g19/c06.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c06.jpg",
+       "b": "Bacaklar için yer aç",
+       "h": "İkisini birlikte seç ve <b>Ctrl + ↑</b> ile <b>7 mm</b> yükselt. Altta bacaklar için boşluk kalır."
       },
       {
-       "src": "gorseller/adimlar/g19/07.jpg",
-       "src_en": "gorseller/adimlar/g19/en/07.jpg",
-       "b": "Renkleri geri getir",
-       "h": "Renk dairesinde <b>Çok Renkli</b>’yi <b>Açık</b> yap."
+       "src": "gorseller/adimlar/g19/c07.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c07.jpg",
+       "b": "Bir bacak",
+       "h": "Siyah bir silindirle <b>6 × 6 × 1,5 mm</b> ayak, gri bir silindirle <b>3 × 3 × 6 mm</b> bacak yap. İkisini ortala ve <b>Grupla</b>."
       },
       {
-       "src": "gorseller/adimlar/g19/08.jpg",
-       "src_en": "gorseller/adimlar/g19/en/08.jpg",
-       "b": "Gövde hazır",
-       "h": "Kapsülün gövdesi hazır. Şimdi Şekil 19b’deki gibi pencere, kapı, bacak ve anten ekleyeceğiz."
+       "src": "gorseller/adimlar/g19/c08.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c08.jpg",
+       "b": "Dört bacak",
+       "h": "Bacağı gövdenin altına hizala, ok tuşlarıyla köşeye kaydır. <b>Ctrl + D</b> ile çoğaltıp dört köşeye yerleştir."
       },
       {
-       "src": "gorseller/adimlar/g19/09.jpg",
-       "src_en": "gorseller/adimlar/g19/en/09.jpg",
-       "b": "Kapsülü kaldır",
-       "h": "Kapsülü seç ve siyah koniyle <b>8 mm</b> kaldır. Altında bacaklar için yer açılır."
-      },
-      {
-       "src": "gorseller/adimlar/g19/10.jpg",
-       "src_en": "gorseller/adimlar/g19/en/10.jpg",
-       "b": "Bacaklar",
-       "h": "Koyu gri, <b>4 × 4 mm</b> ve <b>9 mm</b> yüksekliğinde bir bacak yap. <b>Ctrl + D</b> ile çoğaltıp kapsülün altına dört bacak yerleştir."
-      },
-      {
-       "src": "gorseller/adimlar/g19/11b.jpg",
-       "src_en": "gorseller/adimlar/g19/en/11b.jpg",
+       "src": "gorseller/adimlar/g19/c09.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c09.jpg",
        "b": "Pencereler",
-       "h": "<b>8 mm</b>’lik mavi bir <b>küre</b> ekle. Kapsülün önüne hizala, kapının üstüne gelecek kadar kaldır ve ok tuşlarıyla sola kaydır. <b>Ctrl + D</b> ile çoğalt ve kopyayı sağa <b>14 mm</b> kaydır; iki pencere aynı hizada durur."
+       "h": "Bir <b>küre</b> ekle, <b>8 × 2 × 8 mm</b> yap ve koyu mavi seç. Gövdenin önüne yerleştir, <b>Ctrl + D</b> ile ikinci pencereyi yap."
       },
       {
-       "src": "gorseller/adimlar/g19/12b.jpg",
-       "src_en": "gorseller/adimlar/g19/en/12b.jpg",
+       "src": "gorseller/adimlar/g19/c10.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c10.jpg",
        "b": "Kapı",
-       "h": "Koyu gri bir <b>kutu</b> ekle: <b>9 × 3 mm</b>, yüksekliği <b>12 mm</b>. Kapsülün ortasına ve önüne hizala, sonra <b>8 mm</b> kaldır."
+       "h": "Siyah bir <b>kutu</b> ekle: <b>9 × 2 × 11 mm</b>. Pencerelerin altına, gövdenin önüne yerleştir."
       },
       {
-       "src": "gorseller/adimlar/g19/13b.jpg",
-       "src_en": "gorseller/adimlar/g19/en/13b.jpg",
+       "src": "gorseller/adimlar/g19/c11.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c11.jpg",
+       "b": "Kapı kolu",
+       "h": "Sarı, <b>2 × 2 × 2 mm</b> küçük bir kutu ekle ve kapının üstüne koy."
+      },
+      {
+       "src": "gorseller/adimlar/g19/c12.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c12.jpg",
        "b": "Anten",
-       "h": "İnce bir <b>silindiri</b> (2 × 2 mm, 10 mm) kubbenin tepesine ortala. Ucuna <b>5 mm</b>’lik kırmızı bir <b>küre</b> koy."
+       "h": "Kubbenin tepesine <b>1,5 × 1,5 × 12 mm</b> gri bir silindir dik. Ucuna <b>5 mm</b> kırmızı bir küre ekle."
       },
       {
-       "src": "gorseller/adimlar/g19/14b.jpg",
-       "src_en": "gorseller/adimlar/g19/en/14b.jpg",
-       "b": "Hepsini grupla",
-       "h": "<b>Ctrl + A</b> ile tüm parçaları seç ve <b>Birlik Grubu</b> düğmesine bas (Ctrl + G)."
-      },
-      {
-       "src": "gorseller/adimlar/g19/15b.jpg",
-       "src_en": "gorseller/adimlar/g19/en/15b.jpg",
-       "b": "Renkleri geri getir",
-       "h": "Renk dairesinde <b>Çok Renkli</b>’yi <b>Açık</b> yap."
-      },
-      {
-       "src": "gorseller/adimlar/g19/16b.jpg",
-       "src_en": "gorseller/adimlar/g19/en/16b.jpg",
+       "src": "gorseller/adimlar/g19/c13.jpg",
+       "src_en": "gorseller/adimlar/g19/en/c13.jpg",
        "b": "Kapsül hazır!",
-       "h": "Pencereleri, kapısı, bacakları ve anteniyle hayatta kalma kapsülü hazır (Şekil 19b)."
+       "h": "Hepsini seç (<b>Ctrl + A</b>) ve <b>Grupla</b>. Pencereleri, kapısı, bacakları ve anteniyle hayatta kalma kapsülü hazır (Şekil 19b)."
       }
      ]
     },
