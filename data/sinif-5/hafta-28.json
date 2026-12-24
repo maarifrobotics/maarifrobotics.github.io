@@ -95,66 +95,6 @@
    "dk": 15,
    "bloklar": [
     {
-     "t": "adimlar",
-     "baslik": "Adım adım: kaplumbağa",
-     "adimlar": [
-      {
-       "src": "gorseller/adimlar/h28/01b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/01b.jpg",
-       "b": "Kabuğu yap",
-       "h": "Kütüphaneden <b>yarım küre</b> sürükle. <b>40 × 40 mm</b>, yüksekliğini <b>15 mm</b> yap ve koyu yeşil boya."
-      },
-      {
-       "src": "gorseller/adimlar/h28/02b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/02b.jpg",
-       "b": "Başı ekle",
-       "h": "<b>20 mm</b>’lik bir <b>küre</b> ekle ve yeşil boya. Kabukla birlikte seç, <b>Hizala</b> ile kabuğun ortasına ve önüne hizala."
-      },
-      {
-       "src": "gorseller/adimlar/h28/03b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/03b.jpg",
-       "b": "Bacakları ekle",
-       "h": "Kabuğu siyah koniyle <b>6 mm</b> kaldır. Dört kısa <b>silindir</b> bacak ekle ve kabuğun altına, dört köşeye yerleştir."
-      },
-      {
-       "src": "gorseller/adimlar/h28/04b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/04b.jpg",
-       "b": "Kuyruk ekle",
-       "h": "Görünümü yana çevir. Kabuğun arkasına küçük bir <b>silindir</b> kuyruk ekle ve <b>6 mm</b> kaldır."
-      },
-      {
-       "src": "gorseller/adimlar/h28/05b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/05b.jpg",
-       "b": "Kabuk deseni",
-       "h": "Kütüphaneden <b>çokgen</b> (altıgen) sürükle ve açık yeşil boya. <b>Ctrl + D</b> ile çoğaltıp kabuğun üstüne dört tane yerleştir."
-      },
-      {
-       "src": "gorseller/adimlar/h28/06b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/06b.jpg",
-       "b": "Gözler",
-       "h": "İki beyaz <b>küre</b> göz ekle, üstlerine küçük siyah kürelerle göz bebeği yap."
-      },
-      {
-       "src": "gorseller/adimlar/h28/07b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/07b.jpg",
-       "b": "Grupla",
-       "h": "<b>Ctrl + A</b> ile hepsini seç ve <b>Birlik Grubu</b>’na bas (Ctrl + G). Hepsi tek renk olur."
-      },
-      {
-       "src": "gorseller/adimlar/h28/08b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/08b.jpg",
-       "b": "Renkleri geri getir",
-       "h": "Renk dairesinde <b>Çok Renkli</b>’yi <b>Açık</b> yap."
-      },
-      {
-       "src": "gorseller/adimlar/h28/09b.jpg",
-       "src_en": "gorseller/adimlar/h28/en/09b.jpg",
-       "b": "Kaplumbağa hazır!",
-       "h": "Boş bir yere tıkla ve kaplumbağana bak. Şekil 28a’daki kaplumbağa hazır."
-      }
-     ]
-    },
-    {
      "t": "li",
      "h": "<b>Temel Etkinlik:</b> Bu adımları tamamlayan öğrenci dersin hedefine ulaşmış sayılır.",
      "lv": 0
