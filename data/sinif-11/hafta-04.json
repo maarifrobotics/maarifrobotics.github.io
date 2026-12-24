@@ -199,7 +199,8 @@
     },
     {
      "t": "kodsatir",
-     "h": "filter(GRAY);                       // resmi griye çevirir"
+     "h": "filter(GRAY);                       // resmi griye çevirir",
+     "onkod": "let foto;\nfunction preload() { foto = loadImage(\"foto.jpg\"); }\nfunction setup() {\n  createCanvas(foto.width, foto.height);\n  pixelDensity(1);\n  image(foto, 0, 0);\n  /*KOD*/\n}"
     },
     {
      "t": "li",
@@ -208,7 +209,8 @@
     },
     {
      "t": "kodsatir",
-     "h": "function griYap() {                 // elle griye çeviren fonksiyon"
+     "h": "function griYap() {                 // elle griye çeviren fonksiyon",
+     "onkod": "let foto;\nfunction preload() { foto = loadImage(\"foto.jpg\"); }\nfunction setup() {\n  createCanvas(foto.width, foto.height);\n  pixelDensity(1);\n  image(foto, 0, 0);\n  griYap();\n}"
     },
     {
      "t": "kodsatir",
@@ -262,7 +264,8 @@
     },
     {
      "t": "kodsatir",
-     "h": "function pikselleştir(blok) {       // pikselleştiren fonksiyon"
+     "h": "function pikselleştir(blok) {       // pikselleştiren fonksiyon",
+     "onkod": "let foto;\nfunction preload() { foto = loadImage(\"foto.jpg\"); }\nfunction setup() {\n  createCanvas(foto.width, foto.height);\n  pixelDensity(1);\n  image(foto, 0, 0);\n  pikselleştir(10);\n}"
     },
     {
      "t": "kodsatir",
@@ -392,30 +395,6 @@
  ],
  "farklilastirma": [
   "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilere görseli yüklenmiş, kodu hazır bir p5.js projesi bağlantısı verilir. Yalnızca fotoğrafa tıklayıp piksel değerlerini okumaları ve filter(GRAY) ile filter(THRESHOLD) komutlarını denemeleri yeterlidir. Elle kodlama adımı isteğe bağlı bırakılır.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden komşu pikseller arasındaki farkı hesaplayarak basit bir kenar bulma kodu yazmaları istenir:",
-  "function kenarBul() {               // kenar bulan fonksiyon",
-  "foto.loadPixels();                // piksellere erişim",
-  "loadPixels();                     // piksellere erişimi açar",
-  "for (let y = 0; y &lt; foto.height - 1; y++) {  // her satır",
-  "for (let x = 0; x &lt; foto.width - 1; x++) {  // her sütun",
-  "let i   = (x + y * foto.width) * 4;  // pikselin sırası",
-  "let sag = ((x + 1) + y * foto.width) * 4;  // sağ komşu",
-  "let alt = (x + (y + 1) * foto.width) * 4;  // alt komşu",
-  "// pikselin parlaklığı",
-  "let g    = (foto.pixels[i]   + foto.pixels[i + 1]   + foto.pixels[i + 2]) / 3;",
-  "// sağ komşunun parlaklığı",
-  "let gSag = (foto.pixels[sag] + foto.pixels[sag + 1] + foto.pixels[sag + 2]) / 3;",
-  "// alt komşunun parlaklığı",
-  "let gAlt = (foto.pixels[alt] + foto.pixels[alt + 1] + foto.pixels[alt + 2]) / 3;",
-  "let fark  = abs(g - gSag) + abs(g - gAlt);  // parlaklık farkı",
-  "let deger = fark &gt; 30 ? 0 : 255;  // fark büyükse siyah",
-  "// pikseli boyar",
-  "pixels[i] = pixels[i + 1] = pixels[i + 2] = deger;",
-  "pixels[i + 3] = 255;          // tam opak",
-  "}",
-  "}",
-  "updatePixels();                   // değişiklikleri ekrana yansıtır",
-  "}",
-  "Eşik değerini (30) değiştirerek hangi ayrıntıların kenar sayıldığını inceleyebilir, sonucu filter(THRESHOLD) ile karşılaştırabilirler. Bu kodun doğru çalışması için setup() içinde createCanvas satırından hemen sonra pixelDensity(1) yazılır. Aksi hâlde yüksek çözünürlüklü ekranlarda tuvalin piksel dizisi fotoğraftan büyük olur ve kenarlar kayık çizilir."
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden komşu pikseller arasındaki farkı hesaplayarak basit bir kenar bulma kodu yazmaları istenir:<pre class=\"fkod\"><code>function kenarBul() {                             // kenarları bulan fonksiyon\n  foto.loadPixels();                              // fotoğrafın piksellerini açar\n  loadPixels();                                   // tuvalin piksellerini açar\n  for (let y = 0; y &lt; foto.height - 1; y++) {     // her satır\n    for (let x = 0; x &lt; foto.width - 1; x++) {    // her sütun\n      let i   = (x + y * foto.width) * 4;         // pikselin sırası\n      let sag = ((x + 1) + y * foto.width) * 4;   // sağ komşu\n      let alt = (x + (y + 1) * foto.width) * 4;   // alt komşu\n      let g    = (foto.pixels[i] + foto.pixels[i + 1] + foto.pixels[i + 2]) / 3;  // parlaklık\n      let gSag = (foto.pixels[sag] + foto.pixels[sag + 1] + foto.pixels[sag + 2]) / 3;  // sağın parlaklığı\n      let gAlt = (foto.pixels[alt] + foto.pixels[alt + 1] + foto.pixels[alt + 2]) / 3;  // altın parlaklığı\n      let fark  = abs(g - gSag) + abs(g - gAlt);  // parlaklık farkı\n      let deger = fark &gt; 30 ? 0 : 255;            // fark büyükse siyah\n      pixels[i] = pixels[i + 1] = pixels[i + 2] = deger;  // pikseli boyar\n      pixels[i + 3] = 255;                        // tam opak\n    }\n  }\n  updatePixels();                                 // değişiklikleri gösterir\n}</code></pre><span class=\"fson\">Eşik değerini (30) değiştirerek hangi ayrıntıların kenar sayıldığını inceleyebilir, sonucu filter(THRESHOLD) ile karşılaştırabilirler. Bu kodun doğru çalışması için setup() içinde createCanvas satırından hemen sonra pixelDensity(1) yazılır. Aksi hâlde yüksek çözünürlüklü ekranlarda tuvalin piksel dizisi fotoğraftan büyük olur ve kenarlar kayık çizilir.</span>"
  ]
 }

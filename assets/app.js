@@ -449,7 +449,7 @@ async function haftaSayfasi() {
     const fark = det.farklilastirma.map(c).map((f, i) => {
       const mm = f.match(/^<b>(.*?):?\s*<\/b>\s*([\s\S]*)$/);
       const bas = mm ? mm[1].replace(/:$/, "") : t("farklilastirma"), govde = mm ? mm[2] : f;
-      return `<div class="fkart f${i % 2}"><h4>${i % 2 ? "🚀" : "🤝"} ${bas}</h4><p>${govde}</p></div>`;
+      return `<div class="fkart f${i % 2}"><h4>${i % 2 ? "🚀" : "🤝"} ${bas}</h4>${/<pre/.test(govde) ? `<div class="fgovde">${govde}</div>` : `<p>${govde}</p>`}</div>`;  // kod içeren kart
     }).join("");
 
     const ckler = w.ck.map((no) => { const k = d.calisma_kagitlari.find((x) => x.no === no);

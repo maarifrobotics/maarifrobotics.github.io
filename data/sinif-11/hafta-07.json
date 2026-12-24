@@ -556,20 +556,6 @@
  ],
  "farklilastirma": [
   "<b>Destek Gereken Öğrenciler İçin:</b> Bu öğrencilerden yalnızca metni sesli okutan bölümü tamamlamaları yeterlidir. Bu kısım birkaç satırdır ve mikrofon gerektirmez. Konuşma tanıma kodu hazır bir proje bağlantısı olarak verilir, isterlerse deneyip sonucu gözlemleyebilirler.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sesle komut alan bir arayüz kurmaları istenir — örneğin &quot;kırmızı&quot; denince arka planın kırmızıya dönmesi:",
-  "// en üste eklenir; draw() içindeki background(240) yerine",
-  "// background(arkaPlan) yazılır",
-  "let arkaPlan = 240;                 // arka plan rengi",
-  "tanima.onresult = (olay) =&gt; {       // sonuç gelince",
-  "const metin = olay.results[0][0].transcript;  // tanınan cümle",
-  "// küçük harfe çevirir",
-  "const komut = metin.toLocaleLowerCase(&quot;tr-TR&quot;);",
-  "// kırmızı yapar",
-  "if (komut.includes(&quot;kırmızı&quot;)) arkaPlan = color(200, 60, 60);",
-  "// mavi yapar",
-  "if (komut.includes(&quot;mavi&quot;))    arkaPlan = color(60, 90, 200);",
-  "if (komut.includes(&quot;temizle&quot;)) arkaPlan = color(240);  // griye döner",
-  "};",
-  "Ayrıca continuous = true yaparak sürekli dinleyen bir yapı deneyebilir ve bunun mahremiyet açısından ne gibi sorunlar doğurabileceğini tartışabilirler."
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilerden sesle komut alan bir arayüz kurmaları istenir — örneğin &quot;kırmızı&quot; denince arka planın kırmızıya dönmesi:<pre class=\"fkod\"><code>let arkaPlan = 240;                                // arka plan rengi (en üste eklenir)\n// draw() içinde background(240) yerine background(arkaPlan) yazılır\ntanima.onresult = (olay) =&gt; {                      // sonuç gelince\n  const metin = olay.results[0][0].transcript;     // tanınan cümle\n  const komut = metin.toLocaleLowerCase(&quot;tr-TR&quot;);  // küçük harfe çevirir\n  if (komut.includes(&quot;kırmızı&quot;)) arkaPlan = color(200, 60, 60);  // kırmızı yapar\n  if (komut.includes(&quot;mavi&quot;))    arkaPlan = color(60, 90, 200);  // mavi yapar\n  if (komut.includes(&quot;temizle&quot;)) arkaPlan = color(240);  // griye döner\n};</code></pre><span class=\"fson\">Ayrıca continuous = true yaparak sürekli dinleyen bir yapı deneyebilir ve bunun mahremiyet açısından ne gibi sorunlar doğurabileceğini tartışabilirler.</span>"
  ]
 }

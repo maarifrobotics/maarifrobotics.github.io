@@ -6,10 +6,10 @@ const WebCalistir = (() => {
   const YAZI = {
     tr: { calistir: "Çalıştır", onizle: "Önizle", kapat: "Kapat", konsol: "Konsol", yenile: "↺ Yeniden", bos: "(konsola bir şey yazılmadı)",
       not_css: "Bu stil, sayfadaki önceki HTML koduna uygulanarak gösterilir.", not_js: "Bu kod, sayfadaki önceki HTML koduyla birlikte çalıştırılır.",
-      not_p5: "p5.js kütüphanesiyle tuval üzerinde çalışır.", not_kamera: "Kamera izni istenirse izin verin.", not_foto: "Kendi fotoğrafınızı seçin:" },
+      not_p5: "p5.js kütüphanesiyle tuval üzerinde çalışır.", not_kamera: "Kamera izni istenirse izin verin.", not_foto: "Kendi fotoğrafınızı seçin:", not_onkod: "Bu parça, fotoğrafı yükleyip çizen hazır bir başlangıç koduyla birlikte çalıştırılır." },
     en: { calistir: "Run", onizle: "Preview", kapat: "Close", konsol: "Console", yenile: "↺ Rerun", bos: "(nothing was written to the console)",
       not_css: "This style is shown applied to the earlier HTML code on the page.", not_js: "This code runs together with the earlier HTML code on the page.",
-      not_p5: "Runs on a canvas with the p5.js library.", not_kamera: "Allow camera access if asked.", not_foto: "Choose your own photo:" },
+      not_p5: "Runs on a canvas with the p5.js library.", not_kamera: "Allow camera access if asked.", not_foto: "Choose your own photo:", not_onkod: "This snippet runs together with ready-made starter code that loads and draws the photo." },
   };
   const P5 = new URL("assets/vendor/p5.min.js", location.href).href;
   const ML5 = "https://unpkg.com/ml5@0.12.2/dist/ml5.min.js";
@@ -46,6 +46,8 @@ window.alert=function(m){g("info",["alert: "+m])};})();<\/script>`;
     }
     if (dil === "css" && !grup) return null;
     if (!grup && (dil === "js" || dil === "p5")) js = [...(pencere._onceki || []).map((x) => x.dataset.kod), kod];
+    // hazır başlangıç kodu (data-onkod): parça kod /*KOD*/ yerine ya da sonuna eklenerek çalıştırılır
+    if (!grup && pencere.dataset.onkod) { const ok = pencere.dataset.onkod; js = [ok.includes("/*KOD*/") ? ok.replace("/*KOD*/", kod) : ok + "\n" + kod]; }
     const p5 = dil === "p5" || js.some((k) => /\b(createCanvas|setup\s*\(\)|draw\s*\(\))/.test(k));
     const ml5 = /ml5\./.test(js.join("\n") + kod) || /ml5/.test(html);
     let govde = dil === "html" ? kod : html;
@@ -104,7 +106,7 @@ window.alert=function(m){g("info",["alert: "+m])};})();<\/script>`;
       if (d === "html" && !/<(body|!DOCTYPE|html|div|p|h\d|button|label|input|section|main|ul|header)\b/i.test(p.dataset.kod)) return;
       if (d === "css" && !p._grup) return;
       // p5 parçası: ne kendi setup/draw/olay fonksiyonu var ne de çalıştırılabilecek taban çizim
-      if (d === "p5" && !/function\s+(setup|draw|preload|mousePressed|keyPressed|mouseMoved)\s*\(/.test(p.dataset.kod)) return;
+      if (d === "p5" && !p.dataset.onkod && !/function\s+(setup|draw|preload|mousePressed|keyPressed|mouseMoved)\s*\(/.test(p.dataset.kod)) return;
       // sayfasız JS parçası: dış kütüphane, donanım (seri port), mikrofon ya da modül gerektiriyorsa önizleme anlamsız
       // sayfası olmayan DOM parçası: aradığı öğe yok, çalıştırmak hata verir
       if (d === "js" && !p._grup && !(p._onceki || []).length && /querySelector|getElementById|\bform\.addEventListener/.test(p.dataset.kod)) return;
@@ -118,8 +120,8 @@ window.alert=function(m){g("info",["alert: "+m])};})();<\/script>`;
         const html = belge(p._grup, p, id);
         if (!html) return;
         alan.hidden = false;
-        const not = d === "css" ? T.not_css : (d === "js" && p._grup && p._grup.uyeler[0] !== p) ? T.not_js : d === "p5" ? T.not_p5 + (/createCapture/.test(p.dataset.kod) ? " " + T.not_kamera : "") : "";
-        const foto = /loadImage\(/.test(p.dataset.kod);
+        const not = (p.dataset.onkod ? T.not_onkod + " " : "") + (d === "css" ? T.not_css : (d === "js" && p._grup && p._grup.uyeler[0] !== p) ? T.not_js : d === "p5" ? T.not_p5 + (/createCapture/.test(p.dataset.kod) ? " " + T.not_kamera : "") : "");
+        const foto = /loadImage\(/.test(p.dataset.kod + (p.dataset.onkod || ""));
         alan.innerHTML = `<div class="wo-ust"><span>${not}</span>${foto ? `<label class="wo-foto">${T.not_foto} <input type="file" accept="image/*"></label>` : ""}<button type="button" class="wo-yenile">${T.yenile}</button></div>
           <iframe class="wo-cerceve" sandbox="allow-scripts allow-modals allow-forms" allow="camera; microphone; serial" title="${T.onizle}"></iframe>
           <div class="wo-konsol"><div class="wo-konsol-bas">${T.konsol}</div><pre>${T.bos}</pre></div>`;

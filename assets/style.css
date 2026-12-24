@@ -799,3 +799,10 @@ body.ad-tam-acik { overflow: hidden; }
 .adimlar.ad-tam .ad-gez > button { font-size: 18px; min-height: 52px; padding: 0 26px; }
 .adimlar.ad-tam .ad-not { display: none; }
 @media (max-width: 700px) { .ad-tam-btn span { display: none; } .adimlar.ad-tam { padding: 10px 10px 8px; } .govde .adimlar.ad-tam .ad-kart figcaption { font-size: 16px; } }
+
+/* farklılaştırma kartındaki kod */
+.fgovde { margin: 0; }
+.fkod { margin: 10px 0; padding: 12px 14px; background: #0f2440; color: #e8f1ff; border-radius: 10px; overflow-x: auto; font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+.fkod code { font: inherit; background: none; color: inherit; padding: 0; }
+.fson { display: block; margin-top: 6px; }
+html.yazdir .fkod { white-space: pre-wrap; font-size: 11px; }

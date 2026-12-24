@@ -346,8 +346,6 @@
  ],
  "farklilastirma": [
   "<b>Destek Gereken Öğrenciler İçin:</b> Tip dönüşümünü kavramakta zorlanan öğrencilerin yanına gidilir. Yalnızca ad alıp geri yazdıran metin tabanlı basit bir program birlikte yazılır. Sayısal işlem sonraki adımda eklenir.",
-  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, f-string biçimlendirmesini tanıtıp çıktılarını daha okunaklı hâle getirmeleri istenir:",
-  "# ortalamayı 2 basamakla yazdırır",
-  "print(f&quot;{ad} adlı öğrencinin ortalaması: {ortalama:.2f}&quot;)"
+  "<b>İleri Seviyedeki Öğrenciler İçin:</b> Hızlı tamamlayan öğrencilere, f-string biçimlendirmesini tanıtıp çıktılarını daha okunaklı hâle getirmeleri istenir:<pre class=\"fkod\"><code>print(f&quot;{ad} adlı öğrencinin ortalaması: {ortalama:.2f}&quot;)  # ortalamayı 2 basamakla yazdırır</code></pre>"
  ]
 }
