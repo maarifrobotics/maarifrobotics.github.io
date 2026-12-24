@@ -106,52 +106,82 @@
      "baslik": "Adım adım: Mars üssünü birleştirme",
      "adimlar": [
       {
-       "src": "gorseller/adimlar/g22/01.jpg",
-       "src_en": "gorseller/adimlar/g22/en/01.jpg",
-       "b": "Yeni tasarım",
-       "h": "Yeni bir tasarım aç. Zemin için bir <b>kutu</b> ekle: <b>150 × 180 × 1 mm</b>, turuncu (Mars toprağı)."
+       "src": "gorseller/adimlar/g22/01b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/01b.jpg",
+       "b": "Zemin",
+       "h": "Yeni bir tasarım aç. Bir <b>kutu</b> ekle: genişlik <b>180</b>, uzunluk <b>130</b>, yükseklik <b>2 mm</b>. Koyu turuncuya boya; bu, Mars toprağı."
       },
       {
-       "src": "gorseller/adimlar/g22/02.jpg",
-       "src_en": "gorseller/adimlar/g22/en/02.jpg",
-       "b": "Roketi kopyala",
-       "h": "Roket tasarımını aç. <b>Ctrl + A</b> ile hepsini seç, <b>Ctrl + C</b> ile kopyala."
+       "src": "gorseller/adimlar/g22/02b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/02b.jpg",
+       "b": "Kraterler",
+       "h": "Kahverengi bir <b>silindir</b> ekle: <b>16 × 10</b>, yükseklik <b>1 mm</b>. <b>Ctrl + D</b> ile çoğalt ve kopyaları zeminin farklı yerlerine taşı."
       },
       {
-       "src": "gorseller/adimlar/g22/03.jpg",
-       "src_en": "gorseller/adimlar/g22/en/03.jpg",
-       "b": "Roketi yapıştır",
-       "h": "Yeni tasarıma dön, <b>Ctrl + V</b> ile yapıştır. Ok tuşlarıyla (Shift ile 10 mm) roketi arka köşeye taşı."
+       "src": "gorseller/adimlar/g22/03b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/03b.jpg",
+       "b": "Fırlatma rampası",
+       "h": "Siyah bir silindir koy: <b>36 × 36</b>, yükseklik <b>2</b>. Üstüne sarı bir <b>halka</b> (28 × 28, yükseklik 1) ekle ve <b>Hizala</b> ile ortala."
       },
       {
-       "src": "gorseller/adimlar/g22/04.jpg",
-       "src_en": "gorseller/adimlar/g22/en/04.jpg",
+       "src": "gorseller/adimlar/g22/04b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/04b.jpg",
+       "b": "Roket",
+       "h": "Roket tasarımını aç, <b>Ctrl + A</b> ve <b>Ctrl + C</b> ile kopyala. Buraya dön, <b>Ctrl + V</b> ile yapıştır. Rampayla hizala ve <b>Ctrl + ↑</b> ile 4 mm kaldır."
+      },
+      {
+       "src": "gorseller/adimlar/g22/05b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/05b.jpg",
        "b": "Kapsül",
-       "h": "Aynı yolla kapsülü kopyala ve yapıştır. Ortada kalabilir."
+       "h": "Kapsülü de aynı yolla kopyala ve yapıştır. Ok tuşlarıyla (Shift ile 10 mm) rampanın sağına taşı, <b>Ctrl + ↑</b> ile 2 mm kaldır."
       },
       {
-       "src": "gorseller/adimlar/g22/05.jpg",
-       "src_en": "gorseller/adimlar/g22/en/05.jpg",
-       "b": "Tank ve panel",
-       "h": "Tank ile güneş panelini yapıştır. Kapsüle değmesin diye ok tuşlarıyla geriye ve sola taşı."
+       "src": "gorseller/adimlar/g22/06b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/06b.jpg",
+       "b": "Taş yol",
+       "h": "Açık gri bir kutu ekle: <b>8 × 6</b>, yükseklik <b>1</b>. <b>Ctrl + D</b> yap, Shift + → ile 10 mm kaydır; sonra <b>Ctrl + D</b>’ye 3 kez daha bas. Yol rampadan kapıya uzanır."
       },
       {
-       "src": "gorseller/adimlar/g22/06.jpg",
-       "src_en": "gorseller/adimlar/g22/en/06.jpg",
+       "src": "gorseller/adimlar/g22/07b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/07b.jpg",
+       "b": "Anten kulesi",
+       "h": "İnce gri bir silindir dik: <b>3 × 3</b>, yükseklik <b>35</b>. Tepesine gri bir disk (<b>14 × 14</b>, yükseklik 2) ve kırmızı bir küre (<b>5 mm</b>) koy."
+      },
+      {
+       "src": "gorseller/adimlar/g22/08b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/08b.jpg",
+       "b": "Oksijen tankları",
+       "h": "Tank tasarımını kopyalayıp yapıştır ve kapsülün sağına taşı. Tankın parçalarını seçip <b>Grupla</b> (Çok Renkli: Açık). <b>Ctrl + D</b> ile ikinci tankı yap ve öne kaydır."
+      },
+      {
+       "src": "gorseller/adimlar/g22/09b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/09b.jpg",
+       "b": "Kablo",
+       "h": "Siyah ince bir kutu ekle: <b>16 × 3</b>, yükseklik <b>2</b>. Kapsülden tanka uzanan kablo olsun."
+      },
+      {
+       "src": "gorseller/adimlar/g22/10b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/10b.jpg",
+       "b": "Güneş panelleri",
+       "h": "Paneli tankların önüne al ve boyutunu <b>44 × 18</b> yap. <b>Ctrl + D</b> ile ikinci paneli yap; sola ve öne kaydır."
+      },
+      {
+       "src": "gorseller/adimlar/g22/11b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/11b.jpg",
        "b": "İsim plakası",
-       "h": "Plakayı yapıştır ve ok tuşlarıyla öne, üssün girişine taşı."
+       "h": "Sarı kutu (52 × 16 × 2) üstüne lacivert kutu (50 × 14 × 1), beyaz <b>MARS ÜSSÜ</b> yazısı ve turuncu bir küre ekle. Hepsini grupla, döndürme oku ile <b>90°</b> çevirip dik koy."
       },
       {
-       "src": "gorseller/adimlar/g22/07.jpg",
-       "src_en": "gorseller/adimlar/g22/en/07.jpg",
-       "b": "Parçalar yerinde",
-       "h": "Tüm parçalar zeminin üstünde. Kamerayı döndürüp her yandan kontrol et."
+       "src": "gorseller/adimlar/g22/12b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/12b.jpg",
+       "b": "Çit direkleri",
+       "h": "Sarı bir silindir ekle: <b>3 × 3</b>, yükseklik <b>8</b>. <b>Ctrl + D</b> yap ve 25 mm sağa kaydır; <b>Ctrl + D</b>’ye 5 kez daha basarak ön kenara 7 direk diz."
       },
       {
-       "src": "gorseller/adimlar/g22/08.jpg",
-       "src_en": "gorseller/adimlar/g22/en/08.jpg",
+       "src": "gorseller/adimlar/g22/13b.jpg",
+       "src_en": "gorseller/adimlar/g22/en/13b.jpg",
        "b": "Mars üssü hazır!",
-       "h": "Üssün tamam. Kendi detayını ekle: kapsüle uzanan yol, kapı, anten ya da kayalar."
+       "h": "Üssün Şekil 22a’daki gibi tamamlandı. Kamerayı döndürüp her yandan kontrol et; istersen kendi detayını ekle."
       }
      ]
     },
