@@ -125,6 +125,84 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ajan'ı sohbet komutlarıyla çağırma",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m19/01.jpg",
+       "src_en": "gorseller/adimlar/m19/en/01.jpg",
+       "b": "Yeni dünya",
+       "h": "Minecraft Education'da <b>Oyna</b> → <b>Yeni Oluştur</b>'a tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/m19/02.jpg",
+       "src_en": "gorseller/adimlar/m19/en/02.jpg",
+       "b": "Düz dünya",
+       "h": "Soldan <b>Gelişmiş</b>'i seç, <b>Düz dünya</b> anahtarını aç. Sonra <b>Oyna</b>'ya tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/m19/03.jpg",
+       "src_en": "gorseller/adimlar/m19/en/03.jpg",
+       "b": "Code Builder",
+       "h": "Dünya açılınca klavyeden <b>C</b> tuşuna bas. Code Builder açılır."
+      },
+      {
+       "src": "gorseller/adimlar/m19/04.jpg",
+       "src_en": "gorseller/adimlar/m19/en/04.jpg",
+       "b": "Yeni proje",
+       "h": "MakeCode ekranında yeşil <b>Yeni Proje</b> kartına tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/m19/05.jpg",
+       "src_en": "gorseller/adimlar/m19/en/05.jpg",
+       "b": "Proje adı",
+       "h": "Projene bir ad yaz, örneğin <b>Hafta19 Ajan</b>. <b>Create</b>'e tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/m19/06.jpg",
+       "src_en": "gorseller/adimlar/m19/en/06.jpg",
+       "b": "Sohbet komutu",
+       "h": "Editörde mavi <b>sohbet komutu kullanıldığında</b> bloğu hazır gelir. İçindeki <b>run</b> yazısına tıkla ve <b>toplan</b> yaz."
+      },
+      {
+       "src": "gorseller/adimlar/m19/07.jpg",
+       "src_en": "gorseller/adimlar/m19/en/07.jpg",
+       "b": "Ajan bloğu",
+       "h": "<b>İSTEMCİ</b> kategorisini aç. <b>istemci oyuncuya ışınlansın</b> bloğunu sürükle."
+      },
+      {
+       "src": "gorseller/adimlar/m19/08.jpg",
+       "src_en": "gorseller/adimlar/m19/en/08.jpg",
+       "b": "Bloğu yerleştir",
+       "h": "Bloğu sohbet komutunun içine bırak. Kod hazır: \"toplan\" yazınca Ajan yanına gelecek. Sağ alttaki yeşil <b>▶</b> düğmesine bas."
+      },
+      {
+       "src": "gorseller/adimlar/m19/09.jpg",
+       "src_en": "gorseller/adimlar/m19/en/09.jpg",
+       "b": "Komutu yaz",
+       "h": "Oyunda <b>T</b> tuşuyla sohbeti aç, <b>toplan</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/m19/10.jpg",
+       "src_en": "gorseller/adimlar/m19/en/10.jpg",
+       "b": "Ajan geldi",
+       "h": "Ajan hemen yanına ışınlanır. Göremezsen biraz geri yürü (<b>S</b>)."
+      },
+      {
+       "src": "gorseller/adimlar/m19/11.jpg",
+       "src_en": "gorseller/adimlar/m19/en/11.jpg",
+       "b": "İkinci komut",
+       "h": "<b>C</b> ile editöre dön. <b>OYUNCU</b>'dan yeni bir sohbet komutu bloğu al, adını <b>selam</b> yap. İçine <b>deyin</b> bloğunu koy ve mesajını yaz. <b>▶</b>'ye bas."
+      },
+      {
+       "src": "gorseller/adimlar/m19/12.jpg",
+       "src_en": "gorseller/adimlar/m19/en/12.jpg",
+       "b": "Mesajı gör",
+       "h": "<b>T</b> → <b>selam</b> → <b>Enter</b>. Mesajın sohbet ekranında görünür."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -143,6 +221,25 @@
       "en": "on chat command [spin] :: hat #0078d7\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01\nagent turn [right v] :: #d83b01"
      },
      "cap": "<b>Ek Etkinlik kodu:</b> \"don\" komutu Ajan'ı dört kez sağa döndürerek kendi etrafında tam bir tur attırır.",
+     "ek": true
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m19/13.jpg",
+       "src_en": "gorseller/adimlar/m19/en/13.jpg",
+       "b": "Ek: dön komutu",
+       "h": "Üçüncü bir sohbet komutu ekle, adını <b>don</b> yap. İçine <b>istemci sağ yönüne dönsün</b> bloğunu dört kez koy (açılır menüden <b>sağ</b>'ı seç; Ctrl + C, Ctrl + V ile çoğaltabilirsin). <b>▶</b>'ye bas."
+      },
+      {
+       "src": "gorseller/adimlar/m19/14.jpg",
+       "src_en": "gorseller/adimlar/m19/en/14.jpg",
+       "b": "Ek: tam tur",
+       "h": "<b>T</b> → <b>don</b> → <b>Enter</b>. Ajan dört kez sağa dönerek kendi etrafında tam bir tur atar."
+      }
+     ],
      "ek": true
     },
     {
