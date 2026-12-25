@@ -125,6 +125,42 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Blok yerleştirme ve kırma",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m21/01.jpg",
+       "src_en": "gorseller/adimlar/m21/en/01.jpg",
+       "b": "Hazırlık",
+       "h": "Ajan'ın önüne bir taş blok koy. Önce bu taşı kodla kıracağız."
+      },
+      {
+       "src": "gorseller/adimlar/m21/02.jpg",
+       "src_en": "gorseller/adimlar/m21/en/02.jpg",
+       "b": "Kodu yaz",
+       "h": "<b>duvar</b> komutunda <b>agent blok ayarla veya eşya</b> ile 1. yuvaya tuğla koy ve 1. yuvayı seç. Sonra 3 kez <b>ileri yerleştir</b> + <b>yukarı 1</b>, en sonda <b>düşük 2</b>. <b>kaz</b> komutu: <b>yok etsin (ileri)</b> + <b>ileri 1</b>."
+      },
+      {
+       "src": "gorseller/adimlar/m21/03.jpg",
+       "src_en": "gorseller/adimlar/m21/en/03.jpg",
+       "b": "Bloğu seç",
+       "h": "Eşya kutusuna tıkla ve açılan listeden <b>Tuğla Bloku</b>'nu seç. Sonra <b>▶</b>'ye bas."
+      },
+      {
+       "src": "gorseller/adimlar/m21/04.jpg",
+       "src_en": "gorseller/adimlar/m21/en/04.jpg",
+       "b": "kaz'ı dene",
+       "h": "<b>T</b> → <b>kaz</b> → <b>Enter</b>. Ajan önündeki taşı kırar ve bir adım ilerler."
+      },
+      {
+       "src": "gorseller/adimlar/m21/05.jpg",
+       "src_en": "gorseller/adimlar/m21/en/05.jpg",
+       "b": "duvar'ı dene",
+       "h": "<b>T</b> → <b>duvar</b> → <b>Enter</b>. Ajan üst üste üç tuğla koyarak bir sütun örer."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -149,6 +185,24 @@
      },
      "cap": "<b>Ek Etkinlik kodu:</b> 1. yuvaya tuğla, 2. yuvaya taş konur ve katlar sırayla iki renkli örülür. Döngünün sonunda Ajan aşağı inip bir adım sağa kayar ve ikinci sütunu örer.",
      "ek": true
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m21/06.jpg",
+       "src_en": "gorseller/adimlar/m21/en/06.jpg",
+       "b": "Ek: iki renk",
+       "h": "<b>duvar2</b> komutunda 2. yuvaya taş koy. Katlarda yuvayı değiştir ve hepsini <b>2 kere tekrarla</b> içine al. Döngünün sonunda Ajan <b>sağa 1</b> kaysın."
+      },
+      {
+       "src": "gorseller/adimlar/m21/07.jpg",
+       "src_en": "gorseller/adimlar/m21/en/07.jpg",
+       "b": "Ek: dene",
+       "h": "<b>T</b> → <b>duvar2</b> → <b>Enter</b>. İki renkli, iki sütunlu bir duvar oluşur."
+      }
+     ]
     }
    ]
   },

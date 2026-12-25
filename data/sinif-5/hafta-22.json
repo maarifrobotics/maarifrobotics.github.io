@@ -115,6 +115,36 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Döngülerle yol ve merdiven",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m22/01.jpg",
+       "src_en": "gorseller/adimlar/m22/en/01.jpg",
+       "b": "Döngü bloğu",
+       "h": "<b>DÖNGÜLER</b> kategorisini aç. <b>kere tekrarla</b> bloğu içindeki blokları istenen sayıda tekrarlar."
+      },
+      {
+       "src": "gorseller/adimlar/m22/02.jpg",
+       "src_en": "gorseller/adimlar/m22/en/02.jpg",
+       "b": "Kodu yaz",
+       "h": "<b>yol</b>: taşı 1. yuvaya koy, <b>5 kere tekrarla</b> içinde <b>ileri 1</b> + <b>geri yerleştir</b>. <b>kule</b>: tahtayı koy, <b>10 kere tekrarla</b> içinde <b>yukarı 1</b>, <b>ileri 1</b>, <b>düşük yerleştir</b>. <b>▶</b>'ye bas."
+      },
+      {
+       "src": "gorseller/adimlar/m22/03.jpg",
+       "src_en": "gorseller/adimlar/m22/en/03.jpg",
+       "b": "yol'u dene",
+       "h": "<b>T</b> → <b>yol</b> → <b>Enter</b>. Ajan her adımda arkasına taş bırakır ve 5 blokluk bir yol yapar."
+      },
+      {
+       "src": "gorseller/adimlar/m22/04.jpg",
+       "src_en": "gorseller/adimlar/m22/en/04.jpg",
+       "b": "kule'yi dene",
+       "h": "<b>T</b> → <b>kule</b> → <b>Enter</b>. Ajan 10 basamaklı bir merdiven yapar. Döngü sayısını değiştirip yeniden dene."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -134,6 +164,24 @@
      },
      "cap": "<b>Ek Etkinlik kodu:</b> İçteki döngü Ajan'ı 5 adım yürütüp her adımda altına taş koyar; dıştaki döngü bunu dört kez yapıp her kenardan sonra Ajan'ı sağa döndürerek kare bir taban örer.",
      "ek": true
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m22/05.jpg",
+       "src_en": "gorseller/adimlar/m22/en/05.jpg",
+       "b": "Ek: iç içe döngü",
+       "h": "<b>taban</b> komutunda <b>4 kere tekrarla</b> içine <b>5 kere tekrarla</b> koy. İçteki döngü 5 adım yürütüp altına taş koydurur, dıştaki her kenardan sonra Ajan'ı <b>sağa</b> döndürür."
+      },
+      {
+       "src": "gorseller/adimlar/m22/06.jpg",
+       "src_en": "gorseller/adimlar/m22/en/06.jpg",
+       "b": "Ek: dene",
+       "h": "<b>T</b> → <b>taban</b> → <b>Enter</b>. Ajan kare bir taban örer."
+      }
+     ]
     },
     {
      "t": "li",

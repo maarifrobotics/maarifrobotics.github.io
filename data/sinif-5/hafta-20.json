@@ -126,6 +126,36 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ajan'ı parkurda yürütme",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m20/01.jpg",
+       "src_en": "gorseller/adimlar/m20/en/01.jpg",
+       "b": "Parkuru hazırla",
+       "h": "Düz dünyada iki dönüşlü bir yol yap ve hedefe bir <b>altın blok</b> koy. Ajan'ı yolun başına getir."
+      },
+      {
+       "src": "gorseller/adimlar/m20/02.jpg",
+       "src_en": "gorseller/adimlar/m20/en/02.jpg",
+       "b": "Blokları bul",
+       "h": "<b>C</b> ile Code Builder'ı aç. <b>İSTEMCİ</b> kategorisinde <b>ilerlesin</b> ve <b>dönsün</b> bloklarını bul."
+      },
+      {
+       "src": "gorseller/adimlar/m20/03.jpg",
+       "src_en": "gorseller/adimlar/m20/en/03.jpg",
+       "b": "Kodu yaz",
+       "h": "Sohbet komutunun adını <b>yuru</b> yap. Planına göre blokları sırala: 5 ileri, sola dön, 3 ileri, sağa dön, 2 ileri. Yeşil <b>▶</b> düğmesine bas."
+      },
+      {
+       "src": "gorseller/adimlar/m20/04.jpg",
+       "src_en": "gorseller/adimlar/m20/en/04.jpg",
+       "b": "Dene",
+       "h": "Oyunda <b>T</b> → <b>yuru</b> → <b>Enter</b>. Ajan altın bloğa ulaşmalı. Ulaşmazsa adım sayılarını ve dönüş yönlerini düzelt."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -150,6 +180,24 @@
      },
      "cap": "<b>Ek Etkinlik kodu:</b> Ajan önce iki kez sağa dönerek geri döner, ardından gelirken yaptığı hareketleri tersten yapar: sağ dönüşün yerine sola, sol dönüşün yerine sağa döner.",
      "ek": true
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m20/05.jpg",
+       "src_en": "gorseller/adimlar/m20/en/05.jpg",
+       "b": "Ek: geri dönüş kodu",
+       "h": "<b>don</b> adlı yeni bir komut yaz. Ajan önce iki kez sağa dönsün, sonra hareketleri tersten yapsın: sağ dönüş yerine sol, sol dönüş yerine sağ."
+      },
+      {
+       "src": "gorseller/adimlar/m20/06.jpg",
+       "src_en": "gorseller/adimlar/m20/en/06.jpg",
+       "b": "Ek: dene",
+       "h": "<b>T</b> → <b>don</b> → <b>Enter</b>. Ajan başladığı yere döner."
+      }
+     ]
     }
    ]
   },

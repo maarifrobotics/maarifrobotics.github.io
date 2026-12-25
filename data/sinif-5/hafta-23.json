@@ -120,6 +120,36 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Algılamalı ekim",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m23/01.jpg",
+       "src_en": "gorseller/adimlar/m23/en/01.jpg",
+       "b": "Tarlayı hazırla",
+       "h": "Ekim şeridinin sonuna bir sınır bloğu (örneğin kütük) koy. Ajan bu bloğa gelince duracak."
+      },
+      {
+       "src": "gorseller/adimlar/m23/02.jpg",
+       "src_en": "gorseller/adimlar/m23/en/02.jpg",
+       "b": "Karar blokları",
+       "h": "<b>MANTIK</b> kategorisinden <b>eğer … ise</b> ve <b>değil</b> bloklarını al. <b>İSTEMCİ</b>'deki <b>şunu tespit etsin (blok, sol)</b> bloğunu <b>değil</b>'in içine koy."
+      },
+      {
+       "src": "gorseller/adimlar/m23/03.jpg",
+       "src_en": "gorseller/adimlar/m23/en/03.jpg",
+       "b": "Kodu yaz",
+       "h": "<b>ekim</b> komutu: Ajan'ı yanına çağır, 1. yuvaya tohum koy. <b>8 kere tekrarla</b> içinde: solda blok yoksa <b>sola 1</b> git, <b>toprağı sürsün</b>, <b>yerleştir</b>. <b>▶</b>'ye bas."
+      },
+      {
+       "src": "gorseller/adimlar/m23/04.jpg",
+       "src_en": "gorseller/adimlar/m23/en/04.jpg",
+       "b": "Dene",
+       "h": "Şeridin başında dur, <b>T</b> → <b>ekim</b> → <b>Enter</b>. Ajan tohumları eker ve sınır bloğuna gelince durur."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -139,6 +169,24 @@
      },
      "cap": "<b>Ek Etkinlik kodu:</b> 2. yuvadaki kemik tozu tohumun hemen ardından uygulanarak bitki büyütülür. İlk şerit bitince Ajan bir sıra geri gelip ikinci şeridi sağa doğru eker.",
      "ek": true
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/m23/05.jpg",
+       "src_en": "gorseller/adimlar/m23/en/05.jpg",
+       "b": "Ek: ikinci şerit",
+       "h": "<b>ekim2</b> komutunda 2. yuvaya <b>kemik tozu</b> koy ve tohumdan sonra onu da uygulat. İlk şerit bitince Ajan <b>geri 1</b> gitsin ve ikinci şeridi <b>sağa</b> doğru eksin."
+      },
+      {
+       "src": "gorseller/adimlar/m23/06.jpg",
+       "src_en": "gorseller/adimlar/m23/en/06.jpg",
+       "b": "Ek: dene",
+       "h": "<b>T</b> → <b>ekim2</b> → <b>Enter</b>. Ajan iki şerit eker."
+      }
+     ]
     },
     {
      "t": "li",
