@@ -91,31 +91,27 @@
      "lv": 0
     },
     {
-     "t": "li",
-     "h": "<b>Adım 1 – Ölçme ve kılavuz çizgi:</b> T tuşuna basılır. Fare bir kenarın üzerine getirildiğinde o kenarın uzunluğu yazılır, örneğin On Edge 2.00 m. Bir kenara tıklanıp fare yana çekilir ve 0.5 yazılıp Enter&#x27;a basılırsa kenara 0,5 m uzaklıkta kesikli bir kılavuz çizgi oluşur.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img011.jpg",
-     "cap": "<b>Şekil 11a: Şerit metre ile ölçü ve kılavuz çizgi</b>",
-     "src_en": "gorseller/en/img011.jpg"
+     "t": "adimlar",
+     "baslik": "Adım adım: Gösterim",
+     "adimlar": [
+      {
+       "src": "gorseller/img011.jpg",
+       "src_en": "gorseller/en/img011.jpg",
+       "b": "Ölçme ve kılavuz çizgi",
+       "h": "T tuşuna basılır. Fare bir kenarın üzerine getirildiğinde o kenarın uzunluğu yazılır, örneğin On Edge 2.00 m. Bir kenara tıklanıp fare yana çekilir ve 0.5 yazılıp Enter&#x27;a basılırsa kenara 0,5 m uzaklıkta kesikli bir kılavuz çizgi oluşur."
+      },
+      {
+       "src": "gorseller/img012.jpg",
+       "src_en": "gorseller/en/img012.jpg",
+       "b": "Birim ayarı",
+       "h": "Sağdaki panellerden Model Info açılır, Length Units başlığına tıklanır ve Format listesinden birim seçilir. Bu hafta Meter, 14. haftada Millimeter kullanılır."
+      }
+     ]
     },
     {
      "t": "li",
      "h": "Birim ayarının sağdaki Model Info paneli → Length Units → Format yolundan değiştirildiği belirtilir ve çalışmanın metre üzerinden yapılacağı kararlaştırılır.",
      "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 2 – Birim ayarı:</b> Sağdaki panellerden Model Info açılır, Length Units başlığına tıklanır ve Format listesinden birim seçilir. Bu hafta Meter, 14. haftada Millimeter kullanılır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img012.jpg",
-     "cap": "<b>Şekil 11b: Model Info → Length Units → Format</b>",
-     "src_en": "gorseller/en/img012.jpg"
     }
    ]
   },

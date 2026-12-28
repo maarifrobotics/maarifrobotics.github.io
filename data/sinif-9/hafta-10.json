@@ -179,48 +179,34 @@
      "lv": 1
     },
     {
-     "t": "li",
-     "h": "<b>Adım 1 – Çatı çizgisi:</b> L tuşuna basılır. Fare üst yüzeyin kısa kenarının ortasına getirildiğinde açık mavi nokta ve Midpoint yazısı görünür. Tıklanır. Karşı kısa kenarın ortasına da aynı şekilde tıklanır ve Esc&#x27;ye basılır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img007.jpg",
-     "cap": "<b>Şekil 10a: Orta noktaları birleştiren çizgi</b>",
-     "src_en": "gorseller/en/img007.jpg"
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 2 – Çatıyı yükseltme:</b> Boşluk tuşuyla seçim aracına geçilip çizgiye tıklanır. M tuşuna basılır, çizgiye tıklanıp fare yukarı götürülür. On Blue Axis yazısı görününce 1.5 yazılıp Enter&#x27;a basılır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img008.jpg",
-     "cap": "<b>Şekil 10b: Çizginin mavi eksen boyunca taşınması</b>",
-     "src_en": "gorseller/en/img008.jpg"
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 3 – Kapı ve pencere:</b> Kapı için R tuşuna basılır, ön duvarın alt kenarına On Edge yazısı görününce tıklanıp yukarı çekilir ve 0.9,2 yazılıp Enter&#x27;a basılır. Pencere yan duvara 1,1 ölçüsüyle çizilir. Kapı yüzeyi P ile duvarın içine doğru 0.1 itilir.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img009.jpg",
-     "cap": "<b>Şekil 10c: Kapı ve penceresi olan ev</b>",
-     "src_en": "gorseller/en/img009.jpg"
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 4 – Diğer araçlar:</b> Daire çizen Circle, yay çizen Arc, öteleme yapan Offset ve Zoom Extents gibi araçlar, sol çubuğun en altındaki ··· düğmesiyle açılan panelde bulunur. Panelde Pro yazan veya soluk görünen araçlar ücretsiz hesapta kullanılamaz.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img010.jpg",
-     "cap": "<b>Şekil 10d: ··· düğmesiyle açılan araç paneli</b>",
-     "src_en": "gorseller/en/img010.jpg"
+     "t": "adimlar",
+     "baslik": "Adım adım: Gösterim",
+     "adimlar": [
+      {
+       "src": "gorseller/img007.jpg",
+       "src_en": "gorseller/en/img007.jpg",
+       "b": "Çatı çizgisi",
+       "h": "L tuşuna basılır. Fare üst yüzeyin kısa kenarının ortasına getirildiğinde açık mavi nokta ve Midpoint yazısı görünür. Tıklanır. Karşı kısa kenarın ortasına da aynı şekilde tıklanır ve Esc&#x27;ye basılır."
+      },
+      {
+       "src": "gorseller/img008.jpg",
+       "src_en": "gorseller/en/img008.jpg",
+       "b": "Çatıyı yükseltme",
+       "h": "Boşluk tuşuyla seçim aracına geçilip çizgiye tıklanır. M tuşuna basılır, çizgiye tıklanıp fare yukarı götürülür. On Blue Axis yazısı görününce 1.5 yazılıp Enter&#x27;a basılır."
+      },
+      {
+       "src": "gorseller/img009.jpg",
+       "src_en": "gorseller/en/img009.jpg",
+       "b": "Kapı ve pencere",
+       "h": "Kapı için R tuşuna basılır, ön duvarın alt kenarına On Edge yazısı görününce tıklanıp yukarı çekilir ve 0.9,2 yazılıp Enter&#x27;a basılır. Pencere yan duvara 1,1 ölçüsüyle çizilir. Kapı yüzeyi P ile duvarın içine doğru 0.1 itilir."
+      },
+      {
+       "src": "gorseller/img010.jpg",
+       "src_en": "gorseller/en/img010.jpg",
+       "b": "Diğer araçlar",
+       "h": "Daire çizen Circle, yay çizen Arc, öteleme yapan Offset ve Zoom Extents gibi araçlar, sol çubuğun en altındaki ··· düğmesiyle açılan panelde bulunur. Panelde Pro yazan veya soluk görünen araçlar ücretsiz hesapta kullanılamaz."
+      }
+     ]
     },
     {
      "t": "li",
@@ -260,7 +246,7 @@
     },
     {
      "t": "li",
-     "h": "<b>İpucu – Delik açma:</b> Yüzeyin üzerine R ile dikdörtgen veya C ile daire çizilir, P ile bu şekle tıklanıp cismin içine doğru itilir. Fare karşı yüzeye değip On Face yazısı göründüğünde tıklanırsa iki yüzey arasında delik açılır. Daire aracı C tuşuyla ya da ··· panelinden seçilir (Şekil 10d).",
+     "h": "<b>İpucu – Delik açma:</b> Yüzeyin üzerine R ile dikdörtgen veya C ile daire çizilir, P ile bu şekle tıklanıp cismin içine doğru itilir. Fare karşı yüzeye değip On Face yazısı göründüğünde tıklanırsa iki yüzey arasında delik açılır. Daire aracı C tuşuyla ya da ··· panelinden seçilir.",
      "lv": 1
     },
     {

@@ -65,26 +65,40 @@
      "lv": 0
     },
     {
-     "t": "li",
-     "h": "<b>Adım 1 – Grup yapma:</b> Seçim aracıyla nesneye üç kez hızlıca tıklanır. Bağlı tüm yüzeyler mavi olur. Sağ tıklanıp Make Group seçilir.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img013.jpg",
-     "cap": "<b>Şekil 12a: Sağ tık menüsünde Make Group</b>",
-     "src_en": "gorseller/en/img013.jpg"
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 2 – Entity Info:</b> Grup seçiliyken sağdaki Entity Info paneli açılır. Burada grubun Group veya Solid Group olarak türü ve kapalıysa hacmi görünür. 14. haftada bu bilgi kullanılacaktır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img014.jpg",
-     "cap": "<b>Şekil 12b: Entity Info panelinde Solid Group</b>",
-     "src_en": "gorseller/en/img014.jpg"
+     "t": "adimlar",
+     "baslik": "Adım adım: Gösterim",
+     "adimlar": [
+      {
+       "src": "gorseller/img013.jpg",
+       "src_en": "gorseller/en/img013.jpg",
+       "b": "Grup yapma",
+       "h": "Seçim aracıyla nesneye üç kez hızlıca tıklanır. Bağlı tüm yüzeyler mavi olur. Sağ tıklanıp Make Group seçilir."
+      },
+      {
+       "src": "gorseller/img014.jpg",
+       "src_en": "gorseller/en/img014.jpg",
+       "b": "Entity Info",
+       "h": "Grup seçiliyken sağdaki Entity Info paneli açılır. Burada grubun Group veya Solid Group olarak türü ve kapalıysa hacmi görünür. 14. haftada bu bilgi kullanılacaktır."
+      },
+      {
+       "src": "gorseller/img015.jpg",
+       "src_en": "gorseller/en/img015.jpg",
+       "b": "Bileşen yapma",
+       "h": "Nesne üç kez tıklanarak seçilir, sağ tıklanıp Make Component... seçilir. Açılan pencerede Definition Name kutusuna bir ad yazılıp Create&#x27;e basılır."
+      },
+      {
+       "src": "gorseller/img016.jpg",
+       "src_en": "gorseller/en/img016.jpg",
+       "b": "Malzeme",
+       "h": "Sağdaki Materials paneli açılır, ortadaki kütüphane sekmesine geçilir. Brick, Wood, Glass gibi bir kategori açılıp bir malzemeye tıklanır. Boya kovası aracı kendiliğinden seçilir. Ardından modele tıklanır."
+      },
+      {
+       "src": "gorseller/img017.jpg",
+       "src_en": "gorseller/en/img017.jpg",
+       "b": "Gölge",
+       "h": "Sağdaki Shadows paneli açılır ve en üstteki Shadows anahtarı açılır. Time kaydırıcısı saati, Date kaydırıcısı tarihi değiştirir. Gölgeler bilgisayarı yavaşlatabilir. İşiniz bitince anahtar kapatılabilir."
+      }
+     ]
     },
     {
      "t": "li",
@@ -123,17 +137,6 @@
     },
     {
      "t": "li",
-     "h": "<b>Bileşen yapma:</b> Nesne üç kez tıklanarak seçilir, sağ tıklanıp Make Component... seçilir. Açılan pencerede Definition Name kutusuna bir ad yazılıp Create&#x27;e basılır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img015.jpg",
-     "cap": "<b>Şekil 12c: Create Component penceresi</b>",
-     "src_en": "gorseller/en/img015.jpg"
-    },
-    {
-     "t": "li",
      "h": "<b>Kopyalama:</b> Bileşen seçiliyken Move aracı için M tuşuna basılır, nesneye tıklanır ve Ctrl tuşuna bir kez basılır. İmlecin yanında + işareti çıkar ve alttaki yardım satırında Ctrl = Copy yazar. Fare istenen yöne götürülüp tıklanınca kopya oluşur. Hemen ardından 3x yazılıp Enter&#x27;a basılırsa aynı aralıkla toplam üç kopya dizilir.",
      "lv": 1
     },
@@ -149,30 +152,8 @@
     },
     {
      "t": "li",
-     "h": "<b>Adım 3 – Malzeme:</b> Sağdaki Materials paneli açılır, ortadaki kütüphane sekmesine geçilir. Brick, Wood, Glass gibi bir kategori açılıp bir malzemeye tıklanır. Boya kovası aracı kendiliğinden seçilir. Ardından modele tıklanır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img016.jpg",
-     "cap": "<b>Şekil 12d: Materials paneli ve tuğla uygulanmış grup</b>",
-     "src_en": "gorseller/en/img016.jpg"
-    },
-    {
-     "t": "li",
      "h": "Shadows paneliyle gölge ayarları gösterilir: Gölgenin açılması, tarih ve saat kaydırıcılarının modelin görünümünü nasıl değiştirdiği canlı denenir. Gölgenin, modele derinlik ve gerçeklik kattığı vurgulanır.",
      "lv": 0
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 4 – Gölge:</b> Sağdaki Shadows paneli açılır ve en üstteki Shadows anahtarı açılır. Time kaydırıcısı saati, Date kaydırıcısı tarihi değiştirir. Gölgeler bilgisayarı yavaşlatabilir. İşiniz bitince anahtar kapatılabilir.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img017.jpg",
-     "cap": "<b>Şekil 12e: Shadows paneli</b>",
-     "src_en": "gorseller/en/img017.jpg"
     }
    ]
   },

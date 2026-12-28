@@ -124,26 +124,22 @@
      "lv": 0
     },
     {
-     "t": "li",
-     "h": "<b>Adım 1 – Yeni model:</b> app.sketchup.com adresinde hesapla giriş yapılır. Create new düğmesinin yanındaki oka tıklanır ve listenin en altındaki Decimal - Meters seçilir. Ekranın üstünde ekran kartı veya yavaşlık uyarısı çıkarsa Do Not Show Again ya da × ile kapatılır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img001.jpg",
-     "cap": "<b>Şekil 9a: Metre birimli şablonun seçilmesi</b>",
-     "src_en": "gorseller/en/img001.jpg"
-    },
-    {
-     "t": "li",
-     "h": "<b>Adım 2 – Arayüzün bölümleri:</b> Araçlar solda dikey bir çubuktadır. En alttaki ··· düğmesi daire, yay, ofset gibi diğer araçları açar. Sağdaki Entity Info, Materials, Shadows, Model Info gibi paneller adlarına tıklanınca açılır. Ölçü kutusu sağ alttadır. Sol üstteki ☰ ana menüdür. Save düğmesi de oradadır.",
-     "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img002.jpg",
-     "cap": "<b>Şekil 9b: SketchUp Free arayüzü</b>",
-     "src_en": "gorseller/en/img002.jpg"
+     "t": "adimlar",
+     "baslik": "Adım adım: Gösterim",
+     "adimlar": [
+      {
+       "src": "gorseller/img001.jpg",
+       "src_en": "gorseller/en/img001.jpg",
+       "b": "Yeni model",
+       "h": "app.sketchup.com adresinde hesapla giriş yapılır. Create new düğmesinin yanındaki oka tıklanır ve listenin en altındaki Decimal - Meters seçilir. Ekranın üstünde ekran kartı veya yavaşlık uyarısı çıkarsa Do Not Show Again ya da × ile kapatılır."
+      },
+      {
+       "src": "gorseller/img002.jpg",
+       "src_en": "gorseller/en/img002.jpg",
+       "b": "Arayüzün bölümleri",
+       "h": "Araçlar solda dikey bir çubuktadır. En alttaki ··· düğmesi daire, yay, ofset gibi diğer araçları açar. Sağdaki Entity Info, Materials, Shadows, Model Info gibi paneller adlarına tıklanınca açılır. Ölçü kutusu sağ alttadır. Sol üstteki ☰ ana menüdür. Save düğmesi de oradadır."
+      }
+     ]
     }
    ]
   },
@@ -182,21 +178,9 @@
      "lv": 1
     },
     {
-     "t": "img",
-     "src": "gorseller/img003.jpg",
-     "cap": "<b>Şekil 9c: Dikdörtgen çizimi</b>",
-     "src_en": "gorseller/en/img003.jpg"
-    },
-    {
      "t": "li",
      "h": "<b>Adım 4 – Push/Pull ile kutu:</b> P tuşuna basılır, dikdörtgenin yüzeyine tıklanır, fare yukarı çekilir ve ikinci kez tıklanır. Ölçü vermek için çekerken 2.5 yazılıp Enter&#x27;a basılır. Türkçe ayarlı bilgisayarda 2,5 yazılır.",
      "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img004.jpg",
-     "cap": "<b>Şekil 9d: Push/Pull ile oluşan kutu</b>",
-     "src_en": "gorseller/en/img004.jpg"
     },
     {
      "t": "li",
@@ -207,12 +191,6 @@
      "t": "li",
      "h": "<b>Adım 6 – Kaydetme:</b> Sol üstteki Save düğmesine basılır. İlk kayıtta klasör olarak SketchUp seçilir, alttaki Name kutusuna Türkçe karakter kullanmadan bir ad yazılıp Save here&#x27;a basılır. No Internet Connection veya Unable to Reach Trimble Connect uyarısı çıkarsa Okay&#x27;e basılır: model tarayıcıda saklanır, bağlantı gelince kendisi eşitlenir. Bu durumda sekme kapatılmamalıdır.",
      "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img005.jpg",
-     "cap": "<b>Şekil 9f: Kaydetme penceresi</b>",
-     "src_en": "gorseller/en/img005.jpg"
     },
     {
      "t": "adimlar",
@@ -287,12 +265,6 @@
      "t": "li",
      "h": "<b>Adım 5 – Standart görünümler:</b> Sol üstteki büyüteç simgesine tıklanır, arama kutusuna Top yazılır ve Top View seçilir. Aynı yolla Front View ve Isometric View açılır. Kaybolunduğunda Ctrl + Shift + E kısayoluyla çalışan Zoom Extents modeli ekrana sığdırır.",
      "lv": 1
-    },
-    {
-     "t": "img",
-     "src": "gorseller/img006.jpg",
-     "cap": "<b>Şekil 9e: Arama kutusundan görünüm seçme</b>",
-     "src_en": "gorseller/en/img006.jpg"
     },
     {
      "t": "adimlar",

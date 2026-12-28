@@ -102,7 +102,7 @@
     },
     {
      "t": "li",
-     "h": "<b>Kontrol:</b> Model gruplanıp seçilir ve Entity Info paneline bakılır. Üstte Solid Group ve altında hacmi gösteren Volume yazıyorsa model basılmaya uygundur. Bu görünüm Şekil 12b&#x27;de verilmiştir. Birimi milimetreye çevirmek için Şekil 11b&#x27;deki listeden Millimeter seçilir.",
+     "h": "<b>Kontrol:</b> Model gruplanıp seçilir ve Entity Info paneline bakılır. Üstte Solid Group ve altında hacmi gösteren Volume yazıyorsa model basılmaya uygundur. Bu görünüm 12. haftada gösterilmiştir. Birimi milimetreye çevirmek için 11. haftadaki Model Info → Length Units → Format listesinden Millimeter seçilir.",
      "lv": 1
     },
     {
@@ -168,7 +168,7 @@
     },
     {
      "t": "li",
-     "h": "<b>İpucu:</b> En kolay yol, yeni model açarken Create new yanındaki oktan Decimal - Millimeters şablonunu seçmektir (Şekil 9a). Açık bir modelde ise Model Info → Length Units → Format: Millimeter yapılır (Şekil 11b).",
+     "h": "<b>İpucu:</b> En kolay yol, yeni model açarken Create new yanındaki oktan Decimal - Millimeters şablonunu seçmektir. Açık bir modelde ise Model Info → Length Units → Format: Millimeter yapılır.",
      "lv": 1
     },
     {
