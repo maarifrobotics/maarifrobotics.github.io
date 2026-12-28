@@ -159,6 +159,48 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ölçüyle çizim ve kılavuz çizgi",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s11/01.jpg",
+       "src_en": "gorseller/adimlar/s11/en/01.jpg",
+       "b": "Şerit metreyi aç",
+       "h": "<b>T</b> ile Tape Measure aracını seç. Bir kenara tıkla, <b>On Edge</b> yazısının yanında kenarın uzunluğu görünür."
+      },
+      {
+       "src": "gorseller/adimlar/s11/02.jpg",
+       "src_en": "gorseller/adimlar/s11/en/02.jpg",
+       "b": "Kılavuz çizgi çek",
+       "h": "Fareyi kenardan uzaklaştır, <b>0.5</b> yaz ve <b>Enter</b>'a bas. Kenardan 0.5 m uzakta kesik çizgili bir kılavuz oluşur."
+      },
+      {
+       "src": "gorseller/adimlar/s11/03.jpg",
+       "src_en": "gorseller/adimlar/s11/en/03.jpg",
+       "b": "Birimi değiştir",
+       "h": "Sağdaki <b>Model Info</b> panelinde <b>Length Units</b> → <b>Format</b> listesinden birimi seç: Meter veya Millimeter."
+      },
+      {
+       "src": "gorseller/adimlar/s11/04.jpg",
+       "src_en": "gorseller/adimlar/s11/en/04.jpg",
+       "b": "Gerçek nesneyi modelle",
+       "h": "Ölçtüğün nesneyi çiz. Örnek dolap: <b>R</b> ile <b>0.8,0.4</b> taban, <b>P</b> ile <b>1.8</b> yükseklik. İnsan figürü ölçeği karşılaştırmaya yarar."
+      },
+      {
+       "src": "gorseller/adimlar/s11/05.jpg",
+       "src_en": "gorseller/adimlar/s11/en/05.jpg",
+       "b": "Ölçüyü kontrol et",
+       "h": "<b>T</b> ile dolabın dikey kenarına tıkla. <b>1.80 m</b> görünüyorsa model doğrudur."
+      },
+      {
+       "src": "gorseller/adimlar/s11/06.jpg",
+       "src_en": "gorseller/adimlar/s11/en/06.jpg",
+       "b": "Kılavuzları sil",
+       "h": "Sağdaki <b>Display</b> panelinde <b>Delete all guides</b> düğmesine bas ve modeli kaydet."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -172,6 +214,18 @@
      "t": "li",
      "h": "Modelinin yanına, dokuzuncu haftada tanıtılan insan figürünü referans alarak ölçeğin gerçekçi olup olmadığını kontrol eder.",
      "lv": 1
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s11/07.jpg",
+       "src_en": "gorseller/adimlar/s11/en/07.jpg",
+       "b": "Ek: kapakları eşit böl",
+       "h": "Dolabın kenarından <b>0.4</b> uzaklıkta kılavuz çek. <b>L</b> ile kılavuz üzerinde yukarıdan aşağı çizgi çiz. Ön yüz iki eşit kapağa bölünür."
+      }
+     ]
     }
    ]
   },

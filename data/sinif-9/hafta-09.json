@@ -215,6 +215,60 @@
      "src_en": "gorseller/en/img005.jpg"
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: İlk kutu modeli",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s9/01.jpg",
+       "src_en": "gorseller/adimlar/s9/en/01.jpg",
+       "b": "Şablonu seç",
+       "h": "<b>Create new</b> düğmesinin yanındaki oka tıkla ve listenin en altındaki <b>Decimal - Meters</b> şablonunu seç."
+      },
+      {
+       "src": "gorseller/adimlar/s9/02.jpg",
+       "src_en": "gorseller/adimlar/s9/en/02.jpg",
+       "b": "Uyarıyı kapat",
+       "h": "Üstte grafik kartı uyarısı çıkarsa <b>Do Not Show Again</b> ile kapat. Bu uyarı modeli etkilemez."
+      },
+      {
+       "src": "gorseller/adimlar/s9/03.jpg",
+       "src_en": "gorseller/adimlar/s9/en/03.jpg",
+       "b": "Ekranı tanı",
+       "h": "Solda <b>araç çubuğu</b>, sağda <b>paneller</b>, sağ altta ölçülerin yazıldığı <b>Measurements</b> kutusu vardır."
+      },
+      {
+       "src": "gorseller/adimlar/s9/04.jpg",
+       "src_en": "gorseller/adimlar/s9/en/04.jpg",
+       "b": "Sahnede dolaş",
+       "h": "<b>O</b> ile Orbit aracını seç ve sürükleyerek sahneyi çevir. Fare tekerleği yakınlaştırır, <b>Shift</b> ile sürüklemek sahneyi kaydırır."
+      },
+      {
+       "src": "gorseller/adimlar/s9/05.jpg",
+       "src_en": "gorseller/adimlar/s9/en/05.jpg",
+       "b": "Dikdörtgen çiz",
+       "h": "<b>R</b> tuşuna bas, eksenlerin kesiştiği noktaya tıkla ve fareyi çapraz çek. <b>4,3</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s9/06.jpg",
+       "src_en": "gorseller/adimlar/s9/en/06.jpg",
+       "b": "Yukarı çek",
+       "h": "<b>P</b> tuşuna bas, yüzeye tıkla ve fareyi yukarı götür. <b>2.5</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s9/07.jpg",
+       "src_en": "gorseller/adimlar/s9/en/07.jpg",
+       "b": "Kutu hazır",
+       "h": "4 m × 3 m × 2.5 m ölçülerinde ilk kutun oluştu."
+      },
+      {
+       "src": "gorseller/adimlar/s9/08.jpg",
+       "src_en": "gorseller/adimlar/s9/en/08.jpg",
+       "b": "Kaydet",
+       "h": "Sol üstteki <b>Save</b> düğmesine bas. Klasör olarak <b>SketchUp</b>'ı seç, Name kutusuna Türkçe karakter kullanmadan <b>Hafta9_Kutu</b> yaz ve <b>Save here</b>'a bas."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -239,6 +293,24 @@
      "src": "gorseller/img006.jpg",
      "cap": "<b>Şekil 9e: Arama kutusundan görünüm seçme</b>",
      "src_en": "gorseller/en/img006.jpg"
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s9/09.jpg",
+       "src_en": "gorseller/adimlar/s9/en/09.jpg",
+       "b": "Ek: görünüm ara",
+       "h": "Sol üstteki büyüteçe tıkla, <b>Top</b> yaz ve <b>Top View</b>'ı seç. Aynı yolla <b>Front View</b> ve <b>Isometric View</b>'ı da dene."
+      },
+      {
+       "src": "gorseller/adimlar/s9/10.jpg",
+       "src_en": "gorseller/adimlar/s9/en/10.jpg",
+       "b": "Ek: üstten görünüm",
+       "h": "Kutu artık tam üstten görünür. Orbit ile çevirince serbest görünüme dönersin."
+      }
+     ]
     }
    ]
   },

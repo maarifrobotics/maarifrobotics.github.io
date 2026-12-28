@@ -207,6 +207,66 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Arduino kutusu ve STL",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s14/01.jpg",
+       "src_en": "gorseller/adimlar/s14/en/01.jpg",
+       "b": "Milimetre şablonu",
+       "h": "Ana sayfada <b>Create new</b>'ın yanındaki oktan <b>Decimal - Millimeters</b>'ı seç."
+      },
+      {
+       "src": "gorseller/adimlar/s14/02.jpg",
+       "src_en": "gorseller/adimlar/s14/en/02.jpg",
+       "b": "Taban",
+       "h": "<b>R</b> ile eksenlerin kesiştiği noktaya tıkla, fareyi çapraz çek, <b>80,65</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s14/03.jpg",
+       "src_en": "gorseller/adimlar/s14/en/03.jpg",
+       "b": "Yükseklik",
+       "h": "<b>P</b> ile yüzeye tıkla, fareyi yukarı götür, <b>30</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s14/04.jpg",
+       "src_en": "gorseller/adimlar/s14/en/04.jpg",
+       "b": "Duvar kalınlığı",
+       "h": "<b>F</b> ile üst yüzeye tıkla, fareyi içeri çek, <b>2</b> yaz ve <b>Enter</b>'a bas. Üstte 2 mm'lik bir çerçeve oluşur."
+      },
+      {
+       "src": "gorseller/adimlar/s14/05.jpg",
+       "src_en": "gorseller/adimlar/s14/en/05.jpg",
+       "b": "İçini oy",
+       "h": "<b>P</b> ile ortadaki iç yüzeye tıkla, fareyi aşağı götür, <b>28</b> yaz ve <b>Enter</b>'a bas. Altta 2 mm taban kalır."
+      },
+      {
+       "src": "gorseller/adimlar/s14/06.jpg",
+       "src_en": "gorseller/adimlar/s14/en/06.jpg",
+       "b": "Kablo deliği",
+       "h": "<b>C</b> ile yan yüzün ortasına tıkla, <b>4</b> yaz ve <b>Enter</b>'a bas. Daire tabana çok yakın olmasın."
+      },
+      {
+       "src": "gorseller/adimlar/s14/07.jpg",
+       "src_en": "gorseller/adimlar/s14/en/07.jpg",
+       "b": "Deliği aç",
+       "h": "<b>P</b> ile daireye tıkla, fareyi içeri götür, <b>2</b> yaz ve <b>Enter</b>'a bas. Daire yüzeyi kaybolur, delik açılır."
+      },
+      {
+       "src": "gorseller/adimlar/s14/08.jpg",
+       "src_en": "gorseller/adimlar/s14/en/08.jpg",
+       "b": "Katı kontrolü",
+       "h": "Kutuya üç kez tıkla, sağ tıkla ve <b>Make Group</b>'u seç. <b>Entity Info</b>'da <b>Solid Group</b> yazmalı. Yazmıyorsa açık bir kenar vardır."
+      },
+      {
+       "src": "gorseller/adimlar/s14/09.jpg",
+       "src_en": "gorseller/adimlar/s14/en/09.jpg",
+       "b": "STL indir",
+       "h": "Sol üstteki <b>☰</b> menüsünde <b>Download</b> → <b>STL</b>'yi seç. Export menüsünde STL yoktur."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0

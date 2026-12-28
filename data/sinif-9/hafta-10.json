@@ -264,6 +264,54 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Kutudan eve",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s10/01.jpg",
+       "src_en": "gorseller/adimlar/s10/en/01.jpg",
+       "b": "Orta noktayı bul",
+       "h": "<b>L</b> ile çizgi aracını seç. Üst yüzeyin kısa kenarı üzerinde gezin, <b>Midpoint</b> yazınca tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/s10/02.jpg",
+       "src_en": "gorseller/adimlar/s10/en/02.jpg",
+       "b": "Mahya çizgisi",
+       "h": "Karşı kenarın orta noktasına tıkla. Üst yüzey iki parçaya bölünür."
+      },
+      {
+       "src": "gorseller/adimlar/s10/03.jpg",
+       "src_en": "gorseller/adimlar/s10/en/03.jpg",
+       "b": "Çatıyı yükselt",
+       "h": "<b>M</b> ile taşıma aracını seç, çizgiye tıkla ve fareyi yukarı götür. <b>On Blue Axis</b> yazınca <b>1.5</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s10/04.jpg",
+       "src_en": "gorseller/adimlar/s10/en/04.jpg",
+       "b": "Çatı hazır",
+       "h": "Çizgi yükselince iki eğimli çatı yüzeyi oluşur."
+      },
+      {
+       "src": "gorseller/adimlar/s10/05.jpg",
+       "src_en": "gorseller/adimlar/s10/en/05.jpg",
+       "b": "Kapıyı çiz",
+       "h": "<b>R</b> ile ön duvarın alt kenarına tıkla, fareyi duvar üzerinde yukarı çapraz çek. <b>0.9,2</b> yaz ve <b>Enter</b>'a bas. Yan duvara aynı yolla <b>1,1</b> pencere çiz."
+      },
+      {
+       "src": "gorseller/adimlar/s10/06.jpg",
+       "src_en": "gorseller/adimlar/s10/en/06.jpg",
+       "b": "İçeri it",
+       "h": "<b>P</b> ile kapı yüzeyine tıkla, fareyi içeri götür, <b>0.1</b> yaz ve <b>Enter</b>'a bas. Kapı duvardan içeri girer."
+      },
+      {
+       "src": "gorseller/adimlar/s10/07.jpg",
+       "src_en": "gorseller/adimlar/s10/en/07.jpg",
+       "b": "Tüm araçlar",
+       "h": "Araç çubuğunun altındaki <b>···</b> düğmesi tüm araçları açar. <b>Offset</b> aracı da buradadır, kısayolu <b>F</b>'dir."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -282,6 +330,18 @@
      "t": "li",
      "h": "Evine baca veya merdiven gibi bir detay ekleyerek modelini kişiselleştirir.",
      "lv": 1
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s10/08.jpg",
+       "src_en": "gorseller/adimlar/s10/en/08.jpg",
+       "b": "Ek: pencere çerçevesi",
+       "h": "<b>F</b> ile pencere yüzeyine tıkla, fareyi içeri çek ve tıkla. İçeride ikinci bir çerçeve oluşur, istersen <b>P</b> ile içeri it."
+      }
+     ]
     }
    ]
   },

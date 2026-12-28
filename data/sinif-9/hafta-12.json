@@ -221,6 +221,48 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Grup, bileşen ve malzeme",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s12/01.jpg",
+       "src_en": "gorseller/adimlar/s12/en/01.jpg",
+       "b": "Grup yap",
+       "h": "Nesneye üç kez tıklayarak tamamını seç. Sağ tıkla ve <b>Make Group</b>'u seç."
+      },
+      {
+       "src": "gorseller/adimlar/s12/02.jpg",
+       "src_en": "gorseller/adimlar/s12/en/02.jpg",
+       "b": "Katı mı?",
+       "h": "Sağdaki <b>Entity Info</b> panelini aç. <b>Solid Group</b> ve <b>Volume</b> yazıyorsa model kapalı bir katıdır."
+      },
+      {
+       "src": "gorseller/adimlar/s12/03.jpg",
+       "src_en": "gorseller/adimlar/s12/en/03.jpg",
+       "b": "Bileşen yap",
+       "h": "Tekrar edecek parçayı çiz, örneğin bir tabure. Üç kez tıkla, sağ tıkla ve <b>Make Component</b>'i seç. Bir ad yaz ve <b>Create</b>'e bas."
+      },
+      {
+       "src": "gorseller/adimlar/s12/04.jpg",
+       "src_en": "gorseller/adimlar/s12/en/04.jpg",
+       "b": "Kopyala",
+       "h": "<b>M</b> ile bileşene tıkla, <b>Ctrl</b>'ye bir kez bas ve fareyi yana götür. <b>0.6</b> yaz, <b>Enter</b>'a bas. Sonra <b>3x</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s12/05.jpg",
+       "src_en": "gorseller/adimlar/s12/en/05.jpg",
+       "b": "Birini düzenle",
+       "h": "Kopyalardan birine çift tıklayarak içine gir. <b>P</b> ile üst yüzeyi yükselt. Diğer kopyalar da aynı anda değişir."
+      },
+      {
+       "src": "gorseller/adimlar/s12/06.jpg",
+       "src_en": "gorseller/adimlar/s12/en/06.jpg",
+       "b": "Malzeme uygula",
+       "h": "Sağdaki <b>Materials</b> panelini aç, <b>Brick</b> grubundan bir tuğla seç ve nesneye tıkla."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -234,6 +276,18 @@
      "t": "li",
      "h": "En uyumlu bulduğu malzeme ve ışık ayarını seçerek modelini kaydeder.",
      "lv": 1
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s12/07.jpg",
+       "src_en": "gorseller/adimlar/s12/en/07.jpg",
+       "b": "Ek: gölgeler",
+       "h": "Sağdaki <b>Shadows</b> panelinde gölgeleri aç. <b>Time</b> kaydırıcısıyla saati değiştir ve gölgelerin nasıl kaydığına bak."
+      }
+     ]
     }
    ]
   },

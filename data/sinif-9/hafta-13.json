@@ -208,6 +208,66 @@
      "lv": 1
     },
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Oda ve 3D Warehouse",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s13/01.jpg",
+       "src_en": "gorseller/adimlar/s13/en/01.jpg",
+       "b": "Oda kutusu",
+       "h": "<b>R</b> ile <b>5,4</b> zemin çiz, <b>P</b> ile <b>2.7</b> yukarı çek."
+      },
+      {
+       "src": "gorseller/adimlar/s13/02.jpg",
+       "src_en": "gorseller/adimlar/s13/en/02.jpg",
+       "b": "Tavanı sil",
+       "h": "<b>O</b> ile modeli yukarıdan görecek şekilde çevir. Seçim aracıyla üst yüzeye tıkla ve <b>Delete</b>'e bas."
+      },
+      {
+       "src": "gorseller/adimlar/s13/03.jpg",
+       "src_en": "gorseller/adimlar/s13/en/03.jpg",
+       "b": "Model ara",
+       "h": "Sağdaki <b>3D Warehouse</b> panelini aç. Kullanım şartları sorulursa kabul et, çerez sorusunda <b>Reject All</b> seçebilirsin. <b>chair</b> yaz ve kartın sağ altındaki indir simgesine tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/s13/04.jpg",
+       "src_en": "gorseller/adimlar/s13/en/04.jpg",
+       "b": "Modeli bırak",
+       "h": "Model fare imlecine yapışık gelir. Bir yere tıklayarak bırak. <b>Subscribe</b> penceresi çıkarsa <b>×</b> ile kapat."
+      },
+      {
+       "src": "gorseller/adimlar/s13/05.jpg",
+       "src_en": "gorseller/adimlar/s13/en/05.jpg",
+       "b": "Odaya taşı",
+       "h": "<b>M</b> ile sandalyeye tıkla ve odanın zeminine götür. <b>On Face</b> yazınca tıkla."
+      },
+      {
+       "src": "gorseller/adimlar/s13/06.jpg",
+       "src_en": "gorseller/adimlar/s13/en/06.jpg",
+       "b": "Eşya yerinde",
+       "h": "Sandalye odanın zeminine oturdu. Döndürmek için <b>Q</b> tuşuyla Rotate aracını kullan."
+      },
+      {
+       "src": "gorseller/adimlar/s13/07.jpg",
+       "src_en": "gorseller/adimlar/s13/en/07.jpg",
+       "b": "Kapı kılavuzu",
+       "h": "<b>T</b> ile ön duvarın alt kenarına tıkla, fareyi yukarı götür, <b>2</b> yaz ve <b>Enter</b>'a bas. Zeminden 2 m yükseklikte kılavuz oluşur."
+      },
+      {
+       "src": "gorseller/adimlar/s13/08.jpg",
+       "src_en": "gorseller/adimlar/s13/en/08.jpg",
+       "b": "Kapıyı çiz",
+       "h": "<b>R</b> ile alt kenara tıkla, fareyi duvar üzerinde çapraz çek, <b>0.9,2</b> yaz ve <b>Enter</b>'a bas."
+      },
+      {
+       "src": "gorseller/adimlar/s13/09.jpg",
+       "src_en": "gorseller/adimlar/s13/en/09.jpg",
+       "b": "Boşluğu aç",
+       "h": "Seçim aracıyla kapı yüzeyine tıkla ve <b>Delete</b>'e bas. Duvar tek yüzey olduğu için kapı boşluğu açılır."
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "<b>Ek Etkinlik:</b> Temel etkinliği erken bitiren öğrenciler bu adımlarla devam eder.",
      "lv": 0
@@ -221,6 +281,18 @@
      "t": "li",
      "h": "Gölgeleri açıp uygun bir saat seçerek mekânı doğal ışıkla görselleştirir.",
      "lv": 1
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Ek etkinlik",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s13/10.jpg",
+       "src_en": "gorseller/adimlar/s13/en/10.jpg",
+       "b": "Ek: malzeme ve gölge",
+       "h": "<b>Materials</b> panelinden duvara tuğla, zemine ahşap uygula. <b>Shadows</b> panelinde gölgeleri aç."
+      }
+     ]
     }
    ]
   },
