@@ -179,36 +179,6 @@
      "lv": 1
     },
     {
-     "t": "adimlar",
-     "baslik": "Adım adım: Gösterim",
-     "adimlar": [
-      {
-       "src": "gorseller/img007.jpg",
-       "src_en": "gorseller/en/img007.jpg",
-       "b": "Çatı çizgisi",
-       "h": "L tuşuna basılır. Fare üst yüzeyin kısa kenarının ortasına getirildiğinde açık mavi nokta ve Midpoint yazısı görünür. Tıklanır. Karşı kısa kenarın ortasına da aynı şekilde tıklanır ve Esc&#x27;ye basılır."
-      },
-      {
-       "src": "gorseller/img008.jpg",
-       "src_en": "gorseller/en/img008.jpg",
-       "b": "Çatıyı yükseltme",
-       "h": "Boşluk tuşuyla seçim aracına geçilip çizgiye tıklanır. M tuşuna basılır, çizgiye tıklanıp fare yukarı götürülür. On Blue Axis yazısı görününce 1.5 yazılıp Enter&#x27;a basılır."
-      },
-      {
-       "src": "gorseller/img009.jpg",
-       "src_en": "gorseller/en/img009.jpg",
-       "b": "Kapı ve pencere",
-       "h": "Kapı için R tuşuna basılır, ön duvarın alt kenarına On Edge yazısı görününce tıklanıp yukarı çekilir ve 0.9,2 yazılıp Enter&#x27;a basılır. Pencere yan duvara 1,1 ölçüsüyle çizilir. Kapı yüzeyi P ile duvarın içine doğru 0.1 itilir."
-      },
-      {
-       "src": "gorseller/img010.jpg",
-       "src_en": "gorseller/en/img010.jpg",
-       "b": "Diğer araçlar",
-       "h": "Daire çizen Circle, yay çizen Arc, öteleme yapan Offset ve Zoom Extents gibi araçlar, sol çubuğun en altındaki ··· düğmesiyle açılan panelde bulunur. Panelde Pro yazan veya soluk görünen araçlar ücretsiz hesapta kullanılamaz."
-      }
-     ]
-    },
-    {
      "t": "li",
      "h": "Push/Pull çift tıklandığında bir önceki işlemi tekrarladığı gösterilir.",
      "lv": 0

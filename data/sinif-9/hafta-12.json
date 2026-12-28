@@ -65,42 +65,6 @@
      "lv": 0
     },
     {
-     "t": "adimlar",
-     "baslik": "Adım adım: Gösterim",
-     "adimlar": [
-      {
-       "src": "gorseller/img013.jpg",
-       "src_en": "gorseller/en/img013.jpg",
-       "b": "Grup yapma",
-       "h": "Seçim aracıyla nesneye üç kez hızlıca tıklanır. Bağlı tüm yüzeyler mavi olur. Sağ tıklanıp Make Group seçilir."
-      },
-      {
-       "src": "gorseller/img014.jpg",
-       "src_en": "gorseller/en/img014.jpg",
-       "b": "Entity Info",
-       "h": "Grup seçiliyken sağdaki Entity Info paneli açılır. Burada grubun Group veya Solid Group olarak türü ve kapalıysa hacmi görünür. 14. haftada bu bilgi kullanılacaktır."
-      },
-      {
-       "src": "gorseller/img015.jpg",
-       "src_en": "gorseller/en/img015.jpg",
-       "b": "Bileşen yapma",
-       "h": "Nesne üç kez tıklanarak seçilir, sağ tıklanıp Make Component... seçilir. Açılan pencerede Definition Name kutusuna bir ad yazılıp Create&#x27;e basılır."
-      },
-      {
-       "src": "gorseller/img016.jpg",
-       "src_en": "gorseller/en/img016.jpg",
-       "b": "Malzeme",
-       "h": "Sağdaki Materials paneli açılır, ortadaki kütüphane sekmesine geçilir. Brick, Wood, Glass gibi bir kategori açılıp bir malzemeye tıklanır. Boya kovası aracı kendiliğinden seçilir. Ardından modele tıklanır."
-      },
-      {
-       "src": "gorseller/img017.jpg",
-       "src_en": "gorseller/en/img017.jpg",
-       "b": "Gölge",
-       "h": "Sağdaki Shadows paneli açılır ve en üstteki Shadows anahtarı açılır. Time kaydırıcısı saati, Date kaydırıcısı tarihi değiştirir. Gölgeler bilgisayarı yavaşlatabilir. İşiniz bitince anahtar kapatılabilir."
-      }
-     ]
-    },
-    {
      "t": "li",
      "h": "Grup ile İngilizce adı component olan bileşen arasındaki fark açıklanır:",
      "lv": 0

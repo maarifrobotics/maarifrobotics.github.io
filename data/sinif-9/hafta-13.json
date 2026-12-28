@@ -91,48 +91,6 @@
      "lv": 0
     },
     {
-     "t": "adimlar",
-     "baslik": "Adım adım: Gösterim",
-     "adimlar": [
-      {
-       "src": "gorseller/img018.jpg",
-       "src_en": "gorseller/en/img018.jpg",
-       "b": "Oda kutusu",
-       "h": "R ile zemine odanın ölçüsünde dikdörtgen çizilir, örneğin 5,4, P ile duvar yüksekliği kadar çekilir (2.7). Seçim aracıyla üst yüzeye tıklanır. Yüzey noktalı görünür."
-      },
-      {
-       "src": "gorseller/img019.jpg",
-       "src_en": "gorseller/en/img019.jpg",
-       "b": "Tavanı silme",
-       "h": "Delete tuşuna basılır. Tavan kalkar ve odanın içi görünür. Daha iyi bakmak için O tuşuyla Orbit aracı seçilir ve model yukarıdan görülecek şekilde çevrilir."
-      },
-      {
-       "src": "gorseller/img020.jpg",
-       "src_en": "gorseller/en/img020.jpg",
-       "b": "3D Warehouse ilk açılış",
-       "h": "Sağdaki 3D Warehouse paneli açılır. İlk açılışta kullanım şartları sorulur: I agree to the updated Terms of Use kutucuğu işaretlenip Continue&#x27;ya basılır. 18 yaş kutucuğu isteğe bağlıdır ve öğrenciler için boş bırakılır. Çerez sorusunda Tümünü Reddet seçilebilir."
-      },
-      {
-       "src": "gorseller/img021.jpg",
-       "src_en": "gorseller/en/img021.jpg",
-       "b": "Model arama",
-       "h": "Arama kutusuna chair, table, sofa veya bed gibi İngilizce bir sözcük yazılır ve büyüteçe basılır. Kartın sağ altındaki indir simgesine tıklanınca model doğrudan sahneye gelir. Live etiketli modeller eklenebilir ama ayarlarını değiştirmek abonelik ister. Ekrana Subscribe penceresi gelirse × ile kapatılır."
-      },
-      {
-       "src": "gorseller/img022.jpg",
-       "src_en": "gorseller/en/img022.jpg",
-       "b": "Yerleştirme",
-       "h": "Model fare imlecine yapışık gelir. Odanın zeminine götürülür, On Face yazısı görününce tıklanır. Taşımak için M, döndürmek için Rotate aracını açan Q tuşu kullanılır."
-      },
-      {
-       "src": "gorseller/img023.jpg",
-       "src_en": "gorseller/en/img023.jpg",
-       "b": "Sonuç",
-       "h": "Eşya odaya yerleşmiş olur. Her indirilen model dosyayı büyüttüğü için birkaç eşyayla yetinilir."
-      }
-     ]
-    },
-    {
      "t": "li",
      "h": "Eşyalar için iki yol sunulur: basit eşyaları kendileri modelleyebilir, karmaşık olanları 3D Warehouse kütüphanesinden indirebilirler. İndirilen modellerin dosya boyutunu büyüttüğü, bu yüzden az sayıda kullanılması gerektiği hatırlatılır.",
      "lv": 0

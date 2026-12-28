@@ -122,24 +122,6 @@
      "t": "li",
      "h": "Arayüzün bölümleri gösterilir: soldaki araç çubuğu, sağdaki paneller ve sağ altta yer alan Ölçü Kutusu. Araç çubuğunun en altındaki ··· düğmesi diğer araçları açar. Ölçü Kutusunda ekranda Measurements yazar. Bir araç seçildiğinde bu ad Dimensions, Distance veya Length olarak değişir. Ölçü kutusunun sonraki haftalarda çok işe yarayacağı belirtilir.",
      "lv": 0
-    },
-    {
-     "t": "adimlar",
-     "baslik": "Adım adım: Gösterim",
-     "adimlar": [
-      {
-       "src": "gorseller/img001.jpg",
-       "src_en": "gorseller/en/img001.jpg",
-       "b": "Yeni model",
-       "h": "app.sketchup.com adresinde hesapla giriş yapılır. Create new düğmesinin yanındaki oka tıklanır ve listenin en altındaki Decimal - Meters seçilir. Ekranın üstünde ekran kartı veya yavaşlık uyarısı çıkarsa Do Not Show Again ya da × ile kapatılır."
-      },
-      {
-       "src": "gorseller/img002.jpg",
-       "src_en": "gorseller/en/img002.jpg",
-       "b": "Arayüzün bölümleri",
-       "h": "Araçlar solda dikey bir çubuktadır. En alttaki ··· düğmesi daire, yay, ofset gibi diğer araçları açar. Sağdaki Entity Info, Materials, Shadows, Model Info gibi paneller adlarına tıklanınca açılır. Ölçü kutusu sağ alttadır. Sol üstteki ☰ ana menüdür. Save düğmesi de oradadır."
-      }
-     ]
     }
    ]
   },
