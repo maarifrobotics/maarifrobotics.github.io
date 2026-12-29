@@ -15858,7 +15858,7 @@
 "Katı mı?": "Is it solid?",
 "Sağdaki <b>Entity Info</b> panelini aç. <b>Solid Group</b> ve <b>Volume</b> yazıyorsa model kapalı bir katıdır.": "Open the <b>Entity Info</b> panel on the right. If it says <b>Solid Group</b> and <b>Volume</b>, the model is a closed solid.",
 "Bileşen yap": "Make a component",
-"Tekrar edecek parçayı çiz, örneğin bir tabure. Üç kez tıkla, sağ tıkla ve <b>Make Component</b>'i seç. Bir ad yaz ve <b>Create</b>'e bas.": "Draw the part that will repeat, for example a stool. Triple-click, right-click and choose <b>Make Component</b>. Type a name and press <b>Create</b>.",
+"Tekrar edecek parçayı çiz, örneğin bir sandalye. Üç kez tıkla, sağ tıkla ve <b>Make Component</b>'i seç. Bir ad yaz ve <b>Create</b>'e bas.": "Draw the part that will repeat, for example a chair. Triple-click, right-click and choose <b>Make Component</b>. Type a name and press <b>Create</b>.",
 "Kopyala": "Copy it",
 "<b>M</b> ile bileşene tıkla, <b>Ctrl</b>'ye bir kez bas ve fareyi yana götür. <b>0.6</b> yaz, <b>Enter</b>'a bas. Sonra <b>3x</b> yaz ve <b>Enter</b>'a bas.": "With <b>M</b>, click the component, press <b>Ctrl</b> once and move the mouse sideways. Type <b>0.6</b> and press <b>Enter</b>. Then type <b>3x</b> and press <b>Enter</b>.",
 "Birini düzenle": "Edit one",
