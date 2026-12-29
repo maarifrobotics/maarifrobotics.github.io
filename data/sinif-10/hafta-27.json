@@ -45,69 +45,6 @@
    "dk": 10,
    "bloklar": [
     {
-     "t": "adimlar",
-     "baslik": "Adım adım: Malzeme, doku ve gölge",
-     "baslik_en": "step27_title",
-     "adimlar": [
-      {
-       "src": "gorseller/adimlar/s27/01.jpg",
-       "src_en": "gorseller/adimlar/s27/en/01.jpg",
-       "b": "Materials panelini aç",
-       "b_en": "step27_1",
-       "h": "Sağ panelde <b>Materials</b> simgesine tıkla. Malzeme kütüphanesi açılır.",
-       "h_en": "step27_1d"
-      },
-      {
-       "src": "gorseller/adimlar/s27/02.jpg",
-       "src_en": "gorseller/adimlar/s27/en/02.jpg",
-       "b": "Kategori seç",
-       "b_en": "step27_2",
-       "h": "Kategori simgesine tıklayarak <b>Wood</b>, <b>Metal</b>, <b>Stone</b> gibi hazır malzeme gruplarına göz at.",
-       "h_en": "step27_2d"
-      },
-      {
-       "src": "gorseller/adimlar/s27/03.jpg",
-       "src_en": "gorseller/adimlar/s27/en/03.jpg",
-       "b": "Malzeme uygula",
-       "b_en": "step27_3",
-       "h": "İstediğin malzemeyi seç → boya kovası imleci ile nesnenin yüzeyine tıkla. Malzeme uygulanır.",
-       "h_en": "step27_3d"
-      },
-      {
-       "src": "gorseller/adimlar/s27/04.jpg",
-       "src_en": "gorseller/adimlar/s27/en/04.jpg",
-       "b": "Cam saydamlık ayarla",
-       "b_en": "step27_4",
-       "h": "Malzemenin <b>opaklık</b> (opacity) ayarını düşürerek cam veya saydam efekti oluştur.",
-       "h_en": "step27_4d"
-      },
-      {
-       "src": "gorseller/adimlar/s27/05.jpg",
-       "src_en": "gorseller/adimlar/s27/en/05.jpg",
-       "b": "Shadows panelini aç",
-       "b_en": "step27_5",
-       "h": "Sağ panelde <b>Shadows</b> simgesine tıkla. Gölge kontrol paneli açılır.",
-       "h_en": "step27_5d"
-      },
-      {
-       "src": "gorseller/adimlar/s27/06.jpg",
-       "src_en": "gorseller/adimlar/s27/en/06.jpg",
-       "b": "Gölge ayarla",
-       "b_en": "step27_6",
-       "h": "Gölgeyi <b>aç</b> → tarih ve saat kaydırıcılarıyla güneş konumunu değiştir. Modeli sabah/öğle/akşam karşılaştır.",
-       "h_en": "step27_6d"
-      },
-      {
-       "src": "gorseller/adimlar/s27/07.jpg",
-       "src_en": "gorseller/adimlar/s27/en/07.jpg",
-       "b": "PNG dışa aktar",
-       "b_en": "step27_7",
-       "h": "Sol üstteki <b>☰</b> menü → <b>Download</b> → <b>PNG</b>. Sunuma hazır görsel dosyası indirilir.",
-       "h_en": "step27_7d"
-      }
-     ]
-    },
-    {
      "t": "li",
      "h": "Gerçekçi görselleştirmenin önemi anlatılır: Malzeme, doku ve gölge eklenen bir model, müşterinin veya izleyicinin ürünü gerçekte nasıl görüneceğini hayal etmesini kolaylaştırır.",
      "lv": 0

@@ -46,69 +46,6 @@
    "dk": 10,
    "bloklar": [
     {
-     "t": "adimlar",
-     "baslik": "Adım adım: STL dışa aktarma",
-     "baslik_en": "step29_title",
-     "adimlar": [
-      {
-       "src": "gorseller/adimlar/s29/01.jpg",
-       "src_en": "gorseller/adimlar/s29/en/01.jpg",
-       "b": "Modeli kontrol et",
-       "b_en": "step29_1",
-       "h": "Modeli son kez kontrol et. Açık yüzey, fazla kenar veya ters yüz olmamalı.",
-       "h_en": "step29_1d"
-      },
-      {
-       "src": "gorseller/adimlar/s29/02.jpg",
-       "src_en": "gorseller/adimlar/s29/en/02.jpg",
-       "b": "Entity Info → Solid",
-       "b_en": "step29_2",
-       "h": "Grubu seç → <b>Entity Info</b> panelinde <b>Solid Group</b> yazdığını kontrol et. Solid değilse açık yüzey var.",
-       "h_en": "step29_2d"
-      },
-      {
-       "src": "gorseller/adimlar/s29/03.jpg",
-       "src_en": "gorseller/adimlar/s29/en/03.jpg",
-       "b": "Birim kontrolü",
-       "b_en": "step29_3",
-       "h": "<b>Model Info</b> → <b>Units</b>: Millimeters olduğunu doğrula. Yanlış birim, baskıda dev veya minik parça verir.",
-       "h_en": "step29_3d"
-      },
-      {
-       "src": "gorseller/adimlar/s29/04.jpg",
-       "src_en": "gorseller/adimlar/s29/en/04.jpg",
-       "b": "Download → STL",
-       "b_en": "step29_4",
-       "h": "Sol üstteki <b>☰</b> menü → <b>Download</b> → <b>STL</b>. SketchUp Free STL'yi buradan indirir.",
-       "h_en": "step29_4d"
-      },
-      {
-       "src": "gorseller/adimlar/s29/05.jpg",
-       "src_en": "gorseller/adimlar/s29/en/05.jpg",
-       "b": "STL ayarları",
-       "b_en": "step29_5",
-       "h": "Format: <b>STL</b> ve birim: <b>Millimeters</b> olduğunu kontrol et. Yanlış birim ölçü kaydırır.",
-       "h_en": "step29_5d"
-      },
-      {
-       "src": "gorseller/adimlar/s29/06.jpg",
-       "src_en": "gorseller/adimlar/s29/en/06.jpg",
-       "b": "Kontrol listesi",
-       "b_en": "step29_6",
-       "h": "Duvar ≥ 1,5 mm ✓ Kapalı hacim ✓ Düz taban ✓ Birim: mm ✓",
-       "h_en": "step29_6d"
-      },
-      {
-       "src": "gorseller/adimlar/s29/07.jpg",
-       "src_en": "gorseller/adimlar/s29/en/07.jpg",
-       "b": "Dilimleme yazılımına aktar",
-       "b_en": "step29_7",
-       "h": "İndirilen STL'yi <b>Cura</b>, <b>PrusaSlicer</b> gibi bir dilimleme yazılımına aktar → G-code oluştur → yazdır.",
-       "h_en": "step29_7d"
-      }
-     ]
-    },
-    {
      "t": "li",
      "h": "Tasarımdan ürüne giden yol anlatılır: Model STL olarak dışa aktarılır, dilimleme programında katmanlara bölünür ve 3B yazıcıda basılır. Basılan parça denenir, gerekirse model düzeltilip yeniden basılır.",
      "lv": 0
