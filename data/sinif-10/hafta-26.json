@@ -45,6 +45,69 @@
    "dk": 10,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Etiketler ve sahneler",
+     "baslik_en": "step26_title",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s26/01.jpg",
+       "src_en": "gorseller/adimlar/s26/en/01.jpg",
+       "b": "Nesneyi grupla",
+       "b_en": "step26_1",
+       "h": "Nesneyi üç tıkla ile seç → sağ tık → <b>Make Group</b>. Grup, diğer nesnelere yapışmaz.",
+       "h_en": "step26_1d"
+      },
+      {
+       "src": "gorseller/adimlar/s26/02.jpg",
+       "src_en": "gorseller/adimlar/s26/en/02.jpg",
+       "b": "Tags panelini aç",
+       "b_en": "step26_2",
+       "h": "Sağ panelde <b>Tags</b> simgesine tıkla. Etiket yönetim paneli açılır.",
+       "h_en": "step26_2d"
+      },
+      {
+       "src": "gorseller/adimlar/s26/03.jpg",
+       "src_en": "gorseller/adimlar/s26/en/03.jpg",
+       "b": "Yeni etiket oluştur",
+       "b_en": "step26_3",
+       "h": "<b>+</b> düğmesine tıkla → etiket adı yaz (ör. Duvarlar, Mobilya). Her nesne türü için ayrı etiket oluştur.",
+       "h_en": "step26_3d"
+      },
+      {
+       "src": "gorseller/adimlar/s26/04.jpg",
+       "src_en": "gorseller/adimlar/s26/en/04.jpg",
+       "b": "Gruba etiket ata",
+       "b_en": "step26_4",
+       "h": "Grubu seç → Entity Info panelinde etiket listesinden ilgili etiketi seç. Grup o etikete atanır.",
+       "h_en": "step26_4d"
+      },
+      {
+       "src": "gorseller/adimlar/s26/05.jpg",
+       "src_en": "gorseller/adimlar/s26/en/05.jpg",
+       "b": "Etiketi gizle/göster",
+       "b_en": "step26_5",
+       "h": "Etiketin yanındaki <b>göz simgesine</b> tıkla. Etiket gizlendiğinde o gruptaki nesneler görünmez olur.",
+       "h_en": "step26_5d"
+      },
+      {
+       "src": "gorseller/adimlar/s26/06.jpg",
+       "src_en": "gorseller/adimlar/s26/en/06.jpg",
+       "b": "Sahne ekle",
+       "b_en": "step26_6",
+       "h": "<b>Scenes</b> panelinde <b>+</b> düğmesine tıkla. O anki kamera açısı ve etiket görünürlüğü kaydedilir.",
+       "h_en": "step26_6d"
+      },
+      {
+       "src": "gorseller/adimlar/s26/07.jpg",
+       "src_en": "gorseller/adimlar/s26/en/07.jpg",
+       "b": "Sahneler arası geçiş",
+       "b_en": "step26_7",
+       "h": "Eklenen sahne sekmeleri arasında tıklayarak geçiş yap. Her sahne farklı bir görünüm sunar.",
+       "h_en": "step26_7d"
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "Büyük modellerin nasıl düzenli tutulduğu anlatılır: Etiketler (katmanlar), modeldeki nesneleri gruplara ayırır. Örneğin bir evde duvarlar, mobilyalar ve tesisat ayrı etiketlerde tutulur ve istendiğinde gizlenir.",
      "lv": 0

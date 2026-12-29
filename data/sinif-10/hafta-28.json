@@ -46,6 +46,69 @@
    "dk": 10,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Kutu ve kapak tasarımı",
+     "baslik_en": "step28_title",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s28/01.jpg",
+       "src_en": "gorseller/adimlar/s28/en/01.jpg",
+       "b": "Birim ayarı: mm",
+       "b_en": "step28_1",
+       "h": "Yeni model → <b>Decimal - Millimeters</b> şablonu seç. 3B baskı parçaları milimetre ile çizilir.",
+       "h_en": "step28_1d"
+      },
+      {
+       "src": "gorseller/adimlar/s28/02.jpg",
+       "src_en": "gorseller/adimlar/s28/en/02.jpg",
+       "b": "Dış ölçü dikdörtgeni",
+       "b_en": "step28_2",
+       "h": "<b>R → 59,74</b> yaz → Enter. Kart ölçüsüne 2 mm duvar kalınlığı eklenmiş dış boyutlar.",
+       "h_en": "step28_2d"
+      },
+      {
+       "src": "gorseller/adimlar/s28/03.jpg",
+       "src_en": "gorseller/adimlar/s28/en/03.jpg",
+       "b": "İt/Çek ile yükselt",
+       "b_en": "step28_3",
+       "h": "<b>P → 30</b> yaz → Enter. Kutunun yüksekliği 30 mm olur.",
+       "h_en": "step28_3d"
+      },
+      {
+       "src": "gorseller/adimlar/s28/04.jpg",
+       "src_en": "gorseller/adimlar/s28/en/04.jpg",
+       "b": "Offset ile iç duvar",
+       "b_en": "step28_4",
+       "h": "<b>F → 2</b> yaz → Enter. Üst yüzeyde 2 mm içeride paralel bir dikdörtgen oluşur (duvar kalınlığı).",
+       "h_en": "step28_4d"
+      },
+      {
+       "src": "gorseller/adimlar/s28/05.jpg",
+       "src_en": "gorseller/adimlar/s28/en/05.jpg",
+       "b": "İçi boşalt",
+       "b_en": "step28_5",
+       "h": "<b>P</b> ile iç yüzeyi 28 mm aşağı çek. Kutu içi boşalır, 2 mm taban kalır.",
+       "h_en": "step28_5d"
+      },
+      {
+       "src": "gorseller/adimlar/s28/06.jpg",
+       "src_en": "gorseller/adimlar/s28/en/06.jpg",
+       "b": "Kutuyu grupla",
+       "b_en": "step28_6",
+       "h": "Kutuyu <b>üç tıkla</b> ile seç → sağ tık → <b>Make Group</b>. Kapak çizerken kutuya yapışmaz.",
+       "h_en": "step28_6d"
+      },
+      {
+       "src": "gorseller/adimlar/s28/07.jpg",
+       "src_en": "gorseller/adimlar/s28/en/07.jpg",
+       "b": "Kapak tasarla",
+       "b_en": "step28_7",
+       "h": "Kutunun yanına <b>R → 59,74</b> dikdörtgen çiz → <b>P → 2</b> ile kapak plakası yap. Dil için ofset ve yükseltme ekle.",
+       "h_en": "step28_7d"
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "Üretilecek parça tasarımında dikkat edilecekler anlatılır: Bir kutu ile kapağı tam aynı ölçüde çizilirse birbirine geçmez. Parçalar arasında montaj payı denen küçük bir boşluk bırakılır.",
      "lv": 0

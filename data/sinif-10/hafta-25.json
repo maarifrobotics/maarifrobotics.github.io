@@ -45,6 +45,69 @@
    "dk": 10,
    "bloklar": [
     {
+     "t": "adimlar",
+     "baslik": "Adım adım: Follow Me, Rotate ve dizi kopyalama",
+     "baslik_en": "step25_title",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s25/01.jpg",
+       "src_en": "gorseller/adimlar/s25/en/01.jpg",
+       "b": "Daire çiz (yol)",
+       "b_en": "step25_1",
+       "h": "<b>C</b> tuşuna bas → merkeze tıkla → yarıçap için <b>0.5</b> yaz → Enter. Bu daire Follow Me yolu olacak.",
+       "h_en": "step25_1d"
+      },
+      {
+       "src": "gorseller/adimlar/s25/02.jpg",
+       "src_en": "gorseller/adimlar/s25/en/02.jpg",
+       "b": "Profil çiz",
+       "b_en": "step25_2",
+       "h": "Dairenin kenarına dik bir profil çiz. Küçük bir daire veya dikdörtgen olabilir.",
+       "h_en": "step25_2d"
+      },
+      {
+       "src": "gorseller/adimlar/s25/03.jpg",
+       "src_en": "gorseller/adimlar/s25/en/03.jpg",
+       "b": "Follow Me ile süpür",
+       "b_en": "step25_3",
+       "h": "<b>···</b> menüsünden <b>Follow Me</b> aracını seç. Yolu seç, sonra profile tıkla → boru/halka oluşur.",
+       "h_en": "step25_3d"
+      },
+      {
+       "src": "gorseller/adimlar/s25/04.jpg",
+       "src_en": "gorseller/adimlar/s25/en/04.jpg",
+       "b": "Rotate ile döndür",
+       "b_en": "step25_4",
+       "h": "<b>Q</b> tuşuna bas → merkez noktayı seç → açı değeri yaz → Enter. Nesne hassas açıyla döner.",
+       "h_en": "step25_4d"
+      },
+      {
+       "src": "gorseller/adimlar/s25/05.jpg",
+       "src_en": "gorseller/adimlar/s25/en/05.jpg",
+       "b": "Move + Ctrl ile kopya",
+       "b_en": "step25_5",
+       "h": "<b>M</b> tuşuna bas → <b>Ctrl</b> basılıyken nesneyi taşı. Orijinal yerinde kalır, bir kopya oluşur.",
+       "h_en": "step25_5d"
+      },
+      {
+       "src": "gorseller/adimlar/s25/06.jpg",
+       "src_en": "gorseller/adimlar/s25/en/06.jpg",
+       "b": "5x dizi kopyalama",
+       "b_en": "step25_6",
+       "h": "Kopyalama sonrası klavyeden <b>5x</b> yaz → aynı aralıkla 5 kopya oluşur. <b>/5</b> yazarsan mesafeye 5 eşit parça sığar.",
+       "h_en": "step25_6d"
+      },
+      {
+       "src": "gorseller/adimlar/s25/07.jpg",
+       "src_en": "gorseller/adimlar/s25/en/07.jpg",
+       "b": "Dairesel dizi",
+       "b_en": "step25_7",
+       "h": "<b>Q + Ctrl</b> ile 30° döndürerek kopya al → <b>11x</b> yaz. Asılla birlikte daire üzerinde 12 parça oluşur.",
+       "h_en": "step25_7d"
+      }
+     ]
+    },
+    {
      "t": "li",
      "h": "İleri çizim araçları anlatılır: Takip Et aracı bir şekli bir yol boyunca sürükleyerek boru, korkuluk veya çerçeve gibi nesneler üretir. Döndür ve dizi kopyalama ise tekrar eden parçaları hızla çoğaltır.",
      "lv": 0
