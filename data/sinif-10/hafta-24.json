@@ -131,6 +131,45 @@
      "src": "gorseller/img046.jpg",
      "cap": "<b>Şekil 24c: </b>Masa modeli adım adım (SketchUp Free ekran görüntüleri). Her adımda klavyeden yazılan değer sağ alttaki ölçü kutusunda görünür (turuncu çerçeve).",
      "src_en": "gorseller/en/img046.jpg"
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Basit masa modeli",
+     "baslik_en": "step24_title",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s24/01.jpg",
+       "src_en": "gorseller/adimlar/s24/en/01.jpg",
+       "b": "Arayüzü tanıyın",
+       "b_en": "step24_1",
+       "h": "<b>Araç çubuğu</b> solda, <b>paneller</b> sağda, <b>ölçü kutusu</b> (Measurements) sağ altta yer alır.",
+       "h_en": "step24_1d"
+      },
+      {
+       "src": "gorseller/adimlar/s24/02.jpg",
+       "src_en": "gorseller/adimlar/s24/en/02.jpg",
+       "b": "Dikdörtgen çizin",
+       "b_en": "step24_2",
+       "h": "<b>R</b> tuşuna basın → zemine tıklayın → <b>1,0.5</b> yazıp Enter. 1 m × 0,5 m masa tablası oluşur.",
+       "h_en": "step24_2d"
+      },
+      {
+       "src": "gorseller/adimlar/s24/03.jpg",
+       "src_en": "gorseller/adimlar/s24/en/03.jpg",
+       "b": "Push/Pull ile kalınlık verin",
+       "b_en": "step24_3",
+       "h": "<b>P</b> tuşuna basın → yüzeye tıklayıp yukarı çekin → <b>0.03</b> yazıp Enter. 3 cm kalınlık oluşur.",
+       "h_en": "step24_3d"
+      },
+      {
+       "src": "gorseller/adimlar/s24/04.jpg",
+       "src_en": "gorseller/adimlar/s24/en/04.jpg",
+       "b": "Move ile yukarı taşıyın",
+       "b_en": "step24_4",
+       "h": "Tablayı seçip <b>M</b> → yukarı ok tuşuyla mavi eksene kilitleyin → <b>0.7</b> yazıp Enter. Tabla 70 cm yükselir.",
+       "h_en": "step24_4d"
+      }
+     ]
     }
    ]
   },
