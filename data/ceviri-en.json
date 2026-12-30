@@ -15923,12 +15923,12 @@
 "step25_1": "Create a box",
 "step25_2": "Rotate the box",
 "step25_3": "Linear array copy",
-"step26_title": "Step by step: Tags and scenes",
-"step26_1": "Group the object",
+"step26_title": "Tag and Group Steps",
+"step26_1": "Create Group",
 "step26_1d": "Triple-click to select → right-click → <b>Make Group</b>. Groups don't stick to other objects.",
-"step26_2": "Open the Tags panel",
+"step26_2": "Assign Tag",
 "step26_2d": "Click the <b>Tags</b> icon in the right panel. The tag management panel opens.",
-"step26_3": "Create a new tag",
+"step26_3": "Hide Tag",
 "step26_3d": "Click <b>+</b> → type a tag name (e.g. Walls, Furniture). Create separate tags for each object type.",
 "step26_4": "Assign tag to group",
 "step26_4d": "Select the group → in Entity Info panel choose the tag from the list. The group is assigned to that tag.",
@@ -15985,5 +15985,8 @@
 "step29_7d": "Import the downloaded STL into <b>Cura</b>, <b>PrusaSlicer</b> or similar → generate G-code → print.",
 "step25_1_desc": "Draw a 0.8 m × 0.8 m rectangle on the ground with Rectangle (<b>R</b>). Drag the face up with Push/Pull (<b>P</b>), type <b>0.8m</b> and press Enter.",
 "step25_2_desc": "Triple-click the box to select all. Activate Rotate (<b>Q</b>), press <b>↑</b> to lock to the blue axis. Click center, click to set direction, type <b>45</b> and press Enter.",
-"step25_3_desc": "Select the box. Activate Move (<b>M</b>) and press <b>Ctrl</b> for copy mode. Move one copy sideways. Then type <b>3x</b> and press Enter to create 3 copies total."
+"step25_3_desc": "Select the box. Activate Move (<b>M</b>) and press <b>Ctrl</b> for copy mode. Move one copy sideways. Then type <b>3x</b> and press Enter to create 3 copies total.",
+"step26_1_desc": "Select the cube, right-click → <b>Make Group</b>. The blue border indicates the group is created.",
+"step26_2_desc": "With the group selected, choose the <b>Mobilya</b> tag from <b>Entity Info → Tags</b> to assign a tag to the group.",
+"step26_3_desc": "Turn off the eye icon for the <b>Mobilya</b> tag in the Tags panel. The grouped cube is hidden while others remain visible."
 }
