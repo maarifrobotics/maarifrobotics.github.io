@@ -16005,5 +16005,19 @@
 "s10h28_a3b": "Kapak Tasarımı",
 "s10h28_a3b_en": "Cap Design",
 "s10h28_a3h": "59×74 mm dikdörtgen çizilip 2 mm yükseltilir. Offset 2.3 mm ile dil alanı belirlenir ve 5 mm yükseltilir. Kapak döndürülüp kutuya oturtulur.",
-"s10h28_a3h_en": "Draw a 59×74 mm rectangle and Push/Pull 2 mm. Use Offset 2.3 mm to define the tongue area and Push/Pull it 5 mm. Rotate the cap and place it on the box."
+"s10h28_a3h_en": "Draw a 59×74 mm rectangle and Push/Pull 2 mm. Use Offset 2.3 mm to define the tongue area and Push/Pull it 5 mm. Rotate the cap and place it on the box.",
+"s10h29_baslik": "STL Dışa Aktarma",
+"s10h29_baslik_en": "STL Export",
+"s10h29_a1b": "Model Hazır",
+"s10h29_a1b_en": "Model Ready",
+"s10h29_a1h": "Yazdırılabilirlik kontrolünden geçen model dışa aktarmaya hazırlanır.",
+"s10h29_a1h_en": "The model that passed the printability check is prepared for export.",
+"s10h29_a2b": "Ana Menü",
+"s10h29_a2b_en": "Main Menu",
+"s10h29_a2h": "Sol üstteki ☰ menüden Download seçeneğine tıklanır.",
+"s10h29_a2h_en": "Click Download from the ☰ menu at the top left.",
+"s10h29_a3b": "STL İndir",
+"s10h29_a3b_en": "Download STL",
+"s10h29_a3h": "Download alt menüsünden STL seçilir. Model 3B yazıcıya hazır biçimde indirilir.",
+"s10h29_a3h_en": "Select STL from the Download submenu. The model is downloaded in a 3D-printer-ready format."
 }

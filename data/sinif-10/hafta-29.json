@@ -116,6 +116,37 @@
      "src": "gorseller/img060.jpg",
      "cap": "<b>Şekil 29b: </b>Örnek proje: kalemlik adım adım. Ölçüler alınır, daire Push/Pull ile yükseltilir, Offset ve Push/Pull ile içi boşaltılır, yazdırılabilirlik kontrolünden sonra STL olarak indirilir.",
      "src_en": "gorseller/en/img060.jpg"
+    },
+    {
+     "t": "adimlar",
+     "baslik": "s10h29_baslik",
+     "baslik_en": "s10h29_baslik_en",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s29/01.jpg",
+       "src_en": "gorseller/adimlar/s29/en/01.jpg",
+       "b": "s10h29_a1b",
+       "b_en": "s10h29_a1b_en",
+       "h": "s10h29_a1h",
+       "h_en": "s10h29_a1h_en"
+      },
+      {
+       "src": "gorseller/adimlar/s29/02.jpg",
+       "src_en": "gorseller/adimlar/s29/en/02.jpg",
+       "b": "s10h29_a2b",
+       "b_en": "s10h29_a2b_en",
+       "h": "s10h29_a2h",
+       "h_en": "s10h29_a2h_en"
+      },
+      {
+       "src": "gorseller/adimlar/s29/03.jpg",
+       "src_en": "gorseller/adimlar/s29/en/03.jpg",
+       "b": "s10h29_a3b",
+       "b_en": "s10h29_a3b_en",
+       "h": "s10h29_a3h",
+       "h_en": "s10h29_a3h_en"
+      }
+     ]
     }
    ]
   },
