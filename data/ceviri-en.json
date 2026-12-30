@@ -15939,11 +15939,11 @@
 "step26_7": "Switch between scenes",
 "step26_7d": "Click between scene tabs to switch views. Each scene offers a different perspective.",
 "step27_title": "Step by step: Materials, textures and shadows",
-"step27_1": "Open the Materials panel",
+"step27_1": "Apply Material",
 "step27_1d": "Click the <b>Materials</b> icon in the right panel. The material library opens.",
-"step27_2": "Choose a category",
+"step27_2": "Enable Shadows",
 "step27_2d": "Click the category icon to browse <b>Wood</b>, <b>Metal</b>, <b>Stone</b> and other material groups.",
-"step27_3": "Apply material",
+"step27_3": "Export as PNG",
 "step27_3d": "Select a material → with the paint bucket cursor click the object's face. The material is applied.",
 "step27_4": "Glass transparency",
 "step27_4d": "Lower the material's <b>opacity</b> setting to create a glass or transparent effect.",
@@ -15988,5 +15988,8 @@
 "step25_3_desc": "Select the box. Activate Move (<b>M</b>) and press <b>Ctrl</b> for copy mode. Move one copy sideways. Then type <b>3x</b> and press Enter to create 3 copies total.",
 "step26_1_desc": "Select the cube, right-click → <b>Make Group</b>. The blue border indicates the group is created.",
 "step26_2_desc": "With the group selected, choose the <b>Mobilya</b> tag from <b>Entity Info → Tags</b> to assign a tag to the group.",
-"step26_3_desc": "Turn off the eye icon for the <b>Mobilya</b> tag in the Tags panel. The grouped cube is hidden while others remain visible."
+"step26_3_desc": "Turn off the eye icon for the <b>Mobilya</b> tag in the Tags panel. The grouped cube is hidden while others remain visible.",
+"step27_1_desc": "Open <b>Materials</b> panel → Browse → <b>Wood</b> category. Select a material, then click cube faces with the paint bucket to apply.",
+"step27_2_desc": "Open <b>Shadows</b> panel → toggle <b>Shadows: On</b>. Adjust <b>Time</b> and <b>Date</b> sliders to change sun position.",
+"step27_3_desc": "Click <b>☰ Menu → Download → PNG</b> to export the current view as an image file."
 }

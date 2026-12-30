@@ -95,6 +95,37 @@
      "src": "gorseller/img055.jpg",
      "cap": "<b>Şekil 27b: </b>Malzeme, doku ve gölge adımları. Materials panelinden malzeme seçilir, boya kovasıyla uygulanır, doku ölçeği ve cam saydamlığı ayarlanır, Shadows panelinden gölge ve saat seçilir.",
      "src_en": "gorseller/en/img055.jpg"
+    },
+    {
+     "t": "adimlar",
+     "baslik": "SketchUp'ta Malzeme, Gölge ve Dışa Aktarma",
+     "baslik_en": "Materials, Shadows & Export in SketchUp",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s27/01.jpg",
+       "src_en": "gorseller/adimlar/s27/en/01.jpg",
+       "b": "step27_1",
+       "b_en": "step27_1",
+       "h": "step27_1_desc",
+       "h_en": "step27_1_desc"
+      },
+      {
+       "src": "gorseller/adimlar/s27/02.jpg",
+       "src_en": "gorseller/adimlar/s27/en/02.jpg",
+       "b": "step27_2",
+       "b_en": "step27_2",
+       "h": "step27_2_desc",
+       "h_en": "step27_2_desc"
+      },
+      {
+       "src": "gorseller/adimlar/s27/03.jpg",
+       "src_en": "gorseller/adimlar/s27/en/03.jpg",
+       "b": "step27_3",
+       "b_en": "step27_3",
+       "h": "step27_3_desc",
+       "h_en": "step27_3_desc"
+      }
+     ]
     }
    ]
   },
