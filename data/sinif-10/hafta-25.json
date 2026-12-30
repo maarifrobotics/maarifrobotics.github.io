@@ -131,6 +131,37 @@
      "src": "gorseller/img049.jpg",
      "cap": "<b>Şekil 25c: </b>Doğrusal ve dairesel dizi adım adım. Taşı + Ctrl ile ilk kopya alınır; hemen ardından 5x yazılırsa aynı aralıkla 5 kopya, /5 yazılırsa aradaki mesafeye eşit aralıklı 5 kopya oluşur. Döndür + Ctrl ile 30° kopya alınıp 11x yazılınca 12 parçalı saat kadranı elde edilir.",
      "src_en": "gorseller/en/img049.jpg"
+    },
+    {
+     "t": "adimlar",
+     "baslik": "Adım adım: Döndür ve dizi kopyalama",
+     "baslik_en": "Step by step: Rotate and linear array",
+     "adimlar": [
+      {
+       "src": "gorseller/adimlar/s25/01.jpg",
+       "src_en": "gorseller/adimlar/s25/en/01.jpg",
+       "b": "Kutu oluştur",
+       "b_en": "Create a box",
+       "h": "Rectangle (<b>R</b>) ile zemine 0.8 m × 0.8 m dikdörtgen çiz. Push/Pull (<b>P</b>) ile yüzeyi sürükleyip <b>0.8m</b> yaz ve Enter'a bas.",
+       "h_en": "Draw a 0.8 m × 0.8 m rectangle on the ground with Rectangle (<b>R</b>). Drag the face up with Push/Pull (<b>P</b>), type <b>0.8m</b> and press Enter."
+      },
+      {
+       "src": "gorseller/adimlar/s25/02.jpg",
+       "src_en": "gorseller/adimlar/s25/en/02.jpg",
+       "b": "Rotate ile döndür",
+       "b_en": "Rotate the box",
+       "h": "Kutuyu üç tıkla seç. Rotate (<b>Q</b>) aracını aç, <b>↑</b> ile mavi eksene kilitle. Merkeze tıkla, başlangıç yönünü tıkla, <b>45</b> yaz ve Enter'a bas.",
+       "h_en": "Triple-click the box to select all. Activate Rotate (<b>Q</b>), press <b>↑</b> to lock to the blue axis. Click center, click to set direction, type <b>45</b> and press Enter."
+      },
+      {
+       "src": "gorseller/adimlar/s25/03.jpg",
+       "src_en": "gorseller/adimlar/s25/en/03.jpg",
+       "b": "Dizi kopyalama",
+       "b_en": "Linear array copy",
+       "h": "Kutuyu seç. Move (<b>M</b>) aracını aç ve <b>Ctrl</b> ile kopyalama moduna geç. Bir kopyayı yana taşı. Ardından <b>3x</b> yaz ve Enter'a basarak toplam 3 kopya oluştur.",
+       "h_en": "Select the box. Activate Move (<b>M</b>) and press <b>Ctrl</b> for copy mode. Move one copy sideways. Then type <b>3x</b> and press Enter to create 3 copies total."
+      }
+     ]
     }
    ]
   },
