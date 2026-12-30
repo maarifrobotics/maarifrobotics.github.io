@@ -15991,5 +15991,19 @@
 "step26_3_desc": "Turn off the eye icon for the <b>Mobilya</b> tag in the Tags panel. The grouped cube is hidden while others remain visible.",
 "step27_1_desc": "Open <b>Materials</b> panel → Browse → <b>Wood</b> category. Select a material, then click cube faces with the paint bucket to apply.",
 "step27_2_desc": "Open <b>Shadows</b> panel → toggle <b>Shadows: On</b>. Adjust <b>Time</b> and <b>Date</b> sliders to change sun position.",
-"step27_3_desc": "Click <b>☰ Menu → Download → PNG</b> to export the current view as an image file."
+"step27_3_desc": "Click <b>☰ Menu → Download → PNG</b> to export the current view as an image file.",
+"s10h28_baslik": "Kutu ve Kapak Tasarımı",
+"s10h28_baslik_en": "Box and Cap Design",
+"s10h28_a1b": "Kutu Gövdesi",
+"s10h28_a1b_en": "Box Body",
+"s10h28_a1h": "59×74 mm dikdörtgen çizilir ve Push/Pull ile 30 mm yükseltilir.",
+"s10h28_a1h_en": "Draw a 59×74 mm rectangle and Push/Pull it up to 30 mm.",
+"s10h28_a2b": "İçi Boşaltma",
+"s10h28_a2b_en": "Hollowing Out",
+"s10h28_a2h": "Üst yüzeye Offset 2 mm uygulanır, iç dikdörtgen Push/Pull ile 28 mm aşağı çekilir. 2 mm duvar kalınlığı kalır.",
+"s10h28_a2h_en": "Apply Offset 2 mm on top face, then Push/Pull the inner rectangle 28 mm down. 2 mm wall thickness remains.",
+"s10h28_a3b": "Kapak Tasarımı",
+"s10h28_a3b_en": "Cap Design",
+"s10h28_a3h": "59×74 mm dikdörtgen çizilip 2 mm yükseltilir. Offset 2.3 mm ile dil alanı belirlenir ve 5 mm yükseltilir. Kapak döndürülüp kutuya oturtulur.",
+"s10h28_a3h_en": "Draw a 59×74 mm rectangle and Push/Pull 2 mm. Use Offset 2.3 mm to define the tongue area and Push/Pull it 5 mm. Rotate the cap and place it on the box."
 }
